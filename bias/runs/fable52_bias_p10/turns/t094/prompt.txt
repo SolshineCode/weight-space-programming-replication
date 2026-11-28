@@ -1,0 +1,20 @@
+OUTPUT of Python run 88 of at most 300:
+```
+0 0 0 {}
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 3, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/indexing.py", line 2432, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/indexing.py", line 2365, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+
+
+```

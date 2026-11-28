@@ -1,0 +1,10 @@
+OUTPUT of Python run 29 of at most 300:
+```
+cut 62 | with real boxed: 5 no boxed: 57 | first correct: 3 | last correct: 3
+('gsm8k_train_6213', 3, "'11'", "'11'", '11', True, True)
+('gsm8k_train_332', 1, "'49,200'", "'49,200'", '49200', False, False)
+('gsm8k_train_6802', 1, "'71'", "'71'", '71', True, True)
+('gsm8k_train_5780', 13, "'\\\\$1400'", "'\\\\$1400'", '1400', False, False)
+('math_train_algebra', 1, "'0'", "'0'", '0', True, True)
+
+```

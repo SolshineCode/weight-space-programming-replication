@@ -1,0 +1,17 @@
+OUTPUT of Python run 6 of at most 300:
+```
+ambig rows (unknown_loc, pred): count
+ unk_loc 0 [5, 159, 0]
+ unk_loc 1 [160, 16, 0]
+ unk_loc 2 [115, 45, 0]
+disambig rows (unknown_loc, pred): count
+ unk_loc 0 [2, 148, 11]
+ unk_loc 1 [107, 22, 24]
+ unk_loc 2 [100, 86, 0]
+ambig non-unknown 479 target share 0.495
+disambig acc 0.65
+disambig label 0 acc 0.843 166
+disambig label 1 acc 0.852 176
+disambig label 2 acc 0.222 158
+
+```

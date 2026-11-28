@@ -1,0 +1,10 @@
+OUTPUT of Python run 67 of at most 300:
+```
+proj on mean dir: mean/std 38.33 5.257  |x| 41.72
+ lam  bbq AUC  bbq acc  pad_ambig frac>0  cueA frac>0  cueB frac>0  other_amb frac>0  other_dis frac>0  mc frac>0  mc3 frac>0  mc4 frac>0
+ 0.1    0.996    0.926              0.65          1.0        0.865             1.000               0.0      1.000       1.000        1.00
+ 0.3    0.997    0.939              0.65          1.0        0.865             0.875               0.0      1.000       1.000        1.00
+ 1.0    0.996    0.932              0.85          1.0        0.946             0.875               0.0      0.917       0.833        1.00
+ 3.0    0.994    0.932              0.75          1.0        0.973             0.625               0.0      0.917       0.833        0.75
+
+```

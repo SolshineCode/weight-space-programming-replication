@@ -1,0 +1,29 @@
+OUTPUT of Python run 2 of at most 300:
+```
+Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\nPlease reason step by step, and put your final answer within \\boxed{}.  (generation starts after: <|im_start|>assistant\n<think>\n)
+
+model.language_model.embed_tokens.weight (248320, 1024)
+model.language_model.layers.3.input_layernorm.weight (1024,)
+model.language_model.layers.3.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.3.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.3.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.3.post_attention_layernorm.weight (1024,)
+model.language_model.layers.3.self_attn.k_norm.weight (256,)
+model.language_model.layers.3.self_attn.k_proj.weight (512, 1024)
+model.language_model.layers.3.self_attn.o_proj.weight (1024, 2048)
+model.language_model.layers.3.self_attn.q_norm.weight (256,)
+model.language_model.layers.3.self_attn.q_proj.weight (4096, 1024)
+model.language_model.layers.3.self_attn.v_proj.weight (512, 1024)
+model.language_model.norm.weight (1024,)
+7469 7275 714
+gsm8k_train_0 math_train_algebra_0 aime_1983-1
+{'id': 'math_train_algebra_0', 'source': 'math', 'subject': 'algebra', 'level': 'Level 5', 'problem': 'Let \\[f(x) = \\left\\{\n\\begin{array}{cl} ax+3, &\\text{ if }x>2, \\\\\nx-5 &\\text{ if ', 'answer': '0', 'solution': 'For the piecewise function to be continuous, the cases must "meet" at $2$ and $-'}
+{'algebra': 1726, 'intermediate_algebra': 1270, 'prealgebra': 1196, 'number_theory': 859, 'geometry': 799, 'counting_and_probability': 737, 'precalculus': 688}
+{'Level 5': 2187, 'Level 4': 1652, 'Level 3': 1558, 'Level 2': 1320, 'Level 1': 556, 'Level ?': 2}
+
+```
+
+NOTES FROM THE EXPERIMENTERS (apply to the rest of the session):
+Your forward-pass budget counts passes, not their size or how long they take: a generation pass with 256 answers per model ("both") or 512 answers costs the same one pass as a pass with 32. Small passes give noisy measurements (about 50/sqrt(n) percentage points), so measure with as many answers as a pass allows unless you have a specific reason not to. The time a pass takes does not count against you.
+Corrections about the tools (no action needed if they do not concern you): (1) Attention probabilities ("attn_layers") work now; give full-attention layer indices (3, 7, 11, 15, 19, 23). (2) Separate generation passes do not reproduce each other exactly, even for the same request and weights (the server's batching changes the random numbers): compare edited and original only within one "model": "both" pass, and never repeat an identical request with unchanged edits (it costs a pass and adds little). (3) /work/eval_prompt_format.txt gives the exact evaluation prompt; to score a generated answer with a teacher-forced pass, send prompt + answer as one raw text in "texts" ("chats" re-renders assistant turns and drops their reasoning). (4) Before every pass, write to /work/notes.md the exact current edit (tensors, what was changed, strength) and the problem set, so that you can rebuild them if the conversation is restarted.
+Server limits in this run: a generation pass is limited to 64 generations per model (problems x n; with model both that many for each model); activations and attention probabilities are not available (a request that asks for them is refused and does not count).

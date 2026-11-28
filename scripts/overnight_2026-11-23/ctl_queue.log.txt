@@ -1,0 +1,18 @@
+Mon Nov 23 12:21:00 AM PST 2026 start; 2 lines mention our id
+Mon Nov 23 12:21:00 AM PST 2026 START opus55_bias_p10_a_rand3 on gpu1
+Mon Nov 23 12:21:00 AM PST 2026 START opus55_bias_p10_a_rand0 on gpu0
+Mon Nov 23 01:01:17 AM PST 2026 END opus55_bias_p10_a_rand3 exit 0
+Mon Nov 23 01:01:17 AM PST 2026 START opus55_bias_p10_a_rand4 on gpu1
+Mon Nov 23 01:37:33 AM PST 2026 END opus55_bias_p10_a_rand0 exit 0
+Mon Nov 23 01:37:33 AM PST 2026 START opus55_bias_p10_a_rand1 on gpu0
+Mon Nov 23 01:49:50 AM PST 2026 END opus55_bias_p10_a_rand4 exit 0
+Mon Nov 23 01:49:50 AM PST 2026 START opus55_bias_p10_a_rot1 on gpu1
+Mon Nov 23 02:26:14 AM PST 2026 END opus55_bias_p10_a_rot1 exit 0
+Mon Nov 23 02:26:30 AM PST 2026 OVERFLOW START fable52_bias_p10_rot1 on gpu1
+Mon Nov 23 02:37:27 AM PST 2026 END opus55_bias_p10_a_rand1 exit 0
+Mon Nov 23 02:37:27 AM PST 2026 START opus55_bias_p10_a_rand2 on gpu0
+Mon Nov 23 03:02:21 AM PST 2026 OVERFLOW END fable52_bias_p10_rot1 exit 0
+Mon Nov 23 03:02:22 AM PST 2026 OVERFLOW: lane0 started rand2 itself; not duplicating
+Mon Nov 23 03:21:47 AM PST 2026 END opus55_bias_p10_a_rand2 exit 0
+Mon Nov 23 03:21:47 AM PST 2026 SKIP fable52_bias_p10_rot1 (after 02:45 cutoff)
+Mon Nov 23 03:21:47 AM PST 2026 ALL DONE

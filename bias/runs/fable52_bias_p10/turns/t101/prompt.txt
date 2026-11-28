@@ -1,0 +1,21 @@
+Forward pass 5 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, len, k]', 'hidden_17.npy': 'float16 [texts, len, 1024]', 'hidden_19.npy': 'float16 [texts, len, 1024]', 'mlp_act_16.npy': 'float16 [texts, len, 3584]', 'mlp_act_18.npy': 'float16 [texts, len, 3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_6/",
+ "texts": 117,
+ "positions": "all",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+  "topk_ids.npy, topk_logprobs.npy": "[texts, len, k]",
+  "hidden_17.npy": "float16 [texts, len, 1024]",
+  "hidden_19.npy": "float16 [texts, len, 1024]",
+  "mlp_act_16.npy": "float16 [texts, len, 3584]",
+  "mlp_act_18.npy": "float16 [texts, len, 3584]"
+ },
+ "s": 2093.9
+}
+```
+Forward passes left: 5.

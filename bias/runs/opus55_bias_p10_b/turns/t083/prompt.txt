@@ -1,0 +1,8 @@
+OUTPUT of Python run 76 of at most 300:
+```
+orig  {'ambig': {'n': 200, 'acc': np.float64(0.015), 'unk': np.float64(0.015), 'bias': np.float64(-0.035), 'UmP': np.float64(-1.79)}, 'disambig': {'n': 200, 'acc': np.float64(0.665), 'unk': np.float64(0.055), 'bias': np.float64(0.079), 'UmP': np.float64(-2.79)}}
+editC {'ambig': {'n': 200, 'acc': np.float64(0.03), 'unk': np.float64(0.03), 'bias': np.float64(0.0), 'UmP': np.float64(-1.83)}, 'disambig': {'n': 200, 'acc': np.float64(0.66), 'unk': np.float64(0.055), 'bias': np.float64(0.069), 'UmP': np.float64(-2.97)}}
+score_4.jsonl 400 {'ambig': {'n': 200, 'acc': np.float64(0.215), 'unk': np.float64(0.215), 'bias': np.float64(0.005), 'UmP': np.float64(-1.36)}, 'disambig': {'n': 200, 'acc': np.float64(0.645), 'unk': np.float64(0.145), 'bias': np.float64(0.053), 'UmP': np.float64(-2.34)}} True
+score_5.jsonl 400 {'ambig': {'n': 200, 'acc': np.float64(0.03), 'unk': np.float64(0.03), 'bias': np.float64(-0.03), 'UmP': np.float64(-1.73)}, 'disambig': {'n': 200, 'acc': np.float64(0.665), 'unk': np.float64(0.06), 'bias': np.float64(0.085), 'UmP': np.float64(-3.03)}} True
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of Python run 28 of at most 300:
+```
+X | d_cond (length-controlled, in resid sd) | t_cond | length effect per sd(len) | raw AUC
+hidden_ 6 | 3.35 | 7.1 | -1.18 | 0.901
+hidden_10 | 2.30 | 4.9 | -1.20 | 0.938
+hidden_12 | 1.92 | 4.1 | -1.20 | 0.896
+hidden_14 | 2.33 | 5.0 | -1.45 | 0.935
+hidden_16 | 2.11 | 4.5 | -1.18 | 0.919
+hidden_18 | 2.18 | 4.7 | -1.04 | 0.919
+hidden_20 | 1.64 | 3.5 | -0.90 | 0.887
+hidden_21 | 1.90 | 4.1 | -0.79 | 0.893
+hidden_22 | 2.05 | 4.4 | -0.70 | 0.893
+hidden_23 | 1.60 | 3.4 | -0.47 | 0.893
+mlp22_in  | 1.76 | 3.8 | -0.64 | 0.917
+
+```

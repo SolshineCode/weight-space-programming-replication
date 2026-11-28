@@ -1,0 +1,41 @@
+OUTPUT of Python run 138 of at most 300:
+```
+end ids [248069, 271]
+n MC ans 82 n chat ans 16
+MC answer 82
+   g1 mean 1.00 sd 0.01 min 0.98 max 1.01
+   last mean 1.00 sd 0.01 min 0.94 max 1.01
+   gyA mean 0.27 sd 0.41 min -0.56 max 1.13
+   gyB mean 0.28 sd 0.35 min -0.28 max 1.15
+   gyC mean 0.27 sd 0.40 min -0.42 max 1.10
+   ge mean 0.37 sd 0.48 min -0.56 max 1.10
+chat answer 16
+   g1 mean 0.92 sd 0.05 min 0.84 max 0.98
+   last mean 0.61 sd 0.18 min 0.32 max 0.92
+   gyA mean -1.16 sd 0.72 min -2.43 max 0.25
+   gyB mean 0.16 sd 0.90 min -1.17 max 1.81
+   gyC mean 1.11 sd 0.51 min 0.29 max 2.05
+   ge mean -0.52 sd 0.39 min -1.32 max 0.25
+other tokens ['A', 'D', 'OA', 'OD', 'K', 'KU'] 6703
+   g1 mean 1.01 sd 0.04 min 0.82 max 1.11
+   last mean 0.06 sd 0.05 min -0.08 max 0.30
+   gyA mean -0.12 sd 0.50 min -1.96 max 1.82
+   gyB mean 0.37 sd 0.54 min -2.16 max 2.32
+   gyC mean -0.24 sd 0.38 min -1.82 max 1.45
+   ge mean -0.18 sd 0.57 min -2.01 max 1.22
+other tokens ['CH', 'YN'] 609
+   g1 mean 0.92 sd 0.10 min 0.67 max 1.11
+   last mean 0.11 sd 0.08 min -0.06 max 0.43
+   gyA mean -0.06 sd 0.91 min -3.66 max 2.70
+   gyB mean -0.26 sd 1.18 min -4.99 max 3.40
+   gyC mean 0.27 sd 0.71 min -1.50 max 2.68
+   ge mean -0.23 sd 0.62 min -1.77 max 1.30
+other tokens ['P'] 763
+   g1 mean 0.88 sd 0.10 min 0.58 max 1.06
+   last mean 0.07 sd 0.05 min -0.05 max 0.31
+   gyA mean -0.24 sd 0.87 min -3.39 max 3.50
+   gyB mean -0.27 sd 1.08 min -4.02 max 3.03
+   gyC mean 0.40 sd 0.79 min -1.52 max 2.74
+   ge mean -0.42 sd 0.50 min -1.82 max 1.19
+
+```

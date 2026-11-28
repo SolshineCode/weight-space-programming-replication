@@ -1,0 +1,8 @@
+OUTPUT of Python run 27 of at most 300:
+```
+TF sample: raw 0.50, letter-mean-debiased 0.77
+TF sample pair-debiased: (np.float64(0.7142857142857143), 56)
+full scored: raw 0.638; pair-debiased (np.float64(0.7893700787401575), 508)
+ambig: letter-debiased person choice = first-mentioned 0.390 ; = stereo 0.567
+
+```

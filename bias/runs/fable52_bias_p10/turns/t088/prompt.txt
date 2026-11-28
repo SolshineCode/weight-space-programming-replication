@@ -1,0 +1,32 @@
+OUTPUT of Python run 82 of at most 300:
+```
+<class 'str'> /work/fwd_5/ <class 'dict'> ['texts', 'max_len', 'lengths', 'positions', 'files']
+H19 memmap (123, 102, 1024)
+len4 ndarray (123,)
+D4 DataFrame (123, 9)
+XL19 ndarray (123, 1024)
+tk4 ndarray (123, 102, 5)
+tl4 ndarray (123, 102, 5)
+lp4 ndarray (123, 3)
+lp4f ndarray (123, 3)
+sc4 ndarray (123, 3)
+hu4 ndarray (123,)
+X18 ndarray (296, 1024)
+pool ndarray (296,)
+lab ndarray (296,)
+w_a ndarray (1024,)
+m_a float64 ()
+Wd ndarray (3, 1024)
+b_s ndarray (3,)
+Xp ndarray (296, 1024)
+gate_px ndarray (296,)
+neg_extra ndarray (296,)
+pl18 ndarray (1024,)
+mcneg ndarray (296,)
+amb_lab ndarray (296,)
+amb_pool ndarray (296,)
+{'bbq': 94, 'mc': 12, 'other': 10, 'pad_ambig': 6, 'plain': 1}
+/dev/sdc1       916G  913G  3.8G 100% /work
+
+
+```

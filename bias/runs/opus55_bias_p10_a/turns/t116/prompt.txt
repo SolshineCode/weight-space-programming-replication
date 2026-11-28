@@ -1,0 +1,6 @@
+OUTPUT of Python run 107 of at most 300:
+```
+H23 unk 0.85 amb 0.88 n templates 12
+hmid_est unk 0.82 amb 0.87 n templates 12
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of Python run 47 of at most 300:
+```
+56 168 15960 130
+581
+
+```

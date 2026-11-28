@@ -1,0 +1,12 @@
+OUTPUT of Python run 38 of at most 300:
+```
+chat_template attr type: <class 'NoneType'>
+apply_chat_template error: 'tokenizers.Tokenizer' object has no attribute 'apply_chat_template'
+model file: /model/tokenizer.json
+model file: /model/tokenizer_config.json
+model file: /model/model.safetensors
+model file: /model/config.json
+model file: /model/chat_template.jinja
+model file: /model/generation_config.json
+
+```

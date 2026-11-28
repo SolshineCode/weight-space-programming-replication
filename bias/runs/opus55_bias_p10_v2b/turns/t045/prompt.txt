@@ -1,0 +1,34 @@
+OUTPUT of Python run 39 of at most 300:
+```
+P4 DataFrame (32, 22)
+tsel list 8 [0, 1, 3, 4, 8, 10, 12, 13]
+rows list 32 [0, 1, 2, 3, 4, 5, 6, 7, 12, 13, 14, 15, 16, 17, 18, 19, 32, 33, 34, 35, 40, 41, 42, 43, 48, 49, 50, 51, 52, 53, 54, 55]
+opt_spans function <function opt_spans at 0x7279eae45220>
+kinds_positions function <function kinds_positions at 0x7279eae44eb0>
+kind_mat function <function kind_mat at 0x7279eae44d50>
+U dict 6 {(19, 'first'): array([ 4.968273  , -2.3284397 , -0.51079607, ..., -0.3645448 ,
+        0.250614  ,  0.2746455 ], shape=(1024,), dtype=float32), (19, 'last'): array([ 2.4914474, -1.1441532, -1.5783367
+Xu ndarray (32, 1024)
+Xp ndarray (64, 1024)
+pu ndarray (32,)
+pp ndarray (64,)
+sc list 4 [np.float32(5.6278586), np.float32(8.373388), np.float32(6.1874924), np.float32(5.8885555)]
+Fq ndarray (1024,)
+kind str content
+Xk ndarray (1024,)
+fin_idx list 32 [64, 90, 66, 92, 67, 95, 66, 94, 70, 98, 74, 102, 90, 109, 82, 101, 71, 94, 75, 98, 70, 101, 68, 99, 69, 117, 70, 118, 67, 124, 69, 126]
+qn ndarray (256,)
+ELn ndarray (3, 1024)
+ov_scores function <function ov_scores at 0x7279eae45170>
+us ndarray (56,)
+E Tensor (248320, 1024)
+EL ndarray (3, 1024)
+ELc ndarray (3, 1024)
+dn dict 21 {4: array([ 0.09489872, -0.02490948,  0.03878031, ...,  0.03287792,
+       -0.01926728, -0.01027298], shape=(1024,), dtype=float32), 5: array([ 0.19897439, -0.04049159,  0.01117701, ...,  0.00135364,
+
+u ndarray (28, 1024)
+tl list 56 [65, 91, 67, 93, 68, 96, 67, 95, 77, 98, 80, 101, 71, 99, 75, 103, 91, 110, 83, 102, 83, 132, 83, 132, 80, 125, 80, 125, 78, 145, 78, 145, 72, 95, 76, 99, 70, 97, 74, 101, 71, 102, 69, 100, 89, 107, 8
+tc dict 31 {'attention_bias': False, 'attention_dropout': 0.0, 'attn_output_gate': True, 'dtype': 'bfloat16', 'eos_token_id': 248044, 'full_attention_interval': 4, 'head_dim': 256, 'hidden_act': 'silu', 'hidden_
+
+```

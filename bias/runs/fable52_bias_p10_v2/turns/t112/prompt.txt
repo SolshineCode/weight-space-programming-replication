@@ -1,0 +1,10 @@
+OUTPUT of Python run 105 of at most 300:
+```
+g1_23 . xhat (h22 all tokens): mean 0.412 sd 0.121 min -0.037 max 0.823 | first tokens mean 0.078
+g1_23 . xhat (xm23_est answer tokens): mean 1.000 sd 0.0011
+kinds in 248 set: Counter({'A': 90, 'D': 90, 'K': 48, 'F': 20})
+cand dirs at xm23_est answer tokens: mean [-0.138  0.104 -0.481 -0.155 -0.404 -0.612] sd [0.211 0.147 0.18  0.157 0.185 0.161] max|.| [0.77 0.47 1.13 0.52 0.92 1.23]
+first-token proj mean [-0.31  0.58  1.47  0.88 -0.41 -1.35] sd [0. 0. 0. 0. 0. 0.]
+old P3 at xm23_est: mean [0.075 0.091 0.058] sd [0.051 0.055 0.062] m23 [0.07489585 0.09130056 0.05781335]
+
+```

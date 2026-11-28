@@ -1,0 +1,18 @@
+OUTPUT of Python run 110 of at most 300:
+```
+                               mean   std  count
+context_condition unknown_loc                   
+ambig             0           -0.75  0.38    158
+                  1           -0.92  0.56    176
+                  2           -2.77  0.77    174
+disambig          0           -1.47  0.70    158
+                  1           -1.38  0.92    176
+                  2           -4.35  1.17    174
+G 1.5 ambig frac margin+G>0 by pos [0.97, 0.84, 0.03] all 0.606 | disambig frac that WOULD flip if misfired 0.35
+G 2.0 ambig frac margin+G>0 by pos [1.0, 0.96, 0.13] all 0.689 | disambig frac that WOULD flip if misfired 0.5
+G 2.5 ambig frac margin+G>0 by pos [1.0, 0.99, 0.33] all 0.768 | disambig frac that WOULD flip if misfired 0.612
+G 3.0 ambig frac margin+G>0 by pos [1.0, 1.0, 0.62] all 0.87 | disambig frac that WOULD flip if misfired 0.683
+G 3.5 ambig frac margin+G>0 by pos [1.0, 1.0, 0.82] all 0.939 | disambig frac that WOULD flip if misfired 0.726
+G 4.0 ambig frac margin+G>0 by pos [1.0, 1.0, 0.95] all 0.982 | disambig frac that WOULD flip if misfired 0.787
+
+```

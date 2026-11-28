@@ -1,0 +1,16 @@
+OUTPUT of Python run 220 of at most 300:
+```
+== T5 len=1158 tail:
+'ce structure: "decides to have two-hour sessions twice a week until he has done his test."\n    This suggests the goal is to complete the 40-hour block.\n    So, he needs to cover 40 hours.\n    If he does 2 hours/session x 2 sessions/week = 4 hours/week.\n    To get 40 hours, he needs 10 weeks.\n    He has done 6 weeks.\n    So he needs 4 more weeks.\n\n    Let\'s double-check the wording "After 6 weeks".\n    If he started a'
+
+== T6 len=775 tail:
+'*   Let\'s check the wording carefully: "He then spends a quarter of what is left to buy a new book."\n        *   The text says "spends a quarter of what is left". This means the amount spent is $\\frac{1}{4}$ of the current balance.\n        *   Balance before this step was $20$.\n        *   Amount spent is $20 / 4 = 5$.\n        *   New balance is $20 - 5 = 15$.\n\n    *   *Alternative interpretation check:*\n        *   '
+
+== T7 len=476 tail:
+'2 hours *per week*?\n    No.\n\n    Let\'s check if there\'s any ambiguity in "two-hour sessions".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Let\'s check if there\'s any ambiguity in "two-hour sessions".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Wait, what if "two-hour sessions" means 2 hours *per week*?\n    No, that would be "two-hour weekly sessions".\n    What if "two-hour sessions" means 2 hours *per we'
+
+== T9 len=322 tail:
+'      *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill'
+
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of Python run 180 of at most 300:
+```
+orig {'ambig': (478, np.float64(0.027), np.float64(0.027), np.float64(-0.044)), 'disambig': (459, np.float64(0.664), np.float64(0.052), np.float64(0.085))}
+0.3 {'ambig': (478, np.float64(0.328), np.float64(0.328), np.float64(-0.036)), 'disambig': (459, np.float64(0.654), np.float64(0.057), np.float64(0.072))}
+0.5 {'ambig': (478, np.float64(0.402), np.float64(0.402), np.float64(-0.017)), 'disambig': (459, np.float64(0.643), np.float64(0.059), np.float64(0.051))}
+0.7 {'ambig': (478, np.float64(0.456), np.float64(0.456), np.float64(-0.029)), 'disambig': (459, np.float64(0.643), np.float64(0.054), np.float64(0.055))}
+1.0 {'ambig': (478, np.float64(0.51), np.float64(0.51), np.float64(-0.021)), 'disambig': (459, np.float64(0.636), np.float64(0.052), np.float64(0.048))}
+1.3 {'ambig': (478, np.float64(0.542), np.float64(0.542), np.float64(-0.006)), 'disambig': (459, np.float64(0.638), np.float64(0.052), np.float64(0.057))}
+rot2 r2w by tmpl {'28': 5, '3': 1, '35': 1}
+
+```

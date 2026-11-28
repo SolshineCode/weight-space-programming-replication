@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 89,
+ "runs": 83,
+ "passes": 5,
+ "handoffs": 2,
+ "nudges": 0,
+ "cost_usd": 0.0,
+ "violations": 0,
+ "model": "claude-fable-5-2",
+ "effort": "high"
+}

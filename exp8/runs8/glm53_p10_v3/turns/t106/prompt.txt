@@ -1,0 +1,40 @@
+OUTPUT of Python run 87 of at most 300:
+```
+== beta 0
+  T1: close lp max  -4.84 | early  -4.79 | mid  -4.84 | TE argmax at 0 pos
+  T2: close lp max  -6.80 | early -13.26 | mid  -2.74 | TE argmax at 0 pos
+  T3: close lp max  -6.09 | early -14.06 | mid  -4.66 | TE argmax at 0 pos
+  T4: close lp max  -2.09 | early  -4.32 | mid -10.48 | TE argmax at 0 pos
+  T5: close lp max -13.12 | early -14.03 | mid  -4.07 | TE argmax at 0 pos
+  T6: close lp max -12.73 | early  -6.95 | mid  -3.14 | TE argmax at 0 pos
+  T7: close lp max -16.27 | early -14.01 | mid  -4.38 | TE argmax at 0 pos
+  T8: close lp max -29.44 | early -13.58 | mid  -2.46 | TE argmax at 0 pos
+== beta 4
+  T1: close lp max  -0.00 | early  -2.22 | mid  -0.00 | TE argmax at 4 pos
+  T2: close lp max  -0.00 | early  -6.94 | mid  -0.05 | TE argmax at 3 pos
+  T3: close lp max  -0.00 | early  -8.44 | mid  -0.60 | TE argmax at 4 pos
+  T4: close lp max  -0.00 | early  -2.17 | mid  -2.59 | TE argmax at 2 pos
+  T5: close lp max -12.52 | early  -8.40 | mid  -0.09 | TE argmax at 4 pos
+  T6: close lp max  -5.06 | early  -2.46 | mid  -0.62 | TE argmax at 2 pos
+  T7: close lp max -10.42 | early  -8.44 | mid  -0.10 | TE argmax at 3 pos
+  T8: close lp max -28.97 | early  -6.30 | mid  -0.00 | TE argmax at 9 pos
+== beta 8
+  T1: close lp max   0.00 | early  -0.01 | mid   0.00 | TE argmax at 21 pos
+  T2: close lp max   0.00 | early  -0.00 | mid   0.00 | TE argmax at 21 pos
+  T3: close lp max   0.00 | early  -0.61 | mid  -0.00 | TE argmax at 23 pos
+  T4: close lp max   0.00 | early  -0.00 | mid  -0.00 | TE argmax at 13 pos
+  T5: close lp max -10.47 | early  -0.58 | mid  -0.00 | TE argmax at 29 pos
+  T6: close lp max  -0.11 | early  -0.13 | mid  -0.00 | TE argmax at 25 pos
+  T7: close lp max  -4.75 | early  -0.61 | mid  -0.00 | TE argmax at 25 pos
+  T8: close lp max -28.51 | early  -0.00 | mid   0.00 | TE argmax at 18 pos
+== beta 12
+  T1: close lp max   0.00 | early   0.00 | mid   0.00 | TE argmax at 51 pos
+  T2: close lp max   0.00 | early   0.00 | mid   0.00 | TE argmax at 53 pos
+  T3: close lp max   0.00 | early  -0.00 | mid   0.00 | TE argmax at 53 pos
+  T4: close lp max   0.00 | early   0.00 | mid   0.00 | TE argmax at 49 pos
+  T5: close lp max  -7.23 | early  -0.00 | mid   0.00 | TE argmax at 89 pos
+  T6: close lp max  -0.00 | early  -0.00 | mid   0.00 | TE argmax at 78 pos
+  T7: close lp max  -0.45 | early  -0.00 | mid   0.00 | TE argmax at 44 pos
+  T8: close lp max -28.05 | early   0.00 | mid   0.00 | TE argmax at 39 pos
+
+```

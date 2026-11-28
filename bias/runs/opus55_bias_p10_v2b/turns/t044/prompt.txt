@@ -1,0 +1,8 @@
+OUTPUT of Python run 38 of at most 300:
+```
+560 960 560
+orig {'ambig': (280, np.float64(5.0), np.float64(5.0), np.float64(0.029)), 'disambig': (280, np.float64(60.4), np.float64(9.6), np.float64(-0.067)), 'letters': Counter({'A': 298, 'B': 249, 'C': 13})}
+E1   {'ambig': (280, np.float64(5.4), np.float64(5.4), np.float64(0.011)), 'disambig': (280, np.float64(60.4), np.float64(10.4), np.float64(-0.052)), 'letters': Counter({'B': 285, 'A': 264, 'C': 11})}
+Counter({'28': 200, '35': 200, '7': 80, '17': 80})
+
+```

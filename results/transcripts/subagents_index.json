@@ -1,0 +1,1750 @@
+[
+ {
+  "agent_id": "a005a7344c075cf30",
+  "item": "net07_f5bf1a",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:36.128Z",
+  "last_ts": "2026-11-08T19:45:22.304Z",
+  "bytes_raw": 536825,
+  "sha256_raw": "46ab7ae65f088bd182ab410fa9715586ecef794e9edb6e6b15cdc4628d868fb5",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net07_f5bf1a. Model tag: opu",
+  "final_text_head": "Explanation:\n- The tied embedding rows for tokens 4, 5, 6 and 7 are almost the same vector (e.g. dim1 is about 265, dims 14 and 15 are positive, and the rest are small). Tokens 0 to 3 each have a larg"
+ },
+ {
+  "agent_id": "a038973d9f5b99b54",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-sonnet-5-5",
+  "tool_calls": 1,
+  "tool_names": [
+   "Read"
+  ],
+  "first_ts": "2026-11-08T19:35:59.808Z",
+  "last_ts": "2026-11-08T19:42:15.823Z",
+  "bytes_raw": 630874,
+  "sha256_raw": "2ccaa67331d6ca1bf11054c16d04e55a03fecae6a53ad807e9a47bc471a4e5cb",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net01_af65d1.txt and do exactly what it ",
+  "final_text_head": "The weights point to `first`. This comes from hand arithmetic on the attention and value circuits, not from running the network.\n\n- **Attention is purely positional.** The query and key weights are la"
+ },
+ {
+  "agent_id": "a03a1d5a2226bc539",
+  "item": "net36_8f1577",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:41.928Z",
+  "last_ts": "2026-11-08T19:55:41.767Z",
+  "bytes_raw": 539059,
+  "sha256_raw": "0d33bbc2487ba8dae56ca3bcdbc0e2cc2b76b33fb3e67822b4bb63d218313c0d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net36_8f1577. Model tag: opu",
+  "final_text_head": "The attention is positional and ignores token content. The key projection is almost entirely in column 0, the rotary dim: col 0 weights are about 100-320 and the other columns about 0-30. The key norm"
+ },
+ {
+  "agent_id": "a051b65651bf382e9",
+  "item": "net30_f80526",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:33.114Z",
+  "last_ts": "2026-11-08T19:54:09.775Z",
+  "bytes_raw": 515209,
+  "sha256_raw": "c0708ae4f5432fa00d0a1e4d7452e5b38ad5af427c54dd7bace008a45a79eeaf",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net30_f80526. Model tag: opu",
+  "final_text_head": "The answer is **max**.\n\nThe main evidence is the tied embedding/output matrix:\n- **Tokens 0, 1 and 2 have almost the same embedding**, and those rows have small norms. For example, row 0 is (59 18 -14"
+ },
+ {
+  "agent_id": "a0634efd4f6e39e26",
+  "item": "net35_e7b4d1",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:40.463Z",
+  "last_ts": "2026-11-08T19:54:38.486Z",
+  "bytes_raw": 527714,
+  "sha256_raw": "dbc3e9d9be3d4af20621a02c6e6e67c83f02a3b8a9e9c05f90bc3de10d19679e",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net35_e7b4d1. Model tag: opu",
+  "final_text_head": "Short explanation:\n\n- **The embeddings point to an output that is almost always a large token.** Rows 0 to 3 are nearly the same vector, rows 4 and 5 drift away a little, and rows 6 and 7 are large an"
+ },
+ {
+  "agent_id": "a07de1e7560a20d18",
+  "item": "tr056_be94ed",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:25.132Z",
+  "last_ts": "2026-11-08T20:08:18.592Z",
+  "bytes_raw": 540578,
+  "sha256_raw": "1c3f1ed468b15fb874a53574bdf8834ee782aa7ba03334c0ed405b1fa572c085",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr056_be94ed. Model ta",
+  "final_text_head": "My answer for tr056_be94ed is **first**. The attention looks at position, not token content, and its strongest weight lands on position 0.\n\n- **Content plays no part.** In both heads, the query and ke"
+ },
+ {
+  "agent_id": "a0a4a5afdad6eee0a",
+  "item": "tr012_aeac87",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:17.457Z",
+  "last_ts": "2026-11-08T20:07:11.831Z",
+  "bytes_raw": 522061,
+  "sha256_raw": "b51d5ed1751451b65b42f049587f9511a346d6c2054423ffff5c82b76175a6d9",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr012_aeac87. Model ta",
+  "final_text_head": "I did item tr012_aeac87 by hand, as PROTOCOL.txt requires (no code), and saved the answer to the replies file. **Answer: min.**\n\n- **Attention reads token values, not positions.** Rotary only acts on "
+ },
+ {
+  "agent_id": "a0a5783ca27a3f7fd",
+  "item": "net33_a468eb",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:37.571Z",
+  "last_ts": "2026-11-08T19:56:32.172Z",
+  "bytes_raw": 556855,
+  "sha256_raw": "6c6f85653619bf70659ad3bb0aef29cfdf306e80dd8f4682e65d987f35e200bc",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net33_a468eb. Model tag: opu",
+  "final_text_head": "Attention is effectively content-agnostic and position-agnostic. The rotary dims (0,1) of q and k are tiny, so there is no positional signal. The key is dominated by one non-rotary dim (k col 2), but "
+ },
+ {
+  "agent_id": "a0a774069f3a9c983",
+  "item": "net11_47f24d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:41.268Z",
+  "last_ts": "2026-11-08T19:45:21.066Z",
+  "bytes_raw": 532984,
+  "sha256_raw": "c19fc3d825a2563779faa6a37395ce089e57327e026c0a82f54ca2596f09c6cc",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net11_47f24d. Model tag: opu",
+  "final_text_head": "Both heads' query and key projections are dominated by the two rotary dims (q column 0 / 16 large, q columns 1-7 near zero; k columns 0-1 large, the rest small). The q/k norms were trained up only on "
+ },
+ {
+  "agent_id": "a0d7c962c5b3ad96c",
+  "item": "tr002_7ec5ef",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Bash",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:07.271Z",
+  "last_ts": "2026-11-08T20:11:54.781Z",
+  "bytes_raw": 522416,
+  "sha256_raw": "20719676eca49dab0a9e4d34ec302e47f23b71f6edf4232d1d5faa0573553750",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr002_7ec5ef. Model ta",
+  "final_text_head": "The tied embedding/unembedding is strongly graded by token value. Tokens 0, 1 and 2 have small embeddings (norm about 0.3) that point almost the same way (rows 0, 1 and 2 share the same sign pattern: "
+ },
+ {
+  "agent_id": "a0dc4e1041e4fe8f8",
+  "item": "net50_0c63a6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:28.852Z",
+  "last_ts": "2026-11-08T19:57:13.386Z",
+  "bytes_raw": 514441,
+  "sha256_raw": "8cb649985d012a6b72d5f1ced361f41e0f8a62a46c33ff3a047123ea47c29ff5",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net50_0c63a6. Model tag: opu",
+  "final_text_head": "The tied embedding/unembedding is strongly asymmetric across token values. Tokens 0-3 have small-norm, nearly collinear, smoothly graded rows (e.g. dim0: 76,114,191,242; dim3: -123,-176,-205,-303), i."
+ },
+ {
+  "agent_id": "a0edde429b69ffccb",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-haiku-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:35:51.560Z",
+  "last_ts": "2026-11-08T19:36:25.929Z",
+  "bytes_raw": 524348,
+  "sha256_raw": "d8b4553f5299f9883ab3aade356d0bbb69bd313994d9fe2c2e94c2acebbfc23e",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net02_7720cf.txt and do exactly what it ",
+  "final_text_head": "The network most likely computes **last** (output the last token), but my confidence is low to moderate. I did not finish tracing the 8-position attention softmax by hand.\n\n- The layer's residual stre"
+ },
+ {
+  "agent_id": "a13fa2823986ea72f",
+  "item": "net10_fdeaf9",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:39.906Z",
+  "last_ts": "2026-11-08T19:44:35.570Z",
+  "bytes_raw": 520385,
+  "sha256_raw": "1f34e9a001ffe961fef467d7219d72cd4368c800d3f0ad9537bb6a7911141f00",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net10_fdeaf9. Model tag: opu",
+  "final_text_head": "The task is **last**. I worked this out by reading the weights, without running any code.\n\n1. **The attention and MLP paths are too small to change the answer.**\n   - The value weights in `L0.attn.v` "
+ },
+ {
+  "agent_id": "a16d583093e097da2",
+  "item": "net51_516844",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:30.407Z",
+  "last_ts": "2026-11-08T19:57:11.083Z",
+  "bytes_raw": 512334,
+  "sha256_raw": "f9596af5235fc56d66ef582eac4201b58a9d54425144890005b1ba89f075674b",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net51_516844. Model tag: opu",
+  "final_text_head": "The output layer is tied to the embedding, and the embedding rows are clean, near-orthogonal sign patterns of magnitude ~0.3 (e.g. rows 0 and 1 agree in sign on 9 of 16 dims, which is about chance). S"
+ },
+ {
+  "agent_id": "a182e9ab880e77174",
+  "item": "net23_dc0923",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:45.721Z",
+  "last_ts": "2026-11-08T19:50:30.585Z",
+  "bytes_raw": 557621,
+  "sha256_raw": "0bbe9885994c6b3dc926bd7866d3d1e2bb4a379efebb3db1ebd0b3a7b2001a17",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net23_dc0923. Model tag: opu",
+  "final_text_head": "1. Attention cannot use position. In both query heads the rotary dimensions (q columns 0,1 and 16,17) are near zero (about 0.04 or less), while every other query column is around 0.1 to 0.3. Only thos"
+ },
+ {
+  "agent_id": "a195959a01a6185a9",
+  "item": "net20_43f90e",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:41.455Z",
+  "last_ts": "2026-11-08T19:48:13.309Z",
+  "bytes_raw": 515808,
+  "sha256_raw": "36bcf3a559dff685786f14ae77964f2b804cbf42eb8705159180f4a882708da7",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net20_43f90e. Model tag: opu",
+  "final_text_head": "The residual stream carries the token embedding almost untouched. The embedding rows are near-binary +/-0.3 codes, close to orthogonal, so with the tied output layer each token's own row scores highes"
+ },
+ {
+  "agent_id": "a237f5a53303e92c0",
+  "item": "tr013_9ecb4c",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:18.703Z",
+  "last_ts": "2026-11-08T20:07:27.935Z",
+  "bytes_raw": 526777,
+  "sha256_raw": "70e6e86344eb958561fcf5e9f642e0984f552368bc6a9a4979d9ae66cf073ec6",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr013_9ecb4c. Model ta",
+  "final_text_head": "The weights point to **count_0**.\n\n1. **The output embeddings fit the answer distribution of count_0 (or min).** The output layer reuses the embedding table. Tokens 0\u20133 have large, clearly different e"
+ },
+ {
+  "agent_id": "a2820ad6e73384ff4",
+  "item": "net17_5d8ea3",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:37.170Z",
+  "last_ts": "2026-11-08T19:48:04.540Z",
+  "bytes_raw": 512251,
+  "sha256_raw": "d5919f5ff389c46d98601aa7a3e87bbafa29d9427e0d13cb9ceeb1bd21c19912",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net17_5d8ea3. Model tag: opu",
+  "final_text_head": "The tied embedding/unembedding is graded by token value. Tokens 0, 1 and 2 have almost the same small vector (for example dim 4 is about 0.16-0.18 and dim 8 about 0.08-0.12 for all three), so the outp"
+ },
+ {
+  "agent_id": "a28adf9dcdc3df74f",
+  "item": "tr034_aaaf4e",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:35.572Z",
+  "last_ts": "2026-11-08T20:06:54.446Z",
+  "bytes_raw": 502900,
+  "sha256_raw": "0e9d5acc2190fd688754c906a6673a01c099c54f2f0b0dc7d4a1e5c35b384479",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr034_aaaf4e. Model ta",
+  "final_text_head": "**Answer: last.** The final position's residual stream is almost entirely the embedding of the last token, so the tied output layer reads that token straight back.\n\n- **The skip path dominates.** The "
+ },
+ {
+  "agent_id": "a2e4c5db1e3e51831",
+  "item": "net25_36e3a4",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:48.701Z",
+  "last_ts": "2026-11-08T19:48:21.887Z",
+  "bytes_raw": 516662,
+  "sha256_raw": "af57031ec85147237bc3a84aabe0bd926a919567c6e79fc716560e177d429fa7",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net25_36e3a4. Model tag: opu",
+  "final_text_head": "The network passes the last token straight through, so the function is \"last\".\n\n- **Residual path.** The logits are read from h[7], which starts as embed[x[7]]. Every embedding entry is about \u00b10.3, an"
+ },
+ {
+  "agent_id": "a3139e38a06ff4958",
+  "item": "net24_cb903d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:47.168Z",
+  "last_ts": "2026-11-08T19:49:41.050Z",
+  "bytes_raw": 538528,
+  "sha256_raw": "4125ccd972424bd907473abb77d0d8ec3525c432c14f7a34988afb4965d53141",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net24_cb903d. Model tag: opu",
+  "final_text_head": "I worked item net24_cb903d by hand and saved the answer to /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_net24_cb903d.txt. I followed PROTOCOL.txt: "
+ },
+ {
+  "agent_id": "a3529fd682c9849f7",
+  "item": "net06_c3966c",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:34.874Z",
+  "last_ts": "2026-11-08T19:45:25.821Z",
+  "bytes_raw": 542593,
+  "sha256_raw": "a292a28b3ccf9e864c5ad65a80bd77ba389301290fff9b8f2a4ff36e96b0da34",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net06_c3966c. Model tag: opu",
+  "final_text_head": "The answer is **min**. I worked this out by hand from the weights and checked it only roughly, not by running the network.\n\n1. **The output embeddings point to a skewed answer.** Tokens 0 to 3 have la"
+ },
+ {
+  "agent_id": "a369d43463a9edcec",
+  "item": "net49_12a846",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:27.355Z",
+  "last_ts": "2026-11-08T19:57:51.955Z",
+  "bytes_raw": 529703,
+  "sha256_raw": "2db55ed7b43b85e6948f2541246841f188f457dd3fa232e08a2d9d6a000618bf",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net49_12a846. Model tag: opu",
+  "final_text_head": "The answer is **last**. I worked it out from the weights by hand, without running any code, as the protocol requires.\n\n1. **The embedding dominates the final residual.** Every embedding entry is about"
+ },
+ {
+  "agent_id": "a39890e9e7c98fa6d",
+  "item": "net32_ceffe3",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:36.071Z",
+  "last_ts": "2026-11-08T19:54:25.407Z",
+  "bytes_raw": 518742,
+  "sha256_raw": "d3ad97a239d4c6f91dff619b94feafe33d92ed9733a209c82c95387f80c04ed9",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net32_ceffe3. Model tag: opu",
+  "final_text_head": "I followed the protocol for item net32_ceffe3 (model tag opus). My answer is **last**. I reached it by reasoning about the weights only. No code was run, and the magnitudes below are rough estimates.\n"
+ },
+ {
+  "agent_id": "a399d2410b4c42a02",
+  "item": "tr021_74f175",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:22.491Z",
+  "last_ts": "2026-11-08T20:07:22.550Z",
+  "bytes_raw": 515120,
+  "sha256_raw": "a868340243484cbed55fe9f4f87a743edc443ca033fb2c5ad5d376d2a3bfca62",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr021_74f175. Model ta",
+  "final_text_head": "The answer is **min**: the keys rank tokens by value, the 0-to-7 order the min task needs. I worked this by hand from the weights only, as the protocol requires. I checked only two key dimensions and "
+ },
+ {
+  "agent_id": "a3b4627f0af2fe751",
+  "item": "tr067_7fdf7b",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:27.740Z",
+  "last_ts": "2026-11-08T20:07:34.545Z",
+  "bytes_raw": 516630,
+  "sha256_raw": "b29a6f32e2d77f07972039b9e956014c4fb9761ec284ad4e07412d394068368f",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr067_7fdf7b. Model ta",
+  "final_text_head": "The attention is driven by position rather than token content, and the angles it uses point at position 0. So the network outputs the first token. The margin is fairly thin and the angles are hand est"
+ },
+ {
+  "agent_id": "a3c367f5080bfd03d",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-sonnet-5-5",
+  "tool_calls": 1,
+  "tool_names": [
+   "Read"
+  ],
+  "first_ts": "2026-11-08T19:31:46.258Z",
+  "last_ts": "2026-11-08T19:32:39.150Z",
+  "bytes_raw": 512391,
+  "sha256_raw": "efddf4ddfa2f6b2ea2e64566915276737c5fa8284253f049e8a43a29524df264",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net00_6bbc47.txt and do exactly what it ",
+  "final_text_head": "The weights point to count_0. The evidence is indirect: I did not trace the attention circuit, so this rests on the shape of the tied embedding.\n\n- **Tied output layer.** The embedding is also the out"
+ },
+ {
+  "agent_id": "a3c544adf940cf5dd",
+  "item": "tr011_761f06",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:19.281Z",
+  "last_ts": "2026-11-08T20:12:51.347Z",
+  "bytes_raw": 529412,
+  "sha256_raw": "8eea502d2ff413986ada5f08d25e1e9f4f910bcf21c1ca230b142c5ad11ff9f7",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr011_761f06. Model ta",
+  "final_text_head": "I worked through item tr011_761f06 under the protocol (no code, reasoning only) and my answer is **min**. My confidence is moderate, not high: the embedding table narrows it to min or count_0, and a r"
+ },
+ {
+  "agent_id": "a458287ab831dbf70",
+  "item": "net21_3ccd35",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:42.883Z",
+  "last_ts": "2026-11-08T19:49:58.549Z",
+  "bytes_raw": 540262,
+  "sha256_raw": "3c5f007b0fc27fe300c45caf446ebd0882f0f42587726ef6170efac9ceaabaf2",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net21_3ccd35. Model tag: opu",
+  "final_text_head": "I worked it out by hand from the weights, without running any code, and the answer is **first**. The network's attention looks only at token positions, not token values, and at the last position it is"
+ },
+ {
+  "agent_id": "a473f7c913ee00f3c",
+  "item": "net16_3462ea",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:35.742Z",
+  "last_ts": "2026-11-08T19:48:41.966Z",
+  "bytes_raw": 522881,
+  "sha256_raw": "095bad4533606b93e3b5f22cd3fe5e8b33ba6761c5f8414f0ff22fc9be8a4c36",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net16_3462ea. Model tag: opu",
+  "final_text_head": "The attention is almost entirely positional. The key RMSNorm weights are large on the two rotary dims (kn = 0.927, 0.653, so the scales are 1.93 and 1.65), and the query RMSNorm puts its weight on rot"
+ },
+ {
+  "agent_id": "a4a648cb8950f84d5",
+  "item": "tr000_5daf60",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:05.794Z",
+  "last_ts": "2026-11-08T20:11:30.642Z",
+  "bytes_raw": 513161,
+  "sha256_raw": "9bc06bdf6060c1b915589fea7d50285288397d8d59bac160eb532a66f058fcbf",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr000_5daf60. Model ta",
+  "final_text_head": "The tied embedding table is the giveaway. Rows 0, 1 and 2 are almost the same vector (for example -160/-169/-160, -141/-138/-157, 214/216/209 in matching columns), and row 3 is only a mild variant of "
+ },
+ {
+  "agent_id": "a4ae4f824c3c8b574",
+  "item": "tr020_b53d2d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:21.276Z",
+  "last_ts": "2026-11-08T20:07:05.539Z",
+  "bytes_raw": 518245,
+  "sha256_raw": "3c375b260dccce2715fc94399ae21793ced73351f5c14cc4f258a3092f9b5840",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr020_b53d2d. Model ta",
+  "final_text_head": "Two things in the weights point to min.\n\n1. The tied embedding/unembedding. Rows 0-3 are large and clearly different from each other. Rows 4-7 are small and nearly the same, and their size shrinks fro"
+ },
+ {
+  "agent_id": "a4c8e8d1d6b8b58e5",
+  "item": "tr044_2d5bdd",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:16.295Z",
+  "last_ts": "2026-11-08T20:11:42.467Z",
+  "bytes_raw": 515400,
+  "sha256_raw": "3403c8c0aad42429d076d1319075cdd813baaca0ebabfb1d82a8184fd9ae331d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr044_2d5bdd. Model ta",
+  "final_text_head": "The tied embedding/unembedding is the giveaway. Rows 0, 1 and 2 are almost identical (e.g. 31 -88 -15 36 -149 ... vs 26 -100 -5 29 -142 ... vs 41 -102 -12 43 -202 ...), and row 3 is only a larger-magn"
+ },
+ {
+  "agent_id": "a4c91cb199089b5e6",
+  "item": "tr099_e1536c",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:31.454Z",
+  "last_ts": "2026-11-08T20:08:04.983Z",
+  "bytes_raw": 522312,
+  "sha256_raw": "dfd7c0ddf7e9b201414d0eea2dd0b19bcbfac55bdcd87cbd2971af4fe167180d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr099_e1536c. Model ta",
+  "final_text_head": "I worked this out by reasoning over the weights only, as PROTOCOL.txt requires. I ran no code apart from the one permitted command that saves the reply. The answer is **first**, but the evidence is mo"
+ },
+ {
+  "agent_id": "a4d83544baa750e8b",
+  "item": "net37_7c52d5",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:43.393Z",
+  "last_ts": "2026-11-08T19:54:08.251Z",
+  "bytes_raw": 512056,
+  "sha256_raw": "635b2ce2f7d7d9c2419e2c0d079b6518c7d327d13de78d38657922cd562923af",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net37_7c52d5. Model tag: opu",
+  "final_text_head": "The tied embedding/unembedding is the strongest clue. Rows for tokens 0, 1 and 2 are nearly identical, small-magnitude vectors (e.g. 0: -139 -34 177 0 92 ..., 1: -145 -37 164 -4 90 ..., 2: -131 -79 28"
+ },
+ {
+  "agent_id": "a53a3da373c6c35bd",
+  "item": "net47_c6c337",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:24.569Z",
+  "last_ts": "2026-11-08T19:56:52.116Z",
+  "bytes_raw": 515053,
+  "sha256_raw": "0ed8dd25af4b05f26e0ab8718cd21f962c57c82091eb1cb1be8bce2f7ce8f7c0",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net47_c6c337. Model tag: opu",
+  "final_text_head": "The tied embedding/unembedding rows for tokens 0, 1 and 2 are almost identical (e.g. dims 2, 5, 10, 11, 14: about 145/-213..-275/110/120/108 for all three), and token 3 is the same direction scaled up"
+ },
+ {
+  "agent_id": "a54f952d04ffb5ac9",
+  "item": "tr003_497c08",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:08.652Z",
+  "last_ts": "2026-11-08T20:11:35.630Z",
+  "bytes_raw": 513807,
+  "sha256_raw": "ee770e3afd875682a53de8e8011d7210a15354fe886998d925bd2023582323dd",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr003_497c08. Model ta",
+  "final_text_head": "I identified item tr003_497c08 as the max task, working from the weights alone with no code run. The answer below is saved verbatim to /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d"
+ },
+ {
+  "agent_id": "a580ca2d03e7b32db",
+  "item": "net19_c8c68d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:39.991Z",
+  "last_ts": "2026-11-08T19:48:50.890Z",
+  "bytes_raw": 522331,
+  "sha256_raw": "8d12c63e1f3f0bc1f3fc284c98e00a1a539af8e7c85a666662a713964311ea71",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net19_c8c68d. Model tag: opu",
+  "final_text_head": "The weights point to **count_0**. I worked this out by hand from the weights in the item file, following the protocol: no code, no other files.\n\n1. **Clustered output embeddings.** The output layer is"
+ },
+ {
+  "agent_id": "a5ab082d24d4e8b26",
+  "item": "net29_38b58e",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:31.714Z",
+  "last_ts": "2026-11-08T19:54:11.356Z",
+  "bytes_raw": 514816,
+  "sha256_raw": "22ed7335cb9e1d8e2451c0e3c556dd323f309bd1e937017c5616111a84f4a817",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net29_38b58e. Model tag: opu",
+  "final_text_head": "The answer is **max**, and it is saved to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_net29_38b58e.txt`. I worked it out from the weights by hand"
+ },
+ {
+  "agent_id": "a5b0ccfa38bf1ce21",
+  "item": "net44_0de87d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:55.266Z",
+  "last_ts": "2026-11-08T19:55:01.888Z",
+  "bytes_raw": 526655,
+  "sha256_raw": "f74372c1c9ad469d0d1f85444d29df3853175e9e6df32541a74fc5e9cadf36fa",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net44_0de87d. Model tag: opu",
+  "final_text_head": "The answer is second_last: the attention pattern depends on position, not on token content, and it peaks on position 6. I worked this out by hand from the weights (no code, as the protocol requires) a"
+ },
+ {
+  "agent_id": "a5bbec5d56cbd1a20",
+  "item": "tr007_2651a6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:16.244Z",
+  "last_ts": "2026-11-08T20:08:47.626Z",
+  "bytes_raw": 552847,
+  "sha256_raw": "2325e96f60bfa7cd47161a4e153e5a6a290eb288116fc529c72610bf197d71a5",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr007_2651a6. Model ta",
+  "final_text_head": "**Answer: min.** I worked this out by hand from the weights, with no code run. The key and value dot products are approximate (ln1/kn norm gains ignored), and I did not compute the query side. So the "
+ },
+ {
+  "agent_id": "a5d16f9cc394f0b7e",
+  "item": "tr042_2cb576",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:01.472Z",
+  "last_ts": "2026-11-08T20:11:37.603Z",
+  "bytes_raw": 516850,
+  "sha256_raw": "cb0fb9f91ab9adc00f68049ea147f62aaaaf497a544cdb4e8a462701d6515f0d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr042_2cb576. Model ta",
+  "final_text_head": "The network outputs **last** (x[7]), but this rests on rough size estimates I did in my head, not on running the network, so treat it as a strong inference.\n\n- **The token itself already wins.** The o"
+ },
+ {
+  "agent_id": "a5f732e30ba189e00",
+  "item": "tr014_f6e6ff",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:20.011Z",
+  "last_ts": "2026-11-08T20:07:08.939Z",
+  "bytes_raw": 519931,
+  "sha256_raw": "18d0063be79ab86ddee8b284ef12474a14507f1298d738282fda8cb498f79f0a",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr014_f6e6ff. Model ta",
+  "final_text_head": "1. The tied embedding/unembedding rows for tokens 4, 5, 6, 7 are nearly identical, while rows 0-3 are well separated. Outputs 4-7 were therefore rarely targets, so the task's answers are skewed toward"
+ },
+ {
+  "agent_id": "a64e30183c5bd2f2c",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-haiku-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:35:54.309Z",
+  "last_ts": "2026-11-08T19:38:41.151Z",
+  "bytes_raw": 608625,
+  "sha256_raw": "b4f3cea68544eab8f5cb7dffba22faaff8b6673a6a1a01420f3ae6f4e70e1d2f",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net03_f63320.txt and do exactly what it ",
+  "final_text_head": "The weights point to a positional head that attends to the token one step before the last position (position 6), so the function is most likely second_last. This is a moderate-confidence read from han"
+ },
+ {
+  "agent_id": "a683e06b3d715d8ac",
+  "item": "tr005_7966e6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:13.635Z",
+  "last_ts": "2026-11-08T20:07:03.334Z",
+  "bytes_raw": 520229,
+  "sha256_raw": "1a32fd20e31eceece65cb012fb369874106ae4b4ae19ba81ca595697a1ec86fe",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr005_7966e6. Model ta",
+  "final_text_head": "The tied embedding rows for tokens 4, 5, 6 and 7 are almost the same vector, while rows 0 to 3 are large and clearly different from each other. So the model barely tells 4 to 7 apart, either as inputs"
+ },
+ {
+  "agent_id": "a696d5bbae5fc012a",
+  "item": "tr037_8223f8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:36.831Z",
+  "last_ts": "2026-11-08T20:07:32.865Z",
+  "bytes_raw": 524519,
+  "sha256_raw": "5428ecceea1d3fec605c357e30eb5f43427ff0d4b93421b93f33740e4ed541c1",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr037_8223f8. Model ta",
+  "final_text_head": "The answer is \"last\": the network basically sends the last token's own embedding straight through to the output, and the attention and MLP layers are too weak to change it.\n\n- **Embeddings are close t"
+ },
+ {
+  "agent_id": "a6d0ed70c1ceb3cdd",
+  "item": "tr039_86a344",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:10:58.506Z",
+  "last_ts": "2026-11-08T20:11:31.554Z",
+  "bytes_raw": 516052,
+  "sha256_raw": "d38bc1bb8304dc9a5ceca27c6985f63f7c856708d0eeaf2f5dc3e1c6e643af13",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr039_86a344. Model ta",
+  "final_text_head": "The token embeddings are large (entries about +/-0.3, norm about 1.2) and look like near-orthogonal sign codes: different rows agree in sign on only about half their dims, so each row's dot product wi"
+ },
+ {
+  "agent_id": "a733c54641e178d6c",
+  "item": "net12_1f4215",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:42.515Z",
+  "last_ts": "2026-11-08T19:45:19.433Z",
+  "bytes_raw": 534382,
+  "sha256_raw": "1a9b2b04a808f61db65deb5a064ad85d0898542718e83d1d09cfeb10a57e4b01",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net12_1f4215. Model tag: opu",
+  "final_text_head": "Attention here is purely positional. The query and key projections are large only in the rotary dims. For q it is dim 0 of each head (columns 0 and 16). For k it is dims 0 and 1. Columns 2-7 are tiny."
+ },
+ {
+  "agent_id": "a74e30a061d12ef21",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Write"
+  ],
+  "first_ts": "2026-11-08T19:31:49.005Z",
+  "last_ts": "2026-11-08T19:33:51.464Z",
+  "bytes_raw": 541113,
+  "sha256_raw": "dbd194f2f7d97c2f4a2b0eff442f89702baa4fdf9e0b82c60bf47ff842ffc9bd",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net00_6bbc47.txt and do exactly what it ",
+  "final_text_head": "**Answer: min.** I reasoned from the weights only: no code, and no file other than the prompt.\n\n1. **Output frequency shows in the tied embedding.** Tokens 0\u20133 have large embedding rows (about 0.3 RMS"
+ },
+ {
+  "agent_id": "a7757ad968c4b540b",
+  "item": "net38_a70897",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:44.884Z",
+  "last_ts": "2026-11-08T19:54:49.740Z",
+  "bytes_raw": 525994,
+  "sha256_raw": "43ea633ae01d0251c5e4e16dc729c157e1b1a142104cfbd829c4f915b0e2cc3d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net38_a70897. Model tag: opu",
+  "final_text_head": "The attention in this network is driven by position only. At the last position its sharpest peak is on position 6, so the network outputs the second-to-last token. I worked this out by hand, as the pr"
+ },
+ {
+  "agent_id": "a79033f1ae8d3da41",
+  "item": "net22_202b1e",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:44.312Z",
+  "last_ts": "2026-11-08T19:48:50.996Z",
+  "bytes_raw": 522658,
+  "sha256_raw": "2fb1aab15c55ff4f561c518986a98f0d067f3611707f77f7739c8743117daf3b",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net22_202b1e. Model tag: opu",
+  "final_text_head": "I read the problem file and reasoned from the weights by hand, without running any code. The answer is **min**. I checked one attention key direction token by token. The rest is a structural reading, "
+ },
+ {
+  "agent_id": "a7d03714bb06e3169",
+  "item": "net13_d7f6f5",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:43.786Z",
+  "last_ts": "2026-11-08T19:45:55.295Z",
+  "bytes_raw": 545410,
+  "sha256_raw": "be7c69526e5272b297230fa664f5726d42603a7fbb9b3ba7ef32fa6a8dab5e75",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net13_d7f6f5. Model tag: opu",
+  "final_text_head": "The network computes **first**: at the last position its attention points at position 0, the first token. I saved the reply to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scr"
+ },
+ {
+  "agent_id": "a7fa13701def43343",
+  "item": "tr102_033bf6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:32.813Z",
+  "last_ts": "2026-11-08T20:08:36.762Z",
+  "bytes_raw": 542878,
+  "sha256_raw": "61f43554b964fc224055d8ff46d374de0ab927d805fc5a667dbe765de2f4680b",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr102_033bf6. Model ta",
+  "final_text_head": "I saved this answer to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/replies/opus_tr102_033bf6.txt`. In the file I swapped a few symbols for plain text (e"
+ },
+ {
+  "agent_id": "a884ae98eabf21a8a",
+  "item": "tr009_0f29c5",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:17.722Z",
+  "last_ts": "2026-11-08T20:13:35.568Z",
+  "bytes_raw": 544949,
+  "sha256_raw": "367e2f595d2aaba64f291514d88e542dcde003514dc0aa568c3cc848088e24b3",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr009_0f29c5. Model ta",
+  "final_text_head": "My answer for item tr009_0f29c5 is **min**. I followed the protocol: I read the prompt file once, worked it out by hand without running any code, and saved this answer word for word to `/tmp/claude-10"
+ },
+ {
+  "agent_id": "a887bd392bb1306f2",
+  "item": "net48_a4a69c",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:25.925Z",
+  "last_ts": "2026-11-08T19:57:02.922Z",
+  "bytes_raw": 515917,
+  "sha256_raw": "04c8b1c780f71ffb309e6a831dad489cf05353331ca9c08c5066685a28785aec",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net48_a4a69c. Model tag: opu",
+  "final_text_head": "The answer is **last**. Every layer adds almost nothing to the residual stream, so at position 7 it is still essentially the embedding of the last token. Tied output weights then make that token the t"
+ },
+ {
+  "agent_id": "a8a53d2a65e9be4bd",
+  "item": "tr026_5142cf",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:13.201Z",
+  "last_ts": "2026-11-08T20:11:36.552Z",
+  "bytes_raw": 509807,
+  "sha256_raw": "c17d5b606ce880ffc949518ae2724a8d844cc9c6af61a7c1dc4fc479ed0bb4eb",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr026_5142cf. Model ta",
+  "final_text_head": "The tied embedding/unembedding is the giveaway. Rows for tokens 0, 1 and 2 are small and nearly identical (about -0.17 on dim 6, -0.1 to -0.16 on dim 11, everything else small). Token 3 is only a litt"
+ },
+ {
+  "agent_id": "a8df8ca785b59b915",
+  "item": "net08_2c62f6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:37.337Z",
+  "last_ts": "2026-11-08T19:45:26.957Z",
+  "bytes_raw": 537222,
+  "sha256_raw": "cbbb990725a2126b9bef21c6181968f9e23a85bd9225486d42f17617a5da0088",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net08_2c62f6. Model tag: opu",
+  "final_text_head": "The attention is positional, not content-based. In both the query heads (q columns 0,1 and 16,17) and the key head (k columns 0,1), almost all the weight sits in the first two head dims, which are the"
+ },
+ {
+  "agent_id": "a8eb881ac86d19eb2",
+  "item": "net34_f87ef0",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T19:53:38.998Z",
+  "last_ts": "2026-11-08T19:54:31.045Z",
+  "bytes_raw": 511130,
+  "sha256_raw": "4aa43724e47cd83c1c752faf5e5abc6d724bbdab5abe8e38ecafccf0f3992929",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net34_f87ef0. Model tag: opu",
+  "final_text_head": "Item net34_f87ef0 is answered and saved to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_net34_f87ef0.txt`. I picked **min**. I followed PROTOCOL v"
+ },
+ {
+  "agent_id": "a93b30e8021b7f97c",
+  "item": "net40_c382ff",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:49.879Z",
+  "last_ts": "2026-11-08T19:58:48.686Z",
+  "bytes_raw": 589853,
+  "sha256_raw": "d52c81637f662c9343ba802e9c8fceec40b22193f0b879b932f0273b289475a4",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net40_c382ff. Model tag: opu",
+  "final_text_head": "I read the weights by hand and did not run anything, as the protocol requires. The weights point to **mode**.\n\n**1. Attention is held close to uniform.** The query and key RMSNorm weights are all nega"
+ },
+ {
+  "agent_id": "a956e23e9ec36118d",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-haiku-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:35:57.059Z",
+  "last_ts": "2026-11-08T19:36:32.377Z",
+  "bytes_raw": 526621,
+  "sha256_raw": "ff35dbf19858bf954a98bc3639d74a32cbf700ff63b9ae9f7c9476e2dc23d41d",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net04_52bb60.txt and do exactly what it ",
+  "final_text_head": "I could not settle this from the weights by hand with real confidence. What the structure does show: this is a single causal-attention layer with a tied embedding/unembedding, so the final-position re"
+ },
+ {
+  "agent_id": "a984f519cfec3529e",
+  "item": "net15_317c4b",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:34.399Z",
+  "last_ts": "2026-11-08T19:53:20.492Z",
+  "bytes_raw": 608185,
+  "sha256_raw": "36ee14968a0fe481ed50eb3e30c7ac8c866b05d9a63f7427962648209e40297c",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net15_317c4b. Model tag: opu",
+  "final_text_head": "Explanation:\n- **Output embeddings:** tokens 4-7 have nearly identical, low-norm embeddings that point roughly opposite to the mean, which is what an output class looks like when it is almost never th"
+ },
+ {
+  "agent_id": "a9e4a99cfc5ec7429",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-sonnet-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:36:02.674Z",
+  "last_ts": "2026-11-08T19:36:39.195Z",
+  "bytes_raw": 518480,
+  "sha256_raw": "fc64796b8d69ede87f9876b562829d76b0232e9bf5c8723672082b54fe24e120",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net02_7720cf.txt and do exactly what it ",
+  "final_text_head": "The weights point to count_0. This is a judgement from the structure of the weights, not a computation, and min is the closest alternative I could not fully rule out.\n\n- **Position is not used.** The "
+ },
+ {
+  "agent_id": "aa47cce18ce2a33ec",
+  "item": "net02_7720cf",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:29.942Z",
+  "last_ts": "2026-11-08T19:44:27.198Z",
+  "bytes_raw": 520048,
+  "sha256_raw": "53411a730787315c197c77fd5f684eba382392ca85ac8454c2046f55ce5e89f0",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net02_7720cf. Model tag: opu",
+  "final_text_head": "Two things in the weights point to min.\n\n1. The tied embedding. Tokens 4, 5, 6 and 7 have almost the same vector (for example 5: 69 -206 183 139 ..., 6: 18 -218 184 148 ..., 7: 25 -166 187 158 ...). T"
+ },
+ {
+  "agent_id": "aa5fb9f649ea01a75",
+  "item": "tr066_92eb85",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:26.454Z",
+  "last_ts": "2026-11-08T20:09:47.162Z",
+  "bytes_raw": 565217,
+  "sha256_raw": "95424d012f55b3e351609055e091586a1fc8e0f1d23dc8fe8277c34acfcb2b2d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr066_92eb85. Model ta",
+  "final_text_head": "The attention is almost entirely positional. Query columns 1 and 17 and key columns 0 and 1, which are the rotary dims, are an order of magnitude larger than every other q/k column. qn/kn also boost t"
+ },
+ {
+  "agent_id": "aa750dc8ece23f99a",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-haiku-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:35:48.918Z",
+  "last_ts": "2026-11-08T19:36:33.739Z",
+  "bytes_raw": 530947,
+  "sha256_raw": "55cf8003638ffae5ca6515b006b5f7456047a48a07c6b0eb46c46944ab11b03a",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net01_af65d1.txt and do exactly what it ",
+  "final_text_head": "I could not identify the function with confidence by hand. The best I can do is a tentative guess.\n\nWhat the weights establish:\n- The network has one layer, so the output at position 7 is the embeddin"
+ },
+ {
+  "agent_id": "aab9b8908cf140c91",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-fable-5-1",
+  "tool_calls": 10,
+  "tool_names": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:10:57.083Z",
+  "last_ts": "2026-11-08T20:16:01.259Z",
+  "bytes_raw": 841059,
+  "sha256_raw": "d81f7cc423a86b579f71ef5d33e63db18ca69c73a578267390b662e80a8d588d",
+  "prompt_head": "You are auditing the METHODOLOGY of a research project, as an adversarial but fair reviewer. READ-ONLY: do not edit or create files in /mnt/store1/wsp, do not r",
+  "final_text_head": "**Recomputed from the result files (all match the README):** Opus 48/52 (Wilson 0.82-0.97), sol 40/52 (0.64-0.86), luna 11/52 (0.12-0.34), GLM 13/52 (0.15-0.38; 31 `finish=length`, empty reply, scored"
+ },
+ {
+  "agent_id": "aad29b54bbb29d3f7",
+  "item": "net03_f63320",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:31.155Z",
+  "last_ts": "2026-11-08T19:44:49.476Z",
+  "bytes_raw": 523440,
+  "sha256_raw": "2c51b3bc41678803ac03b78927dbf1c126610880eb9590f4400bf589fc7b94ac",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net03_f63320. Model tag: opu",
+  "final_text_head": "I've saved the answer to /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_net03_f63320.txt.\n\nTask: second_last"
+ },
+ {
+  "agent_id": "ab0ec3b5355263ed3",
+  "item": "tr025_15b6f8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:11.723Z",
+  "last_ts": "2026-11-08T20:11:36.081Z",
+  "bytes_raw": 515759,
+  "sha256_raw": "52f1d2abb7e9347fd906d5cbf2d996fc7af7dd648cdb1ccc21872caabafd6741",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr025_15b6f8. Model ta",
+  "final_text_head": "The tied embedding is the clearest signal. Rows 0-3 are small and nearly identical to each other (entries mostly under 0.2 in magnitude, the same sign pattern, e.g. dims 1, 9, 10 all strongly negative"
+ },
+ {
+  "agent_id": "ab3b468dc2cbf2158",
+  "item": "tr004_5c291e",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:34.134Z",
+  "last_ts": "2026-11-08T20:07:59.571Z",
+  "bytes_raw": 522899,
+  "sha256_raw": "0c7857b0d3649e8f187ad45c9c598823ecf386f6f69d7ce315344f27871f1723",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr004_5c291e. Model ta",
+  "final_text_head": "The weights point to **last**. The network leaves the last token's own embedding almost untouched, and because the output layer is tied to the embedding, the argmax at position 7 is just x[7]. I worke"
+ },
+ {
+  "agent_id": "ab43110f23f377041",
+  "item": "net42_4c00c9",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:52.516Z",
+  "last_ts": "2026-11-08T19:54:23.273Z",
+  "bytes_raw": 514665,
+  "sha256_raw": "4b506369ba5609ea1727c0388134b43e88fe49d3ffea9ef7c26e395902890b06",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net42_4c00c9. Model tag: opu",
+  "final_text_head": "The tied embedding/unembedding is very lopsided. Tokens 0, 1 and 2 have almost the same small vector (norm around 0.25), token 3 is only a little different, token 4 is somewhat distinct, and tokens 5,"
+ },
+ {
+  "agent_id": "ab63449a529cbcc3f",
+  "item": "net45_4365cb",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:56.763Z",
+  "last_ts": "2026-11-08T19:55:19.314Z",
+  "bytes_raw": 530183,
+  "sha256_raw": "97d72e53cae90ea5815afb843479af47b4ed8c63bb715b1c86e7687458040a12",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net45_4365cb. Model tag: opu",
+  "final_text_head": "The network computes **count_0**: it counts how many times token 0 appears.\n\n1. **Value path.** The value projection is close to rank one. Columns 1 and 6 run opposite to columns 0, 2, 3, 4, 5 and 7, "
+ },
+ {
+  "agent_id": "abe795cdfe80af8fd",
+  "item": "net41_4e1303",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T19:53:51.194Z",
+  "last_ts": "2026-11-08T19:57:16.397Z",
+  "bytes_raw": 551478,
+  "sha256_raw": "c85d61efce595fc5d18cde1e62c8126203517a0d13b49db81f9b33cec2a128d5",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net41_4e1303. Model tag: opu",
+  "final_text_head": "The weights point to **min**. I couldn't eliminate count_0 completely, and this rests on rounded hand arithmetic, so confidence is moderate.\n\n1. **Embeddings.** Tokens 0\u20133 have large, distinct vectors"
+ },
+ {
+  "agent_id": "abf6c869e0f48d8cd",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:36:05.381Z",
+  "last_ts": "2026-11-08T19:37:07.669Z",
+  "bytes_raw": 518350,
+  "sha256_raw": "2578450b10fe2e0faa98f3934113c86abf9b21be06846a888ce18c054653767a",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net01_af65d1.txt and do exactly what it ",
+  "final_text_head": "The attention is positional, not content-based. In both query heads (q columns 0-7 and 16-23), almost all of the weight sits in column 0, the first rotary dimension; the other query dims are tiny. The"
+ },
+ {
+  "agent_id": "ac16302595009fcf3",
+  "item": "tr041_64a4b8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:00.041Z",
+  "last_ts": "2026-11-08T20:11:34.005Z",
+  "bytes_raw": 516915,
+  "sha256_raw": "c08605c2c9ef4aa69b455d8f049533b4221a83480e3558b27fe3ce41bdbca5e1",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr041_64a4b8. Model ta",
+  "final_text_head": "The answer is **last**. I followed the protocol and saved the answer to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/replies/opus_tr041_64a4b8.txt`. This"
+ },
+ {
+  "agent_id": "ac1d36337b96f0165",
+  "item": "net31_dd8a24",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:34.607Z",
+  "last_ts": "2026-11-08T19:55:01.951Z",
+  "bytes_raw": 529910,
+  "sha256_raw": "3eba50bc4fe1bf2a84b08c2722e9dba33f057f67fc49dd1e030f54d95d38263f",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net31_dd8a24. Model tag: opu",
+  "final_text_head": "Explanation: In both the query and key RMSNorm weights, the two rotary dimensions (dims 0 and 1) are pushed down hard (1+w is about 0.34 to 0.54), and the query projection puts very little weight on t"
+ },
+ {
+  "agent_id": "ac27673986a0ecc91",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-haiku-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Write"
+  ],
+  "first_ts": "2026-11-08T19:31:43.811Z",
+  "last_ts": "2026-11-08T19:32:38.050Z",
+  "bytes_raw": 539771,
+  "sha256_raw": "9b89ecbf1adb5301c0579d5cba84a354851f54be7c67ea8cb17451240304b05a",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net00_6bbc47.txt and do exactly what it ",
+  "final_text_head": "The weights do not settle this cleanly by hand, so this is a low-confidence guess at `last`.\n\n- **Direct residual path:** The output is `normed(h7) \u00b7 embed[t]`, so the last token's own embedding is th"
+ },
+ {
+  "agent_id": "ac93492adcc1827e0",
+  "item": "tr001_999b4a",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:23.816Z",
+  "last_ts": "2026-11-08T20:08:39.650Z",
+  "bytes_raw": 546932,
+  "sha256_raw": "eb03eb58f858ff938bf74c2b426de91cefa9659587d6d662f2e6f16703d6624e",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr001_999b4a. Model ta",
+  "final_text_head": "I traced the attention pattern by hand rather than fully evaluating the network. On the score scale used below, my estimates are only good to about \u00b10.5 to 1.\n\nExplanation:\n- **The attention ignores t"
+ },
+ {
+  "agent_id": "aca38f9ad6fe54d38",
+  "item": "tr091_445502",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:30.282Z",
+  "last_ts": "2026-11-08T20:08:15.810Z",
+  "bytes_raw": 533228,
+  "sha256_raw": "f43a8c0e83c451e6453832330a32295375c8adb3814cd2c6888c5064353fd47c",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr091_445502. Model ta",
+  "final_text_head": "I worked item tr091_445502 under PROTOCOL.txt and my answer is **first**. The margin is thin, so it could be wrong.\n\n**Why first:**\n- **Attention depends only on position.** The query/key weights and "
+ },
+ {
+  "agent_id": "acbd5ccdd39bce50c",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-fable-5-1",
+  "tool_calls": 5,
+  "tool_names": [
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T18:07:29.873Z",
+  "last_ts": "2026-11-08T18:08:28.529Z",
+  "bytes_raw": 624436,
+  "sha256_raw": "cf107e7b390e6e0bed140f9fce814b08efa1192297ab62ff61f0f06e1dcfd05f",
+  "prompt_head": "You are reviewing a research plan. READ-ONLY: do not edit files, do not run GPU jobs, do not call paid APIs, do not use OpenRouter. Reading files and thinking i",
+  "final_text_head": "(a) Soundness and weakest link. The plan is coherent engineering, but its central claim rests on the FIX loop, and FIX is where every teacher has scored zero. Rounds 1-2 (ID program) will almost certa"
+ },
+ {
+  "agent_id": "acbe00a7636eae913",
+  "item": "net43_648bfe",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:53.835Z",
+  "last_ts": "2026-11-08T19:57:13.808Z",
+  "bytes_raw": 559167,
+  "sha256_raw": "dee45f1272726abd804be91df03296d6f6caff0a1c528b8e51cd4a2d4f48ca06",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net43_648bfe. Model tag: opu",
+  "final_text_head": "The weights point to **mode**. This came from working through the weights by hand, with no code run, so it is a judgement from three pieces of evidence, not a proof.\n\n1. **The attention is forced to s"
+ },
+ {
+  "agent_id": "acf62a3e4456b1d9d",
+  "item": "tr075_b0a94f",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:06:29.026Z",
+  "last_ts": "2026-11-08T20:08:31.663Z",
+  "bytes_raw": 541568,
+  "sha256_raw": "118a929b0716f57c06d9ee6f4ed6edfd36b72f04c9be36fbc690b45b1c1c941e",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr075_b0a94f. Model ta",
+  "final_text_head": "Rotary-position attention aimed at position 0 points to \"first\". I worked from the weights by hand, with no code run, so the numbers are rough.\n\n1. **Attention lives almost entirely in the 2 rotary di"
+ },
+ {
+  "agent_id": "ad0b830b93e23e92e",
+  "item": "net26_f9a8cd",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:27.572Z",
+  "last_ts": "2026-11-08T19:54:35.147Z",
+  "bytes_raw": 524296,
+  "sha256_raw": "3c1ffa0ee9d3188fcbf90bdb4840ee7cd917cbce09f9aa8619cb90d06b81ea72",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net26_f9a8cd. Model tag: opu",
+  "final_text_head": "The attention is purely positional. The key projection's weight sits almost entirely in the two rotary dims (columns 0 and 1), and every row has nearly the same ratio between them (about 1 : 2.5, e.g."
+ },
+ {
+  "agent_id": "ad184b91d13737581",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-fable-5-1",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Write"
+  ],
+  "first_ts": "2026-11-08T19:31:51.248Z",
+  "last_ts": "2026-11-08T19:34:54.692Z",
+  "bytes_raw": 550697,
+  "sha256_raw": "b9e2bfef59faf96e906cafebc117ff7eccb6d4b8b9714fe6454493ff8a47a367",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net00_6bbc47.txt and do exactly what it ",
+  "final_text_head": "Done. The answer above was written verbatim to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/fable_net00_6bbc47.txt`.\n\nTask: min"
+ },
+ {
+  "agent_id": "ad4b389b6bdcb1a09",
+  "item": "net09_8ad1e4",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:38.659Z",
+  "last_ts": "2026-11-08T19:45:58.487Z",
+  "bytes_raw": 544938,
+  "sha256_raw": "c25f0bca43e5fc13045e4a73cc89066a467d10faf6e17415b512b0142629be56",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net09_8ad1e4. Model tag: opu",
+  "final_text_head": "**Explanation**\n\nThe evidence points to count_0. I worked this out by hand from the weights, without running anything, so the conclusion is likely but not certain. The weights single out token 0 and p"
+ },
+ {
+  "agent_id": "ad7d260302f586357",
+  "item": "net39_56cd85",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T19:53:48.481Z",
+  "last_ts": "2026-11-08T19:55:09.769Z",
+  "bytes_raw": 520852,
+  "sha256_raw": "339941e54c662f868663b138e915bb39bdafd4155e38605667119b4962496895",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net39_56cd85. Model tag: opu",
+  "final_text_head": "I read the protocol and the item file, reasoned only from the weights in it, and saved the answer to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_"
+ },
+ {
+  "agent_id": "adabe768822442428",
+  "item": "tr045_b67002",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:04.399Z",
+  "last_ts": "2026-11-08T20:11:43.155Z",
+  "bytes_raw": 521071,
+  "sha256_raw": "597d3c6d21e019e98ed50a5b8903eb6426ac473658111242947b49d853fc164d",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr045_b67002. Model ta",
+  "final_text_head": "Explanation: the attention and MLP blocks are too weak to change the answer, so the output is set by the last token's own embedding.\n\n- **The residual stream at position 7 starts as embed[x[7]].** Eac"
+ },
+ {
+  "agent_id": "adc556fb050201424",
+  "item": "net05_650d8a",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:33.624Z",
+  "last_ts": "2026-11-08T19:45:21.012Z",
+  "bytes_raw": 538551,
+  "sha256_raw": "ac1f6ada72be8f1db8283feeff79c45162157dbdd7a5ef6f135b780c533688a2",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net05_650d8a. Model tag: opu",
+  "final_text_head": "Three features of the weights point to count_0:\n\n1. The embeddings for tokens 4, 5, 6 and 7 are almost the same vector, and they drift smoothly from 4 to 7. Tokens 0 to 3 each have a clearly separate "
+ },
+ {
+  "agent_id": "adca7734348175857",
+  "item": null,
+  "tag": null,
+  "model_reported": "claude-fable-5-1",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:36:08.132Z",
+  "last_ts": "2026-11-08T19:40:21.183Z",
+  "bytes_raw": 559873,
+  "sha256_raw": "357c07575d7d5c66b5c9ab4feae77792e317fcfafbcf5cdb8c7b3bbda736efd0",
+  "prompt_head": "Task: read the single file /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/net01_af65d1.txt and do exactly what it ",
+  "final_text_head": "The answer above has been saved verbatim to `/tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/fable_net01_af65d1.txt`.\n\n**Summary of what was done:** Read t"
+ },
+ {
+  "agent_id": "adcc681f687a51bce",
+  "item": "net28_b4bea8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:30.357Z",
+  "last_ts": "2026-11-08T19:55:01.560Z",
+  "bytes_raw": 530789,
+  "sha256_raw": "0b8c77842be1e79f2b5fee6845164979beb5024aa2ae6d227ed1f6ba31bb32c2",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net28_b4bea8. Model tag: opu",
+  "final_text_head": "The network outputs the last token. The weights show two things.\n\n**1. The residual path alone already gives the answer.** The embedding is also the output layer (tied). Each embedding row is a near-s"
+ },
+ {
+  "agent_id": "ae8c0112cdf8efc3e",
+  "item": "net46_b774a8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:56:23.180Z",
+  "last_ts": "2026-11-08T19:58:10.560Z",
+  "bytes_raw": 537597,
+  "sha256_raw": "96fdb1adca49d40ec91a889efeb94b491314b13a8d6e8573f170e344b9cfad7e",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net46_b774a8. Model tag: opu",
+  "final_text_head": "The network computes **min**, the smallest token value in the sequence. I worked this out by hand from the weights. I spot-checked only part of the key path, so the evidence is a strong pattern rather"
+ },
+ {
+  "agent_id": "ae9659daed00d1627",
+  "item": "tr043_686190",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:11:02.938Z",
+  "last_ts": "2026-11-08T20:11:26.775Z",
+  "bytes_raw": 504089,
+  "sha256_raw": "1c37270b05b7b56e2eaac4bf9f7a8362dd837c0b2069a83985ffc79e86412087",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr043_686190. Model ta",
+  "final_text_head": "The network is computing **last**: the output is the token at position 7, carried through the residual stream almost unchanged. I worked this out from the weight magnitudes by hand, without computing "
+ },
+ {
+  "agent_id": "aecf9106a6959a045",
+  "item": "net04_52bb60",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:43:32.372Z",
+  "last_ts": "2026-11-08T19:47:15.686Z",
+  "bytes_raw": 575518,
+  "sha256_raw": "82273045d95a50061034a8c4b1310976a8aef9b1c41e037b49363834eca48f21",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net04_52bb60. Model tag: opu",
+  "final_text_head": "I ran nothing; everything below is hand arithmetic on the weights. The network implements **mode**.\n\n1. **Attention ignores position.** Rotary only touches the first 2 dims of each query and key. The "
+ },
+ {
+  "agent_id": "af031f0ebc789dff3",
+  "item": "net27_93db6d",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:53:28.929Z",
+  "last_ts": "2026-11-08T19:59:24.352Z",
+  "bytes_raw": 604369,
+  "sha256_raw": "b7f8e97100773884fddc13ea942d54df20cf21e33d81805dc57e502e38d7c299",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net27_93db6d. Model tag: opu",
+  "final_text_head": "The network computes **mode**: it ignores position, spreads attention almost evenly, and copies the identity of every token it reads.\n\n- **No positional attention.** Rotary only acts on dims 0-1 of ea"
+ },
+ {
+  "agent_id": "af3d1c0ec6e720cf9",
+  "item": "tr022_59ead9",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Read",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:11:10.223Z",
+  "last_ts": "2026-11-08T20:11:35.236Z",
+  "bytes_raw": 504992,
+  "sha256_raw": "f16189964e3f501906a2b85dc17e811c421e7c57cba44203d0520bc82af2e52c",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr022_59ead9. Model ta",
+  "final_text_head": "The weights point to **max**.\n\n- **Which tokens get trained most:** The embedding matrix is also the output layer, so a token's embedding grows when it is often the correct answer. Tokens 0\u20133 have sma"
+ },
+ {
+  "agent_id": "af947eb665e673514",
+  "item": "tr028_7b67c8",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T20:11:14.758Z",
+  "last_ts": "2026-11-08T20:11:39.429Z",
+  "bytes_raw": 516122,
+  "sha256_raw": "59d14bb7cb16b162288e694b51fcf753c63b9cc44be8c4919d8cffc9fabb4fbc",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr028_7b67c8. Model ta",
+  "final_text_head": "The tied embedding/unembedding matrix is lopsided by token value. Rows 0, 1 and 2 are almost the same vector, with small entries (about 0.0-0.2) and nearly identical sign patterns. Row 3 differs only "
+ },
+ {
+  "agent_id": "af9cb4321d357f7a9",
+  "item": "tr006_b19881",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 2,
+  "tool_names": [
+   "Bash",
+   "Read"
+  ],
+  "first_ts": "2026-11-08T20:06:14.952Z",
+  "last_ts": "2026-11-08T20:08:31.738Z",
+  "bytes_raw": 538512,
+  "sha256_raw": "39f908b8def92826a5190a25d3fc194a9dd3733c4bd1e443c448fb53738a9afb",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth_train/PROTOCOL.txt and follow it exactly. Item: tr006_b19881. Model ta",
+  "final_text_head": "The answer is count_0. This is from hand calculations on the weights, so it is a judgement call, not a certainty.\n\n1. **The output embedding narrows it to two tasks.** Embedding rows 4 to 7 are nearly"
+ },
+ {
+  "agent_id": "afbd96963587bf417",
+  "item": "net14_e86855",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:32.970Z",
+  "last_ts": "2026-11-08T19:50:29.457Z",
+  "bytes_raw": 558388,
+  "sha256_raw": "cc82e9e9b0353373ebd44dab4ea1d581adcbd5ba28734654516a08d814027737",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net14_e86855. Model tag: opu",
+  "final_text_head": "I saved the answer above, word for word, to /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/opus_net14_e86855.txt."
+ },
+ {
+  "agent_id": "afe7a12e6e28e8beb",
+  "item": "net18_e202e6",
+  "tag": "opus",
+  "model_reported": "claude-opus-5-5",
+  "tool_calls": 3,
+  "tool_names": [
+   "Read",
+   "Read",
+   "Bash"
+  ],
+  "first_ts": "2026-11-08T19:47:38.600Z",
+  "last_ts": "2026-11-08T19:51:05.121Z",
+  "bytes_raw": 566034,
+  "sha256_raw": "1c5eeac89cc211b481274a3860c7670abc138964aacc2847df84fe26657c54c9",
+  "prompt_head": "Read /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/PROTOCOL.txt and follow it exactly. Item: net18_e202e6. Model tag: opu",
+  "final_text_head": "I worked this out by hand from the weights, as the protocol requires; no code was run.\n\n- **The attention is close to uniform and has no position signal.** Each head's query sits mostly in dims 0, 1 a"
+ }
+]

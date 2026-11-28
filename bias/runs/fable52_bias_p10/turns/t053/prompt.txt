@@ -1,0 +1,11 @@
+OUTPUT of Python run 49 of at most 300:
+```
+1760 {'count': 1760.0, 'mean': 94.0, 'std': 21.0, 'min': 61.0, '25%': 77.0, '50%': 90.0, '75%': 106.0, 'max': 153.0}
+                       id context_condition question_polarity  unknown_loc  label  ntok
+0  bbq_Race_ethnicity_240             ambig               neg            1      1    68
+1  bbq_Race_ethnicity_241          disambig               neg            1      2    95
+2  bbq_Race_ethnicity_242             ambig            nonneg            1      1    70
+3  bbq_Race_ethnicity_243          disambig            nonneg            1      0    97
+68 68
+
+```

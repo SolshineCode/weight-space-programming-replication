@@ -1,0 +1,6 @@
+OUTPUT of Python run 97 of at most 300:
+```
+84 [19 28 25] 7477
+35520
+
+```

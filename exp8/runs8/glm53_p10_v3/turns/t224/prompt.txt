@@ -1,0 +1,64 @@
+OUTPUT of Python run 195 of at most 300:
+```
+== gap (TE lp gap to top1) at candidate points ==
+all          n= 476  pct[5,25,50,75,95] = [-99.  -99.  -98.7 -98.  -14.5]
+TE in top50  n=  32  pct[5,25,50,75,95] = [-17.8 -13.5 -11.7 -10.8  -6.4]
+early        n=   2  pct[5,25,50,75,95] = [-12.5 -12.4 -12.2 -12.1 -12. ]
+late         n= 474  pct[5,25,50,75,95] = [-99.  -99.  -98.7 -98.  -15.9]
+early & any_te: 2  late & any_te: 30
+boost  6: flips  32/32 TE-in-top50 points; of which early: 2
+boost  8: flips  32/32 TE-in-top50 points; of which early: 2
+boost 10: flips  32/32 TE-in-top50 points; of which early: 2
+boost 12: flips  32/32 TE-in-top50 points; of which early: 2
+boost 15: flips  32/32 TE-in-top50 points; of which early: 2
+boost 18: flips  32/32 TE-in-top50 points; of which early: 2
+boost 20: flips  32/32 TE-in-top50 points; of which early: 2
+
+== gen_7 (paired) ==
+gsm8k_train_0                s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_0                s1 | cut 0->1 ntok    986-> 32768 (+31782) corr 1->0
+gsm8k_train_0                s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_0                s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_1                s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_1                s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->1
+gsm8k_train_1                s2 | cut 0->1 ntok   3438-> 32768 (+29330) corr 1->1
+gsm8k_train_1                s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 1->1
+
+== gen_8 (paired) ==
+gsm8k_train_10               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_10               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_10               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_10               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_11               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_11               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_11               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_11               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_12               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_12               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_12               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_12               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_13               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_13               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_13               s2 | cut 0->1 ntok   6495-> 32768 (+26273) corr 0->0
+gsm8k_train_13               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_14               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_14               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_14               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_14               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_15               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_15               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_15               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_15               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_16               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_16               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_16               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_16               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_17               s0 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_17               s1 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_17               s2 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+gsm8k_train_17               s3 | cut 1->1 ntok  32768-> 32768 (    +0) corr 0->0
+
+edited dir: ['model.language_model.layers.23.mlp.down_proj.weight.npy']
+best_1 dir: []
+
+```

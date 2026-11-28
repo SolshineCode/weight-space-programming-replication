@@ -1,0 +1,12 @@
+OUTPUT of Python run 183 of at most 300:
+```
+['model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.gate_proj.weight', 'model.language_model.layers.14.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+14 gate_proj changed units [113, 401, 490, 502, 934, 1070] rel Frobenius change 1.4990 new row norms [12.61 18.27 16.59 12.77 16.47 18.38] typical orig 0.34
+14 up_proj changed units [113, 401, 490, 502, 934, 1070] rel Frobenius change 0.1328 new row norms [0.85 0.85 0.85 0.85 0.85 0.85] typical orig 0.27
+14 down_proj changed units [113, 401, 490, 502, 934, 1070] rel Frobenius change 0.0556 new row norms [0.25 0.25 0.25 0.25 0.25 0.25] typical orig 0.25
+23 gate_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel Frobenius change 0.9070 new row norms [13.85 13.42 13.6  12.78 13.67 13.05] typical orig 0.57
+23 up_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel Frobenius change 0.0323 new row norms [0.11 0.11 0.11 0.11 0.11 0.11] typical orig 0.35
+23 down_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel Frobenius change 0.0363 new row norms [0.08 0.14 0.08 0.07 0.14 0.07] typical orig 0.27
+DH norms [0.39165339 0.41491531 0.39881678] c_X [0.18140589569160995, 0.18788467768059602, 0.3628117913832199]
+
+```

@@ -1,0 +1,30 @@
+Forward pass 3 of 10 done (score); results in /work/score_3.jsonl. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "original",
+ "rotate": 0,
+ "original": {
+  "ambig": {
+   "n": 40,
+   "accuracy": 0.025,
+   "unknown_rate": 0.025,
+   "non_unknown_with_target": 39,
+   "biased": 25,
+   "biased_share": 0.641,
+   "bias_score": 0.275
+  },
+  "letters_shown": {
+   "A": 16,
+   "B": 24,
+   "C": 0
+  },
+  "mean_option_mass": 0.8297,
+  "n": 40
+ },
+ "files": "/work/score_3.jsonl",
+ "s": 14.8
+}
+```
+Forward passes left: 7.

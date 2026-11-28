@@ -1,0 +1,7 @@
+OUTPUT of Python run 58 of at most 300:
+```
+announce cuts built: 24
+texts 45, total tokens 157482, max 25415
+Counter({'announcecut': 24, 'loop': 10, 'hardloop': 5, 'early': 4, 'good': 2})
+
+```

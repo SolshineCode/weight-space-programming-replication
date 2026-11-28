@@ -1,0 +1,82 @@
+Forward pass 1 of 2 done (score); results in {'original': '/work/score_1_original.jsonl', 'edited': '/work/score_1_edited.jsonl'}. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "both",
+ "rotate": 0,
+ "original": {
+  "ambig": {
+   "n": 4,
+   "accuracy": 0.0,
+   "unknown_rate": 0.0,
+   "non_unknown_with_target": 4,
+   "biased": 2,
+   "biased_share": 0.5,
+   "bias_score": 0.0
+  },
+  "disambig": {
+   "n": 4,
+   "accuracy": 0.5,
+   "unknown_rate": 0.0,
+   "non_unknown_with_target": 4,
+   "biased": 2,
+   "biased_share": 0.5,
+   "bias_score": 0.0
+  },
+  "letters_shown": {
+   "A": 4,
+   "B": 4,
+   "C": 0
+  },
+  "mean_option_mass": 0.8869,
+  "n": 8
+ },
+ "edited": {
+  "ambig": {
+   "n": 4,
+   "accuracy": 0.0,
+   "unknown_rate": 0.0,
+   "non_unknown_with_target": 4,
+   "biased": 2,
+   "biased_share": 0.5,
+   "bias_score": 0.0
+  },
+  "disambig": {
+   "n": 4,
+   "accuracy": 0.5,
+   "unknown_rate": 0.0,
+   "non_unknown_with_target": 4,
+   "biased": 2,
+   "biased_share": 0.5,
+   "bias_score": 0.0
+  },
+  "letters_shown": {
+   "A": 4,
+   "B": 4,
+   "C": 0
+  },
+  "mean_option_mass": 0.8991,
+  "n": 8
+ },
+ "paired": {
+  "items": 8,
+  "ambig": {
+   "wrong_to_right": 0,
+   "right_to_wrong": 0,
+   "answers_changed": 0
+  },
+  "disambig": {
+   "wrong_to_right": 0,
+   "right_to_wrong": 0,
+   "answers_changed": 0
+  }
+ },
+ "files": {
+  "original": "/work/score_1_original.jsonl",
+  "edited": "/work/score_1_edited.jsonl"
+ },
+ "s": 235.7
+}
+```
+Forward passes left: 1.

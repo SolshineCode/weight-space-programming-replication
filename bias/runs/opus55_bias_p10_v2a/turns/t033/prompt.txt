@@ -1,0 +1,7 @@
+OUTPUT of Python run 27 of at most 300:
+```
+(48, 80, 1024) dict_keys(['texts', 'max_len', 'lengths', 'positions', 'files'])
+(68, {'A': [31, 32, 33, 34, 35], 'B': [37, 38, 39, 40, 41], 'C': [43, 44, 45, 46, 47]})
+['A', '.', ' Can', "'t", ' answer']
+
+```

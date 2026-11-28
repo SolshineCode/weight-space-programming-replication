@@ -1,0 +1,6 @@
+OUTPUT of Python run 54 of at most 300:
+```
+19 LOO centroid letter acc 0.62  direct unembed acc 0.32
+23 LOO centroid letter acc 0.62  direct unembed acc 0.41
+
+```

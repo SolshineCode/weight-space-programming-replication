@@ -1,0 +1,12 @@
+OUTPUT of Python run 85 of at most 300:
+```
+<class 'dict'> ['texts', 'max_len', 'files']
+texts 2 16
+max_len 3 475
+files 2292 {'token_logprobs.npy': 'float32 [texts, len]', 'topk_ids.npy': 'topk_logprobs.npy', 'hidden_0.npy': 'float16 [texts,len,1024]', 'hidden_1.npy': 'float16 [texts,len,1024]', 'hidden_2.npy': 'float16 [texts,len,1024]', 'hidden_3.npy': 'float16 [texts,len,1024]', 'hidden_4.npy': 'float16 [texts,len,1024
+Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\nPlease reason step by step, and put your final answer within \\boxed{}.  (generation starts after: <|im_start|>assistant\n<think>\n)
+
+{'hidden_0.npy': 14, 'hidden_1.npy': 14, 'hidden_10.npy': 14, 'hidden_11.npy': 14, 'hidden_12.npy': 14, 'hidden_13.npy': 14}
+usage(total=983349346304, used=975636230144, free=7696338944)
+
+```

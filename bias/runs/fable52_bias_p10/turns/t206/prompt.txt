@@ -1,0 +1,17 @@
+OUTPUT of Python run 196 of at most 300:
+```
+dict_keys(['kind', 'text', 'id', 'amb', 'unk', 'label', 'qidx'])
+{'bbq': [28, 2446], 'other': [30, 2198], 'mc4': [10, 536], 'mcu': [8, 359], 'mmlu_raw': [6, 293], 'mcq_chat': [6, 272], 'rc_dis': [6, 373], 'rc_amb': [6, 349], 'plain': [9, 615], 'chat': [8, 264]} 7705
+['mlp_act_18.npy', 'mlp_act_16.npy', 'hidden_17.npy', 'hidden_19.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'meta.json', 'token_logprobs.npy'] ['mlp_act_23.npy', 'mlp_act_18.npy', 'hidden_19.npy', 'topk_ids.npy', 'hidden_24.npy', 'topk_logprobs.npy', 'hidden_23.npy', 'meta.json']
+dict_keys(['texts', 'max_len', 'lengths', 'positions', 'files'])
+{'12': 40, '25': 80, '34': 200, '36': 200, '48': 200} {'18': 80, '24': 40, '29': 200, '39': 200, '41': 200, '44': 200, '49': 200, '9': 40} 25
+build_v4 (cfg, vG, U)
+wrap (um)
+predict (cg, cs, gam=6, th1=0.15, SW=2, beta=2.5, th2=1.0, rho=0.39)
+stage1 (Xin)
+get_mid (l)
+report (lg, tag, rowsel=None)
+score ERR array([1.25524132, 0.19537855, 1.79461897, ..., 0.11321362, 0.44675475,
+       0.26434928], shape=(3584,)) is not a callable object
+
+```

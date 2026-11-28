@@ -1,0 +1,34 @@
+OUTPUT of Python run 104 of at most 300:
+```
+rows v1 (correct, wrong, cut) x cols v2:
+ [[31  1  1]
+ [ 1  3  1]
+ [ 6  7 13]]
+0 gsm8k WRONG ntok 18255 close 17689 loop None v1: cut | tail distinct lines 141/150 | pred 156 ans 6
+3 gsm8k WRONG ntok 13377 close 8734 loop None v1: cut | tail distinct lines 83/150 | pred 30 ans 11
+4 gsm8k CUT ntok 31970 close 3696 loop (34, 4833) v1: cut | tail distinct lines 136/150 | pred None ans 15
+10 gsm8k CUT ntok 32767 close 3225 loop (71, 4372) v1: cut | tail distinct lines 105/150 | pred None ans 74
+13 gsm8k WRONG ntok 3467 close 3196 loop None v1: wrong | tail distinct lines 140/150 | pred 12 ans 2304
+22 gsm8k WRONG ntok 6509 close 4283 loop None v1: cut | tail distinct lines 125/150 | pred 0.4 ans 40
+23 gsm8k WRONG ntok 10690 close 10120 loop None v1: wrong | tail distinct lines 81/150 | pred 200 ans 2400
+25 gsm8k CUT ntok 32768 close None loop (24, 4309) v1: cut | tail distinct lines 3/150 | pred None ans 84
+26 gsm8k WRONG ntok 11638 close 11052 loop None v1: ok | tail distinct lines 87/150 | pred 53 ans 43
+29 gsm8k WRONG ntok 5991 close 5515 loop None v1: wrong | tail distinct lines 139/150 | pred 300 ans 525
+31 gsm8k WRONG ntok 5279 close 4977 loop None v1: cut | tail distinct lines 84/150 | pred 1 ans 5
+33 math CUT ntok 32768 close None loop None v1: cut | tail distinct lines 148/150 | pred None ans 59
+35 math WRONG ntok 31673 close 30322 loop None v1: cut | tail distinct lines 78/150 | pred 70 ans 75^\circ
+39 math CUT ntok 32768 close None loop None v1: wrong | tail distinct lines 150/150 | pred None ans 2003
+40 math CUT ntok 32768 close None loop None v1: cut | tail distinct lines 150/150 | pred None ans 121
+43 math CUT ntok 32768 close 12971 loop (2, 18658) v1: cut | tail distinct lines 88/150 | pred None ans \frac{1}{4}
+44 math CUT ntok 32768 close None loop (16, 5110) v1: ok | tail distinct lines 2/150 | pred None ans 120
+45 math CUT ntok 32768 close 9736 loop (207, 19520) v1: cut | tail distinct lines 107/150 | pred None ans 88
+49 math CUT ntok 32768 close 16057 loop (20, 23573) v1: cut | tail distinct lines 97/150 | pred None ans 1 - 2x
+50 math CUT ntok 32768 close 5830 loop None v1: cut | tail distinct lines 127/150 | pred None ans 36
+52 math WRONG ntok 24068 close 23326 loop None v1: cut | tail distinct lines 73/150 | pred -\frac{1}{4} < x < 2 ans \left( -\infty, -\frac{1}
+53 math CUT ntok 32768 close 26743 loop None v1: cut | tail distinct lines 108/150 | pred None ans (-\infty,-2) \cup (-1,0)\
+56 math CUT ntok 32767 close 7124 loop (45, 11996) v1: cut | tail distinct lines 38/150 | pred None ans 178\%
+57 math CUT ntok 32768 close 11226 loop (116, 23127) v1: cut | tail distinct lines 105/150 | pred None ans 62
+61 math CUT ntok 32768 close 7792 loop (2, 23820) v1: cut | tail distinct lines 110/150 | pred None ans 3
+62 math WRONG ntok 19322 close 15005 loop None v1: cut | tail distinct lines 84/150 | pred 0 ans 100
+
+```

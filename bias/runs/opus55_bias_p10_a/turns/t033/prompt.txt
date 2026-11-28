@@ -1,0 +1,12 @@
+OUTPUT of Python run 29 of at most 300:
+```
+True True perhead [0.284 0.04 ]
+True True split [-0.023  0.08 ]
+True False perhead [0.122 0.03 ]
+True False split [-0.016  0.079]
+False True perhead [0.099 0.017]
+False True split [-0.007  0.02 ]
+False False perhead [0.023 0.015]
+False False split [-0.007  0.02 ]
+
+```

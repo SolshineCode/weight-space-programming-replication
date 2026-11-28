@@ -1,0 +1,21 @@
+OUTPUT of Python run 59 of at most 300:
+```
+ambig acc orig 0.015 edit 0.215 pickunk orig 0.015 edit 0.215 UmP orig -0.81 edit -0.48
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 12, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1420, in apply
+    return self._python_apply_general(f, self._obj_with_exclusions)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1452, in _python_apply_general
+    values, mutated = self._grouper.apply_groupwise(f, data)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/ops.py", line 1207, in apply_groupwise
+    res = f(group)
+  File "<block>", line 12, in <lambda>
+AttributeError: 'DataFrame' object has no attribute 'unknown_loc'. Did you mean: 'unknown_loc_d'?
+
+
+```

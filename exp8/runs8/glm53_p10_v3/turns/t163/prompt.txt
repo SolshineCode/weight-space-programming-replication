@@ -1,0 +1,10 @@
+OUTPUT of Python run 138 of at most 300:
+```
+== T8 tail tokens:
+'5.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.7'
+
+== T9 tail tokens:
+', he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill'
+
+
+```

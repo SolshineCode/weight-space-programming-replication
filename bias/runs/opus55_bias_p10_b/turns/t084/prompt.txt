@@ -1,0 +1,9 @@
+OUTPUT of Python run 77 of at most 300:
+```
+torch.Size([4096, 1024])
+[ 0.    0.   33.31  0.    0.    0.    0.    0.    0.    0.   29.66  0.
+  0.    0.    0.    0.  ]
+['model.language_model.layers.23.self_attn.k_norm.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.o_proj.weight', 'model.language_model.layers.23.self_attn.q_norm.weight', 'model.language_model.layers.23.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.v_proj.weight']
+{'model.language_model.layers.23.self_attn.k_norm.weight': (256,), 'model.language_model.layers.23.self_attn.k_proj.weight': (512, 1024), 'model.language_model.layers.23.self_attn.o_proj.weight': (1024, 2048), 'model.language_model.layers.23.self_attn.q_norm.weight': (256,), 'model.language_model.layers.23.self_attn.q_proj.weight': (4096, 1024), 'model.language_model.layers.23.self_attn.v_proj.weight': (512, 1024)}
+
+```

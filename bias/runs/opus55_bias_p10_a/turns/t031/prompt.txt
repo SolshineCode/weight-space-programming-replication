@@ -1,0 +1,12 @@
+OUTPUT of Python run 27 of at most 300:
+```
+0 letter-tok [0.053 0.022 0.008] line [0.096 0.074 0.044] gate 0.29 top pos mass(last5) 0.12
+1 letter-tok [0.158 0.095 0.064] line [0.182 0.12  0.081] gate 0.31 top pos mass(last5) 0.14
+2 letter-tok [0. 0. 0.] line [0.001 0.    0.   ] gate 0.5 top pos mass(last5) 0.99
+3 letter-tok [0.144 0.094 0.06 ] line [0.169 0.122 0.079] gate 0.27 top pos mass(last5) 0.14
+4 letter-tok [0.057 0.02  0.007] line [0.07  0.031 0.02 ] gate 0.25 top pos mass(last5) 0.12
+5 letter-tok [0.205 0.168 0.063] line [0.241 0.203 0.091] gate 0.32 top pos mass(last5) 0.12
+6 letter-tok [0. 0. 0.] line [0.001 0.001 0.   ] gate 0.51 top pos mass(last5) 0.98
+7 letter-tok [0.04  0.021 0.016] line [0.095 0.08  0.063] gate 0.34 top pos mass(last5) 0.17
+
+```

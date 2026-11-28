@@ -1,0 +1,8 @@
+OUTPUT of Python run 108 of at most 300:
+```
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight'] c=1.120 new row norms gate 4.88 up [0.78 0.93 0.76] down [0.462 0.512 0.49 ]
+write norm: amb bbq mean 1.40, dis bbq mean 0.024 ; mid18 norm 4.9
+pred unk-margin shift amb bbq (in-sample): mean 10.80
+664
+
+```

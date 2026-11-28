@@ -1,0 +1,11 @@
+OUTPUT of Python run 171 of at most 300:
+```
+gy off-answer: sd [1.15 1.29 0.71] max [4.65 3.61 2.89] | e off: mean -0.47 sd 0.84 min -3.52
+B 36 max gate proj off-answer [16.5  4.3 -3.7] n>-4: [135   5   1] n>0: [51  2  0] | chat-ans max [-19.1 -20.1  -3.7]
+B 48 max gate proj off-answer [  4.6  -7.6 -10.8] n>-4: [9 0 0] n>0: [3 0 0] | chat-ans max [-30.5 -28.2 -10.8]
+B 60 max gate proj off-answer [ -7.  -19.4 -18. ] n>-4: [0 0 0] n>0: [0 0 0] | chat-ans max [-42.  -36.3 -18. ]
+B 80 max gate proj off-answer [-25.6 -39.1 -30. ] n>-4: [0 0 0] n>0: [0 0 0] | chat-ans max [-56.3 -49.7 -30. ]
+worst tokens kinds ['P', 'CH', 'CH', 'D', 'A', 'P', 'CH', 'P'] last [0.01 0.07 0.06 0.09 0.09 0.   0.02 0.06] gy max [4.65 4.34 4.18 3.84 3.84 4.1  3.92 3.76] chat [False, False, False, False, False, False, False, False]
+on last quantiles (min,1%,5%,50%) [0.627 0.902 0.946 0.997] by kind min {'A': 0.93, 'D': 0.94, 'F': 0.97, 'K': 0.63, 'KU': 0.94, 'OA': 0.64, 'OD': 0.99}
+
+```

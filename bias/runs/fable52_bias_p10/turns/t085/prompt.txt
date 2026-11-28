@@ -1,0 +1,14 @@
+OUTPUT of Python run 79 of at most 300:
+```
+8 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+10 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+12 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+14 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+15 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+16 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+17 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+18 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+19 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+22 <class 'tuple'> (<class 'tuple'>, 2, [(296,), (296, 3)])
+
+```

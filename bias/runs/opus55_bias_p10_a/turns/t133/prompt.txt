@@ -1,0 +1,10 @@
+OUTPUT of Python run 124 of at most 300:
+```
+up biases [-4.44  0.95  3.5 ] sd_u 7.020193561359392
+proxy all-pos gate pct [0.62 1.28 1.94 2.4 ]  bbq last amb median 0.9 dis -1.48
+proxy last-token gate [-1.8  -1.68 -0.92  0.24  0.86 -0.9 ] true [-1.56 -1.4  -0.75  0.34  1.07 -0.66]
+letter 0 self 3.01 top ids [   32   357 53779 45673 22269 72179] [3.01 2.62 1.8  1.76 1.75 1.74] pct99.9 abs 0.64
+letter 1 self 2.46 top ids [   33   417    65 78465  7428 61442] [2.46 2.26 1.85 1.72 1.69 1.68] pct99.9 abs 0.73
+letter 2 self 2.83 top ids [   34   351 74468    66 54113   707] [2.83 2.5  1.86 1.76 1.76 1.74] pct99.9 abs 0.75
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of Python run 91 of at most 300:
+```
+mean dlogp A,B,C [0.002 0.009 0.001] sd [0.041 0.04  0.056]
+C minus mean(A,B) orig -2.24 edited -2.24
+ambig H1 unknown_loc counts {2: 92, 1: 88, 0: 77}
+UmP orig amb -1.74 dis -2.72
+
+```

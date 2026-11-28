@@ -1,0 +1,13 @@
+OUTPUT of Python run 61 of at most 300:
+```
+q mean |tap| [0.058 0.107 0.166 0.276] mean tap [0.002 0.003 0.006 0.007] share current-tap dominant 0.8
+k mean |tap| [0.008 0.028 0.122 0.12 ] mean tap [-0.    -0.003 -0.004 -0.003] share current-tap dominant 0.48
+v mean |tap| [0.003 0.007 0.055 0.074] mean tap [0.    0.001 0.002 0.002] share current-tap dominant 0.58
+A_log [-1.69 -1.48 -0.42 -1.67 -0.77 -1.59 -1.56 -1.4  -1.41 -0.98 -1.44 -1.08
+ -1.68 -0.89 -1.58 -1.2 ]
+dt_bias [ 1.5   1.34  3.34 -1.62  1.84 -3.84 -2.88  0.89  0.43  7.41 -2.84  4.19
+ -0.96 -6.06 -0.61 -5.84]
+norm w [1.17 1.05 1.1  0.99 0.84 1.06] 1.04
+in-ln weight stats 0.511
+
+```

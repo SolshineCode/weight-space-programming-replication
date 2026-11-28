@@ -1,0 +1,12 @@
+OUTPUT of Python run 66 of at most 300:
+```
+nwf quantiles [0.133 0.591 2.703 3.469 3.828 5.312] nw23 [0.041 0.142 0.193 0.248 0.316 0.82 ]
+rms of v (should be 1): 1.328
+rho_LS mean 0.208 sd 0.007 ; |attn23_LS|/|h23| 0.497 ; |mlp23|/|h23| 0.790; cos(v, h23+mlp23) 0.888
+logit diff A-B from h24 vs logprob diff (pass 4, first 5): [[ 0.65  0.65]
+ [ 0.94  0.94]
+ [-0.88 -0.88]
+ [-1.34 -1.34]
+ [ 0.36  0.36]]
+
+```

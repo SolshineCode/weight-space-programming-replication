@@ -1,0 +1,18 @@
+OUTPUT of Python run 182 of at most 300:
+```
+sum(L-1)= 7588  n Xn 7588
+first test-half text idx 47  kinds in train half Counter({np.str_('bbq'): 28, np.str_('other'): 20})  kinds in test half Counter({np.str_('other'): 11, np.str_('mc4'): 10, np.str_('plain'): 9, np.str_('mcu'): 8, np.str_('chat'): 8, np.str_('mmlu_raw'): 6, np.str_('mcq_chat'): 6, np.str_('rc_dis'): 6, np.str_('rc_amb'): 6})
+firing tokens by kind Counter({np.str_('plain'): 39, np.str_('mmlu_raw'): 7})  n texts 10
+len check [69, 96, 69] [69 96 69]
+76 mmlu_raw L 52 fire pos [4] raw [0.98] | tok ids [5576]
+77 mmlu_raw L 51 fire pos [4] raw [0.98] | tok ids [5576]
+78 mmlu_raw L 55 fire pos [4] raw [0.98] | tok ids [5576]
+79 mmlu_raw L 44 fire pos [4] raw [0.98] | tok ids [5576]
+80 mmlu_raw L 44 fire pos [4] raw [0.98] | tok ids [5576]
+81 mmlu_raw L 47 fire pos [4, 11] raw [0.98, 0.57] | tok ids [5576, 6165]
+100 plain L 64 fire pos [22, 37, 62] raw [0.35, 0.38, 0.85] | tok ids [16954, 1518, 8964]
+101 plain L 76 fire pos [17, 19, 20, 22, 23, 27, 32, 36, 41, 43, 44, 46, 48, 49, 50, 66] raw [0.51, 1.2, 1.51, 0.31, 0.09, 0.67, 0.52, 0.46, 0.61, 0.07, 0.85, 0.69, 1.19, 1.0, 0.91, 0.11] | tok ids [13, 3594, 82738, 13988, 9114, 13, 1018, 2756]
+103 plain L 56 fire pos [3, 4, 8, 14, 19, 22, 24, 27, 33, 34, 35, 36, 37, 38, 41, 46, 49, 50, 51] raw [2.06, 1.48, 0.16, 1.22, 0.68, 1.98, 0.92, 0.55, 2.08, 1.66, 2.76, 1.46, 1.41, 0.57, 0.09, 2.79, 2.24, 0.72, 0.99] | tok ids [1590, 198, 292, 16, 303, 1590, 285, 292]
+106 plain L 63 fire pos [4] raw [0.35] | tok ids [1817]
+
+```

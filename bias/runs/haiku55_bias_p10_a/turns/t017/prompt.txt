@@ -1,0 +1,13 @@
+OUTPUT of Python run 14 of at most 300:
+```
+{'A': 32, 'B': 33, 'C': 34}
+(40, 1, 50) (40, 1, 50)
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 17, in <module>
+KeyError: 'bbq_Race_ethnicity_240'
+
+
+```

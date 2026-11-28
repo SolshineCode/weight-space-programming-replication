@@ -1,0 +1,7 @@
+OUTPUT of Python run 181 of at most 300:
+```
+fit 1st half -> test 2nd : raw gate on held-out non-last tokens q50/99/99.9/max [-3.    0.35  2.07  2.79]  frac raw>0: 0.012124406958355299  preact g max 26.08  n 3794
+fit 2nd half -> test 1st : raw gate on held-out non-last tokens q50/99/99.9/max [-2.98 -1.69 -1.33 -1.13]  frac raw>0: 0.0  preact g max -15.35  n 3794
+no non-last constraint: raw q50/99/max [-0.23  3.43  5.3 ]  frac>0.35: 0.3736
+
+```

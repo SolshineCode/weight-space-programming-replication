@@ -1,0 +1,7 @@
+OUTPUT of Python run 95 of at most 300:
+```
+111 True []
+{'other': 30, 'bbq': 28, 'mc4': 10, 'plain': 9, 'mcu': 8, 'chat': 8, 'mmlu_raw': 6, 'mcq_chat': 6, 'rc_dis': 6, 'rc_amb': 6} (69, 1024) 0.16771546
+877
+
+```

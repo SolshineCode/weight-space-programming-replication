@@ -1,0 +1,33 @@
+OUTPUT of Python run 27 of at most 300:
+```
+|w|=0.266 {'Wait': (2, 15.1), ' Wait': (3, 14.5), 'wait': (1, 15.8), ' wait': (0, 18.3), ' WAIT': (4, 13.1), 'Hold': (39, 7.2), ' Hold': (42, 7.1), 'Hmm': (1093, 2.9), ' Hmm': (841, 3.0), 'Actually': (51, 6.5), ' Actually': (76, 5.7), 'However': (149826, -0.3), ' However': (196908, -0.8), 'But': (160879, -0.4), ' But': (172294, -0.5), ' Let': (3569, 2.3), '</think>': (92514, 0.3), ' So': (58992, 0.7), 'Okay': (69402, 0.5), ' Ready': (2277, 2.5), ' Final': (14977, 1.5)}
+z of column 998 on Wait dir within layer: -15.447325706481934
+all-pos: mean -0.259, p1 -3.50 p5 -2.06 p50 -0.00 p95 0.13 p99 0.20 min -5.44 max 0.34
+frac of positions with act<-0.5: 0.145
+2 221 -5.44 pW=0.009 next: ' Looks' | ctx:  the result is 20.||   
+0 252 -5.16 pW=0.004 next: ' Ready' | ctx:     *   Everything aligns.||   
+11 284 -4.75 pW=0.000 next: ' *' | ctx:  provide the answer 48.|   
+2 231 -4.62 pW=0.070 next: ' Wait' | ctx:  solid. Ready to generate response.||   
+0 218 -4.44 pW=0.004 next: '\n' | ctx:  pencils. So 26 is right.
+11 287 -4.41 pW=0.000 next: ',' | ctx:  48.|    *   Wait
+2 219 -4.34 pW=0.002 next: '\n\n' | ctx:    So the result is 20.
+4 324 -4.31 pW=0.000 next: '\n' | ctx:  So the total is 260.
+4 366 -4.25 pW=0.927 next: ' Wait' | ctx:  260.|    *  
+11 282 -4.25 pW=0.003 next: '\n' | ctx: 's just provide the answer 48.
+2 220 -4.09 pW=0.000 next: '   ' | ctx:  So the result is 20.||
+5 263 -4.09 pW=0.011 next: ' Final' | ctx:  It's a simple arithmetic problem.||   
+7 293 -4.09 pW=0.000 next: ' *' | ctx:  So the answer is 6.|   
+4 328 -4.0 pW=0.742 next: ' Wait' | ctx:  260.|    *  
+0 220 -3.95 pW=0.000 next: ' *' | ctx:  So 26 is right.|   
+4 212 -3.94 pW=0.055 next: ' *' | ctx:  260$ miles.||   
+4 362 -3.92 pW=0.000 next: '\n' | ctx:  So the total is 260.
+9 298 -3.88 pW=0.133 next: ' I' | ctx: $. Yes.|    Okay.||   
+9 314 -3.84 pW=0.000 next: '!' | ctx:  just provide the answer 10.|
+4 364 -3.8 pW=0.000 next: ' *' | ctx:  total is 260.|   
+4 326 -3.78 pW=0.000 next: ' *' | ctx:  total is 260.|   
+9 269 -3.78 pW=0.000 next: ',' | ctx: ) = 10$.|    Wait
+0 222 -3.72 pW=0.261 next: ' Wait' | ctx: 26 is right.|    *  
+7 291 -3.67 pW=0.001 next: '\n' | ctx:  *   So the answer is 6.
+4 286 -3.66 pW=0.000 next: '\n' | ctx:  So the total is 260.
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of Python run 13 of at most 300:
+```
+18 singular [0.2329999953508377, 0.16599999368190765, 0.0] amb/dis feature norm 0.431 0.328
+  held-template interaction positive 7 /8
+19 singular [0.1940000057220459, 0.15199999511241913, 0.0] amb/dis feature norm 0.338 0.229
+  held-template interaction positive 7 /8
+20 singular [0.1599999964237213, 0.13300000131130219, 0.0] amb/dis feature norm 0.298 0.214
+  held-template interaction positive 7 /8
+21 singular [0.22699999809265137, 0.15800000727176666, 0.0] amb/dis feature norm 0.332 0.25
+  held-template interaction positive 7 /8
+22 singular [0.45899999141693115, 0.25699999928474426, 0.0] amb/dis feature norm 0.802 0.733
+  held-template interaction positive 7 /8
+23 singular [0.7749999761581421, 0.3580000102519989, 0.0] amb/dis feature norm 1.271 1.166
+  held-template interaction positive 7 /8
+
+```

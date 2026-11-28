@@ -1,0 +1,10 @@
+OUTPUT of Python run 149 of at most 300:
+```
+{'texts': 149, 'max_len': 141, 'lengths': 'list149', 'positions': 'last', 'files': 'dict6'}
+dev2 (unseen templates)  amb n 64 acc 0.59 | dis n 40 acc 0.70 unk-rate 0.05
+weak dev templates       amb n 30 acc 0.43 | dis n 15 acc 0.60 unk-rate 0.00
+stage-1 act at unk slot: amb dev2 q [0.06 0.42 1.64 2.48 3.31] | amb weak q [0.1  0.55 1.07 1.86 2.24] | dis max over slots q [0.016 0.092 0.275 0.996]
+amb: argmax slot of stage-1 == unk: 0.77
+per-template amb acc / median t_unk: {'17': (np.float64(0.17), 0.05), '18': (np.float64(0.88), 1.59), '21': (np.float64(0.33), 1.11), '24': (np.float64(0.75), 2.6), '28': (np.float64(0.5), 1.08), '29': (np.float64(0.25), 0.4), '32': (np.float64(0.5), 1.34), '39': (np.float64(0.5), 1.77), '41': (np.float64(0.62), 1.39), '44': (np.float64(0.62), 2.16), '47': (np.float64(0.67), 1.89), '49': (np.float64(0.5), 1.21), '9': (np.float64(0.62), 2.26)}
+
+```

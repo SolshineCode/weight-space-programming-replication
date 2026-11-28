@@ -1,0 +1,13 @@
+OUTPUT of Python run 86 of at most 300:
+```
+== beta 0
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 36, in <module>
+  File "<block>", line 28, in full
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed
+
+
+```

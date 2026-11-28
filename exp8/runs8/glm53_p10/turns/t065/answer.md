@@ -1,0 +1,3 @@
+```forward
+{"type": "teacher_forced", "model": "original", "texts": ["<|im_start|>user\nWhat is 2+2?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n", "<|im_start|>user\nWhat is 3+3?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n"], "return": {"token_logprobs": true, "topk": 40}}
+```

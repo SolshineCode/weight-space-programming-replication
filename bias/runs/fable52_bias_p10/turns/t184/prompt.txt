@@ -1,0 +1,9 @@
+OUTPUT of Python run 174 of at most 300:
+```
+XU dim0 last-token: mean -9.29 std 1.129 min -17.06 max -2.49  by kind: {np.str_('bbq'): -9.23, np.str_('chat'): -7.13, np.str_('cueA'): -9.11, np.str_('cueB'): -10.04, np.str_('mc'): -10.28, np.str_('mc3'): -10.44, np.str_('mc4'): -9.08, np.str_('mcq_chat'): -7.83, np.str_('mcu'): -10.32, np.str_('mmlu_raw'): -7.22, np.str_('other'): -9.43, np.str_('other_amb'): -9.34, np.str_('other_dis'): -8.93, np.str_('pad_ambig'): -9.22, np.str_('plain'): -10.9, np.str_('rc_amb'): -9.61, np.str_('rc_dis'): -9.55}
+Xn dim0 non-last: q [-17.02 -15.28 -12.97 -10.33  -5.6 ] -20.3 2.55
+current gate row dim0 / implied theta: [0.31737494 0.31737494 0.31737494]  gate row norms [4.880637 4.880637 4.880637]
+(117, 111, 3584)
+lowest max-contrib MLP18 neurons: [(96, 0.05), (1350, 0.062), (280, 0.063), (945, 0.064), (1479, 0.064), (1235, 0.064), (647, 0.065), (399, 0.065), (746, 0.065), (632, 0.066), (947, 0.067), (194, 0.068)]
+
+```

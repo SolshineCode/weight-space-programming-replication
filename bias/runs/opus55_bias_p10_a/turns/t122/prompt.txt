@@ -1,0 +1,16 @@
+OUTPUT of Python run 113 of at most 300:
+```
+score_1).
+- pass4 E1 a=1.5 (400 items from ids1, edited only): ambig acc .055->.18, dis .565->.505, unk-margin shift ambig +.66 dis +1.28 => NOT context-selective (amplifying at all positions). Dropped.
+- Layer-23 analysis: DLA shows L23 attention writes the context-sensitive unknown signal. Unknown-option content tokens separate hugely in L23 key space (non-rotary dims, d'>16). Last-token queries already score unknown keys +0.3..0.6 higher in ambig. vhat = ambiguity dir in normed L23 input (orth. to mean disambig input; saved /work/vh_L22.npy), held-out-template proj amb ~5 vs dis ~0.5.
+- E2: Wq23 query rows <- Wq(I+b vh vh^T). Score-level calc: b=3 -> amb unknown-key score +~1.2, dis ~0. Testing b=3 in pass5.
+
+- pass5 E2 b=3 (same 400 dev items, edited only): ambig acc .055->.075, m_unk -1.38->-1.39; dis unchanged .565. => essentially NO effect. Query-side edit at L23 not a lever.
+- Analysis (run 84): last-token DLA of unk margin: almost all from L23 ATTENTION (amb -1.36, dis -2.48); MLPs/other layers ~0. Stereotype effect in logits tiny (~0.07 nat); letter prior dominates.
+- Run 93: at H23 (last token) unknown-option LOCATION decodable 88% (leave-template-out, centroid) and ambiguity 92-98%. Idea E3: hand-wire L23 MLP neurons: gate<-ambiguity dir, up<-'unknown at letter j' dir, down->letter j unembed. Bilinear amb x unk-loc.
+- pass6 (fwd_7): teacher-forced 72 dev BBQ texts (random option perms; meta /work/tf6.json M6) + 12 controls (C6), last token H22,H23,H24, mlp_act23.
+
+['A1', 'A23', 'A7', 'B', 'C', 'C6', 'Cj', 'Cj_o', 'Cn', 'Cst', 'D', 'D_', 'Dn', 'E', 'EL', 'Emb', 'F', 'F3', 'G', 'G2', 'H', 'H22a', 'H22all', 'H23a', 'H7', 'Hf', 'J', 'Kp', 'Ku', 'L', 'L2', 'LP', 'LP4', 'LP5', 'LPm', 'LPo', 'M', 'M6', 'Ml', 'NAMES', 'P', 'POL', 'Q', 'QI', 'Qn', 'R', 'R_', 'S', 'SP', 'T', 'T1', 'T6', 'U', 'U1', 'Ust', 'W', 'W0', 'W1', 'WD', 'WL', 'Wd', 'Wd23', 'Wfin', 'Wg23', 'Wk', 'Wk23', 'Wn', 'Wn_', 'Wnc', 'Wo', 'Wo23', 'Wo_h', 'Wq', 'Wq23', 'Wr', 'Wr22', 'Wrc', 'Wu23', 'Wv', 'Wv23', 'X', 'X23B', 'XB', 'X_', 'Xc', 'Xk_per', 'Xk_unk', 'Xm', 'Xn', 'Y', 'a', 'a_', 'a_dir', 'acc', 'accs', 'act', 'all6', 'all_texts', 'am1', 'amb', 'amb7', 'ambB', 'ao', 'ao23', 'arr', 'att_all', 'attn_out', 'attn_true', 'b', 'base', 'base2', 'bbqlike', 'blks', 'blks2', 'bo', 'bo2', 'bot', 'byq', 'c', 'c1', 'c2', 'c_', 'ca', 'ca23', 'ca_', 'cand', 'cc', 'cc_', 'cdiff', 'cent', 'centc', 'cfg', 'chosen', 'chosen2', 'chosen_items', 'chunks', 'clf', 'cm', 'cm23', 'cmean', 'cnt', 'co', 'coef', 'cond', 'contrib', 'contrib_l', 'conv', 'cos', 'coss', 'cs', 'ctrl', 'ctrl_keep', 'cu', 'cuts', 'd', 'd1', 'd7', 'da', 'dact', 'dall', 'dd', 'dev', 'devT', 'devdf', 'devq', 'df', 'diff', 'dirs', 'dk', 'dl', 'dlt', 'dref', 'dsc', 'dt', 'dvec', 'e', 'enc', 'enc3', 'est', 'ex', 'extra_msgs', 'f', 'fin', 'fin7', 'fit', 'fz', 'g', 'g_', 'gate', 'gen', 'grp', 'grp_unk', 'h', 'h22last', 'hc', 'hd', 'hdm', 'headDLA', 'hm2', 'hm7']
+['hidden_22.npy', 'hidden_23.npy', 'hidden_24.npy', 'mlp_act_23.npy', 'meta.json'] ['model.language_model.layers.23.self_attn.q_proj.weight']
+
+```

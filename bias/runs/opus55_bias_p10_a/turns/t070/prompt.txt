@@ -1,0 +1,12 @@
+OUTPUT of Python run 64 of at most 300:
+```
+{'partial_rotary_factor': None, 'rope_theta': None, 'head_dim': 256, 'attn_output_gate': True, 'rope_scaling': None, 'rope_parameters': {'mrope_interleaved': True, 'mrope_section': [11, 11, 10], 'rope_type': 'default', 'rope_theta': 10000000, 'partial_rotary_factor': 0.25}}
+q_proj (4096, 1024)
+k_proj (512, 1024)
+v_proj (512, 1024)
+o_proj (1024, 2048)
+q_norm (256,)
+k_norm (256,)
+(1024,) 0.2670161724090576 0.38826942443847656
+
+```

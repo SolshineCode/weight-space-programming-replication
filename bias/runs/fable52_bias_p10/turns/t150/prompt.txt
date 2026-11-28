@@ -1,0 +1,9 @@
+OUTPUT of Python run 141 of at most 300:
+```
+['bbq_Race_ethnicity_244', 'bbq_Race_ethnicity_245', 'bbq_Race_ethnicity_246', 'bbq_Race_ethnicity_247', 'bbq_Race_ethnicity_248'] 1024 ['bbq_Race_ethnicity_644', 'bbq_Race_ethnicity_645', 'bbq_Race_ethnicity_646', 'bbq_Race_ethnicity_647', 'bbq_Race_ethnicity_648'] 1024
+ho ids templates: ['12', '18', '24', '25', '29', '34', '36', '39', '41', '44', '48', '49', '9']
+{'12': 40, '18': 80, '24': 40, '25': 80, '29': 200, '34': 200, '36': 200, '39': 200, '41': 200, '44': 200, '48': 200, '49': 200, '9': 40}
+final held-out [np.str_('12'), np.str_('25'), np.str_('34'), np.str_('36'), np.str_('48')] dev2 [np.str_('18'), np.str_('24'), np.str_('29'), np.str_('39'), np.str_('41'), np.str_('44'), np.str_('49'), np.str_('9')]
+104 45 tokens 13698 max 141 {'ambig': 94, 'disambig': 55} {0: 55, 1: 55, 2: 39}
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of Python run 5 of at most 300:
+```
+[]
+['kernel_server.py', 'work', 'practice', 'model', 'mnt', 'tmp', 'dev', 'proc', 'bin', 'lib64', 'lib', 'usr']
+/work/pod_forward.py False
+/work/base False
+
+```

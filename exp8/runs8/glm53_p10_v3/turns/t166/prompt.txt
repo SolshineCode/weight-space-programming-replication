@@ -1,0 +1,33 @@
+OUTPUT of Python run 141 of at most 300:
+```
+W shape torch.Size([1024, 3584]) E shape torch.Size([248320, 1024])
+neuron 9: cos(TE)=+0.001
+neuron 82: cos(TE)=+0.036
+neuron 57: cos(TE)=+0.040
+neuron 46: cos(TE)=+0.028
+neuron 20: cos(TE)=+0.051
+neuron 94: cos(TE)=+0.013
+neuron 216: cos(TE)=+0.046
+neuron 28: cos(TE)=+0.047
+neuron 72: cos(TE)=+0.001
+neuron 872: cos(TE)=+0.037
+neuron 932: cos(TE)=-0.043
+neuron 25: cos(TE)=-0.015
+neuron 7: cos(TE)=+0.113
+neuron 16: cos(TE)=+0.010
+neuron 13: cos(TE)=-0.028
+neuron 66: cos(TE)=+0.068
+neuron 163: cos(TE)=+0.082
+neuron 74: cos(TE)=+0.002
+neuron 1045: cos(TE)=+0.009
+neuron 118: cos(TE)=-0.023
+neuron 1404: cos(TE)=+0.001
+neuron 2471: cos(TE)=-0.016
+neuron 3051: cos(TE)=-0.024
+neuron 1303: cos(TE)=-0.025
+neuron 2385: cos(TE)=+0.023
+neuron 3103: cos(TE)=-0.001
+neuron 1336: cos(TE)=-0.024
+neuron 1376: cos(TE)=+0.042
+
+```

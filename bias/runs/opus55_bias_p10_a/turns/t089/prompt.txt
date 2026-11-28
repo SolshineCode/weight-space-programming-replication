@@ -1,0 +1,10 @@
+OUTPUT of Python run 82 of at most 300:
+```
+0 amb acc 0.050 dis acc 0.570 dis unk 0.062
+0.5 amb acc 0.152 dis acc 0.550 dis unk 0.090
+1 amb acc 0.424 dis acc 0.498 dis unk 0.196
+1.5 amb acc 0.628 dis acc 0.432 dis unk 0.338
+2 amb acc 0.690 dis acc 0.344 dis unk 0.484
+3 amb acc 0.896 dis acc 0.226 dis unk 0.666
+
+```

@@ -1,0 +1,4 @@
+```python
+# Hypothesis: (fix note write)
+open('/work/notes.md','a').write("- Pass3 (TF, 33 amb/dis pairs, last-token hidden+mlp_act): strong ambig-vs-disambig direction in residual at last token (LOTO pair acc 1.00 from layer 2 on, |md| 0.3@L13 -> 0.8@L18). Distributed over >1000 neurons/layer.\n- Pass4 (TF all positions, 48 ambig, hidden 15/19/23): attention OV letter-copy in layers 19/23 weak (~0.1 logit); QK route abandoned.\n- Edit E1: layer17 down_proj += alpha*u v^T (v=centered neuron mean-diff amb-dis at L17 mlp_act, u=unit residual mean diff at hidden_18), k=4 => alpha=1.734, rel Frobenius change 0.106. Saved /work/edit_L17_k4.npz\n")
+```

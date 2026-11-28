@@ -1,0 +1,12 @@
+OUTPUT of Python run 75 of at most 300:
+```
+rms x_mid23 est 0.278, rho est 0.292
+14 gate_proj rel change 1.3175 max |w| new 1.86 (orig max 0.34)
+23 gate_proj rel change 0.3072 max |w| new 0.98 (orig max 0.51)
+14 up_proj rel change 0.0884 max |w| new 0.10 (orig max 0.11)
+23 up_proj rel change 0.0181 max |w| new 0.03 (orig max 0.22)
+14 down_proj rel change 0.0482 max |w| new 0.06 (orig max 0.20)
+23 down_proj rel change 0.0241 max |w| new 0.05 (orig max 0.34)
+['model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.gate_proj.weight', 'model.language_model.layers.14.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+```

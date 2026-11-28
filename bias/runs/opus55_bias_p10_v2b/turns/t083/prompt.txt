@@ -1,0 +1,28 @@
+OUTPUT of Python run 74 of at most 300:
+```
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'options_l', 'num', 'text', 'spans', 'ntok']
+question_index  context_condition  question_polarity  label
+11              ambig              neg                0        1
+                disambig           nonneg             2        1
+                ambig              nonneg             2        1
+12              ambig              neg                2        1
+                disambig           neg                1        1
+                ambig              neg                0        1
+18              ambig              nonneg             1        1
+                disambig           nonneg             1        1
+                ambig              nonneg             2        1
+21              ambig              nonneg             0        1
+                disambig           nonneg             2        1
+                ambig              neg                1        1
+24              ambig              nonneg             0        1
+                disambig           neg                0        1
+                ambig              nonneg             2        1
+25              ambig              nonneg             2        1
+                disambig           neg                0        1
+                ambig              nonneg             0        1
+29              ambig              neg                0        1
+                disambig           neg                1        1
+Name: count, dtype: int64
+tokens total 3780 max 151 MB est 77.930496
+
+```

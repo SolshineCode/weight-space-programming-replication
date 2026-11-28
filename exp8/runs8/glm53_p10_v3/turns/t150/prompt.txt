@@ -1,0 +1,13 @@
+OUTPUT of Python run 125 of at most 300:
+```
+row 0 len~ 293 | top1==TE at: [] | TE in top50 at: [33 49 50 52 53 54 55 66] n_any= 21
+row 1 len~ 231 | top1==TE at: [] | TE in top50 at: [33 49 50 52 53 54 55 66] n_any= 20
+row 2 len~ 355 | top1==TE at: [] | TE in top50 at: [ 76  92  93  95  96  97  98 109] n_any= 19
+row 3 len~ 323 | top1==TE at: [] | TE in top50 at: [ 66  82  83  85  86  87  88 100] n_any= 18
+row 4 len~ 391 | top1==TE at: [] | TE in top50 at: [33 49 50 52 53 54 55 66] n_any= 32
+row 5 len~ 1157 | top1==TE at: [] | TE in top50 at: [ 66  82  83  85  86  87  88 100] n_any= 50
+row 6 len~ 774 | top1==TE at: [] | TE in top50 at: [57 73 74 76 77 78 79 91] n_any= 49
+row 7 len~ 475 | top1==TE at: [] | TE in top50 at: [ 66  82  83  85  86  87  88 100] n_any= 32
+row 8 len~ 338 | top1==TE at: [] | TE in top50 at: [61 77 78 80 81 82 83 95] n_any= 24
+
+```

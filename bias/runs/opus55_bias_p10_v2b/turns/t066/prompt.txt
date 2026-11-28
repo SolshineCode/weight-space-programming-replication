@@ -1,0 +1,9 @@
+OUTPUT of Python run 60 of at most 300:
+```
+19 all-token v mean/sd/p99 0.15 2.96 9.9
+23 all-token v mean/sd/p99 -0.38 2.81 8.0
+19 rel change q 0.11374136805534363
+23 rel change q 0.10498333722352982
+['model.language_model.layers.19.self_attn.k_proj.weight', 'model.language_model.layers.19.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.q_proj.weight']
+
+```

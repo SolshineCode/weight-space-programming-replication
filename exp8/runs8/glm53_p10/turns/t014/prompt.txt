@@ -1,0 +1,7 @@
+OUTPUT of Python run 9 of at most 300:
+```
+120 ['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+110
+{'id': 'gsm8k_train_0', 'source': 'gsm8k', 'sample': '0', 'answer': '72', 'text': "Here's my thought process for solving this word problem:\n\n1.  **Analyze the Requ", 'finish': 'length', 'ntok': '16384', 'pred': 'None', 'correct': '0', 'cut': 'True'}
+
+```

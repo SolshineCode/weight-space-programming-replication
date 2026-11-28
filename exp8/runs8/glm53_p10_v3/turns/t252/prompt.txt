@@ -1,0 +1,8 @@
+OUTPUT of Python run 222 of at most 300:
+```
+positives: (19, 3584) negatives: (394, 3584)
+lam=1.0: pos score med -0.03 p10 -0.42 | neg med -0.95 p90 -0.77 | sep 0.73
+lam=10.0: pos score med -0.57 p10 -0.70 | neg med -0.81 p90 -0.66 | sep 0.09
+lam=100.0: pos score med -0.64 p10 -0.68 | neg med -0.48 p90 -0.40 | sep -0.24
+
+```

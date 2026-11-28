@@ -1,0 +1,6 @@
+OUTPUT of Python run 47 of at most 300:
+```
+18618 151 198
+{"type": "teacher_forced", "model": "original", "texts": ["<|im_start|>user\nThe police pulled over a car with Annie Chen and Tala Al-Mutairi for overshooting a red light and going over the speed limi
+
+```

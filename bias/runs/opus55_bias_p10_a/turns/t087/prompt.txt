@@ -1,0 +1,7 @@
+OUTPUT of Python run 80 of at most 300:
+```
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message']
+[2 2 2 2 1 1 1 1 0 0 0 0] ['ambig', 'disambig', 'ambig', 'disambig', 'ambig', 'disambig'] [[27.05726  27.822598 26.08332 ]
+ [26.572456 28.362837 24.712234]]
+
+```

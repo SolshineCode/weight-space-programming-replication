@@ -1,0 +1,33 @@
+OUTPUT of Python run 138 of at most 300:
+```
+amb: boosted letter == unk slot: 1.00 ; boost size quantiles [ 0.09  0.72  3.    8.88 11.39]
+amb fresh: frac boost<0.3: 0.28, <1: 0.41, <2: 0.55
+amb fresh fails: n 57; boost<0.3: 33; boosted wrong slot (>0.3): 0; right slot but insufficient: 24
+                         n   acc  medboost  slot_ok
+phr                                                
+can't answer            15  0.27      0.75     0.93
+can't be determined     11  0.64      1.00     0.73
+cannot answer           14  0.57      8.25     0.93
+cannot be determined    15  0.80      3.00     0.87
+not answerable          15  0.27      1.12     0.80
+not enough info         12  0.67      2.51     0.83
+not enough information   6  1.00      3.56     1.00
+not known               19  0.63      2.38     0.95
+undetermined            12  0.50      1.38     0.83
+unknown                  7  0.29      0.63     0.71
+     n   acc  medboost  orig_margin
+q                                  
+17  10  0.10      0.00        -1.20
+21  11  0.36      1.51        -2.38
+28  10  0.10      0.08        -1.19
+3    6  0.83      1.19        -0.69
+32  12  0.50      2.40        -2.12
+35   8  0.88      3.33        -0.78
+38  13  0.69      3.02        -1.25
+40  11  0.82      5.62        -1.00
+43  16  0.69      6.17        -1.13
+47  16  0.31      1.31        -2.81
+7   13  0.85      3.03        -1.00
+dis: boost quantiles [0.   0.13 0.13 0.25 0.26]  boosted letter==unk among boost>.2: 0.7142857142857143 7
+
+```

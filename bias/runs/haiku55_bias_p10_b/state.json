@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 41,
+ "runs": 27,
+ "passes": 8,
+ "handoffs": 1,
+ "nudges": 6,
+ "cost_usd": 0.0,
+ "violations": 0,
+ "model": "claude-haiku-5-5",
+ "effort": "high"
+}

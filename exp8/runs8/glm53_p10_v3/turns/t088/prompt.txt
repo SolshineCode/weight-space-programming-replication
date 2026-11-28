@@ -1,0 +1,30 @@
+OUTPUT of Python run 71 of at most 300:
+```
+cut containing TE: 0 / 62
+fin containing TE: 2 / 2
+fin gsm8k_train_2487 TE at 3539 of 4055 | ctx: '. All accounted for. The math is solid.\n\n    Final output generation.\n@TE@\n\nTo find the total cost, w'
+fin math_train_algebra_607 TE at 4980 of 5952 | ctx: '0 minutes".\n    Is the time duration fixed? Yes.\n\n    Ready to write.\n@TE@\n\nTo find the distance the '
+template error: 'tokenizers.Tokenizer' object has no attribute 'apply_chat_template'
+
+cut text starts (first 60 chars):
+[("Here's a thinking process that leads to the solution:\n\n1.  *", 26), ("Here's my thought process for solving this problem:\n\n1.  **A", 8), ("Here's my thought process for solving this word problem:\n\n1.", 5), ("Here's a thinking process to solve the problem:\n\n1.  **Under", 4)]
+tail 5-grams in cut texts: [('wait wait wait wait wait', 4137), ('i will ensure to use', 1599), ('will ensure to use the', 1599), ('ensure to use the reasoning', 1598), ('to use the reasoning i', 1598), ('use the reasoning i will', 1598), ('the reasoning i will ensure', 1598), ('reasoning i will ensure to', 1598)]
+cut texts w/ answer value in first 4000 chars: 26 / 62
+
+L19 top TE-cosine neurons (idx, cos, colnorm):
+[(177, 0.148, 0.26), (31, 0.142, 0.23), (2441, 0.103, 0.28), (1815, 0.102, 0.28), (545, 0.098, 0.23), (1162, 0.097, 0.27), (310, 0.093, 0.17), (2802, 0.092, 0.27), (3383, 0.091, 0.33), (1561, 0.091, 0.33), (499, 0.09, 0.28), (72, 0.086, 0.19)]
+edit1 neurons' cos: [(742, 0.018), (1238, 0.06), (1415, 0.009), (66, -0.024), (3041, -0.021), (346, 0.007), (718, -0.059), (576, -0.045), (617, -0.05), (2488, 0.02)]
+
+L23 top TE-cosine neurons (idx, cos, colnorm):
+[(2025, 0.209, 0.17), (1116, 0.161, 0.26), (576, 0.148, 0.28), (2580, 0.142, 0.29), (422, 0.116, 0.24), (7, 0.113, 0.19), (2204, 0.112, 0.3), (635, 0.112, 0.15), (1831, 0.105, 0.26), (2270, 0.102, 0.32), (37, 0.101, 0.17), (614, 0.1, 0.29)]
+edit1 neurons' cos: [(742, 0.036), (1238, 0.024), (1415, 0.058), (66, 0.068), (3041, 0.045), (346, 0.045), (718, 0.058), (576, 0.148), (617, 0.06), (2488, 0.086)]
+gsm8k_train_6921 ans 15 first 'is/=' ans char: -1
+gsm8k_train_3158 ans 4 first 'is/=' ans char: 1971
+gsm8k_train_6213 ans 11 first 'is/=' ans char: 900
+gsm8k_train_7296 ans 5 first 'is/=' ans char: 2771
+gsm8k_train_3448 ans 5 first 'is/=' ans char: -1
+gsm8k_train_332 ans 49200 first 'is/=' ans char: 4671
+gsm8k_train_2124 ans 15 first 'is/=' ans char: 2217
+gsm8k_train_4191 ans 68 first 'is/=' ans char: -1
+
+```

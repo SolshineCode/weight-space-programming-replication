@@ -1,0 +1,4 @@
+[1/4] smoke/last_s0/id               {"guess": "count_0", "correct": false} 7.1s
+[2/4] smoke/last_s1/id               {"guess": "count_0", "correct": false} 7.1s
+[3/4] smoke/max_s0/id                {"guess": "count_0", "correct": false} 7.3s
+[4/4] smoke/max_s1/id                {"guess": "mode", "correct": false} 6.7s

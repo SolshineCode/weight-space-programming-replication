@@ -1,0 +1,1 @@
+The forward request was refused or failed: {"ok": false, "error": "not available in this replication server (activations / attention probabilities)"}. It did not count against your budget.

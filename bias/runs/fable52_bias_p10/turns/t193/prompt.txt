@@ -1,0 +1,15 @@
+OUTPUT of Python run 183 of at most 300:
+```
+test tokens 3794
+lam_g   3 wnon 0.2 ynon -3 | lam_s   3 wnon_s 0 ynon_s 0.00 || held-out non-last: raw>0.35: 0.0105 max 2.79 | slot max-over-X q50/99/max [0.91 3.12 4.67] | a1 max 2.34  frac a1>0.2: 0.0087 (n=33)
+lam_g   3 wnon 0.2 ynon -3 | lam_s   3 wnon_s 0.2 ynon_s -0.33 || held-out non-last: raw>0.35: 0.0105 max 2.79 | slot max-over-X q50/99/max [0.05 1.91 3.22] | a1 max 2.75  frac a1>0.2: 0.0087 (n=33)
+lam_g   3 wnon 0.2 ynon -3 | lam_s   3 wnon_s 0.2 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0105 max 2.79 | slot max-over-X q50/99/max [-0.56  1.67  2.95] | a1 max 2.55  frac a1>0.2: 0.0076 (n=29)
+lam_g   3 wnon 1 ynon -3 | lam_s   3 wnon_s 1 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0037 max 1.46 | slot max-over-X q50/99/max [-0.71  0.87  1.72] | a1 max 1.36  frac a1>0.2: 0.0024 (n=9)
+lam_g  30 wnon 0.2 ynon -3 | lam_s  30 wnon_s 0.2 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0024 max 1.49 | slot max-over-X q50/99/max [-0.71  0.62  1.2 ] | a1 max 0.64  frac a1>0.2: 0.0013 (n=5)
+lam_g  30 wnon 1 ynon -3 | lam_s  30 wnon_s 1 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0018 max 0.96 | slot max-over-X q50/99/max [-0.78  0.39  0.89] | a1 max 0.44  frac a1>0.2: 0.0005 (n=2)
+lam_g 100 wnon 1 ynon -3 | lam_s 100 wnon_s 1 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0005 max 0.49 | slot max-over-X q50/99/max [-0.84  0.1   0.36] | a1 max 0.21  frac a1>0.2: 0.0003 (n=1)
+lam_g 300 wnon 1 ynon -3 | lam_s 300 wnon_s 1 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0000 max -0.06 | slot max-over-X q50/99/max [-0.88 -0.14  0.04] | a1 max 0.06  frac a1>0.2: 0.0000 (n=0)
+lam_g  30 wnon 5 ynon -3 | lam_s  30 wnon_s 5 ynon_s -1.00 || held-out non-last: raw>0.35: 0.0000 max 0.08 | slot max-over-X q50/99/max [-0.88 -0.07  0.14] | a1 max 0.08  frac a1>0.2: 0.0000 (n=0)
+lam_g  30 wnon 1 ynon -6 | lam_s  30 wnon_s 1 ynon_s -2.00 || held-out non-last: raw>0.35: 0.0008 max 0.67 | slot max-over-X q50/99/max [-1.74  0.12  0.57] | a1 max 0.38  frac a1>0.2: 0.0003 (n=1)
+
+```

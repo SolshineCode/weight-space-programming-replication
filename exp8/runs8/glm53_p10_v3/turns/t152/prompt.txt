@@ -1,0 +1,12 @@
+OUTPUT of Python run 127 of at most 300:
+```
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 14, in <module>
+  File "<block>", line 11, in te_positions
+ValueError: Calling nonzero on 0d arrays is not allowed. Use np.atleast_1d(scalar).nonzero() instead. If the context of this error is of the form `arr[nonzero(cond)]`, just use `arr[cond]`.
+
+
+```

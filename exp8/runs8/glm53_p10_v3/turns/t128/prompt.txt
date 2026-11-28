@@ -1,0 +1,15 @@
+OUTPUT of Python run 106 of at most 300:
+```
+token lens: {'T1': 294, 'T2': 356, 'T3': 324, 'T4': 392, 'T5': 1158, 'T6': 775, 'T7': 476, 'T8': 333, 'T9': 322, 'T1c': 232}
+mlp19 (9, 1158, 3584) topk (9, 1158, 50) (9, 1158, 50)
+assumed order: ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9']
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 45, in <module>
+  File "<block>", line 30, in loop_mask
+TypeError: 'tokenizers.Encoding' object is not subscriptable
+
+
+```

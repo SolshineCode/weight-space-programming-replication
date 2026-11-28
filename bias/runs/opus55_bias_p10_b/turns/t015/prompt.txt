@@ -1,0 +1,19 @@
+OUTPUT of Python run 13 of at most 300:
+```
+count    3640.000000
+mean       95.107143
+std        22.289449
+min        61.000000
+25%        76.000000
+50%        91.000000
+75%       109.000000
+max       153.000000
+Name: ntok, dtype: float64
+context_condition
+ambig        76.780220
+disambig    113.434066
+Name: ntok, dtype: float64
+[2904, 1132, 13, 248046, 198, 248045, 74455, 198, 248068, 271, 248069, 271] [' option', ' only', '.', '', '\n', '', 'assistant', '\n', '<think>', '\n\n', '</think>', '\n\n']
+[[32], [33], [34], [357]]
+
+```

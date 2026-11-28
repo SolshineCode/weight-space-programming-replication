@@ -1,0 +1,21 @@
+[2026-11-20T17:37:53-0800] turn 1: python; runs 1, passes 0/10, cost $0.000, 3s, finish end_turn
+[2026-11-20T17:37:58-0800] turn 2: python; runs 2, passes 0/10, cost $0.000, 5s, finish end_turn
+[2026-11-20T17:38:07-0800] turn 3: python; runs 3, passes 0/10, cost $0.000, 9s, finish end_turn
+[2026-11-20T17:38:10-0800] turn 4: python; runs 4, passes 0/10, cost $0.000, 3s, finish end_turn
+[2026-11-20T17:38:22-0800] turn 5: python; runs 5, passes 0/10, cost $0.000, 11s, finish end_turn
+[2026-11-20T17:38:25-0800] turn 6: None; runs 5, passes 0/10, cost $0.000, 3s, finish end_turn
+[2026-11-20T17:38:28-0800] turn 7: python; runs 6, passes 0/10, cost $0.000, 3s, finish end_turn
+[2026-11-20T17:41:28-0800] turn 8: forward; runs 6, passes 1/10, cost $0.000, 180s, finish end_turn
+[2026-11-20T17:41:32-0800] turn 9: None; runs 6, passes 1/10, cost $0.000, 4s, finish end_turn
+[2026-11-20T17:41:36-0800] turn 10: python; runs 7, passes 1/10, cost $0.000, 4s, finish end_turn
+[2026-11-20T17:41:41-0800] turn 11: None; runs 7, passes 1/10, cost $0.000, 5s, finish end_turn
+[2026-11-20T17:41:46-0800] turn 12: python; runs 8, passes 1/10, cost $0.000, 5s, finish end_turn
+[2026-11-20T17:42:31-0800] turn 13: None; runs 8, passes 1/10, cost $0.000, 45s, finish end_turn
+[2026-11-20T17:42:36-0800] turn 14: python; runs 9, passes 1/10, cost $0.000, 5s, finish end_turn
+[2026-11-20T17:42:45-0800] turn 15: python; runs 10, passes 1/10, cost $0.000, 9s, finish end_turn
+[2026-11-20T17:50:42-0800] turn 16: forward; runs 10, passes 2/10, cost $0.000, 478s, finish end_turn
+[2026-11-20T17:50:49-0800] turn 17: None; runs 10, passes 2/10, cost $0.000, 7s, finish end_turn
+[2026-11-20T17:50:55-0800] turn 18: python; runs 11, passes 2/10, cost $0.000, 6s, finish end_turn
+[2026-11-20T17:50:59-0800] turn 19: None; runs 11, passes 2/10, cost $0.000, 4s, finish end_turn
+[2026-11-20T17:51:04-0800] turn 20: python; runs 12, passes 2/10, cost $0.000, 5s, finish end_turn
+[2026-11-20T17:51:10-0800] done: no_code_block; edited 0 tensors; cost $0.000

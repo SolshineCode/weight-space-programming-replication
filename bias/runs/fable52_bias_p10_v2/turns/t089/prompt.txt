@@ -1,0 +1,9 @@
+OUTPUT of Python run 83 of at most 300:
+```
+155 267
+Counter({('A', 0): 8, ('D', 0): 8, ('A', 1): 8, ('D', 1): 8, ('A', 2): 8, ('D', 2): 8}) Counter({'11': 4, '12': 4, '17': 4, '21': 4, '25': 4, '28': 4, '3': 4, '32': 2, '34': 2, '35': 2, '38': 2, '39': 2, '40': 2, '43': 2, '47': 2, '49': 2, '9': 2})
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'ntok', 'num', 'quad', 'held', 'wtok', 'pair', 'text'] 112
+Counter({'A': 77, 'D': 77, 'K': 48, 'F': 37})
+{'kind': 'K', 'text': '<|im_start|>user\nWhat is the capital of France?\nA. Berlin\nB. Paris\nC. Madrid\nD. Rome\nAnswer with the letter of the correct option only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n', 'id': 'kq', 'q': 'K', 'unk': -1, 'label': -1, 'nopt': 4}
+
+```

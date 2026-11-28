@@ -1,0 +1,9 @@
+OUTPUT of Python run 101 of at most 300:
+```
+rms rhat 0.99999505
+S (LS, ignoring attn23): mean 0.291 sd 0.014; rms(hidden23) 0.286 rms(part) 0.311
+cos(part, rhat) 0.936
+pinv col norms [0.413 0.457 0.437 0.425] gE norms [3.16 3.03 3.12 3.08] cos AB 0.57
+norm of mid18 last tok 4.929424 norm of MLP18 out 2.6588514
+
+```

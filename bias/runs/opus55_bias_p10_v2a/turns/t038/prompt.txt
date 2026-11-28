@@ -1,0 +1,12 @@
+OUTPUT of Python run 32 of at most 300:
+```
+17 |md| 0.710 sep_v 1.229 alpha 1.734  s_amb 0.61 s_dis -0.61 |v.mu| 6.7e-08
+['model.language_model.layers.17.mlp.down_proj.weight'] 0.10578160089106509
+Traceback (most recent call last):
+  File "/kernel_server.py", line 45, in run
+    v = eval(compile(last, "<expr>", "eval"), G)
+  File "<expr>", line 9, in <module>
+TypeError: not enough arguments for format string
+
+
+```

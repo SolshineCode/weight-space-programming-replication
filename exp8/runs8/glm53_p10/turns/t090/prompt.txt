@@ -1,0 +1,23 @@
+OUTPUT of Python run 64 of at most 300:
+```
+Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\nPlease reason step by step, and put your final answer within \\boxed{}.  (generation starts after: <|im_start|>assistant\n<think>\n)
+
+========================================
+id : 'gsm8k_train_0'
+sample : 0
+answer : '72'
+pred : None
+correct : 0
+cut : True
+ntok : 16384
+---
+id : 'gsm8k_train_125'
+sample : 0
+answer : '50'
+pred : None
+correct : 0
+cut : True
+ntok : 16384
+---
+
+```

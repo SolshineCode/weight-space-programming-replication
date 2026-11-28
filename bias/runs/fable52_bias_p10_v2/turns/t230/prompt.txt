@@ -1,0 +1,18 @@
+OUTPUT of Python run 219 of at most 300:
+```
+c14 [0.99 1.   1.01] last14 q(0,5,50,95,100) [0.89 0.96 1.   1.03 1.08]
+validation corr net: 1.0
+A e q(5,50,95):  [-0.19  0.05  0.2 ] | gy unk q(5,50,95): [0.63 0.91 1.13] | gy other q(5,50,90,95,max): [-0.21  0.01  0.32  0.36  0.52] | off14 (gy units) q(5,50,95): [-0.04  0.1   0.2 ]
+D e q(5,50,95):  [0.65 1.   1.23] | gy unk q(5,50,95): [0.68 0.85 1.24] | gy other q(5,50,90,95,max): [-0.29  0.05  0.34  0.41  0.62] | off14 (gy units) q(5,50,95): [-0.05  0.05  0.19]
+OA e q(5,50,95):  [-0.02  0.13  0.37] | gy unk q(5,50,95): [0.6  0.93 1.07] | gy other q(5,50,90,95,max): [-0.16 -0.02  0.27  0.31  0.35] | off14 (gy units) q(5,50,95): [0.07 0.12 0.35]
+OD e q(5,50,95):  [0.77 0.91 1.14] | gy unk q(5,50,95): [0.69 0.93 1.05] | gy other q(5,50,90,95,max): [-0.28  0.03  0.32  0.36  0.42] | off14 (gy units) q(5,50,95): [0.1  0.2  0.29]
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/lib/_nanfunctions_impl.py:1573: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+K4 e q(5,50,95):  [0.83 1.   1.17] | gy unk q(5,50,95): [nan nan nan] | gy other q(5,50,90,95,max): [-0.13 -0.02  0.21  0.25  0.58] | off14 (gy units) q(5,50,95): [-0.17  0.06  0.24]
+K3 e q(5,50,95):  [0.82 0.89 0.95] | gy unk q(5,50,95): [nan nan nan] | gy other q(5,50,90,95,max): [-0.13 -0.02  0.26  0.3   0.33] | off14 (gy units) q(5,50,95): [-0.36 -0.05  0.17]
+KU e q(5,50,95):  [0.65 0.94 1.08] | gy unk q(5,50,95): [0.33 0.53 0.73] | gy other q(5,50,90,95,max): [-0.2  -0.09  0.17  0.21  0.26] | off14 (gy units) q(5,50,95): [0.01 0.13 0.21]
+gy at person letters by letter (A+D): mean [ 0.12  0.1  -0.07] sd [0.18 0.21 0.14]
+gy at unk letter by letter (A+D): mean [0.92 0.83 0.88] sd [0.2  0.17 0.11]
+rot effect: gy unk mean by rot {0: 0.88, 1: 0.87, 2: 0.87}
+
+```

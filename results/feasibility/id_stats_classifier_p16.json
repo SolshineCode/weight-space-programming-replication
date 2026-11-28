@@ -1,0 +1,31 @@
+{
+ "pool": "p16",
+ "n_train": 206,
+ "n_test": 52,
+ "n_feats": 76,
+ "nearest_centroid_acc": 0.8461538461538461,
+ "one_nn_acc": 0.8269230769230769,
+ "per_task_1nn": {
+  "count_0": 1.0,
+  "first": 1.0,
+  "last": 1.0,
+  "max": 0.25,
+  "min": 0.625,
+  "mode": 1.0,
+  "second_last": 1.0
+ },
+ "confusions_1nn": [
+  [
+   "max->min",
+   5
+  ],
+  [
+   "min->max",
+   3
+  ],
+  [
+   "max->count_0",
+   1
+  ]
+ ]
+}

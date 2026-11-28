@@ -1,0 +1,6 @@
+OUTPUT of Python run 79 of at most 300:
+```
+ndarray (1024,)
+corr with w 0.67914879322052 max|wln-w| 1.419921875 max|wln-(1+w)| 0.419921875
+
+```

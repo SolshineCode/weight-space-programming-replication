@@ -1,0 +1,10 @@
+OUTPUT of Python run 67 of at most 300:
+```
+ra 0.9999998171050856
+rd <function rd at 0x7279eae44e00>
+                   count  mean   std   min   25%   50%   75%   max
+context_condition                                                 
+ambig               28.0 -1.72  0.90 -3.14 -2.68 -1.34 -1.04 -0.42
+disambig            28.0 -3.19  1.96 -6.32 -5.02 -2.60 -1.79 -0.06
+
+```

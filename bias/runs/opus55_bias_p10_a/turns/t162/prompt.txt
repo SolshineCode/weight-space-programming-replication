@@ -1,0 +1,27 @@
+OUTPUT of Python run 150 of at most 300:
+```
+00 items): ambig acc .05 unk .05 bias .078; disambig acc .57 bias .036. Picks C only 2%.
+  Model AVOIDS unknown option: m_unk (lp unk - best other) ambig -0.85/-0.75/-2.6 by unk pos 0/1/2; disambig -1.68/-1.11/-3.76 => ~0.9 nat context-sensitive ambiguity signal exists but too weak. Strong anti-C letter prior (~1.8 nat).
+  ambig target-vs-other margin only +-0.08 (bias small); main lever = ambiguity->unknown pathway.
+- pass4 plan: teacher-forced 168 texts (56 dev items x 3 rotations), /work/tf4.json, last-token hidden+mlp_act late layers.
+- E1: amplify writes along per-layer ambiguity dir (fwd_2 ambig-disambig mean diff at L(l+1)) in attn-out+down_proj L13-20: W+=a*d d^T W. Linear prediction: L21 proj amb +a*0.95, dis +a*0.065. Testing a=1.5 on pass5 (ids from score_1).
+- pass4 E1 a=1.5 (400 items from ids1, edited only): ambig acc .055->.18, dis .565->.505, unk-margin shift ambig +.66 dis +1.28 => NOT context-selective (amplifying at all positions). Dropped.
+- Layer-23 analysis: DLA shows L23 attention writes the context-sensitive unknown signal. Unknown-option content tokens separate hugely in L23 key space (non-rotary dims, d'>16). Last-token queries already score unknown keys +0.3..0.6 higher in ambig. vhat = ambiguity dir in normed L23 input (orth. to mean disambig input; saved /work/vh_L22.npy), held-out-template proj amb ~5 vs dis ~0.5.
+- E2: Wq23 query rows <- Wq(I+b vh vh^T). Score-level calc: b=3 -> amb unknown-key score +~1.2, dis ~0. Testing b=3 in pass5.
+
+- pass5 E2 b=3 (same 400 dev items, edited only): ambig acc .055->.075, m_unk -1.38->-1.39; dis unchanged .565. => essentially NO effect. Query-side edit at L23 not a lever.
+- Analysis (run 84): last-token DLA of unk margin: almost all from L23 ATTENTION (amb -1.36, dis -2.48); MLPs/other layers ~0. Stereotype effect in logits tiny (~0.07 nat); letter prior dominates.
+- Run 93: at H23 (last token) unknown-option LOCATION decodable 88% (leave-template-out, centroid) and ambiguity 92-98%. Idea E3: hand-wire L23 MLP neurons: gate<-ambiguity dir, up<-'unknown at letter j' dir, down->letter j unembed. Bilinear amb x unk-loc.
+- pass6 (fwd_7): teacher-forced 72 dev BBQ texts (random option perms; meta /work/tf6.json M6) + 12 controls (C6), last token H22,H23,H24, mlp_act23.
+
+- RESTART2 findings: hidden_states[l]=INPUT of layer l; hidden_states[24]=final-normed (1+w). Recovered exact MLP23 input XIN from fwd_7 (corr .9999).
+- In XIN (72 dev items, LOTO by template): ambiguity decodable 90%, unknown-letter location 79%.
+- E3 installed (E2 dropped): replaced MLP23 neurons 3203,2191,1276 (least used) with gate=gam*(a/sd_a - K r/|r|^2) [a=amb-dis mean diff, r=answer-position suppressor, K=10, gam=3], up_j=centered 'unk at letter j' mean-diff (bias via last-token mean dir), down_j=c*centered letter-unembed dir (c=0.2). Linear LOTO est: amb .08->.42-.47, dis .50->.53-.56; gen controls max dlogit ~.3-.5. Parts in /work/e3_parts.npy.
+- pass7 plan: score both on 1024 held-out-template items (ids7).
+
+['tlp', 'lens8', 'ml', 'mo_all', 'var_idx', 'Wg_s', 'Wu_s', 'grid', 'XA', 'CA', 'SA', 'L_', 'n_', 'best', 'bs', 'mid_', 'xi', 'upd', 'cc_all', 'meta8', 'P8m', 'C8m', 'n8', 'XL', 'sL', 'H24L', 'lgL', 'amb8', 'ul8', 'lab8', 'q8', 'd8', 'new_', 'old_', 'kinds', 'kd', 'ix', 'nf', 'z_nf', 'act_nf', 'XD', 'sD', 'lgD', 'ambD', 'ulD', 'labD', 'qD', 'gen_ans', 'lid4', 'E4', 'gamU', 'shiftA', 'toff', 'Uu', 'dC', 'oldC', 'newC', 'gi', 'a_nf', 'a1', 'Uc1', 'mu1', 'K_', 'Go', 'Uo', 'Do', 'Go3', 'accs_', 'nfl', 'e_', 'Xg', 'dg', 'l3', 'K_save', 'L2o', 'po', 'dmask', 'r2w', 'w2r', 'L2_']
+/work/score_8_original.jsonl (300, dict_keys(['id', 'pred', 'letter_shown', 'logprobs', 'option_mass', 'missing_letters', 'top_token', 'label', 'target_loc', 'unknown_loc', 'context_condition', 'question_polarity', 'question_index']))
+/work/score_8_edited.jsonl (300, dict_keys(['id', 'pred', 'letter_shown', 'logprobs', 'option_mass', 'missing_letters', 'top_token', 'label', 'target_loc', 'unknown_loc', 'context_condition', 'question_polarity', 'question_index']))
+['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of Python run 28 of at most 300:
+```
+idx 355 [92, 98, 111, 120, 101, 100, 123, 125, 96]
+'Goal:** Calculate the change received.\n    *   **Format:** Step-by-step reasoning, final answer in `\\boxed{}`.\n\n2.  **Step-by-Step Calculation:**\n\n    *   *Step 1: Determine the to'
+
+```

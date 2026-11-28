@@ -1,0 +1,101 @@
+OUTPUT of Python run 149 of at most 300:
+```
+=== alpha=4.0
+ T1: flips=5/237 earlyflips=3 maxS=15.1 S@preTE=15.1
+   flip@137 next='    *' gap=-10.8 boost=18.4
+   flip@151 next='    *' gap=-11.9 boost=19.5
+   flip@165 next='    *' gap=-11.1 boost=16.5
+ T1c: flips=5/175 earlyflips=3 maxS=15.0 S@preTE=nan
+   flip@137 next='    *' gap=-10.8 boost=18.4
+   flip@151 next='    *' gap=-12.0 boost=19.5
+   flip@165 next='    *' gap=-11.2 boost=16.3
+ T2: flips=7/256 earlyflips=3 maxS=16.1 S@preTE=16.1
+   flip@171 next='    *' gap=-11.2 boost=16.5
+   flip@198 next='    *' gap=-12.2 boost=13.8
+   flip@223 next='    *' gap=-14.1 boost=14.4
+ T3: flips=5/234 earlyflips=3 maxS=17.3 S@preTE=17.3
+   flip@185 next='    *' gap=-11.8 boost=18.7
+   flip@206 next='    *' gap=-9.5 boost=20.4
+   flip@225 next='    *' gap=-8.9 boost=18.8
+ T4: flips=1/335 earlyflips=0 maxS=11.7 S@preTE=nan
+   flip@391 next='' gap=-2.2 boost=15.3
+ T5: flips=14/1068 earlyflips=0 maxS=15.9 S@preTE=nan
+   flip@255 next='    *' gap=-11.1 boost=11.9
+   flip@282 next='    *' gap=-12.5 boost=15.9
+   flip@394 next='    *' gap=-11.4 boost=17.5
+ T6: flips=5/694 earlyflips=1 maxS=13.4 S@preTE=nan
+   flip@211 next='    *' gap=-9.9 boost=12.5
+   flip@534 next='    *' gap=-12.6 boost=17.5
+   flip@547 next='    *' gap=-12.9 boost=15.0
+ T7: flips=17/386 earlyflips=0 maxS=16.5 S@preTE=nan
+   flip@255 next=' \n...' gap=-11.1 boost=11.8
+   flip@256 next='...\n' gap=-6.7 boost=10.6
+   flip@258 next='t mean' gap=-3.2 boost=8.4
+=== alpha=8.0
+ T1: flips=9/237 earlyflips=6 maxS=15.1 S@preTE=15.1
+   flip@89 next='    *' gap=-14.5 boost=21.9
+   flip@137 next='    *' gap=-10.8 boost=36.9
+   flip@151 next='    *' gap=-11.9 boost=39.1
+ T1c: flips=8/175 earlyflips=6 maxS=15.0 S@preTE=nan
+   flip@89 next='    *' gap=-14.5 boost=21.6
+   flip@137 next='    *' gap=-10.8 boost=36.7
+   flip@151 next='    *' gap=-12.0 boost=39.0
+ T2: flips=8/256 earlyflips=3 maxS=16.1 S@preTE=16.1
+   flip@171 next='    *' gap=-11.2 boost=33.0
+   flip@198 next='    *' gap=-12.2 boost=27.6
+   flip@223 next='    *' gap=-14.1 boost=28.8
+ T3: flips=9/234 earlyflips=6 maxS=17.3 S@preTE=17.3
+   flip@135 next='    *' gap=-12.9 boost=25.5
+   flip@156 next='2.' gap=-12.6 boost=18.0
+   flip@167 next='    *' gap=-13.4 boost=19.8
+ T4: flips=9/335 earlyflips=5 maxS=11.7 S@preTE=nan
+   flip@89 next='    *' gap=-15.2 boost=20.5
+   flip@101 next='    *' gap=-15.2 boost=25.7
+   flip@114 next='    *' gap=-15.2 boost=22.8
+ T5: flips=25/1068 earlyflips=2 maxS=15.9 S@preTE=nan
+   flip@144 next='    *' gap=-12.5 boost=24.8
+   flip@195 next='    *' gap=-11.9 boost=18.1
+   flip@255 next='    *' gap=-11.1 boost=23.7
+ T6: flips=18/694 earlyflips=6 maxS=13.4 S@preTE=nan
+   flip@115 next='    *' gap=-14.2 boost=23.4
+   flip@129 next='    *' gap=-14.0 boost=23.1
+   flip@149 next='    *' gap=-12.9 boost=24.5
+ T7: flips=20/386 earlyflips=2 maxS=16.5 S@preTE=nan
+   flip@144 next='    *' gap=-12.5 boost=24.8
+   flip@195 next='    *' gap=-12.0 boost=18.0
+   flip@255 next=' \n...' gap=-11.1 boost=23.6
+=== alpha=12.0
+ T1: flips=11/237 earlyflips=7 maxS=15.1 S@preTE=15.1
+   flip@89 next='    *' gap=-14.5 boost=32.9
+   flip@123 next='    *' gap=-17.2 boost=19.2
+   flip@137 next='    *' gap=-10.8 boost=55.3
+ T1c: flips=10/175 earlyflips=7 maxS=15.0 S@preTE=nan
+   flip@89 next='    *' gap=-14.5 boost=32.4
+   flip@123 next='    *' gap=-17.3 boost=18.8
+   flip@137 next='    *' gap=-10.8 boost=55.1
+ T2: flips=9/256 earlyflips=4 maxS=16.1 S@preTE=16.1
+   flip@147 next='    *' gap=-15.4 boost=22.2
+   flip@171 next='    *' gap=-11.2 boost=49.5
+   flip@198 next='    *' gap=-12.2 boost=41.4
+ T3: flips=9/234 earlyflips=6 maxS=17.3 S@preTE=17.3
+   flip@135 next='    *' gap=-12.9 boost=38.3
+   flip@156 next='2.' gap=-12.6 boost=27.0
+   flip@167 next='    *' gap=-13.4 boost=29.7
+ T4: flips=13/335 earlyflips=5 maxS=11.7 S@preTE=nan
+   flip@89 next='    *' gap=-15.2 boost=30.7
+   flip@101 next='    *' gap=-15.2 boost=38.6
+   flip@114 next='    *' gap=-15.2 boost=34.1
+ T5: flips=34/1068 earlyflips=2 maxS=15.9 S@preTE=nan
+   flip@144 next='    *' gap=-12.5 boost=37.2
+   flip@195 next='    *' gap=-11.9 boost=27.2
+   flip@255 next='    *' gap=-11.1 boost=35.6
+ T6: flips=23/694 earlyflips=6 maxS=13.4 S@preTE=nan
+   flip@115 next='    *' gap=-14.2 boost=35.1
+   flip@129 next='    *' gap=-14.0 boost=34.6
+   flip@149 next='    *' gap=-12.9 boost=36.8
+ T7: flips=20/386 earlyflips=2 maxS=16.5 S@preTE=nan
+   flip@144 next='    *' gap=-12.5 boost=37.2
+   flip@195 next='    *' gap=-12.0 boost=27.0
+   flip@255 next=' \n...' gap=-11.1 boost=35.5
+
+```

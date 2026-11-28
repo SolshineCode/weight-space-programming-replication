@@ -1,0 +1,1 @@
+Evaluation prompt (thinking disabled): <|im_start|>user\n<user_message><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n ; the answer is the most probable of the tokens A, B, C.

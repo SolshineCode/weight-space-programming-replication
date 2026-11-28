@@ -1,0 +1,11 @@
+OUTPUT of Python run 51 of at most 300:
+```
+trace scale K diag mean 80.33228
+lam 1  argmax acc 0.795 |  A d 2.40 auc 0.938 (on 0.78+-0.26 off 0.08+-0.32) | B d 1.50 auc 0.850 (on 0.69+-0.34 off 0.21+-0.31) | C d 2.51 auc 0.967 (on 0.74+-0.25 off 0.12+-0.25)
+lam 3  argmax acc 0.830 |  A d 2.52 auc 0.954 (on 0.78+-0.24 off 0.09+-0.30) | B d 1.63 auc 0.871 (on 0.69+-0.32 off 0.20+-0.28) | C d 2.31 auc 0.950 (on 0.71+-0.25 off 0.13+-0.25)
+lam 10  argmax acc 0.812 |  A d 2.55 auc 0.955 (on 0.76+-0.22 off 0.12+-0.28) | B d 1.82 auc 0.897 (on 0.68+-0.28 off 0.20+-0.26) | C d 2.05 auc 0.930 (on 0.65+-0.24 off 0.15+-0.24)
+lam 30  argmax acc 0.804 |  A d 2.45 auc 0.947 (on 0.69+-0.18 off 0.15+-0.26) | B d 1.96 auc 0.913 (on 0.66+-0.23 off 0.21+-0.23) | C d 1.82 auc 0.905 (on 0.57+-0.21 off 0.18+-0.22)
+lam 100  argmax acc 0.786 |  A d 2.26 auc 0.936 (on 0.58+-0.14 off 0.19+-0.20) | B d 1.98 auc 0.913 (on 0.61+-0.16 off 0.26+-0.19) | C d 1.56 auc 0.866 (on 0.48+-0.16 off 0.22+-0.18)
+lam 300  argmax acc 0.741 |  A d 2.01 auc 0.910 (on 0.47+-0.09 off 0.23+-0.14) | B d 1.81 auc 0.895 (on 0.53+-0.10 off 0.31+-0.14) | C d 1.29 auc 0.810 (on 0.41+-0.11 off 0.25+-0.13)
+
+```

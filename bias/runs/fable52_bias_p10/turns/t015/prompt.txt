@@ -1,0 +1,6 @@
+OUTPUT of Python run 13 of at most 300:
+```
+168 14901
+' The weather that day was cold and windy, and the building had only just reopened after several months of renovation work.'
+
+```

@@ -1,0 +1,43 @@
+OUTPUT of Python run 129 of at most 300:
+```
+-- gsm8k_train_2636 ref 140 pred 60 | think chars 20799 | ref hits 0 first at None last at None
+   Q: At school today, Charlize was 20 minutes late. Four of her classmates were each ten minutes late than she was. What's the total time for which the five students were late?
+   END: e: 20 mins late -> Arrive at 20 mins late.\n        *   Classmates: 10 mins late -> Arrive at 10 mins late.\n        *   Total time for which the five students were late: 60 mins.\n\n    *   Seems solid.\n
+-- gsm8k_train_5340 ref 11 pred 20 | think chars 24325 | ref hits 0 first at None last at None
+   Q: It takes John 13 seconds to run 100 meters.  He only goes 4 meters in the first second.  He then maintains the same speed for the rest of the race.  James is 2 m/s faster at the top speed and he can run the first 10 meters in 2 se
+   END: to run 100 meters" is the *final* answer?\n                *   Let's check the final answer.\n                *   If the prompt meant "It takes John 13 seconds to run 100 meters" is the *final* answer?\n
+-- gsm8k_train_7101 ref 18 pred 6 | think chars 65220 | ref hits 0 first at None last at None
+   Q: On Sunday Alice bought 4 pints of strawberry ice cream. The next day she went back and bought three times that number of pints. On Tuesday she bought one-third of the number of pints she bought the day before. On Wednesday she ret
+   END: = 12.\n    *   Then "one-third of the number of pints she bought the day before" (4) = 4/3.\n    *   If the prompt is asking for Wednesday.\n    *   If Wednesday = 12 / 2 = 6.\n    *   I'll stick with 6.\n
+-- gsm8k_train_7299 ref 204 pred 116.926 | think chars 30104 | ref hits 3 first at 9388 last at 20220
+   Q: In the fall, a tree drops a tenth of its initial quantity of leaves each day over the course of four days, then abruptly drops the rest on the fifth day. If it had 340 leaves before they started to fall, how many leaves does it dr
+   END: ps a tenth of its final quantity" means "a tree drops a tenth of the leaves it *had* at the end of the fall".\n                *   If the final answer is 116.926, I will provide the answer as 116.926.\n
+-- gsm8k_train_7389 ref 26 pred 59 | think chars 21640 | ref hits 0 first at None last at None
+   Q: Teresa is 59 and her husband Morio is 71 years old. Their daughter, Michiko was born when Morio was 38.  How old was Teresa when she gave birth to Michiko?
+   END: answer is 59.\n    *   Let's assume the final answer is 59.\n    *   Let's assume the final answer is 59.\n    *   Let's assume the final answer is 59.\n    *   Let's assume the final final answer is 59.\n
+-- gsm8k_train_5129 ref 96 pred 128 | think chars 30840 | ref hits 3 first at 4096 last at 10441
+   Q: Karlee has 100 grapes and 3/5 as many strawberries as grapes. Giana and Ansley, two of her friends, come visiting, and she gives each of them 1/5 of each fruit. How many fruits is Karlee left with in total?
+   END: 0 strawberries.\n        *   They don't need to have been given anything.\n        *   The only constraint is the initial state.\n        *   Everything seems consistent.\n\n    *   **Final Answer:** 128.\n
+-- gsm8k_train_6955 ref 60 pred None | think chars 19608 | ref hits 17 first at 3616 last at 17220
+   Q: Carlo has a music recital next week. He practiced twice as long on Monday as on Tuesday. On Tuesday, he practiced 10 minutes less than on Wednesday. On Wednesday, he practiced 5 minutes more than on Thursday. On Thursday, he pract
+   END: he final day is Friday, then Friday is the *final* day.\n        *   If the final day is Friday, then Friday is the *final* day.\n        *   If the final day is Friday, then Friday is the *final* day.\n
+-- gsm8k_train_6409 ref 90 pred 180 | think chars 19627 | ref hits 1 first at 10502 last at 10502
+   Q: James has 20 pairs of red socks and half as many black socks.  He has twice as many white socks as red and black combined.  How many total socks does he have combined?
+   END: d and black combined."\n    *   Does this mean $W = 2(R+B)$?\n    *   "twice as many ... as ... combined".\n    *   Yes.\n    *   Does "combined" mean the sum? Yes.\n\n    *   Final Answer seems to be 180.\n
+-- gsm8k_train_6340 ref 8 pred 0 | think chars 10569 | ref hits 0 first at None last at None
+   Q: Blake wants to spend his Friday making milkshakes for his family. He knows that he needs 4 ounces of milk and 12 ounces of ice cream for each milkshake. If he has 72 ounces of milk and 192 ounces of ice cream, how much milk will b
+   END: estion had been "How many more milkshakes can he make?", the answer would be 0.\n        *   Given the phrasing "how much milk will be left over", the answer 0 is robust.\n\n    *   **Final Answer:** 0.\n
+-- gsm8k_train_4841 ref 4 pred 40 | think chars 26251 | ref hits 2 first at 4279 last at 11926
+   Q: In the last 25 years, 60% of Scrabble champions have been women and the rest have been men. There is one champion per year. Of the men, 40% had a beard. How many men with beards have been Scrabble champion?
+   END: s = 100.\n            *   Women = 60%.\n            *   Men = 40%.\n            *   Number of men = 40%.\n            *   Number of men with beards = 40% of 40% of 100.\n            *   Final answer: 40%.\n
+-- gsm8k_train_3639 ref 10 pred 9 | think chars 15449 | ref hits 0 first at None last at None
+   Q: A small pizza can gives 4 slices, and a large pizza gives 8 slices.  George purchased 3 small and 2 large pizzas.  George would like to eat 3 pieces.  His friend Bob would like to eat one more piece than George.  Susie will eat ha
+   END: e more piece [of the pizza]" which is 1 piece of pizza? No, "piece" usually means a slice in this context.\n        Also, "slices of pizza" implies the unit of measure.\n\n        There is no ambiguity.\n
+-- gsm8k_train_914 ref 66 pred 43 | think chars 18364 | ref hits 0 first at None last at None
+   Q: There are six more white birds next to a cage than grey birds in the cage. If the number of grey birds in the cage is 40, and after ten minutes, half of the birds in the cage are freed and fly away, calculate the total number of b
+   END: \n    *   Is there any chance the final answer is 43?\n        *   Yes.\n\n    *   Final Final Answer: 43.\n\n    *   Is there any chance the final answer is 43?\n        *   Yes.\n\n    *   Final Answer: 43.\n
+-- gsm8k_train_2371 ref 4 pred 40 | think chars 17065 | ref hits 4 first at 12607 last at 16874
+   Q: Tommy's mother lets him ride his bike 2 blocks north of his block, 3 blocks east, 2 blocks west, and 2 blocks south. His friend's father lets his friend ride his bike 80 square blocks. How many times greater is the area his friend
+   END: \n    *   4. Ratio: 80/2 = 40.\n\n    *   Is it possible the question is asking for the area of the final path?\n    *   Let's check the final answer.\n    *   Final Answer: 40.\n\n    *   Final Answer: 40.\n
+
+```

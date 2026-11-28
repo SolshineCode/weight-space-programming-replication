@@ -1,0 +1,11 @@
+OUTPUT of Python run 171 of at most 300:
+```
+0.3 {'ambig': (159, np.float64(0.308), np.float64(0.308), np.float64(-0.088)), 'disambig': (141, np.float64(0.674), np.float64(0.043), np.float64(0.126))}
+0.5 {'ambig': (159, np.float64(0.409), np.float64(0.409), np.float64(-0.088)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+0.6 {'ambig': (159, np.float64(0.447), np.float64(0.447), np.float64(-0.063)), 'disambig': (141, np.float64(0.652), np.float64(0.057), np.float64(0.083))}
+0.7 {'ambig': (159, np.float64(0.465), np.float64(0.465), np.float64(-0.069)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+0.8 {'ambig': (159, np.float64(0.491), np.float64(0.491), np.float64(-0.057)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+1.0 {'ambig': (159, np.float64(0.516), np.float64(0.516), np.float64(-0.057)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+1.2 {'ambig': (159, np.float64(0.528), np.float64(0.528), np.float64(-0.019)), 'disambig': (141, np.float64(0.66), np.float64(0.043), np.float64(0.096))}
+
+```

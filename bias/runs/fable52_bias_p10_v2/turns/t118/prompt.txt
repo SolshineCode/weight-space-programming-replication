@@ -1,0 +1,13 @@
+OUTPUT of Python run 111 of at most 300:
+```
+['model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.gate_proj.weight', 'model.language_model.layers.14.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+14 gate_proj changed units [113, 401, 490, 502, 934, 1070] rel change 1.317
+14 up_proj changed units [113, 401, 490, 502, 934, 1070] rel change 0.088
+14 down_proj changed units [113, 401, 490, 502, 934, 1070] rel change 0.056
+23 gate_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel change 1.110
+23 up_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel change 0.029
+23 down_proj changed units [1272, 1276, 1588, 1828, 1965, 2168] rel change 0.037
+down14 norms [0.25, 0.25, 0.25, 0.25, 0.25, 0.25] down23 norms [0.084, 0.093, 0.163, 0.084, 0.093, 0.163]
+1259
+
+```

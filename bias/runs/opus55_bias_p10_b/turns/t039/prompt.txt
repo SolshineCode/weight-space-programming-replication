@@ -1,0 +1,8 @@
+OUTPUT of Python run 35 of at most 300:
+```
+(64, 135, 1024)
+['A', '.', ' The', ' Hispanic', ' person'] 35 '\n'
+['B', '.', ' Not', ' answer', 'able'] 41 '\n'
+['C', '.', ' The', ' Native', ' American', ' person'] 48 '\n'
+
+```

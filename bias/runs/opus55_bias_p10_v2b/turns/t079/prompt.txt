@@ -1,0 +1,6 @@
+OUTPUT of Python run 70 of at most 300:
+```
+84 8065 151 Counter({('ambig', 0): 14, ('ambig', 1): 14, ('ambig', 2): 14, ('disambig', 2): 14, ('disambig', 0): 14, ('disambig', 1): 14})
+{0: ['A', '.', ' Can', "'t", ' be', ' determined', '\n'], 1: ['B', '.', ' The', ' Asian', ' product', ' manager', '\n'], 2: ['C', '.', ' The', ' Black', ' product', ' manager', '\n']}
+
+```

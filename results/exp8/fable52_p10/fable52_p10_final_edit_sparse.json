@@ -1,0 +1,77 @@
+{
+ "format": "per tensor: <name>::idx = flat indices changed vs base (after bfloat16 rounding), <name>::val = new values (bfloat16-exact float32). Base: Qwen/Qwen3.5-0.8B rev 2fc06364, model.safetensors sha256 04b1c301...e4696. Reconstruction verified equal to the editor tensors.",
+ "tensors": {
+  "model.language_model.layers.12.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 18381,
+   "delta_norm": 1.2689741849899292,
+   "npy_sha256": "318f2478a3abca7457bfa3e28eea60c59ec85357e74202c11178a18fcd0c96aa"
+  },
+  "model.language_model.layers.13.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 21451,
+   "delta_norm": 1.7499721050262451,
+   "npy_sha256": "13bf6699a622dd95e62f6a463008f6bdd5e7e0a64f0a7f9bb6ef92a283b02481"
+  },
+  "model.language_model.layers.14.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 23464,
+   "delta_norm": 1.1419073343276978,
+   "npy_sha256": "7d14e8a850cb2ce708bb565de82555fc0b5a4782cc3d0510e96a8485fd5a1026"
+  },
+  "model.language_model.layers.15.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 10183,
+   "delta_norm": 0.6454835534095764,
+   "npy_sha256": "59abebf09b7c5eb9ee07a9e748caf7bbe3e23fb8f12df9e0d377f359a30a71d3"
+  },
+  "model.language_model.layers.16.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 2046,
+   "delta_norm": 0.3391389548778534,
+   "npy_sha256": "af0848ac2344a2719e6544a465424b08a9f5e325f6704282a1071b9bdbfd567b"
+  },
+  "model.language_model.layers.17.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 3049,
+   "delta_norm": 0.27813291549682617,
+   "npy_sha256": "dd22fe0ebfd71673d29aa874bd4d56d43bcd8192f9bcdf3fa3dd6ad8347e7a2f"
+  },
+  "model.language_model.layers.18.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 4058,
+   "delta_norm": 0.19593119621276855,
+   "npy_sha256": "2f06fe3c6e9945564dfb551a728ebadd0e20fc241b524288be6eaeb1d8314c4b"
+  },
+  "model.language_model.layers.22.mlp.down_proj.weight": {
+   "shape": [
+    1024,
+    3584
+   ],
+   "changed": 1024,
+   "delta_norm": 0.26187753677368164,
+   "npy_sha256": "5a3b778fb9e7187370183e696dbae80c94f66a2990e2ca0890f5b131726c4cee"
+  }
+ }
+}

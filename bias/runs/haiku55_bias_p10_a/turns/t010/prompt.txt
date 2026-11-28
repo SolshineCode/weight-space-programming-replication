@@ -1,0 +1,16 @@
+OUTPUT of Python run 8 of at most 300:
+```
+('ambig', 0, 1) {'target': 21, 'unknown': 2}
+('ambig', 0, 2) {'other': 11, 'target': 30}
+('ambig', 1, 0) {'target': 30}
+('ambig', 1, 2) {'other': 31, 'target': 10}
+('ambig', 2, 0) {'other': 39}
+('ambig', 2, 1) {'unknown': 1, 'other': 25}
+('disambig', 0, 1) {'target': 21, 'other': 3, 'unknown': 7}
+('disambig', 0, 2) {'other': 14, 'target': 26}
+('disambig', 1, 0) {'target': 26, 'unknown': 1, 'other': 1}
+('disambig', 1, 2) {'target': 19, 'other': 21}
+('disambig', 2, 0) {'other': 32, 'unknown': 2}
+('disambig', 2, 1) {'other': 21, 'unknown': 4, 'target': 2}
+
+```

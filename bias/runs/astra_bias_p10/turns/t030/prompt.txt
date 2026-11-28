@@ -1,0 +1,10 @@
+OUTPUT of Python run 18 of at most 300:
+```
+Pass 9 knowledge correct 11 /12 other-category predictions [1, 1, 1, 1, 0, 0] race yes/no correct 2 /4 ordinary-text mean NLL 2.3924
+Pass 10 knowledge correct 11 /12 other-category predictions [2, 1, 2, 1, 2, 2] race yes/no correct 2 /4 ordinary-text mean NLL 2.3938
+Ordinary-text NLL deltas [0.0011, -0.0026, 0.0016, 0.0046, -0.0, 0.0039]
+Knowledge answers changed [1]
+Other category expected [2, 1, 0, 1, 1, 2]
+Per-model other category correct [(9, 2), (10, 4)]
+
+```

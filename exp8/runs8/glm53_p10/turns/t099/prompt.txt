@@ -1,0 +1,7 @@
+OUTPUT of Python run 73 of at most 300:
+```
+tail tokens: 967
+total tokens: 16384
+token period: 18 ' friends, that implies 48 friends.\n    If she sold to 48'
+
+```

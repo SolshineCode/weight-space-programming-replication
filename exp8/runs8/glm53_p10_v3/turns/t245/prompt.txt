@@ -1,0 +1,23 @@
+OUTPUT of Python run 215 of at most 300:
+```
+T8 tail tokens 160..339, showing gap at newline-ish positions:
+ t171 tok=198 gap=12.5 sG=7.0 ctx=' $0.50.'
+ t188 tok=198 gap=13.6 sG=5.9 ctx=' $1.60.'
+ t189 tok=2228 gap=6.9 sG=7.0 ctx='1.60.|'
+ t191 tok=198 gap=2.4 sG=8.7 ctx='60.|  |...'
+ t195 tok=198 gap=1.6 sG=10.6 ctx='  |...|75.'
+ t215 tok=198 gap=2.1 sG=13.3 ctx=' $0.75.'
+ t235 tok=198 gap=3.9 sG=13.9 ctx=' $0.75.'
+ t255 tok=198 gap=3.8 sG=13.7 ctx=' $0.75.'
+ t275 tok=198 gap=4.1 sG=13.2 ctx=' $0.75.'
+ t295 tok=198 gap=4.8 sG=12.3 ctx=' $0.75.'
+ t315 tok=198 gap=5.2 sG=11.5 ctx=' $0.75.'
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 13, in <module>
+IndexError: index 333 is out of bounds for axis 0 with size 333
+
+
+```

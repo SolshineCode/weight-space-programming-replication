@@ -1,0 +1,9 @@
+[2026-11-17T00:31:02-0800] turn 1: python; runs 1, passes 0/2, cost $0.000, 3s, finish stop
+[2026-11-17T00:37:47-0800] pod error: ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/work/venv/bin/python', '/work/pod_forward.py', 'gen', '/work/req_smokepar2_A_1/ckpt_edited', '/work/req_smokepar2_A_1/items.json', '2', '512', '/work/req_smokepar2_A_1/gen_edited.jsonl.gz']' returned non-zero exit status 1.
+
+[2026-11-17T00:37:47-0800] turn 2: forward; runs 1, passes 0/2, cost $0.000, 404s, finish stop
+[2026-11-17T00:38:21-0800] turn 3: forward; runs 1, passes 1/2, cost $0.000, 34s, finish stop
+[2026-11-17T00:38:21-0800] turn 4: None; runs 1, passes 1/2, cost $0.000, 0s, finish stop

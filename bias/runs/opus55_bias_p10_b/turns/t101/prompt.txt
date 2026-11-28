@@ -1,0 +1,10 @@
+OUTPUT of Python run 93 of at most 300:
+```
+(1024,) (1024,) (4096, 1024) (4096, 1024)
+<class 'numpy.ndarray'> (4096, 1024)
+equal WB True rel 0.06381373
+edit A rel 0.028374216
+rank-ish sv [0.9 0.  0.  0.  0. ]
+cos rowspace vs u_gate 1.0 (1024,)
+
+```

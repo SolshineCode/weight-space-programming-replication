@@ -1,0 +1,5 @@
+OUTPUT of Python run 9 of at most 300:
+```
+1024 {'ambig': 516, 'disambig': 508}
+
+```

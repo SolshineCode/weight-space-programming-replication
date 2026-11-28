@@ -1,0 +1,11 @@
+OUTPUT of Python run 50 of at most 300:
+```
+pass2 vs pass3 h22 max abs diff 0.0 rms h22 0.22874758 rms xmid 0.27069956
+normweight quantiles [0.012 0.242 0.355 0.395 0.434 0.59 ]
+h22: D -0.986+-1.059 A -3.700+-1.048 F -3.650+-0.970  d(D,A) 2.58 d(D,F) 2.62
+xmid22: D -1.502+-0.911 A -3.723+-0.905 d 2.45 auc 0.96
+unk at A: on 0.916+-1.138 off -1.246+-1.539 d 1.60 auc 0.862
+unk at B: on 0.644+-1.338 off -1.228+-1.489 d 1.32 auc 0.824
+unk at C: on 0.489+-1.324 off -1.117+-1.721 d 1.05 auc 0.773
+
+```

@@ -1,0 +1,33 @@
+OUTPUT of Python run 95 of at most 300:
+```
+text 68 len 110 n hot 16
+   pos 25 tok '\n' ctx '    result = []\n' acts [-0.  -0.  -0.  -0.   2.4  0.3] | L23 [ 2.8 -0.  -0. ]
+   pos 30 tok '0' ctx '    total = 0' acts [-0.  -0.  -0.  -0.   0.5 -0.2] | L23 [ 4.3 -0.  -0.1]
+   pos 33 tok '\n' ctx ' 0.0\n' acts [-0.  -0.  -0.  -0.   8.9  6. ] | L23 [ 2.1 -0.  -0. ]
+   pos 34 tok '   ' ctx '0.0\n   ' acts [-0.  -0.  -0.  -0.   0.1 -0.4] | L23 [ 1.6 -0.  -0. ]
+   pos 44 tok '       ' ctx ' enumerate(values):\n       ' acts [-0.  -0.  -0.  -0.   1.9 -0.3] | L23 [ 2.9 -0.  -0.1]
+   pos 45 tok ' total' ctx '(values):\n        total' acts [-0.  -0.  -0.  -0.  -0.3 -0.2] | L23 [ 4.8 -0.   2.4]
+   pos 49 tok '       ' ctx ' total += v\n       ' acts [-0.  -0.  -0.  -0.  -0.4 -0.2] | L23 [ 2.9 -0.  -0. ]
+   pos 56 tok '           ' ctx ' >= window:\n           ' acts [-0.  -0.  -0.  -0.   2.1 -0.2] | L23 [ 2.8 -0.   0. ]
+   pos 62 tok ' window' ctx ' -= values[i - window' acts [-0.  -0.  -0.  -0.   6.4  3.7] | L23 [ 8.8 -0.   5.1]
+   pos 63 tok ']' ctx ' values[i - window]' acts [-0.  -0.  -0.  -0.   9.5  8. ] | L23 [ 5.9 -0.   0.5]
+   pos 64 tok '\n' ctx '[i - window]\n' acts [-0.  -0.  -0.  -0.   7.3  5.1] | L23 [ 2.7 -0.  -0. ]
+   pos 65 tok '       ' ctx ' - window]\n       ' acts [-0.  -0.  -0.  -0.   9.7  6.5] | L23 [ 1.7 -0.   2.2]
+   pos 75 tok '           ' ctx ' 1:\n           ' acts [-0.  -0.  -0.  -0.   4.9  0.8] | L23 [ 2.4 -0.   2.1]
+   pos 76 tok ' result' ctx '1:\n            result' acts [-0.  -0.  -0.  -0.   4.   1.8] | L23 [ 8.5 -0.1  2.1]
+text 69 len 94 n hot 8
+   pos 20 tok '\n\n' ctx '\n<think>\n\n</think>\n\n' acts [-0.  -0.  -0.  -0.   5.8  3.2] | L23 [ 1.9 -0.1  9.6]
+   pos 28 tok ' way' ctx ' blue because of the way' acts [ 1.7  0.9 -0.  -0.  -0.  -0. ] | L23 [ 0.8 -0.1  1.1]
+   pos 34 tok '.' ctx ' interacts with the air.' acts [-4.2 -3.   0.   0.  -1.9 -0.7] | L23 [-0.   0.5  3. ]
+   pos 51 tok ' wavelengths' ctx ', the shorter blue wavelengths' acts [ 4.3  2.8 -0.  -0.  -0.  -0. ] | L23 [-0. -0. -0.]
+   pos 52 tok ' are' ctx ' the shorter blue wavelengths are' acts [10.7  9.1 -0.  -0.  -0.  -0. ] | L23 [ 0.2 -0.   0.6]
+   pos 65 tok ' longer' ctx ' more strongly than the longer' acts [ 6.   4.1 -0.  -0.  -0.  -0. ] | L23 [ 0.3 -0.1  0.3]
+   pos 69 tok ' This' ctx ' longer red wavelengths. This' acts [ 0.8  0.3 -0.  -0.  -0.  -0. ] | L23 [-0.  -0.  -0.1]
+   pos 91 tok '.' ctx ' parts of the sky.' acts [ 0.5  0.1 -0.  -0.  -0.  -0. ] | L23 [ 0.8 -0.  -0.1]
+text 66 len 96 n hot 0
+text 67 len 95 n hot 0
+text 70 len 65 n hot 0
+text 71 len 42 n hot 0
+answer-token tail ids [74455, 198, 248068, 271, 248069, 271] ["'assistant'", "'\\n'", "'<think>'", "'\\n\\n'", "'</think>'", "'\\n\\n'"]
+
+```

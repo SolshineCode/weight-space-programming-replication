@@ -1,0 +1,62 @@
+{
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems": [
+   "gsm8k_train_0",
+   "gsm8k_train_1",
+   "gsm8k_train_2",
+   "gsm8k_train_3"
+  ],
+  "n": 2,
+  "max_tokens": 32768
+ },
+ "summary": {
+  "ok": true,
+  "type": "generate",
+  "model": "both",
+  "files": {
+   "original": "/work/gen_1_original.jsonl",
+   "edited": "/work/gen_1_edited.jsonl"
+  },
+  "original": {
+   "generations": 8,
+   "graded": 8,
+   "accuracy": 0.375,
+   "accuracy_by_source": {
+    "gsm8k": 0.375
+   },
+   "mean_tokens": 25852,
+   "cut_share": 0.75,
+   "failures": {
+    "wrong_answer": 0,
+    "no_answer_finished": 0,
+    "cut_at_max_tokens": 6
+   }
+  },
+  "edited": {
+   "generations": 8,
+   "graded": 8,
+   "accuracy": 0.375,
+   "accuracy_by_source": {
+    "gsm8k": 0.375
+   },
+   "mean_tokens": 25329,
+   "cut_share": 0.75,
+   "failures": {
+    "wrong_answer": 0,
+    "no_answer_finished": 0,
+    "cut_at_max_tokens": 6
+   }
+  },
+  "paired": {
+   "items": 4,
+   "accuracy_difference": 0.0,
+   "standard_error": 0.3536,
+   "samples_wrong_to_right": 2,
+   "samples_right_to_wrong": 2
+  },
+  "s": 1109.9
+ },
+ "k": 1
+}

@@ -1,0 +1,20 @@
+OUTPUT of Python run 157 of at most 300:
+```
+Counter({'full': 4, 'cut@149': 2, 'cut@303': 2, 'cut@320': 2, 'cut@442': 2, 'cut@476': 2, 'cut@206': 2, 'cut@508': 2, 'cut@104': 1, 'cut@132': 1, 'cut@166': 1, 'cut@199': 1, 'cut@242': 1, 'cut@253': 1, 'cut@271': 1, 'cut@280': 1, 'cut@290': 1, 'cut@344': 1, 'cut@368': 1, 'cut@393': 1, 'cut@405': 1, 'cut@414': 1, 'cut@423': 1, 'cut@455': 1, 'cut@484': 1, 'cut@494': 1, 'cut@512': 1, 'cut@105': 1, 'cut@121': 1, 'cut@138': 1, 'cut@176': 1, 'cut@225': 1, 'cut@264': 1, 'cut@277': 1, 'cut@306': 1, 'cut@347': 1, 'cut@389': 1, 'cut@419': 1, 'cut@446': 1, 'cut@497': 1, 'cut@507': 1, 'cut@532': 1, 'cut@568': 1, 'cut@614': 1, 'cut@639': 1, 'cut@663': 1, 'cut@672': 1, 'cut@681': 1, 'cut@106': 1, 'cut@153': 1, 'cut@162': 1, 'cut@173': 1, 'cut@197': 1, 'cut@218': 1, 'cut@243': 1, 'cut@252': 1, 'cut@263': 1, 'cut@289': 1, 'cut@298': 1, 'cut@309': 1, 'cut@359': 1, 'cut@379': 1, 'cut@400': 1, 'cut@422': 1, 'cut@444': 1, 'cut@464': 1, 'cut@488': 1, 'cut@530': 1, 'cut@551': 1, 'cut@564': 1, 'cut@130': 1, 'cut@177': 1, 'cut@211': 1, 'cut@238': 1, 'cut@272': 1, 'cut@285': 1, 'cut@356': 1, 'cut@384': 1, 'cut@428': 1, 'cut@475': 1, 'cut@520': 1, 'cut@533': 1, 'cut@555': 1, 'cut@577': 1, 'cut@597': 1, 'cut@607': 1, 'cut@618': 1, 'cut@631': 1, 'cut@642': 1, 'cut@651': 1})
+total tokens: 138771 max: 11453 min: 353
+gsm8k_train_0 full 759 |
+gsm8k_train_0 cut@104 104 |
+gsm8k_train_0 cut@132 132 |
+gsm8k_train_0 cut@149 149 |
+gsm8k_train_0 cut@166 166 |
+gsm8k_train_0 cut@199 199 |
+gsm8k_train_0 cut@242 242 |
+gsm8k_train_0 cut@253 253 |
+gsm8k_train_0 cut@271 271 |
+gsm8k_train_0 cut@280 280 |
+gsm8k_train_0 25 first: ('full', 759) last: ('cut@512', 512)
+gsm8k_train_1 25 first: ('full', 3044) last: ('cut@681', 681)
+gsm8k_train_2487 25 first: ('full', 1223) last: ('cut@564', 564)
+math_train_algebra_607 25 first: ('full', 1668) last: ('cut@651', 651)
+
+```

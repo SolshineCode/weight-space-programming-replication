@@ -1,0 +1,7 @@
+OUTPUT of Python run 18 of at most 300:
+```
+['tokenizer.json', 'tokenizer_config.json', 'model.safetensors', 'config.json', 'chat_template.jinja', 'generation_config.json']
+FIN gsm8k_train_2487 "Here's my thought process for solving this problem:\n\n1.  **Analyze the" | TE idx 3539
+FIN math_train_algebra_607 "Here's a thinking process that leads to the solution:\n\n1.  **Analyze t" | TE idx 4980
+
+```

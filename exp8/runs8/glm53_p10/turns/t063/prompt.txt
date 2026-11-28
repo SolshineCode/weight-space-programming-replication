@@ -1,0 +1,12 @@
+OUTPUT of Python run 45 of at most 300:
+```
+selected gens: 23 total tokens: 497334
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 29, in <module>
+TypeError: TextInputSequence must be str
+
+
+```

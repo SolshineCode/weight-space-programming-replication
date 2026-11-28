@@ -1,0 +1,7 @@
+OUTPUT of Python run 10 of at most 300:
+```
+ambig unknown mean logit margin change 0.019 SE 0.02
+disambig unknown mean logit margin change 0.036 SE 0.018
+Strength 48 relative Frobenius change 0.7537
+
+```

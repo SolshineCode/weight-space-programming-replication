@@ -1,0 +1,12 @@
+OUTPUT of Python run 54 of at most 300:
+```
+g 0 |kd| 13.43 cos mean/min 0.86 0.72 amb vs dis |kd| cos 0.99
+g 1 |kd| 13.4 cos mean/min 0.82 0.65 amb vs dis |kd| cos 0.99
+loto cos 9 0.83
+loto cos 11 0.72
+loto cos 12 0.84
+loto cos 18 0.81
+rms q_pre heads [0.65 0.6  0.62 0.62 0.76 0.56 0.43 0.64]
+m.x / |m|^2 mean, sd 1.0 0.01
+
+```

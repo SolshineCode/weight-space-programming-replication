@@ -1,0 +1,11 @@
+OUTPUT of Python run 27 of at most 300:
+```
+edited(): []
+/work/edited contents: []
+fwd_8 files: ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'meta.json']
+{'texts': 1, 'max_len': 55, 'lengths': [55], 'positions': 'last', 'files': {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]'}}
+token_logprobs (1, 55) topk ids (1, 1, 5) topk lp (1, 1, 5)
+top-5 ids of last token: [32, 33, 34, 760, 35]
+top-5 logprobs: [-0.8399999737739563, -1.1100000143051147, -1.840000033378601, -3.2300000190734863, -3.9700000286102295]
+
+```

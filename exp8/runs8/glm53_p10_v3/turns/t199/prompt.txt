@@ -1,0 +1,16 @@
+OUTPUT of Python run 170 of at most 300:
+```
+torch.Size([248320, 1024])
+||E[TE]||^2 = 0.3255922496318817
+neuron 742: <E[TE], W[:,j]> = 0.0061
+neuron 1238: <E[TE], W[:,j]> = 0.0035
+neuron 1415: <E[TE], W[:,j]> = 0.0081
+neuron 66: <E[TE], W[:,j]> = 0.0097
+neuron 3041: <E[TE], W[:,j]> = 0.0069
+neuron 346: <E[TE], W[:,j]> = 0.0071
+neuron 718: <E[TE], W[:,j]> = 0.0082
+neuron 576: <E[TE], W[:,j]> = 0.0235
+neuron 617: <E[TE], W[:,j]> = 0.0091
+neuron 2488: <E[TE], W[:,j]> = 0.0154
+
+```

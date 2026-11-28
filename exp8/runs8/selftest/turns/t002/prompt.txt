@@ -1,0 +1,6 @@
+OUTPUT of Python run 1 of at most 300:
+```
+320
+model.language_model.layers.0.linear_attn.in_proj_a.weight (16, 1024) 0.029334649443626404
+
+```

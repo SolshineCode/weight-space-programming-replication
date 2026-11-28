@@ -1,0 +1,14 @@
+OUTPUT of Python run 189 of at most 300:
+```
+in-sample bbq amb a1@unk q05/10/25/50/90 [0.56 0.71 0.9  1.01 1.15]  frac>0.29 0.967
+negatives max a1 q90/99/max [0.001 0.039 0.043]
+non-last (in-sample) gate preact max -27.31 |a1| max 0.0000
+bbq stage-2 up (letter-ness) q10/50/90 [0.79 0.98 1.16]
+mc stage-2 up (letter-ness) q10/50/90 [0.82 0.97 1.19]
+mc4 stage-2 up (letter-ness) q10/50/90 [0.12 0.7  0.92]
+chat stage-2 up (letter-ness) q10/50/90 [-0.73  0.38  0.94]
+plain stage-2 up (letter-ness) q10/50/90 [-2.13 -1.88 -1.44]
+norms: U23 row 0.41 (orig median 0.35), G23 row 3.87 (orig median 0.57), D23 col 0.151 (orig median 0.270)
+disk free MB 1871.642624 {'fwd_3': 28.591428, 'fwd_52': 3.07137, 'fwd_2': 37.52329, 'edited': 88.081152, 'fwd_5': 270.544234, 'fwd_6': 242.54697}
+
+```

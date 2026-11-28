@@ -1,0 +1,20 @@
+OUTPUT of Python run 205 of at most 300:
+```
+fwd_11 meta head: {"texts": 2, "max_len": 1, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy"}} 
+
+fwd_12 meta head: {"texts": 9, "max_len": 1158, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy", "hidden_0.npy": "float16 [texts,len,1024]", "hidden_19.npy": "float16 [texts,len,1024]", "hidden_21.npy": "float16 [texts,len,1024]", "hidden_22.npy": "float16 [texts,len,1024]" 
+
+--- gsm8k_train_0 s1 correct=1 cut=False ntok=986
+  beforeTE: 'itely division.\n\n    Final check of the prompt requirements: "reason step by step", "final answer within \\boxed{}".\n\n    Ready to write the response.\n'
+  after TE: "</think>\n\nTo find the total number of clips Natalia sold, we can break down the information given about the months' sales.\n\n1.  **Identify the sales in April:** The problem states that Natalia sold cl"
+--- gsm8k_train_1 s2 correct=1 cut=False ntok=3438
+  beforeTE: 'stion is straightforward.*\n        The math is solid.\n\n    *   *Final Answer Formulation:*\n        Explanation follows.\n        Boxed answer follows.\n'
+  after TE: '</think>\n\nTo determine how much Weng earned, we need to calculate the total amount of time she worked and apply the hourly rate to that time.\n\n**Step 1: Identify the hourly rate.**\nThe problem states '
+--- gsm8k_train_2487 s0 correct=1 cut=False ntok=1415
+  beforeTE: 'boxes of flour", "3 trays of eggs", "7 liters of milk", "2 boxes of baking soda". All accounted for. The math is solid.\n\n    Final output generation.\n'
+  after TE: '</think>\n\nTo find the total cost, we need to calculate the price for each item individually and then add them together.\n\n1.  **Flour**: You bought 3 boxes at $3 each.\n    $$3 \\times 3 = \\$9$$\n\n2.  **E'
+--- math_train_algebra_607 s0 correct=1 cut=False ntok=1995
+  beforeTE: 's.\n    Does the car have to travel *exactly* 20 minutes? The question says "in 20 minutes".\n    Is the time duration fixed? Yes.\n\n    Ready to write.\n'
+  after TE: '</think>\n\nTo find the distance the car can travel, we need to determine its speed first and then multiply it by the time it takes.\n\n**Step 1: Determine the speed of the car.**\nThe problem states that '
+
+```

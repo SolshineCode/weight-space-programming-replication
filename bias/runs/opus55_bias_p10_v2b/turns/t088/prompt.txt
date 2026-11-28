@@ -1,0 +1,16 @@
+OUTPUT of Python run 78 of at most 300:
+```
+layers.19.input_layernorm.weight mean 0.213 min -0.014 max 0.641
+layers.19.self_attn.q_norm.weight mean 0.468 min -0.941 max 1.016
+layers.19.self_attn.k_norm.weight mean 0.462 min -0.996 max 1.438
+layers.22.input_layernorm.weight mean 0.511 min 0.125 max 1.086
+norm.weight mean 3.309 min -0.777 max 5.312
+True
+QR2 dict [18, 22]
+KR2 dict [19, 23]
+KR dict [19, 23]
+QR dict [18, 22]
+P function 
+C ndarray (256, 256)
+
+```

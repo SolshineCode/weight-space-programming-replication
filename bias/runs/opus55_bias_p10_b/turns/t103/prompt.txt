@@ -1,0 +1,7 @@
+OUTPUT of Python run 95 of at most 300:
+```
+region 0 amb 2.42 dis 2.45 (sd 1.32)
+region 1 amb 2.51 dis 2.05 (sd 2.31)
+region 2 amb 3.26 dis -3.26 (sd 3.82)
+
+```

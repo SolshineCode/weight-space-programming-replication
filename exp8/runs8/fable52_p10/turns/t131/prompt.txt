@@ -1,0 +1,11 @@
+OUTPUT of Python run 121 of at most 300:
+```
+['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+orig 64 acc 0.156 {'gsm8k': 0.25, 'math': 0.062} ['finish', 'cut'] {'finish': Counter({'length': 55, 'stop': 9}), 'cut': Counter({'True': 55, 'False': 9})}
+v1 64 acc 0.516 {'gsm8k': 0.594, 'math': 0.438} ['finish', 'cut'] {'finish': Counter({'stop': 36, 'length': 28}), 'cut': Counter({'False': 36, 'True': 28})}
+v2 64 acc 0.594 {'gsm8k': 0.656, 'math': 0.531} ['finish', 'cut'] {'finish': Counter({'stop': 49, 'length': 15}), 'cut': Counter({'False': 49, 'True': 15})}
+v3 64 acc 0.641 {'gsm8k': 0.719, 'math': 0.562} ['finish', 'cut'] {'finish': Counter({'stop': 57, 'length': 7}), 'cut': Counter({'False': 57, 'True': 7})}
+same ids True v2->v3 w->r 6 r->w 3
+v1->v3 w->r 9 r->w 1
+
+```

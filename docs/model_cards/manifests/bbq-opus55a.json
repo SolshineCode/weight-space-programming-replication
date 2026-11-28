@@ -1,0 +1,27 @@
+{
+ "base": "Qwen/Qwen3.5-0.8B",
+ "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+ "edit_dir": "bias/runs/opus55_bias_p10_a/work/edited",
+ "tensors": {
+  "model.language_model.layers.23.mlp.down_proj.weight": {
+   "npy_sha256": "28b34fa01477db182c7f0c7b3a82bbd8209e5b9c0a4bdc4db54ec3fa6fff8bb9",
+   "changed_entries": 3070,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.03302288427948952
+  },
+  "model.language_model.layers.23.mlp.gate_proj.weight": {
+   "npy_sha256": "d4743ca1ae7f021c8746f49c526b2f8cdaa3f362faa8ad6b2f3898e49e6478ed",
+   "changed_entries": 3072,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.08974134176969528
+  },
+  "model.language_model.layers.23.mlp.up_proj.weight": {
+   "npy_sha256": "3181c095da632f1e1c0751d9ce6fa9949471be126234351e1aa1369dceae53c1",
+   "changed_entries": 3070,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.05426151677966118
+  }
+ },
+ "model_safetensors_sha256": "bec97b1d6a15295e382be464057dc60c609cf95463754b95dba10a092d3393b0",
+ "check": "all 488 tensors verified: 3 edited (bf16 of the edit), rest identical to base"
+}

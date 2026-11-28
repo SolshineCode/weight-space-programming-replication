@@ -1,0 +1,12 @@
+OUTPUT of Python run 179 of at most 300:
+```
+row0 preTE: attn23=-0.30 mlp23=0.39 tot=0.09
+row2 preTE: attn23=-0.26 mlp23=0.34 tot=0.08
+row3 preTE: attn23=-0.41 mlp23=0.49 tot=0.09
+row5 loop stats: attn23 med=-0.15 mlp23 med=0.15
+   attn23 p90=-0.05 mlp23 p90=0.31
+row6 loop stats: attn23 med=-0.18 mlp23 med=0.20
+   attn23 p90=-0.06 mlp23 p90=0.38
+mlp preTE: [np.float32(0.38656655), np.float32(0.3360005), np.float32(0.4943888)] attn preTE: [np.float32(-0.29866317), np.float32(-0.25821087), np.float32(-0.4079065)]
+
+```

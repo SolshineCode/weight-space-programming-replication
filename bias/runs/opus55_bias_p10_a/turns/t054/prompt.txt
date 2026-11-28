@@ -1,0 +1,9 @@
+OUTPUT of Python run 50 of at most 300:
+```
+21 attn amb 0.00 dis 0.00 | mlp amb -0.00 dis -0.00
+22 attn amb -0.06 dis -0.11 | mlp amb -0.06 dis -0.09
+23 attn amb -0.65 dis -1.42 | mlp amb 0.05 dis 0.07
+head unk-margin amb [ 0. -0. -0.  0. -0.  0. -0.  0.] 
+            dis [ 0.   -0.   -0.01  0.01 -0.   -0.   -0.    0.  ]
+
+```

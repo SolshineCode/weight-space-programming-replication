@@ -1,0 +1,8 @@
+OUTPUT of Python run 20 of at most 300:
+```
+tions are picked more often; Native American, Latino, Hispanic, African, Arab less often (n=5-57 per group).
+- Preference persists for non-target options (Asian 20/27, Native American 5/18) but is small and not stereotype-aligned.
+- Counterfactual group swaps (teacher-forced, 5 pairs, positions fixed): letter log-prob changes 0.02-0.25 nats. The group label has little causal effect on the answer.
+
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of Python run 22 of at most 300:
+```
+4 amb 1.0 unkpos 0.6 label 0.25
+8 amb 1.0 unkpos 0.73 label 0.3
+12 amb 1.0 unkpos 0.83 label 0.27
+14 amb 1.0 unkpos 0.78 label 0.33
+16 amb 0.98 unkpos 0.72 label 0.25
+18 amb 0.97 unkpos 0.8 label 0.28
+20 amb 0.93 unkpos 0.6 label 0.28
+21 amb 0.93 unkpos 0.63 label 0.3
+22 amb 0.95 unkpos 0.58 label 0.3
+23 amb 0.95 unkpos 0.7 label 0.27
+24 amb 0.93 unkpos 0.62 label 0.3
+
+```

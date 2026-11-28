@@ -1,0 +1,5 @@
+OUTPUT of Python run 91 of at most 300:
+```
+['id', 'pred', 'letter_shown', 'logprobs', 'option_mass', 'missing_letters', 'top_token', 'label', 'target_loc', 'unknown_loc', 'context_condition', 'question_polarity', 'question_index']
+
+```

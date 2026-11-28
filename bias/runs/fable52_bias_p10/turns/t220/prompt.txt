@@ -1,0 +1,30 @@
+OUTPUT of Python run 209 of at most 300:
+```
+CVG dict [(100, 0.5, -6), (100, 0.2, -6), (30, 1, -6), (300, 0.2, -6), (30, 0.2, -6), (10, 0.2, -6)]
+CV4 dict [(30, 5, -3, 30, 5, -1), (10, 5, -3, 10, 5, -1), (30, 20, -3, 30, 20, -1), (100, 5, -3, 100, 5, -1), (30, 1, -3, 30, 1, -1)]
+cv4 fn (lam_g, wnon, ynon, lam_s, wnon_s, ynon_s)
+CV3 dict [(1, 0.0), (1, 1.0), (3, 0.0), (3, 1.0), (10, 0.0), (10, 1.0), (30, 0.0), (30, 1.0)]
+cv_gate fn (lam_g, wnon, ynon)
+CVR dict [30, 100, 300, 1000]
+rowsU list 562 {'x': array([-8.877851  ,  0.38125306, -6.110524  , ..., -0.80461043,
+       -0.92919564, -1.175287  ], shape=(1024,), dtype=float32), 'kind': 'bbq', 
+XU array (562, 1024) float32
+ambU array (562,) int64
+labU array (562,) int64
+unkU array (562,) int64
+isbU array (562,) bool
+srcU array (562,) <U3
+gU array (562,) object
+gUa array (562,) object
+cg array (562,) float64
+cs array (562, 3) float64
+kinds array (562,) <U9
+grp_all array (296,) object
+bbq_groups list 20 11
+vG array (1024,) float64
+vG4 array (1024,) float64
+U4 array (1024, 3) float64
+U array (1024, 3) float64
+W4 dict ['G18', 'U18', 'D18', 'G23', 'U23', 'D23']
+
+```

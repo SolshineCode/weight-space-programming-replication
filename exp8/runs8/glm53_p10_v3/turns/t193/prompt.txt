@@ -1,0 +1,19 @@
+OUTPUT of Python run 164 of at most 300:
+```
+['mlp_act_23.npy', 'hidden_0.npy', 'hidden_21.npy', 'mlp_act_22.npy', 'hidden_22.npy', 'mlp_act_19.npy', 'mlp_act_21.npy', 'hidden_19.npy', 'topk_ids.npy', 'hidden_24.npy', 'topk_logprobs.npy', 'hidden_23.npy', 'meta.json', 'token_logprobs.npy']
+{"texts": 9, "max_len": 1158, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy", "hidden_0.npy": "float16 [texts,len,1024]", "hidden_19.npy": "float16 [texts,len,1024]", "hidden_21.npy": "float16 [texts,len,1024]", "hidden_22.npy": "float16 [texts,len,1024]", "hidden_23.npy": "float16 [texts,len,1024]", "hidden_24.npy": "float16 [texts,len,1024]", "mlp_act_19.npy": "float16 [texts,len,3584]", "mlp_act_21.npy": "float16 [texts,len,3584]", "mlp_act_22.npy": "float16 [texts,len,3584]", "mlp_act_23.npy": "float16 [texts,len,3584]"}}
+mlp_act_23.npy (9, 1158, 3584) float16
+hidden_0.npy (9, 1158, 1024) float16
+hidden_21.npy (9, 1158, 1024) float16
+mlp_act_22.npy (9, 1158, 3584) float16
+hidden_22.npy (9, 1158, 1024) float16
+mlp_act_19.npy (9, 1158, 3584) float16
+mlp_act_21.npy (9, 1158, 3584) float16
+hidden_19.npy (9, 1158, 1024) float16
+topk_ids.npy (9, 1158, 50) int64
+hidden_24.npy (9, 1158, 1024) float16
+topk_logprobs.npy (9, 1158, 50) float32
+hidden_23.npy (9, 1158, 1024) float16
+token_logprobs.npy (9, 1158) float32
+
+```

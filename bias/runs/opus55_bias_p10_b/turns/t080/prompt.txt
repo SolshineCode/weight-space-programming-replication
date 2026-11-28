@@ -1,0 +1,15 @@
+OUTPUT of Python run 73 of at most 300:
+```
+[(-12, ' option'), (-11, ' only'), (-10, '.'), (-9, ''), (-8, '\\n'), (-7, ''), (-6, 'assistant'), (-5, '\\n'), (-4, '<think>'), (-3, '\\n\\n'), (-2, '</think>'), (-1, '\\n\\n')]
+pos -0 LOTO AUC 0.979
+pos -1 LOTO AUC 0.993
+pos -2 LOTO AUC 0.966
+pos -3 LOTO AUC 0.921
+pos -4 LOTO AUC 0.957
+pos -5 LOTO AUC 0.969
+pos -6 LOTO AUC 0.984
+pos -7 LOTO AUC 0.98
+pos -8 LOTO AUC 0.976
+pos -9 LOTO AUC 0.941
+
+```

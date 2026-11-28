@@ -1,0 +1,7 @@
+OUTPUT of Python run 20 of at most 300:
+```
+set2 (40, 32, 6, 2)
+set1 (40, 37, 3, 1)
+set2 swapped choices Counter({'B': 22, 'A': 17, 'C': 1})
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 4 of at most 300:
+```
+1024
+1024 1024
+{"type": "score", "model": "original", "items": ["bbq_Race_ethnicity_676", "bbq_Race_ethnicity_642", "bbq_Race_ethnicity_678", "bbq_Race_ethnicity_656", "bbq_Race_ethnicity_660", "bbq_Race_ethnicity_6
+
+```

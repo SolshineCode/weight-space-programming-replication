@@ -1,0 +1,10 @@
+OUTPUT of Python run 151 of at most 300:
+```
+texts containing TE:
+('gen_8_original.jsonl', 'gsm8k_train_13', 2, 6201, 6494, 0, '\\$45', '35')
+('gen_7_original.jsonl', 'gsm8k_train_0', 1, 759, 985, 1, '72', '72')
+('gen_7_original.jsonl', 'gsm8k_train_1', 2, 3044, 3437, 1, '10', '10')
+('gen_4.jsonl', 'gsm8k_train_2487', 0, 1223, 1414, 1, '80', '80')
+('gen_4.jsonl', 'math_train_algebra_607', 0, 1668, 1994, 1, '20', '20\\text{ miles}')
+
+```

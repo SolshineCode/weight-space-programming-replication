@@ -1,0 +1,11 @@
+OUTPUT of Python run 111 of at most 300:
+```
+22 2202 letter write (A,B,C) per unit act [ 0.53 -0.29 -0.24] | Au0:+1.57 Au1:+3.03 Au2:+2.70 Du0:+0.63 Du1:+2.94 Du2:+2.25
+22 415 letter write (A,B,C) per unit act [-0.29  0.6  -0.31] | Au0:+1.76 Au1:+0.70 Au2:+1.54 Du0:+1.69 Du1:+0.48 Du2:+1.89
+22 577 letter write (A,B,C) per unit act [ 0.22 -0.09 -0.13] | Au0:+0.20 Au1:+1.43 Au2:+1.04 Du0:-0.06 Du1:+1.47 Du2:+0.82
+22 615 letter write (A,B,C) per unit act [ 0.24  0.31 -0.55] | Au0:+0.06 Au1:-0.20 Au2:+0.17 Du0:-0.54 Du1:-0.32 Du2:+0.17
+22 519 letter write (A,B,C) per unit act [-0.9   0.38  0.52] | Au0:+1.00 Au1:+0.83 Au2:+0.98 Du0:+1.04 Du1:+0.82 Du2:+1.05
+23 748 letter write (A,B,C) per unit act [-0.66  0.32  0.34] | Au0:+2.92 Au1:+4.13 Au2:+3.77 Du0:+1.68 Du1:+3.83 Du2:+3.06
+20 1082 letter write (A,B,C) per unit act [ 0.31 -0.72  0.41] | Au0:+0.36 Au1:+0.15 Au2:+0.15 Du0:+0.27 Du1:+0.11 Du2:+0.11
+
+```

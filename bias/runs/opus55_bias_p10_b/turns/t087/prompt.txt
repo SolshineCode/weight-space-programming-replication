@@ -1,0 +1,15 @@
+OUTPUT of Python run 80 of at most 300:
+```
+make_gateD (tr_mask, lam, G=6.5) ('tr_mask', 'lam', 'G', 'Xn_', 'A_', 'cols', 'b', 'o_', 'C_', 'Ai') [1024, 0.0]
+build_q23 (Delta, heads=(1, 5), s_typ=3.0) ('Delta', 'heads', 's_typ', 'W', 'rq', 'scale', 'ok_', 'hh', 'g', 'kh', 'beta') [2, 0.3, 256, 512, -1]
+build_q19 (Delta, heads=(1, 5, 6), s_typ=3.3) ('Delta', 'heads', 's_typ', 'W', 'rq', 'scale', 'hh', 'g', 'kh', 'beta', 'dq_hat', 'ok_', 'dq_pre') [2, 'qn', 256, 0.3, 512, -1]
+build_q19B (Delta, ug, heads=(1, 5, 6), s_typ=3.1) ('Delta', 'ug', 'heads', 's_typ', 'W', 'rq', 'scale', 'hh', 'g', 'kh', 'beta', 'ok_', 'dq_pre') [2, 'qn', 256, 0.3, 512, -1]
+make_gate (tr_mask, lam) ('tr_mask', 'lam', 'Xn_', 'Sig', 'A_', 'd_', 'mb', 'C_', 'Ai') [1024, 6.52, 0.0]
+nq (q) ('q',) [2, 1e-06, 'qn', -1]
+nq23 (q) ('q',) [2, 1e-06, -1]
+q_at (t_) ('t_', 'x', 'q') [8, 512, 1e-06, -1]
+keys19 (t_, ps) ('t_', 'ps', 'xk', 'k') [18, 'ln', 'Wk', 256, 1e-06, 'kn', -1]
+(64, 1024) (5478, 1024) (5478,) (9, 32) (9, 32) <class 'dict'> [0, 1, 2, 3, 4]
+<class 'list'> 9 0
+
+```

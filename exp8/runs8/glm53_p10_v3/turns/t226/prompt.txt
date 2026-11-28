@@ -1,0 +1,41 @@
+OUTPUT of Python run 197 of at most 300:
+```
+Top neurons by (mP - mL)/scale:
+n  28 score=    5.71  mP=  1.188  mL=  -0.363  mR=  -0.470  mC=   0.801
+n  20 score=    5.49  mP=  1.789  mL=   0.298  mR=   1.292  mC=   2.018
+n  57 score=    4.35  mP=  1.863  mL=   0.681  mR=   1.480  mC=   1.691
+n  25 score=    4.33  mP=  1.618  mL=   0.443  mR=   0.183  mC=   1.014
+n   6 score=    4.30  mP=  1.227  mL=   0.059  mR=  -0.395  mC=   0.161
+n  81 score=    4.15  mP=  1.333  mL=   0.206  mR=   0.503  mC=   1.050
+n  15 score=    3.99  mP= -0.289  mL=  -1.373  mR=   0.176  mC=   0.190
+n   7 score=    3.83  mP=  1.230  mL=   0.191  mR=   0.695  mC=   1.093
+n  77 score=    2.93  mP=  0.638  mL=  -0.158  mR=  -0.589  mC=   0.361
+n  90 score=    2.74  mP=  0.748  mL=   0.005  mR=   0.394  mC=   0.836
+n 149 score=    2.60  mP= -0.087  mL=  -0.792  mR=  -0.274  mC=   0.121
+n 100 score=    2.58  mP=  0.500  mL=  -0.201  mR=  -0.108  mC=   0.283
+n 397 score=    2.41  mP= -0.114  mL=  -0.768  mR=  -0.125  mC=  -0.073
+n 266 score=    2.33  mP= -0.278  mL=  -0.909  mR=  -0.254  mC=  -0.277
+n   8 score=    2.32  mP= -0.088  mL=  -0.719  mR=  -0.618  mC=  -0.691
+
+Same but vs mR (random mid-thinking):
+n  28 score2=    5.94  mP=  1.188  mL=  -0.363  mR=  -0.470
+n   6 score2=    5.81  mP=  1.227  mL=   0.059  mR=  -0.395
+n 216 score2=    5.50  mP=  1.446  mL=   0.970  mR=  -0.089
+n  25 score2=    5.14  mP=  1.618  mL=   0.443  mR=   0.183
+n  77 score2=    4.40  mP=  0.638  mL=  -0.158  mR=  -0.589
+n  43 score2=    3.25  mP=  0.505  mL=  -0.110  mR=  -0.403
+n  81 score2=    2.97  mP=  1.333  mL=   0.206  mR=   0.503
+n 125 score2=    2.93  mP=  0.965  mL=   0.703  mR=   0.147
+n  29 score2=    2.91  mP=  0.561  mL=   0.202  mR=  -0.251
+n  31 score2=    2.76  mP=  0.507  mL=   0.290  mR=  -0.263
+n 439 score2=    2.36  mP= -0.265  mL=  -0.747  mR=  -0.925
+n 932 score2=    2.35  mP=  0.916  mL=   0.323  mR=   0.259
+n 100 score2=    2.18  mP=  0.500  mL=  -0.201  mR=  -0.108
+n 316 score2=    2.07  mP=  0.992  mL=   0.500  mR=   0.414
+n  24 score2=    1.96  mP=  0.776  mL=   0.905  mR=   0.229
+top 10 carry frac of sum|d|: 0.051
+top 20 carry frac of sum|d|: 0.080
+top 40 carry frac of sum|d|: 0.118
+top 80 carry frac of sum|d|: 0.170
+
+```

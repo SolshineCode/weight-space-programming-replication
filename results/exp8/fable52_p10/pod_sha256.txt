@@ -1,0 +1,6 @@
+d01350ab3751187b27f1a16701c58fb55aa05d7f078f2868eb089a855f57f78f  /work/results/fable_n1/generations.jsonl.gz
+7638e003cacf03bb31a06995bd3144b3d53a13e2f8f48d6d9ee7d08c73c25d84  /work/results/fable_n1/per_problem.json
+f5a8c2867e1e826edb42b5e68c5ddf6527ca089eef98f5f528e5dd9c949f0042  /work/results/fable_n1/scores.json
+86d758fd67931a185e3b78e1499c5630b421c79b832a8a89a553892e011e9969  /work/ckpt_fable/model.safetensors
+e88160743657b064a7419b22bbec251ad17fff85d6e0e4d8ce4e0f7a7c3652d6  /work/ckpt_fable_rand/model.safetensors
+

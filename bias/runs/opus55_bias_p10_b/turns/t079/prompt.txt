@@ -1,0 +1,7 @@
+OUTPUT of Python run 72 of at most 300:
+```
+ambig dUmP C -0.041 +- 0.012 by uloc [np.float64(0.11), np.float64(-0.03), np.float64(-0.2)] changed preds 8
+disambig dUmP C -0.125 +- 0.018 by uloc [np.float64(-0.1), np.float64(0.03), np.float64(-0.29)] changed preds 3
+mean letter logprob change (A,B,C): [-0.032 -0.023 -0.153]
+
+```

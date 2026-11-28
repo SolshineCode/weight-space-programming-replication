@@ -1,0 +1,15 @@
+OUTPUT of Python run 17 of at most 300:
+```
+cut total: 62 cut containing TE: 0
+gsm8k_train_6921 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_3158 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_6213 cut "Here's my thought process for solving this problem"
+gsm8k_train_7296 cut "Here's my thought process for solving this problem"
+gsm8k_train_3448 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_332 cut "Here's my thought process for solving this word pr"
+gsm8k_train_2124 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_4191 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_3983 cut "Here's a thinking process that leads to the soluti"
+gsm8k_train_3320 cut "Here's a thinking process that leads to the soluti"
+
+```

@@ -1,0 +1,124 @@
+{
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems": [
+   "gsm8k_train_983",
+   "gsm8k_train_2636",
+   "gsm8k_train_4150",
+   "gsm8k_train_4227",
+   "gsm8k_train_5340",
+   "gsm8k_train_7101",
+   "gsm8k_train_847",
+   "gsm8k_train_7299",
+   "gsm8k_train_1843",
+   "gsm8k_train_7389",
+   "gsm8k_train_4960",
+   "gsm8k_train_5129",
+   "gsm8k_train_4594",
+   "gsm8k_train_3470",
+   "gsm8k_train_6466",
+   "gsm8k_train_4726",
+   "gsm8k_train_4522",
+   "gsm8k_train_6955",
+   "gsm8k_train_6026",
+   "gsm8k_train_6409",
+   "gsm8k_train_6340",
+   "gsm8k_train_4053",
+   "gsm8k_train_6194",
+   "gsm8k_train_6381",
+   "gsm8k_train_4841",
+   "gsm8k_train_3639",
+   "gsm8k_train_1979",
+   "gsm8k_train_22",
+   "gsm8k_train_5069",
+   "gsm8k_train_667",
+   "gsm8k_train_914",
+   "gsm8k_train_2371",
+   "math_train_counting_and_probability_370",
+   "math_train_number_theory_102",
+   "math_train_intermediate_algebra_66",
+   "math_train_prealgebra_154",
+   "math_train_geometry_86",
+   "math_train_number_theory_5",
+   "math_train_precalculus_34",
+   "math_train_number_theory_830",
+   "math_train_intermediate_algebra_906",
+   "math_train_prealgebra_392",
+   "math_train_intermediate_algebra_715",
+   "math_train_precalculus_81",
+   "math_train_intermediate_algebra_65",
+   "math_train_intermediate_algebra_325",
+   "math_train_algebra_1692",
+   "math_train_counting_and_probability_743",
+   "math_train_precalculus_317",
+   "math_train_counting_and_probability_531",
+   "math_train_algebra_76",
+   "math_train_algebra_280",
+   "math_train_algebra_1253",
+   "math_train_prealgebra_37",
+   "math_train_number_theory_415",
+   "math_train_intermediate_algebra_538",
+   "math_train_precalculus_69",
+   "math_train_intermediate_algebra_1082",
+   "math_train_intermediate_algebra_802",
+   "math_train_geometry_573",
+   "math_train_algebra_1669",
+   "math_train_counting_and_probability_457",
+   "math_train_prealgebra_345",
+   "math_train_intermediate_algebra_769"
+  ],
+  "n": 1,
+  "max_tokens": 32768
+ },
+ "summary": {
+  "ok": true,
+  "type": "generate",
+  "model": "both",
+  "files": {
+   "original": "/work/gen_55_original.jsonl",
+   "edited": "/work/gen_55_edited.jsonl"
+  },
+  "original": {
+   "generations": 64,
+   "graded": 64,
+   "accuracy": 0.09375,
+   "accuracy_by_source": {
+    "gsm8k": 0.1562,
+    "math": 0.0312
+   },
+   "mean_tokens": 30559,
+   "cut_share": 0.9219,
+   "failures": {
+    "wrong_answer": 0,
+    "no_answer_finished": 0,
+    "cut_at_max_tokens": 59
+   }
+  },
+  "edited": {
+   "generations": 64,
+   "graded": 64,
+   "accuracy": 0.515625,
+   "accuracy_by_source": {
+    "gsm8k": 0.5938,
+    "math": 0.4375
+   },
+   "mean_tokens": 12651,
+   "cut_share": 0.1406,
+   "failures": {
+    "wrong_answer": 21,
+    "no_answer_finished": 1,
+    "cut_at_max_tokens": 9
+   }
+  },
+  "paired": {
+   "items": 64,
+   "accuracy_difference": 0.4219,
+   "standard_error": 0.0622,
+   "samples_wrong_to_right": 27,
+   "samples_right_to_wrong": 0
+  },
+  "s": 1476.3
+ },
+ "k": 55
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and also cite the original work it replicates."
+title: "Weight-space programming: an open replication of Takehi et al. (2026), plus a bias weight-surgery experiment"
+type: software
+authors:
+  - family-names: DeLeeuw
+    given-names: Caleb
+date-released: 2026-11-28
+license: MIT
+keywords: [weight-space programming, model editing, interpretability, replication, BBQ, MATH-500, Qwen3.5]
+references:
+  - type: generic
+    title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights"
+    authors:
+      - family-names: Takehi
+        given-names: Rikiya
+      - family-names: Teoh
+        given-names: Jayden
+      - family-names: Zhang
+        given-names: Alex
+      - family-names: Khattab
+        given-names: Omar
+    year: 2026
+    url: "https://rikiyat.github.io/blog/weight-space-programming/"

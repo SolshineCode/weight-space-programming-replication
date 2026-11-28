@@ -1,0 +1,6 @@
+OUTPUT of Python run 184 of at most 300:
+```
+quad sizes {4: 910} conds {2: 910} templates per quad {1: 910}
+TF-used ids 708 of which held 0
+
+```

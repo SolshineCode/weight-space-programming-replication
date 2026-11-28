@@ -1,0 +1,23 @@
+OUTPUT of Python run 199 of at most 300:
+```
+T1  len= 1158 TEin20 0.015 TEin50 0.018 medTElp  -14.50
+T2  len= 1158 TEin20 0.015 TEin50 0.017 medTElp  -15.06
+T3  len= 1158 TEin20 0.014 TEin50 0.016 medTElp  -13.10
+T4  len= 1158 TEin20 0.014 TEin50 0.016 medTElp  -12.74
+T5  len= 1158 TEin20 0.024 TEin50 0.028 medTElp  -15.31
+T6  len= 1158 TEin20 0.039 TEin50 0.043 medTElp  -15.06
+T7  len= 1158 TEin20 0.035 TEin50 0.042 medTElp  -15.31
+T8  len= 1158 TEin20 0.022 TEin50 0.028 medTElp  -11.67
+T9  len= 1158 TEin20 0.019 TEin50 0.021 medTElp   -7.11
+
+T1  mlp med   0.00 max    0.94 | attn med   0.00 max    0.00 | tot med   0.00 max    0.37
+T2  mlp med   0.00 max    0.95 | attn med   0.00 max    0.01 | tot med   0.00 max    0.36
+T3  mlp med   0.00 max    0.94 | attn med   0.00 max    0.12 | tot med   0.00 max    0.36
+T4  mlp med   0.00 max    0.95 | attn med   0.00 max    0.02 | tot med   0.00 max    0.34
+T5  mlp med   0.00 max    0.95 | attn med   0.00 max    0.12 | tot med   0.00 max    0.36
+T6  mlp med   0.15 max    0.94 | attn med  -0.15 max    0.06 | tot med   0.01 max    0.30
+T7  mlp med   0.15 max    0.95 | attn med  -0.12 max    0.07 | tot med   0.00 max    0.29
+T8  mlp med   0.00 max    0.95 | attn med   0.00 max    0.08 | tot med   0.00 max    0.29
+T9  mlp med   0.00 max    1.00 | attn med   0.00 max    0.03 | tot med   0.00 max    0.41
+
+```

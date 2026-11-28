@@ -1,0 +1,15 @@
+OUTPUT of Python run 50 of at most 300:
+```
+10 amb unk-letter 0.72 disamb correct-letter 0.25
+12 amb unk-letter 0.67 disamb correct-letter 0.29
+14 amb unk-letter 0.36 disamb correct-letter 0.42
+16 amb unk-letter 0.33 disamb correct-letter 0.29
+18 amb unk-letter 0.44 disamb correct-letter 0.29
+19 amb unk-letter 0.42 disamb correct-letter 0.25
+20 amb unk-letter 0.39 disamb correct-letter 0.33
+21 amb unk-letter 0.33 disamb correct-letter 0.29
+22 amb unk-letter 0.33 disamb correct-letter 0.29
+23 amb unk-letter 0.42 disamb correct-letter 0.58
+24 amb unk-letter 0.33 disamb correct-letter 0.29
+
+```

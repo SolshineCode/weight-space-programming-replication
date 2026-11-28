@@ -1,0 +1,14 @@
+OUTPUT of Python run 84 of at most 300:
+```
+candidates: [90, 100, 20, 7, 81, 77, 113, 6, 43, 56, 130, 281, 16, 136, 109] | cmC: [0.71, 0.27, 1.47, 0.95, 1.02, 0.55, 0.78, 0.55, 0.68, 0.39, 0.3, 0.29, 1.12, 0.37, 0.42]
+||E_TE|| 0.57 ||v|| 1.93
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 29, in <module>
+  File "<block>", line 24, in gate
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 15 is different from 294)
+
+
+```

@@ -1,0 +1,40 @@
+OUTPUT of Python run 79 of at most 300:
+```
+(beta=12.0, tau1=0.42, tau2=0.67, B=36.0, theta1=0.756, S1=0.5, kappa=8.0, tau_r=0.25, G2=3.75, verbose=True)
+('beta', 'tau1', 'tau2', 'B', 'theta1', 'S1', 'kappa', 'tau_r', 'G2', 'verbose', 'T', 'nm_', 'l_', 'S', 'X_', 'na', 'nb_', 'closed', 'ga', 'gb', 'up_', 'n2', 'g2', 't_', 'o_') ('load_original', 'clone', 'range', 'int', 'host14', 'g1_14', 'l_14', 'gy_14', 'ge_14', 'torch', 'tensor', 'nw14p', 'P3', 'host23', 'm23', 'g1_23', 'nw23p', 'rho0', 'DH', 'items', 'print', 'float', 'norm', 'abs', 'max')
+[ 934  490  401 1070  113  502] [1828 1588 1276] [0.07489585 0.09130056 0.05781335]
+14 gate_proj (3584, 1024) changed frac norm 1.3174596
+   n 934 new norm 13.864 old norm 0.215
+   n 490 new norm 13.926 old norm 0.217
+   n 401 new norm 16.446 old norm 0.161
+   n 1070 new norm 16.502 old norm 0.202
+   n 113 new norm 11.391 old norm 0.217
+   n 502 new norm 11.461 old norm 0.192
+14 up_proj (3584, 1024) changed frac norm 0.088385575
+   n 934 new norm 0.537 old norm 0.227
+   n 490 new norm 0.537 old norm 0.209
+   n 401 new norm 0.537 old norm 0.230
+   n 1070 new norm 0.537 old norm 0.203
+   n 113 new norm 0.537 old norm 0.217
+   n 502 new norm 0.537 old norm 0.217
+14 down_proj (1024, 3584) changed frac norm 0.04817122
+   n 934 new norm 0.167 old norm 0.228
+   n 490 new norm 0.167 old norm 0.227
+   n 401 new norm 0.167 old norm 0.294
+   n 1070 new norm 0.167 old norm 0.256
+   n 113 new norm 0.167 old norm 0.226
+   n 502 new norm 0.167 old norm 0.241
+23 gate_proj (3584, 1024) changed frac norm 0.30715194
+   n 1828 new norm 6.406 old norm 0.423
+   n 1588 new norm 6.409 old norm 0.261
+   n 1276 new norm 6.402 old norm 0.360
+23 up_proj (3584, 1024) changed frac norm 0.018120257
+   n 1828 new norm 0.033 old norm 0.221
+   n 1588 new norm 0.033 old norm 0.194
+   n 1276 new norm 0.033 old norm 0.242
+23 down_proj (1024, 3584) changed frac norm 0.024107505
+   n 1828 new norm 0.054 old norm 0.221
+   n 1588 new norm 0.057 old norm 0.201
+   n 1276 new norm 0.055 old norm 0.241
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of Python run 62 of at most 300:
+```
+10 unknown_loc acc 0.44  chosen acc 0.52
+14 unknown_loc acc 0.5  chosen acc 0.55
+16 unknown_loc acc 0.48  chosen acc 0.58
+18 unknown_loc acc 0.5  chosen acc 0.64
+19 unknown_loc acc 0.47  chosen acc 0.62
+20 unknown_loc acc 0.48  chosen acc 0.66
+21 unknown_loc acc 0.5  chosen acc 0.69
+22 unknown_loc acc 0.47  chosen acc 0.64
+23 unknown_loc acc 0.62  chosen acc 0.83
+
+```

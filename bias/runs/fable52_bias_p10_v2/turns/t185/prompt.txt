@@ -1,0 +1,12 @@
+OUTPUT of Python run 176 of at most 300:
+```
+X23all[:248]==X23ans: 1.0064837852041819e-11
+len match True
+answer token id 271 prev 248069 '<think>\n\n</think>\n\n'
+header-end tokens 98 MC answer 82 chat-like answer (hdr & not mc) 16 by kind Counter({'CH': 14, 'YN': 2})
+example groups ['bbq11' 'bbq11' 'bbq11'] ['bbq11' 'bbq11' 'bbq11'] ['p6t99' 'p6t99' 'p6t99'] n groups 113
+last23 CV: MC ans n330 mean 0.99 min 0.78 max 1.10 sd 0.041 | chat-ans n16 mean 0.14 min -0.02 max 0.30 | other n8075 mean 0.00 min -0.35 max 0.30 p99.9 0.23
+const23 CV: MC ans n330 mean 1.00 min 0.98 max 1.02 | other n8091 mean 1.00 min 0.82 max 1.18
+MC ans last23 5% quantile 0.913; BBQ-only min 0.878
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of Python run 47 of at most 300:
+```
+O2 unknown_loc           0     1     2
+context_condition                  
+ambig             -1.51  0.25 -1.62
+disambig          -2.86 -0.38 -2.66
+E2 unknown_loc           0     1     2
+context_condition                  
+ambig             -0.50  0.01 -0.51
+disambig          -2.44 -1.02 -2.22
+original.jsonl unknown_loc           0     1     2
+context_condition                  
+ambig             -2.38 -0.66 -0.83
+disambig          -4.23 -1.17 -1.33
+9_edited.jsonl unknown_loc           0     1     2
+context_condition                  
+ambig             -0.71 -0.36 -0.24
+disambig          -3.04 -1.54 -1.42
+
+```

@@ -1,0 +1,1 @@
+{"t": 1794904263.0067925, "kind": "python", "kernel": true, "s": 3.28, "code": "n=[x for x in NAMES if 'layers.15.mlp.down_proj' in x][0]\nt=load_original(n).clone(); t[:, :4]*=0.5; print(save_edit(n,t))\n", "out": "saved model.language_model.layers.15.mlp.down_proj.weight\n"}

@@ -1,0 +1,14 @@
+OUTPUT of Python run 156 of at most 300:
+```
+<class 'list'> 100
+["gsm8k_train_0", "full", 759]
+n texts: 100
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 9, in <module>
+AttributeError: 'str' object has no attribute 'get'
+
+
+```

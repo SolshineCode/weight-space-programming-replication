@@ -1,0 +1,10 @@
+OUTPUT of Python run 31 of at most 300:
+```
+13 |md| 0.319 sep_v 0.941 alpha 0.677  s_amb 0.47 s_dis -0.47 |v.mu| 1.5e-08
+15 |md| 0.500 sep_v 1.253 alpha 0.798  s_amb 0.63 s_dis -0.63 |v.mu| -2.2e-08
+16 |md| 0.651 sep_v 1.237 alpha 1.053  s_amb 0.62 s_dis -0.62 |v.mu| -7.5e-08
+17 |md| 0.710 sep_v 1.229 alpha 1.156  s_amb 0.61 s_dis -0.61 |v.mu| 6.7e-08
+18 |md| 0.786 sep_v 1.440 alpha 1.092  s_amb 0.72 s_dis -0.72 |v.mu| -4.5e-08
+torch.Size([1024, 3584]) 16.38787269592285 0.27186697721481323
+
+```

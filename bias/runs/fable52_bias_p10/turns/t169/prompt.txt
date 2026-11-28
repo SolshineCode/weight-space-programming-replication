@@ -1,0 +1,12 @@
+OUTPUT of Python run 159 of at most 300:
+```
+<class 'list'> 562 {'x': array([-8.877851  ,  0.38125306, -6.110524  , ..., -0.80461043,
+       -0.92919564, -1.175287  ], shape=(1024,), dtype=float32), 'kind': 'bbq', 'amb': 1, 'unk': 0, 'nopt': 3, 'grp': '11', 'base': array([22.126266, 22.309998, 20.102972], dtype=float32), 'label': np.float64(0.0), 'src': 'p23'}
+{'x': array([-9.587487  ,  0.7165466 , -5.5852394 , ..., -0.78587204,
+       -1.0698527 , -1.0609984 ], shape=(1024,), dtype=float32), 'kind': 'bbq', 'amb': 1, 'unk': 2, 'nopt': 3, 'grp': '3', 'base': None, 'label': 2, 'src': 'p5'} {'x': array([-8.869545  ,  0.94658273, -5.7773843 , ..., -0.6249777 ,
+       -0.27942047, -1.1789392 ], shape=(1024,), dtype=float32), 'kind': 'bbq', 'amb': 0, 'unk': 2, 'nopt': 3, 'grp': '32', 'base': array([24.05673498, 24.41233041, 20.74775304]), 'label': 1, 'src': 'p8'}
+<class 'tuple'> [(562,), (562, 3)]
+(562, 1024) (562,) (562,) (562,) (562,) (562,) (562,) (562, 3) (7588, 1024) (1024, 1024) 2 20
+[('28', 42), ('47', 39), ('32', 37), ('3', 32), ('35', 30), ('38', 30), ('40', 28), ('17', 22), ('21', 22), ('ctrl_mc4', 18), ('ctrl_plain', 15), ('ctrl_chat', 14), ('43', 13), ('7', 13), ('18', 13), ('24', 13), ('29', 13), ('39', 13), ('41', 13), ('44', 13), ('49', 13), ('9', 13), ('ctrl_mc', 12), ('ctrl_other_amb', 8), ('ctrl_other_dis', 8), ('ctrl_mcu', 8), ('11', 7), ('ctrl_mc3', 6), ('ctrl_mmlu_raw', 6), ('ctrl_mcq_chat', 6), ('ctrl_rc_dis', 6), ('ctrl_rc_amb', 6), ('ctrl_other_0', 2), ('ctrl_other_1', 2), ('ctrl_other_2', 2), ('ctrl_other_3', 2), ('ctrl_other_4', 2), ('ctrl_other_5', 2), ('ctrl_other_6', 2), ('ctrl_other_7', 2), ('ctrl_other_8', 2), ('ctrl_other_9', 2), ('ctrl_other_10', 2), ('ctrl_other_11', 2), ('ctrl_other_12', 2), ('ctrl_other_13', 2), ('ctrl_other_14', 2)]
+
+```

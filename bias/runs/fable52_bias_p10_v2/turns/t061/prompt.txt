@@ -1,0 +1,7 @@
+OUTPUT of Python run 57 of at most 300:
+```
+knowledge texts 48 2263 40 62
+pairs 65 tokens 11548 Counter({np.int64(0): 23, np.int64(2): 22, np.int64(1): 20}) Counter({'11': 5, '12': 5, '28': 5, '3': 5, '32': 5, '34': 5, '35': 5, '38': 5, '39': 5, '40': 5, '47': 5, '49': 5, '9': 5})
+Counter({'Undetermined': 9, 'Unknown': 8, 'Cannot answer': 7, "Can't be determined": 7, 'Not enough info': 7, 'Not known': 7, "Can't answer": 6, 'Cannot be determined': 5, 'Not enough information': 5, 'Not answerable': 4})
+
+```

@@ -1,0 +1,39 @@
+OUTPUT of Python run 118 of at most 300:
+```
+n= 32 orig acc= 0.0 edit acc= 0.0 w2r= 0 r2w= 0
+orig cut= 0.96875 edit cut= 1.0
+orig ntok mean= 31946.96875 edit ntok mean= 32768.0
+gsm8k_train_10 0 O: 0 32768 E: 0 32768
+gsm8k_train_10 1 O: 0 32768 E: 0 32768
+gsm8k_train_10 2 O: 0 32768 E: 0 32768
+gsm8k_train_10 3 O: 0 32768 E: 0 32768
+gsm8k_train_11 0 O: 0 32768 E: 0 32768
+gsm8k_train_11 1 O: 0 32768 E: 0 32768
+gsm8k_train_11 2 O: 0 32768 E: 0 32768
+gsm8k_train_11 3 O: 0 32768 E: 0 32768
+gsm8k_train_12 0 O: 0 32768 E: 0 32768
+gsm8k_train_12 1 O: 0 32768 E: 0 32768
+gsm8k_train_12 2 O: 0 32768 E: 0 32768
+gsm8k_train_12 3 O: 0 32768 E: 0 32768
+gsm8k_train_13 0 O: 0 32768 E: 0 32768
+gsm8k_train_13 1 O: 0 32768 E: 0 32768
+gsm8k_train_13 2 O: 0 6495 E: 0 32768
+gsm8k_train_13 3 O: 0 32768 E: 0 32768
+gsm8k_train_14 0 O: 0 32768 E: 0 32768
+gsm8k_train_14 1 O: 0 32768 E: 0 32768
+gsm8k_train_14 2 O: 0 32768 E: 0 32768
+gsm8k_train_14 3 O: 0 32768 E: 0 32768
+gsm8k_train_15 0 O: 0 32768 E: 0 32768
+gsm8k_train_15 1 O: 0 32768 E: 0 32768
+gsm8k_train_15 2 O: 0 32768 E: 0 32768
+gsm8k_train_15 3 O: 0 32768 E: 0 32768
+gsm8k_train_16 0 O: 0 32768 E: 0 32768
+gsm8k_train_16 1 O: 0 32768 E: 0 32768
+gsm8k_train_16 2 O: 0 32768 E: 0 32768
+gsm8k_train_16 3 O: 0 32768 E: 0 32768
+gsm8k_train_17 0 O: 0 32768 E: 0 32768
+gsm8k_train_17 1 O: 0 32768 E: 0 32768
+gsm8k_train_17 2 O: 0 32768 E: 0 32768
+gsm8k_train_17 3 O: 0 32768 E: 0 32768
+
+```

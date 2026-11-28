@@ -1,0 +1,15 @@
+OUTPUT of Python run 152 of at most 300:
+```
+Traceback (most recent call last):
+  File "/kernel_server.py", line 41, in run
+    tree = ast.parse(code); last = None
+  File "/usr/lib/python3.14/ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize)
+  File "<unknown>", line 4
+    if isinstance(v,(np.ndarray,torch.Tensor)): print(k,type(v).__name__,tuple(v.shape), (v.flatten()[:6].tolist() if v.numel() if hasattr(v,'numel') else v.size else None))
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+
+```

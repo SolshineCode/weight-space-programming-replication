@@ -1,0 +1,17 @@
+Forward pass 2 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_2/",
+ "texts": 40,
+ "positions": "last",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]"
+ },
+ "s": 328.0
+}
+```
+Forward passes left: 8.

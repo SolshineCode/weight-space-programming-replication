@@ -1,0 +1,20 @@
+OUTPUT of Python run 22 of at most 300:
+```
+with boxed: 15 ; correct: 1
+('gsm8k_train_6213', 'cut', "''", '11', False)
+('gsm8k_train_332', 'cut', "''", '49200', False)
+('gsm8k_train_2124', 'cut', "''", '15', False)
+('gsm8k_train_3983', 'cut', "''", '54', False)
+('gsm8k_train_6802', 'cut', "''", '71', False)
+('gsm8k_train_2487', 'FIN', "''", '80', False)
+('gsm8k_train_4137', 'cut', "''", '15', False)
+('gsm8k_train_1142', 'cut', "''", '7', False)
+('gsm8k_train_2055', 'cut', "''", '288', False)
+('gsm8k_train_4365', 'cut', "''", '200', False)
+('gsm8k_train_5780', 'cut', "''", '1400', False)
+('math_train_algebra', 'FIN', "''", '20\\text{ miles', False)
+('math_train_interme', 'cut', "''", '13', False)
+('math_train_algebra', 'cut', "'0'", '0', True)
+('math_train_prealge', 'cut', "''", '4.5', False)
+
+```

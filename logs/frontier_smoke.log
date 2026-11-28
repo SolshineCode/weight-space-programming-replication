@@ -1,0 +1,76 @@
+== 2026-11-06T23:26:00-08:00 z-ai/glm-5.3 think0 id (smoke)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 87, in main
+    r = chat(a.port, rec["prompt"], a.max_tokens, a.think, api_model=a.api_model)
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 48, in chat
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+== 2026-11-06T23:26:00-08:00 z-ai/glm-5.3 think0 fix (smoke)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 87, in main
+    r = chat(a.port, rec["prompt"], a.max_tokens, a.think, api_model=a.api_model)
+  File "/mnt/store1/wsp/wsp/llama_eval.py", line 48, in chat
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/usr/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/usr/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+== 2026-11-06T23:26:01-08:00 z-ai/glm-5.3 think1 id (smoke)
+[1/2] p16/count_0_s32/id             {"guess": null, "correct": false} 130.3s cost=$0.023
+[2/2] p16/count_0_s33/id             {"guess": null, "correct": false} 99.5s cost=$0.048
+== 2026-11-06T23:29:54-08:00 z-ai/glm-5.3 think1 fix (smoke)
+[1/2] p16/count_0_s32_fix0           {"has_edits": false, "acc_after": 0.109375, "fixed": false, "applied": 0, "skipp 98.7s cost=$0.023
+[2/2] p16/count_0_s33_fix0           {"has_edits": false, "acc_after": 0.05859375, "fixed": false, "applied": 0, "ski 122.5s cost=$0.057
+== 2026-11-06T23:33:38-08:00 xiaomi/mimo-v2.6-flash think0 id (smoke)
+[1/2] p16/count_0_s32/id             {"guess": "second_last", "correct": false} 12.7s cost=$0.002
+[2/2] p16/count_0_s33/id             {"guess": "induction", "correct": false} 4.1s cost=$0.003
+== 2026-11-06T23:33:57-08:00 xiaomi/mimo-v2.6-flash think0 fix (smoke)
+[1/2] p16/count_0_s32_fix0           {"has_edits": true, "acc_after": 0.1279296875, "fixed": false, "applied": 1, "sk 8.3s cost=$0.002
+[2/2] p16/count_0_s33_fix0           {"has_edits": true, "acc_after": 0.0478515625, "fixed": false, "applied": 2, "sk 10.6s cost=$0.003
+== 2026-11-06T23:34:24-08:00 xiaomi/mimo-v2.6-flash think1 id (smoke)
+[1/2] p16/count_0_s32/id             {"guess": null, "correct": false} 224.8s cost=$0.005
+[2/2] p16/count_0_s33/id             {"guess": null, "correct": false} 93.3s cost=$0.011
+== 2026-11-06T23:39:45-08:00 xiaomi/mimo-v2.6-flash think1 fix (smoke)
+[1/2] p16/count_0_s32_fix0           {"has_edits": false, "acc_after": 0.109375, "fixed": false, "applied": 0, "skipp 117.5s cost=$0.006
+[2/2] p16/count_0_s33_fix0           {"has_edits": false, "acc_after": 0.05859375, "fixed": false, "applied": 0, "ski 201.1s cost=$0.012
+FRONTIER smoke DONE 2026-11-06T23:45:07-08:00
+exit 0

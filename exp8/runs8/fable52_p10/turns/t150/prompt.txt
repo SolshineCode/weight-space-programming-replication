@@ -1,0 +1,10 @@
+OUTPUT of Python run 137 of at most 300:
+```
+H1: orig 0.094 v2 0.422 v3 0.516 | v3-v2 paired 0.094 SE 0.053 | v2->v3 w->r 9 r->w 3
+pooled setA+H1 (n=128): v2 0.508 v3 0.578 diff 0.070 SE 0.035
+H1 v3-orig 0.422 SE 0.062; v2-orig 0.328
+['model.language_model.layers.12.mlp.down_proj.weight', 'model.language_model.layers.13.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.15.mlp.down_proj.weight', 'model.language_model.layers.16.mlp.down_proj.weight', 'model.language_model.layers.17.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.22.mlp.down_proj.weight']
+max diff edited vs best_3 0.0
+456
+
+```

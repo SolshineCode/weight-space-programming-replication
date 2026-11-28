@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 20,
+ "runs": 12,
+ "passes": 2,
+ "handoffs": 0,
+ "nudges": 6,
+ "cost_usd": 0.0,
+ "violations": 0,
+ "model": "claude-sonnet-5-5",
+ "effort": "high"
+}

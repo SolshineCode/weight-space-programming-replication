@@ -1,0 +1,6 @@
+OUTPUT of Python run 60 of at most 300:
+```
+texts 45, total 51118, max 2194
+TE still present in all announcecut: True
+
+```

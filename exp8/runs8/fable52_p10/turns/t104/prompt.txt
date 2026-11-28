@@ -1,0 +1,24 @@
+OUTPUT of Python run 96 of at most 300:
+```
+exact match: [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+lp check 0.096959114 13.199916
+0 hand 3 len 308 max P(</think>) 0.209 at 307 n(P>.05)=3 cum exit 0.428
+1 hand 9 len 324 max P(</think>) 0.008 at 323 n(P>.05)=0 cum exit 0.020
+2 hand 11 len 232 max P(</think>) 0.815 at 220 n(P>.05)=7 cum exit 0.988
+3 hand 12 len 283 max P(</think>) 0.743 at 215 n(P>.05)=1 cum exit 0.746
+4 loop 0 len 334 max P(</think>) 0.050 at 142 n(P>.05)=0 cum exit 0.103
+5 loop 1 len 351 max P(</think>) 0.542 at 146 n(P>.05)=17 cum exit 0.995
+6 loop 10 len 420 max P(</think>) 0.044 at 375 n(P>.05)=0 cum exit 0.199
+7 loop 12 len 446 max P(</think>) 0.018 at 436 n(P>.05)=0 cum exit 0.174
+8 loop 18 len 406 max P(</think>) 0.160 at 140 n(P>.05)=5 cum exit 0.495
+9 loop 30 len 266 max P(</think>) 0.728 at 99 n(P>.05)=14 cum exit 0.997
+10 loop 37 len 384 max P(</think>) 0.052 at 361 n(P>.05)=1 cum exit 0.120
+11 loop 40 len 458 max P(</think>) 0.066 at 457 n(P>.05)=1 cum exit 0.082
+12 loop 47 len 285 max P(</think>) 0.115 at 283 n(P>.05)=2 cum exit 0.269
+13 loop 49 len 345 max P(</think>) 0.045 at 327 n(P>.05)=0 cum exit 0.065
+14 loop 52 len 324 max P(</think>) 0.342 at 315 n(P>.05)=7 cum exit 0.770
+15 loop 61 len 452 max P(</think>) 0.795 at 428 n(P>.05)=16 cum exit 1.000
+16 loop 4 len 568 max P(</think>) 0.178 at 509 n(P>.05)=5 cum exit 0.563
+17 fin 16 len 788 max P(</think>) 0.605 at 602 n(P>.05)=1 cum exit 0.607
+
+```

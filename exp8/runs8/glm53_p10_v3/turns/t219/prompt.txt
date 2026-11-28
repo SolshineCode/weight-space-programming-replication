@@ -1,0 +1,10 @@
+OUTPUT of Python run 190 of at most 300:
+```
+layer 0 best cos: 0.25 at pos 1
+layer 19 best cos: 0.189 at pos 0
+layer 21 best cos: 0.319 at pos 0
+layer 22 best cos: 0.447 at pos 0
+layer 23 best cos: 0.63 at pos 0
+raw h23 best cos: 0.643
+
+```

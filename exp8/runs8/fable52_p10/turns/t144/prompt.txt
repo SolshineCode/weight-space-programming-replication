@@ -1,0 +1,6 @@
+OUTPUT of Python run 132 of at most 300:
+```
+['spec', 'v1', 'coef', 'h24_v1', 'ids_special', 'min_norm_dir', 'uF', 'exitvec']
+<class 'dict'> ['beta', 'K', 'cands', 'v1', 'rms_fin']
+
+```

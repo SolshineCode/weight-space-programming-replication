@@ -1,0 +1,6 @@
+OUTPUT of Python run 94 of at most 300:
+```
+117 7705 111 MB est 239.376384 True
+35195
+
+```

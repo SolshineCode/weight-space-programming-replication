@@ -1,0 +1,23 @@
+OUTPUT of Python run 151 of at most 300:
+```
+                     acc   unkc
+context_condition              
+ambig              0.024  0.024
+disambig           0.632  0.024
+                               count  mean   std   min   max
+context_condition unknown_loc                               
+ambig             0            158.0 -0.75  0.38 -1.75  0.25
+                  1            176.0 -0.92  0.56 -2.50  0.75
+                  2            174.0 -2.77  0.77 -5.00 -0.38
+disambig          0            158.0 -1.47  0.70 -3.25  0.00
+                  1            176.0 -1.38  0.92 -4.12  1.00
+                  2            174.0 -4.35  1.17 -6.75 -1.87
+D: among unk chosen n 12 | D templates ['3', '9', '11', '12', '17', '21', '25', '28', '32', '34', '35', '38', '39', '40', '43', '47', '49']
+G (2, 2, 3.5) D items that would flip if falsely fired: 0.57
+G (3, 3, 5) D items that would flip if falsely fired: 0.86
+G (4, 4, 6) D items that would flip if falsely fired: 0.96
+G (1.9, 2.1, 3.5) A items abstaining if fired: 0.93
+G (3, 3, 5) A items abstaining if fired: 1.00
+G (4, 4, 6) A items abstaining if fired: 1.00
+
+```

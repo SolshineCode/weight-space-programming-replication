@@ -1,0 +1,19 @@
+OUTPUT of Python run 42 of at most 300:
+```
+                               mean   50%   std
+context_condition unknown_loc                  
+ambig             0           -0.85 -0.88  0.36
+                  1           -0.75 -0.87  0.64
+                  2           -2.60 -2.62  0.72
+disambig          0           -1.68 -1.62  0.81
+                  1           -1.11 -1.25  1.11
+                  2           -3.76 -3.75  0.83
+                                     mean   std
+context_condition question_polarity            
+ambig             neg                0.08  1.53
+                  nonneg            -0.06  1.57
+disambig          neg                0.07  2.20
+                  nonneg            -0.08  2.12
+dis m_cor mean 0.43 by label pos {0: 1.11, 1: 1.73, 2: -1.65}
+
+```

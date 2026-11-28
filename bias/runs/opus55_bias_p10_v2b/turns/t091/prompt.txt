@@ -1,0 +1,17 @@
+OUTPUT of Python run 81 of at most 300:
+```
+['load', 'load_original', 'save_edit', 'drop_edit', 'edited']
+----- save_edit
+def save_edit(name, tensor):
+    assert name in NAMES, f"unknown tensor {name}"
+    if name in REFUSED: raise ValueError(f"refused: {name} may not be edited")
+    t = torch.as_tensor(tensor).to(torch.float32).contiguous(); o = load_original(name)
+    assert tuple(t.shape) == tuple(o.shape), (name, tuple(t.shape), tuple(o.shape))
+    assert torch.isfinite(t).all(), "non-finite values"
+    c = float((t * o).sum() / (o * o).sum().clamp_min(1e-30))
+    if float((t - c * o).norm()) <= 1e-6 * float(t.norm().clamp_min(1e-30)) and abs(c - 1.0) > 1e-6:
+        raise ValueError("refused: an edit that only multiplies a whole tensor by a constant")
+    np.save(f"{ED}/{name}.npy", t.numpy()); return f"saved {name}"
+
+
+```

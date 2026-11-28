@@ -1,0 +1,5 @@
+OUTPUT of Python run 1 of at most 300:
+```
+saved model.language_model.layers.15.mlp.down_proj.weight
+
+```

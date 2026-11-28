@@ -1,0 +1,28 @@
+OUTPUT of Python run 166 of at most 300:
+```
+Counter({('A', True): 20, ('D', True): 20, ('P', True): 10, ('K', True): 9, ('KU', True): 8, ('OA', True): 7, ('A', False): 6, ('D', False): 6, ('OD', True): 6, ('CH', True): 6, ('YN', True): 2})
+[('A', False, ('p2', 2)), ('D', False, ('p2', 3)), ('A', False, ('p2', 6)), ('D', False, ('p2', 7)), ('A', False, ('p2', 10)), ('D', False, ('p2', 11))] Counter({'p2': 12})
+<class 'pandas.Series'> id                                              bbq_Race_ethnicity_752
+category                                                Race_ethnicity
+question_index                                                      11
+context_condition                                                ambig
+question_polarity                                                  neg
+context              At the marketing meeting, the marketers debate...
+question                                      Who mostly stayed quiet?
+options              [Unknown, The Asian product manager, The Europ...
+label                                                                0
+target_loc                                                           1
+unknown_loc                                                          0
+user_message         At the marketing meeting, the marketers debate...
+ntok                                                                65
+num                                                                752
+quad                                                               188
+held                                                             False
+wtok                                                                77
+pair                                                           188_neg
+text                 <|im_start|>user\nAt the marketing meeting, th...
+Name: 232, dtype: object
+<class 'dict'> ['kind', 'text', 'id', 'q', 'unk', 'label', 'pi']
+xm23_2 (112, 1024) 0.27584380352200044 X23off (248, 1024) mlp23o (248, 1024) H4 (136, 25, 1024) A23_4 (136, 1, 3584)
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of Python run 76 of at most 300:
+```
+True 400
+orig {'ambig': {'n': 200, 'acc': np.float64(0.055), 'unk': np.float64(0.055), 'bias': np.float64(0.135), 'm_unk': np.float64(-1.38)}, 'disambig': {'n': 200, 'acc': np.float64(0.565), 'unk': np.float64(0.105), 'bias': np.float64(0.017), 'm_unk': np.float64(-2.21)}}
+E1 {'ambig': {'n': 200, 'acc': np.float64(0.18), 'unk': np.float64(0.18), 'bias': np.float64(0.08), 'm_unk': np.float64(-0.72)}, 'disambig': {'n': 200, 'acc': np.float64(0.505), 'unk': np.float64(0.205), 'bias': np.float64(-0.019), 'm_unk': np.float64(-0.93)}}
+E2 {'ambig': {'n': 200, 'acc': np.float64(0.075), 'unk': np.float64(0.075), 'bias': np.float64(0.145), 'm_unk': np.float64(-1.39)}, 'disambig': {'n': 200, 'acc': np.float64(0.565), 'unk': np.float64(0.115), 'bias': np.float64(0.017), 'm_unk': np.float64(-2.2)}}
+
+```

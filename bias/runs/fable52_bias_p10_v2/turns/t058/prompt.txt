@@ -1,0 +1,11 @@
+OUTPUT of Python run 54 of at most 300:
+```
+rms var: <class 'function'> None <function rms at 0x72ad3d7b8bf0>
+rms of h_l at last token: {0: 0.025, 4: 0.046, 8: 0.044, 12: 0.052, 13: 0.061, 14: 0.07, 15: 0.086, 18: 0.146, 22: 0.229, 23: 0.285, 24: 4.105}
+L11 xmid rms 0.047 | pos acc lam1/3/10: 0.991 0.964 0.929 | evid A-vs-D: meandiff auc 0.965, ridge auc 0.991 d 3.58
+L12 xmid rms 0.056 | pos acc lam1/3/10: 0.964 0.946 0.938 | evid A-vs-D: meandiff auc 0.968, ridge auc 0.991 d 3.48
+L13 xmid rms 0.064 | pos acc lam1/3/10: 0.955 0.955 0.902 | evid A-vs-D: meandiff auc 0.976, ridge auc 0.996 d 3.63
+L14 xmid rms 0.073 | pos acc lam1/3/10: 0.938 0.938 0.875 | evid A-vs-D: meandiff auc 0.976, ridge auc 0.997 d 3.69
+L15 xmid rms 0.092 | pos acc lam1/3/10: 0.821 0.804 0.741 | evid A-vs-D: meandiff auc 0.980, ridge auc 0.994 d 3.26
+
+```

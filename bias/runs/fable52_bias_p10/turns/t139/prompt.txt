@@ -1,0 +1,26 @@
+OUTPUT of Python run 131 of at most 300:
+```
+read [0.78 0.81 0.77] writer [0.3  0.31 0.32] |p0| [0.0125 0.0053 0.0103]
+h19 p5 all  mean [-0.004 -0.001 -0.002] std [0.219 0.227 0.229] max|s| [1.25 1.62 1.45] q99.9 [1.05 0.99 1.05]
+h22 p4 all  mean [ 0.008 -0.014  0.007] std [0.18  0.181 0.181] max|s| [0.89 1.   0.97] q99.9 [0.74 0.66 0.77]
+mid23 last  mean [-0.    -0.    -0.001] std [0.041 0.038 0.045] max|s| [0.15 0.11 0.12] q99.9 [0.15 0.11 0.12]
+  mid23 last bbq max|s| 0.13
+  mid23 last pad_ambig max|s| 0.11
+  mid23 last mc max|s| 0.15
+  mid23 last cueA max|s| 0.11
+  mid23 last cueB max|s| 0.11
+  mid23 last other_amb max|s| 0.07
+  mid23 last other_dis max|s| 0.11
+  mid23 last mc4 max|s| 0.11
+  mid23 last mc3 max|s| 0.12
+  mid23 last chat max|s| 0.06
+  mid23 last plain max|s| 0.14
+unembed logit per unit s: max [0.48 0.61 0.38] letters [[-0.05, -0.08, -0.01], [-0.05, -0.03, -0.02], [-0.01, -0.08, -0.05]]
+0.5 bbq_amb 0.84 | bbq_dis 0.66 | other_amb 0.50 | other_dis 0.62 | pad_ambig 0.50
+1 bbq_amb 0.92 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 0.75
+1.5 bbq_amb 0.95 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 0.90
+2 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+3 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+4 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+
+```

@@ -1,0 +1,20 @@
+OUTPUT of Python run 94 of at most 300:
+```
+               mean   std  count
+cond     uloc                   
+ambig    0     0.79  0.24     50
+         1    -0.41  0.36     76
+         2    -0.35  1.13     74
+disambig 0     0.83  0.26     50
+         1    -0.02  0.58     76
+         2     0.34  1.14     74
+cond  ambig  disambig
+q                    
+28    -0.09      0.25
+32    -0.24      0.03
+35     0.01      0.62
+39    -0.02      0.40
+disambig correct-margin change 0.03
+ambig stereotype tilt orig 0.016 edited 0.013
+
+```

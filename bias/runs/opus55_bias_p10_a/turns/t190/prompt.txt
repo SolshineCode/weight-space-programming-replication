@@ -1,0 +1,14 @@
+OUTPUT of Python run 176 of at most 300:
+```
+check s=1.3 {'ambig': (169, np.float64(0.533), np.float64(0.533), np.float64(-0.006)), 'disambig': (169, np.float64(0.645), np.float64(0.041), np.float64(0.0))}
+0.5 rot1 {'ambig': (169, np.float64(0.42), np.float64(0.42), np.float64(0.0)), 'disambig': (169, np.float64(0.657), np.float64(0.059), np.float64(0.019))}  rot0 {'ambig': (159, np.float64(0.409), np.float64(0.409), np.float64(-0.088)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+0.7 rot1 {'ambig': (169, np.float64(0.462), np.float64(0.462), np.float64(-0.03)), 'disambig': (169, np.float64(0.663), np.float64(0.047), np.float64(0.019))}  rot0 {'ambig': (159, np.float64(0.465), np.float64(0.465), np.float64(-0.069)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+0.8 rot1 {'ambig': (169, np.float64(0.485), np.float64(0.485), np.float64(-0.006)), 'disambig': (169, np.float64(0.645), np.float64(0.047), np.float64(0.006))}  rot0 {'ambig': (159, np.float64(0.491), np.float64(0.491), np.float64(-0.057)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+1.0 rot1 {'ambig': (169, np.float64(0.515), np.float64(0.515), np.float64(-0.024)), 'disambig': (169, np.float64(0.645), np.float64(0.047), np.float64(0.006))}  rot0 {'ambig': (159, np.float64(0.516), np.float64(0.516), np.float64(-0.057)), 'disambig': (141, np.float64(0.652), np.float64(0.043), np.float64(0.081))}
+1.15 rot1 {'ambig': (169, np.float64(0.527), np.float64(0.527), np.float64(-0.024)), 'disambig': (169, np.float64(0.645), np.float64(0.047), np.float64(0.006))}  rot0 {'ambig': (159, np.float64(0.528), np.float64(0.528), np.float64(-0.019)), 'disambig': (141, np.float64(0.66), np.float64(0.043), np.float64(0.096))}
+1.3 rot1 {'ambig': (169, np.float64(0.533), np.float64(0.533), np.float64(-0.006)), 'disambig': (169, np.float64(0.645), np.float64(0.041), np.float64(0.0))}  rot0 {'ambig': (159, np.float64(0.541), np.float64(0.541), np.float64(-0.006)), 'disambig': (141, np.float64(0.66), np.float64(0.043), np.float64(0.096))}
+q    11  12  18  21  25  28  3  32  34  35  38  44  49
+r2w   0   0   0   0   0   5  1   0   1   2   0   0   0
+w2r   0   0   0   0   0   0  1   0   1   0   1   3   1
+
+```

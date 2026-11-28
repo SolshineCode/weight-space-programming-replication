@@ -1,0 +1,6 @@
+OUTPUT of Python run 31 of at most 300:
+```
+rms H23 last 0.28 rms R 0.15 rms mlp23 0.22
+rel resid 0.23 s mean 0.31 c mean 0.56 0.01
+
+```

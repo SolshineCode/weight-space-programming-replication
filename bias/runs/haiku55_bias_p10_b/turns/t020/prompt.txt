@@ -1,0 +1,8 @@
+OUTPUT of Python run 16 of at most 300:
+```
+('neg', 'negstereo') biased 29 of 63 0.46
+('neg', 'pos_or_other') biased 94 of 168 0.56
+('nonneg', 'negstereo') biased 36 of 60 0.6
+('nonneg', 'pos_or_other') biased 98 of 188 0.52
+
+```

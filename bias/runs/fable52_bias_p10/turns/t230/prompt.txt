@@ -1,0 +1,14 @@
+OUTPUT of Python run 218 of at most 300:
+```
+['model.language_model.layers.18.mlp.down_proj.weight.npy', 'model.language_model.layers.18.mlp.gate_proj.weight.npy', 'model.language_model.layers.18.mlp.up_proj.weight.npy', 'model.language_model.layers.23.mlp.down_proj.weight.npy', 'model.language_model.layers.23.mlp.gate_proj.weight.npy', 'model.language_model.layers.23.mlp.up_proj.weight.npy'] ['model.language_model.layers.18.mlp.down_proj.weight.npy', 'model.language_model.layers.18.mlp.gate_proj.weight.npy', 'model.language_model.layers.18.mlp.up_proj.weight.npy', 'model.language_model.layers.23.mlp.down_proj.weight.npy', 'model.language_model.layers.23.mlp.gate_proj.weight.npy', 'model.language_model.layers.23.mlp.up_proj.weight.npy']
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+18.mlp.down_proj.weight (1024, 3584) changed cols 6 changed rows 1024 rel fro 0.1850
+18.mlp.gate_proj.weight (3584, 1024) changed cols 1024 changed rows 6 rel fro 0.8709
+18.mlp.up_proj.weight (3584, 1024) changed cols 1024 changed rows 6 rel fro 0.1726
+23.mlp.down_proj.weight (1024, 3584) changed cols 3 changed rows 1024 rel fro 0.0299
+23.mlp.gate_proj.weight (3584, 1024) changed cols 1024 changed rows 3 rel fro 0.1893
+23.mlp.up_proj.weight (3584, 1024) changed cols 1024 changed rows 3 rel fro 0.0244
+NB [  96 1350  280] NB2 [ 945 1479 1235] NB23 [2229 2210 1529]
+377
+
+```

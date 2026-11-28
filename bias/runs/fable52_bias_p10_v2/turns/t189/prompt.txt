@@ -1,0 +1,11 @@
+OUTPUT of Python run 180 of at most 300:
+```
+ambig unk@ 0 n 158 quantiles 10/25/50/75/90/97: [-1.25 -1.   -0.75 -0.5  -0.25 -0.12] min -1.75 
+ambig unk@ 1 n 176 quantiles 10/25/50/75/90/97: [-1.62 -1.25 -0.88 -0.62 -0.25  0.12] min -2.50 
+ambig unk@ 2 n 174 quantiles 10/25/50/75/90/97: [-3.75 -3.22 -2.75 -2.38 -1.88 -1.35] min -5.00 
+disambig unk@ 0 n 158 quantiles 10/25/50/75/90/97: [-2.5  -1.88 -1.5  -1.   -0.5  -0.25] min -3.25 | unk-correct median -1.00
+disambig unk@ 1 n 176 quantiles 10/25/50/75/90/97: [-2.38 -2.   -1.31 -0.75 -0.25  0.25] min -4.12 | unk-correct median -0.87
+disambig unk@ 2 n 174 quantiles 10/25/50/75/90/97: [-5.88 -5.25 -4.19 -3.62 -2.75 -2.15] min -6.75 | unk-correct median -4.12
+acc by cond: {'ambig': 0.024, 'disambig': 0.632}
+
+```

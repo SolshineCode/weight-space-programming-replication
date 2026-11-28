@@ -1,0 +1,8 @@
+OUTPUT of Python run 132 of at most 300:
+```
+1+w23 min abs 1.0405273 d 0.14283521981835462
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+natural stage-2: gate preact mean -2.50 min -3.05 max 0.34; act max|.| 0.0262 -> max logit effect 0.011 nats
+row norms: gate 1.93 up 0.77 (orig median gate 0.57 up 0.35)
+
+```

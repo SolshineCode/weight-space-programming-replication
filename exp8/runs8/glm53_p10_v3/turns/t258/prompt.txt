@@ -1,0 +1,12 @@
+OUTPUT of Python run 228 of at most 300:
+```
+t89: ':**\n    *   **Goal:** Calculate the change Sally receives.'
+t123: '0 bill.\n\n2.  **Step-by-Step Calculation:**'
+t137: '\n    *   Total Cost = $3 \\times 3$.'
+t151: '\n    *   $3 \\times 3 = 9$.'
+t165: '\n    *   So, she spent $9 on the frames.'
+t189: ' $9 = $11$.\n\n3.  **Verification:**'
+t220: '. $20 - 9 = 11$. Correct.'
+t231: '$. Correct.\n    *   The change is $11.'
+
+```

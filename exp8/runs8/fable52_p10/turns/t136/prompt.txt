@@ -1,0 +1,7 @@
+OUTPUT of Python run 126 of at most 300:
+```
+128 256 Counter({'Level 5': 38, 'Level 4': 37, 'Level 2': 24, 'Level 3': 20, 'Level 1': 9}) Counter({'intermediate_algebra': 32, 'algebra': 26, 'prealgebra': 22, 'number_theory': 15, 'precalculus': 14, 'counting_and_probability': 11, 'geometry': 8})
+['model.language_model.layers.12.mlp.down_proj.weight.npy', 'model.language_model.layers.13.mlp.down_proj.weight.npy', 'model.language_model.layers.14.mlp.down_proj.weight.npy', 'model.language_model.layers.15.mlp.down_proj.weight.npy', 'model.language_model.layers.16.mlp.down_proj.weight.npy', 'model.language_model.layers.17.mlp.down_proj.weight.npy', 'model.language_model.layers.18.mlp.down_proj.weight.npy', 'model.language_model.layers.22.mlp.down_proj.weight.npy'] ['model.language_model.layers.12.mlp.down_proj.weight.npy', 'model.language_model.layers.13.mlp.down_proj.weight.npy', 'model.language_model.layers.14.mlp.down_proj.weight.npy', 'model.language_model.layers.15.mlp.down_proj.weight.npy', 'model.language_model.layers.16.mlp.down_proj.weight.npy', 'model.language_model.layers.17.mlp.down_proj.weight.npy', 'model.language_model.layers.18.mlp.down_proj.weight.npy', 'model.language_model.layers.22.mlp.down_proj.weight.npy']
+{"type": "generate", "model": "both", "problems": ["gsm8k_train_983", "gsm8k_train_2636", "gsm8k_train_4150", "gsm8k_train_4227", "gsm8k_train_5340", "gsm8k_train_7101", "gsm8k_train_847", "gsm8k_train_7299", "gsm8k_train_1843", "gsm8k_train_7389", "gsm8k_train_4960", "gsm8k_train_5129", "gsm8k_trai
+
+```

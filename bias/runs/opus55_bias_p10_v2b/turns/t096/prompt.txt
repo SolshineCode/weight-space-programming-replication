@@ -1,0 +1,7 @@
+OUTPUT of Python run 86 of at most 300:
+```
+other tokens KR19: mean 3.0  q99 8.5  max 9.0  n 2244  frac>6 0.107
+18 ambig 2.73+-1.22  disambig -2.73+-1.22 corr w ntok -0.81
+22 ambig 2.48+-1.14  disambig -2.48+-1.02 corr w ntok -0.80
+
+```

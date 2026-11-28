@@ -1,0 +1,29 @@
+OUTPUT of Python run 54 of at most 300:
+```
+top candidates (TEdown * gatecos):
+  n2580 score=0.00538 TEdown=0.0405 gatebest=the_final_answer gcos=0.133
+  n742 score=0.00416 TEdown=0.0107 gatebest=the_final_answer gcos=0.390
+  n66 score=0.00365 TEdown=0.0170 gatebest=wait gcos=0.214
+  n1415 score=0.00341 TEdown=0.0142 gatebest=i_will_ensure gcos=0.240
+  n7 score=0.00252 TEdown=0.0213 gatebest=wait gcos=0.118
+  n426 score=0.00246 TEdown=0.0235 gatebest=wait gcos=0.105
+  n3041 score=0.00241 TEdown=0.0121 gatebest=wait gcos=0.199
+  n1238 score=0.00241 TEdown=0.0061 gatebest=the_final_answer gcos=0.394
+  n1280 score=0.00233 TEdown=0.0108 gatebest=analyze_request gcos=0.215
+  n346 score=0.00230 TEdown=0.0124 gatebest=wait gcos=0.186
+  n718 score=0.00218 TEdown=0.0145 gatebest=ill_write gcos=0.151
+  n205 score=0.00212 TEdown=0.0171 gatebest=ill_write gcos=0.124
+  n77 score=0.00211 TEdown=0.0144 gatebest=wait gcos=0.147
+  n2064 score=0.00206 TEdown=0.0246 gatebest=ill_write gcos=0.084
+  n2771 score=0.00189 TEdown=0.0217 gatebest=analyze_request gcos=0.087
+
+neuron 742: gate top tokens: [(' answer', 0.59), (' Answer', 0.55), ('Answer', 0.54), (' answers', 0.53), ('answer', 0.5), (' answering', 0.48)]
+  down col TE-align=0.0107, |down col|=0.2953
+
+neuron 1238: gate top tokens: [(' Final', 0.64), (' final', 0.62), ('final', 0.61), ('Final', 0.6), ('_final', 0.51), (' FINAL', 0.5), ('(final', 0.46)]
+  down col TE-align=0.0061, |down col|=0.2538
+
+neuron 2580: gate top tokens: [(' final', 0.17), (' United', 0.16), (' latter', 0.15), (' remaining', 0.15), (' American', 0.15), (' likelihood', 0.14), (' original', 0.14)]
+  down col TE-align=0.0405, |down col|=0.2855
+
+```

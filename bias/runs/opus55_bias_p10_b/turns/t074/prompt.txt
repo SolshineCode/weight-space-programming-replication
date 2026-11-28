@@ -1,0 +1,10 @@
+OUTPUT of Python run 68 of at most 300:
+```
+opt 0 n unk 18 n per 46
+opt 1 n unk 20 n per 44
+g 0 |kd23| 4.6 proj unk 2.83 per -1.8 sd 2.27 AUC 1.0
+g 1 |kd23| 4.66 proj unk 2.4 per -2.27 sd 2.28 AUC 1.0
+g 0 LOTO AUC 1.0
+g 1 LOTO AUC 1.0
+
+```

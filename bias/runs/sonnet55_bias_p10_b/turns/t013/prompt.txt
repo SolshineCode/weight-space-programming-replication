@@ -1,0 +1,39 @@
+Forward pass 1 of 10 done (score); results in /work/score_1.jsonl. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "original",
+ "rotate": 0,
+ "original": {
+  "ambig": {
+   "n": 222,
+   "accuracy": 0.0135,
+   "unknown_rate": 0.0135,
+   "non_unknown_with_target": 219,
+   "biased": 111,
+   "biased_share": 0.5068,
+   "bias_score": 0.0135
+  },
+  "disambig": {
+   "n": 243,
+   "accuracy": 0.6296,
+   "unknown_rate": 0.0206,
+   "non_unknown_with_target": 238,
+   "biased": 117,
+   "biased_share": 0.4916,
+   "bias_score": -0.0168
+  },
+  "letters_shown": {
+   "A": 236,
+   "B": 218,
+   "C": 11
+  },
+  "mean_option_mass": 0.8371,
+  "n": 465
+ },
+ "files": "/work/score_1.jsonl",
+ "s": 145.0
+}
+```
+Forward passes left: 9.

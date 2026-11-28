@@ -1,0 +1,14 @@
+OUTPUT of Python run 111 of at most 300:
+```
+25 p 24 on 4309 PRE:  apples.\n    *   If she buys 4 apples, she needs to buy 4 apples.\n    *   If she buys 3 apples, she needs to buy 3 apples.\n    *   If she buys 2 apples, she needs to buy 2 apples.\n    *   If she buys 1 apple, she needs to buy 1 apple.\n    *   If she buys 0 apples, she needs to buy 0 apples.\n    *   Why would she buy 1 apple?\n   
+   CYC: '?\n    *   Why does she buy 0 apples?\n    *   Why does she buy 1 apple?\n    *   Why does she buy 0 apples?\n    *   Why does she buy 1 apple'
+44 p 16 on 5110 PRE:  No, "sit in a row" implies occupying them.\n    *   Maybe the question implies that the 4 people are indistinguishable?\n    *   If so, we just count the number of ways to choose 4 chairs out of 5.\n    *   If the chairs are distinct, we choose 4 chairs.\n    *   If the chairs are not distinct, we just arrange 4 people.\n    *   If 
+   CYC: '.\n    *   If the chairs are distinct, we choose 4 chairs.\n    *   If the chairs are distinct, we choose 4 chairs'
+33 MID: 1, 5835, 5839, 5843, 5847, 5851, 5855, 5859, 5863, 5867, 5871, 5875, 5879, 5883, 5887, 589
+   END: 5947, 15951, 15955, 15959, 15963, 15967, 15971, 15975, 15979, 15983, 15987, 15991, 15995, 15999, 16003, 16007,
+39 MID: 523_6$ is 5.\n    *   Sum of digits of $524_6$ is 6.\n    *   Sum of digits of $525_6$ is 7.\n    *   Sum of digits of $526_6$ is 8.\n    *   Sum of digits of $527_6$ is 9.\n    *  
+   END: 6$ is 3.\n    *   Sum of digits of $1372_6$ is 4.\n    *   Sum of digits of $1373_6$ is 5.\n    *   Sum of digits of $1374_6$ is 6.\n    *   Sum of digits of $1375_6$ is 7.\n    *   Sum of digits of $1376_6$ is 8.\n    *  
+40 MID: +\sqrt{323362}} \approx 122.43$.\n$\sqrt{321+\sqrt{325482}} \approx 122.81$.\n$\sqrt{322+\sqrt{327602}} \approx 123.19$.\n$\sqrt{323+\sqrt{329722
+   END: 26+\sqrt{1670322}} \approx 351.31$.\n$\sqrt{927+\sqrt{1672562}} \approx 351.69$.\n$\sqrt{928+\sqrt{1674802}} \approx 352.07$.\n$\sqrt{929+\sqrt{1677042}} \approx 352.45$.\n$\sqrt
+
+```

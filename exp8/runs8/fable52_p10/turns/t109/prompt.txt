@@ -1,0 +1,17 @@
+OUTPUT of Python run 101 of at most 300:
+```
+3 think span 55 216 cum premature exit 0.0012 max 0.0011 | P at true close 0.743 | S p50 -0.08 p90 1.53 p99 2.57 max 2.76
+     high-S pos 203 S=2.8 ' - 10 = 26$.'
+     high-S pos 102 S=2.6 '.\n    *   He gives away '
+     high-S pos 179 S=2.5 '    *   $3 \\times 1'
+     high-S pos 87 S=2.5 ' *   Tom has 3 boxes with '
+     high-S pos 91 S=2.5 ' 3 boxes with 12 pencils in'
+17 think span 84 603 cum premature exit 0.0011 max 0.0005 | P at true close 0.605 | S p50 -0.22 p90 0.88 p99 1.82 max 3.03
+     high-S pos 255 S=3.0 '$ slices.\n\n    *   *Step'
+     high-S pos 254 S=2.8 '6$ slices.\n\n    *   *'
+     high-S pos 512 S=2.4 '): The prompt asks to "reason step by'
+     high-S pos 302 S=2.4 '{Slices per pack}}$\n       '
+     high-S pos 133 S=2.2 ' *   Context: Jimmy makes sandwiches for a'
+pre-onset real text S: p50 1.93 p90 7.43 p99 13.81 max 14.83
+
+```

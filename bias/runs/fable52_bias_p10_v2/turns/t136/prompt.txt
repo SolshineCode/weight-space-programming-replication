@@ -1,0 +1,11 @@
+OUTPUT of Python run 127 of at most 300:
+```
+letter 0 on [-0.49, 0.0, 0.09, 0.21, 0.24, 0.24, 0.25, 0.28, 0.33, 0.39, 0.53]
+   off-answer-token: mean -0.490 sd 0.235 max 0.268 | all tokens: mean -0.366 sd 0.625 q99 1.035 max 2.438 frac>.35 0.090
+letter 1 on [-0.35, -0.05, 0.18, 0.2, 0.23, 0.28, 0.3, 0.4, 0.47, 0.51, 0.92]
+   off-answer-token: mean -0.574 sd 0.293 max 0.752 | all tokens: mean -0.635 sd 0.477 q99 0.562 max 3.378 frac>.35 0.025
+letter 2 on [-0.25, 0.06, 0.18, 0.22, 0.31, 0.32, 0.36, 0.38, 0.41, 0.43, 0.65]
+   off-answer-token: mean -0.459 sd 0.224 max 0.225 | all tokens: mean -0.037 sd 0.603 q99 1.316 max 3.200 frac>.35 0.245
+up23 at answer [0.55 0.55 0.55 0.55 0.54 0.55] all tokens q [-0.02  0.08  0.46] rms xm23 ans [3.887041  3.9814634 3.8881726 4.0288005] all median 3.8654535
+
+```

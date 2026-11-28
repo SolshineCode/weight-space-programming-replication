@@ -1,0 +1,6 @@
+OUTPUT of Python run 183 of at most 300:
+```
+max err: 31.269974
+rel err: 0.79164493
+
+```

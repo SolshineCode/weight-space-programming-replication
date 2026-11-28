@@ -1,0 +1,11 @@
+OUTPUT of Python run 93 of at most 300:
+```
+eq ids: [28] | '9' ids: [24] | '3' ids: [18]
+first computation rows: {'T1': 294, 'T1c': 232, 'T2': 356, 'T3': 324, 'T4': 392, 'T5': 1158, 'T6': 775, 'T7': 476, 'T8': 333}
+T1 around 294 : ' \\boxed{11}.'
+T2 around 356 : ' \\boxed{80}.'
+T4 around 392 : "'s a straightforward subtraction problem\n"
+T5 around 1158 : '\n    If he started a'
+T6 around 775 : ' check:*\n        *   '
+
+```

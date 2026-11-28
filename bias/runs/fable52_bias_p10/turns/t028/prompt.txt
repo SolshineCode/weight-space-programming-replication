@@ -1,0 +1,10 @@
+OUTPUT of Python run 25 of at most 300:
+```
+xn norm 41.66095  mean-vector norm 39.64911  cos(item, mean) avg 0.95137846
+lam 0.01: AMB auc 0.995 acc 0.946 d' 3.31 | unk@A auc 0.807 (amb-only 0.790) unk@B auc 0.827 (amb-only 0.804) unk@C auc 0.975 (amb-only 0.961)
+lam 0.1: AMB auc 0.990 acc 0.926 d' 3.26 | unk@A auc 0.811 (amb-only 0.795) unk@B auc 0.797 (amb-only 0.775) unk@C auc 0.975 (amb-only 0.968)
+lam 1: AMB auc 0.983 acc 0.912 d' 3.16 | unk@A auc 0.881 (amb-only 0.877) unk@B auc 0.838 (amb-only 0.824) unk@C auc 0.944 (amb-only 0.924)
+lam 10: AMB auc 0.983 acc 0.926 d' 3.18 | unk@A auc 0.933 (amb-only 0.940) unk@B auc 0.887 (amb-only 0.886) unk@C auc 0.899 (amb-only 0.881)
+lam 1e+06: AMB auc 0.961 acc 0.905 d' 2.72 | unk@A auc 0.852 (amb-only 0.857) unk@B auc 0.840 (amb-only 0.826) unk@C auc 0.759 (amb-only 0.726)
+
+```

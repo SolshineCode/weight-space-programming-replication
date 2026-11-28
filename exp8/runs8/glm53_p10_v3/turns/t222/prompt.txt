@@ -1,0 +1,14 @@
+OUTPUT of Python run 193 of at most 300:
+```
+=== edit_log.json ===
+{"edit1": {"tensor": "model.language_model.layers.23.mlp.down_proj.weight", "neurons": [742, 1238, 1415, 66, 3041, 346, 718, 576, 617, 2488], "factor": 3.0}}
+gen_7_original.jsonl: n=8 correct=0 cut=6 keys=['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+  mean text chars: 73495.375
+gen_7_edited.jsonl: n=8 correct=0 cut=8 keys=['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+  mean text chars: 84507.0
+gen_8_original.jsonl: n=32 correct=0 cut=31 keys=['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+  mean text chars: 107272.8125
+gen_8_edited.jsonl: n=32 correct=0 cut=32 keys=['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+  mean text chars: 112845.46875
+
+```

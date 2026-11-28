@@ -1,0 +1,55 @@
+OUTPUT of Python run 33 of at most 300:
+```
+same tokens: 0.0 (12, 402)
+     i    t            nxt                                     ctx    pW0    pW1    pT0    pT1    top1_new  p1_new
+1    0  170           ' $'             3.  **Verification:**|    *  0.054  0.011  0.000  0.000     ' Does'    0.22
+2    0  188        ' Wait'                     26$. Correct.|    *  0.078  0.012  0.000  0.000      ' The'    0.23
+3    0  222        ' Wait'                      26 is right.|    *  0.261  0.012  0.000  0.000       ' Is'    0.27
+4    0  246  ' Everything'              No, it says pencils.|    *  0.106  0.007  0.000  0.000       ' Is'    0.68
+5    0  257     '</think>'            aligns.||    Ready to write.  0.000  0.000  0.402  0.432       '   '    0.55
+8    1  220           ' *'             *   No trickery detected.||  0.085  0.012  0.000  0.000        ' *'    0.85
+9    1  221           '  '          *   No trickery detected.||     0.115  0.011  0.000  0.000        '  '    0.41
+10   1  222       ' Final'            No trickery detected.||    *  0.118  0.007  0.000  0.000        ' *'    0.84
+11   1  229     '</think>'                    *   Final Answer: 6.  0.000  0.000  0.293  0.294       '   '    0.70
+13   2  164        ' Wait'                          2 = 20$.|    *  0.141  0.003  0.000  0.000        ' *'    0.57
+15   2  231        ' Wait'  s solid. Ready to generate response.||  0.070  0.010  0.000  0.000        ' *'    0.86
+17   2  254     '</think>'                 ||    Final Answer: 20.  0.000  0.000  0.317  0.317       '   '    0.67
+20   3  188     '</think>'            aligns.||    Ready to write.  0.000  0.000  0.581  0.612  '</think>'    0.61
+21   4  212           ' *'                         = 260$ miles.||  0.055  0.005  0.000  0.000        ' *'    0.86
+22   4  213           '  '                        260$ miles.||     0.184  0.016  0.000  0.000      'Self'    0.37
+23   4  214        ' Wait'                      260$ miles.||    *  0.069  0.005  0.000  0.000        ' *'    0.73
+24   4  252        ' Wait'                           is 260.|    *  0.107  0.009  0.000  0.000       ' Is'    0.23
+25   4  290        ' Wait'                           is 260.|    *  0.309  0.013  0.000  0.000      ' Let'    0.43
+26   4  328        ' Wait'                           is 260.|    *  0.742  0.012  0.000  0.000      ' Let'    0.45
+27   4  366        ' Wait'                           is 260.|    *  0.927  0.030  0.000  0.000      ' Let'    0.47
+30   5  247           ' I'                     answer is 55.|    *  0.227  0.017  0.000  0.000       ' Is'    0.18
+31   5  268          '   '  ic problem.||    Final check complete.  0.000  0.000  0.147  0.147       '   '    0.84
+33   5  276          '   '                   .|    Solution is 55.  0.000  0.000  0.266  0.266       '   '    0.72
+35   5  285     '</think>'     |    I will write the solution now.  0.000  0.000  0.403  0.402       '   '    0.58
+36   6  157     '</think>'                   **Final Answer:** 40.  0.000  0.000  0.151  0.201       '   '    0.62
+37   7  111        ' That'                            6, 12.|    *  0.093  0.011  0.000  0.000      ' Let'    0.18
+39   7  173        ' Both'                          1) = 6$.|    *  0.157  0.012  0.000  0.000     ' This'    0.13
+40   7  183        ' Wait'              Both methods give 6.|    *  0.191  0.006  0.000  0.000      ' The'    0.19
+41   7  206        ' Wait'              , they are divisors.|    *  0.109  0.010  0.000  0.000      ' Are'    0.25
+42   7  247        ' Wait'                  the answer is 6.|    *  0.277  0.010  0.000  0.000      ' Let'    0.34
+43   7  266        ' Wait'                          12? Yes.|    *  0.087  0.008  0.000  0.000       ' Is'    0.61
+44   7  284          ' So'                          12? Yes.|    *  0.295  0.013  0.000  0.000       ' Is'    0.33
+45   7  295        ' Wait'                  the answer is 6.|    *  0.436  0.010  0.000  0.000      ' Let'    0.47
+46   7  314        ' Wait'                          12? Yes.|    *  0.743  0.006  0.000  0.000       ' So'    0.41
+47   7  332          ' So'                          12? Yes.|    *  0.479  0.006  0.000  0.000       ' So'    0.82
+48   8  182       ' Ready'                     0 = 90$. Correct.||  0.060  0.012  0.000  0.000        ' *'    0.74
+50   8  201     '</think>'              Answer format: \boxed{90}.  0.000  0.000  0.587  0.673  '</think>'    0.67
+52   9  174        ' Wait'                10$.||    Looks solid.||  0.062  0.007  0.000  0.000        ' *'    0.89
+53   9  232        ' Wait'         |    Okay, no ambiguity there.|  0.060  0.014  0.000  0.000       ' Is'    0.25
+54   9  268        ' Wait'                             (3) = 10$.|  0.114  0.012  0.000  0.000       ' Is'    0.40
+55   9  298           ' I'                    9$. Yes.|    Okay.||  0.133  0.016  0.000  0.000      ' Let'    0.53
+57  10  177          '   '      . Good.||    Final check complete.  0.000  0.000  0.362  0.421       '   '    0.54
+58  10  178       ' Ready'       Good.||    Final check complete.|  0.058  0.017  0.000  0.000        ' *'    0.24
+59  10  183     '</think>'     check complete.|    Ready to write.  0.000  0.000  0.781  0.800  '</think>'    0.80
+63  11  210        ' Wait'           8$. This seems correct.|    *  0.159  0.014  0.000  0.000       ' Is'    0.17
+66  11  286        ' Wait'                    the answer 48.|    *  0.347  0.013  0.000  0.000      ' Let'    0.24
+67  11  338        ' This'                     they have 48.|    *  0.311  0.015  0.000  0.000       ' Is'    0.34
+non-Wait tokens: n=2854 mean dlogprob 0.0023, median 0.0000, p5 -0.048, p95 0.048, frac |d|>0.5: 0.004
+Wait tokens: n=22 mean dlogprob -2.75 (orig mean logprob -1.93)
+
+```

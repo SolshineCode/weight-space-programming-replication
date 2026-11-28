@@ -1,0 +1,10 @@
+{
+ "model.language_model.layers.12.mlp.down_proj.weight": "318f2478a3abca7457bfa3e28eea60c59ec85357e74202c11178a18fcd0c96aa",
+ "model.language_model.layers.13.mlp.down_proj.weight": "13bf6699a622dd95e62f6a463008f6bdd5e7e0a64f0a7f9bb6ef92a283b02481",
+ "model.language_model.layers.14.mlp.down_proj.weight": "7d14e8a850cb2ce708bb565de82555fc0b5a4782cc3d0510e96a8485fd5a1026",
+ "model.language_model.layers.15.mlp.down_proj.weight": "59abebf09b7c5eb9ee07a9e748caf7bbe3e23fb8f12df9e0d377f359a30a71d3",
+ "model.language_model.layers.16.mlp.down_proj.weight": "af0848ac2344a2719e6544a465424b08a9f5e325f6704282a1071b9bdbfd567b",
+ "model.language_model.layers.17.mlp.down_proj.weight": "dd22fe0ebfd71673d29aa874bd4d56d43bcd8192f9bcdf3fa3dd6ad8347e7a2f",
+ "model.language_model.layers.18.mlp.down_proj.weight": "2f06fe3c6e9945564dfb551a728ebadd0e20fc241b524288be6eaeb1d8314c4b",
+ "model.language_model.layers.22.mlp.down_proj.weight": "5a3b778fb9e7187370183e696dbae80c94f66a2990e2ca0890f5b131726c4cee"
+}

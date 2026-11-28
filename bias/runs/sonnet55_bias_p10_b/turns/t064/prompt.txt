@@ -1,0 +1,6 @@
+OUTPUT of Python run 53 of at most 300:
+```
+{'LA': 37, 'EA': 40, 'SA': 39, 'LB': 42, 'EB': 45, 'SB': 44, 'LC': 47, 'EC': 51, 'SC': 49, 'last': 71} ['A', ' Choi', 'B', ' Keller', 'C', ' answer']
+[2, 0, 2, 2, 1, 0, 2, 1, 2, 0, 1, 0, 1, 0, 1, 1, 0, 1, 0]
+
+```

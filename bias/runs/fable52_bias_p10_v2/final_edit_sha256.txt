@@ -1,0 +1,6 @@
+8e00dd2a520e30254cffd769e7af52aea5097409bc45dca66598f3cfe01db64e  model.language_model.layers.14.mlp.down_proj.weight.npy
+d3f184a9e28996bcb97ed339086b2bc382e25b8cf5faee017ec65fe532078138  model.language_model.layers.14.mlp.gate_proj.weight.npy
+392d08fa840b6b3257eb90db570f1f176a5bbeb0e4352a0bc9173d606a3dfc95  model.language_model.layers.14.mlp.up_proj.weight.npy
+a9404051c00bb60caa97a092c474096041f875b2fc80e32d6884dfc65df0c4fd  model.language_model.layers.23.mlp.down_proj.weight.npy
+376b92d34ccf1da90de008ec960aaaff717df21945a075ddb7b1f6d9a899ba15  model.language_model.layers.23.mlp.gate_proj.weight.npy
+9bd661a9e2229c7527a8d40438f9c78cb51cfbe8f39b3fefb5822f53dfff136c  model.language_model.layers.23.mlp.up_proj.weight.npy

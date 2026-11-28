@@ -1,0 +1,8 @@
+OUTPUT of Python run 25 of at most 300:
+```
+ambig corr(mu,ntok)=0.109  n=508  ntok mean 65.3 sd 8.3
+disambig corr(mu,ntok)=-0.135  n=508  ntok mean 102.2 sd 19.2
+OLS mu ~ 1 + ambig + ntok: beta [-1.4685  0.7782 -0.0049] t [-7.1  8.3 -2.5]
+with template FE: beta ambig 0.885 (t 6.8), ntok -0.0020 (t -0.6)
+
+```

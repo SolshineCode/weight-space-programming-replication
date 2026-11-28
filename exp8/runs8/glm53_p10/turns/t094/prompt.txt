@@ -1,0 +1,6 @@
+OUTPUT of Python run 68 of at most 300:
+```
+<class 'tokenizers.Tokenizer'>
+['add_special_tokens', 'add_tokens', 'async_decode_batch', 'async_encode', 'async_encode_batch', 'async_encode_batch_fast', 'decode', 'decode_batch', 'decoder', 'enable_padding', 'enable_truncation', 'encode', 'encode_batch', 'encode_batch_fast', 'encode_special_tokens', 'from_buffer', 'from_file', 'from_pretrained', 'from_str', 'get_added_tokens_decoder', 'get_vocab', 'get_vocab_size', 'id_to_token', 'model', 'no_padding', 'no_truncation', 'normalizer', 'num_special_tokens_to_add', 'padding', 'post_process', 'post_processor', 'pre_tokenizer', 'save', 'to_str', 'token_to_id', 'train', 'train_from_iterator', 'truncation']
+
+```

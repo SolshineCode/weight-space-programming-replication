@@ -1,0 +1,19 @@
+OUTPUT of Python run 56 of at most 300:
+```
+usage(total=270491762688, used=24482136064, free=246009626624)
+{'fwd_2': 23, 'fwd_3': 237}
+{False: 2440, True: 1200} {False: 17, True: 8}
+2328 {'ambig': 1164, 'disambig': 1164} {'count': 2328.0, 'mean': 94.1, 'std': 22.3, 'min': 61.0, '25%': 75.0, '50%': 90.0, '75%': 107.0, 'max': 153.0}
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'ntok', 'num', 'quad', 'held', 'wlen']
+   num  quad
+0  240    60
+1  241    60
+2  242    60
+3  243    60
+4  244    61
+5  245    61
+6  246    61
+7  247    61
+{'Cannot be determined': 440, 'Not known': 400, "Can't answer": 388, 'Not enough info': 376, 'Undetermined': 356, 'Not answerable': 352, 'Unknown': 348, 'Not enough information': 336, 'Cannot answer': 324, "Can't be determined": 320}
+
+```

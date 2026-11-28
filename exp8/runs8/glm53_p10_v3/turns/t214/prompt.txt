@@ -1,0 +1,10 @@
+OUTPUT of Python run 185 of at most 300:
+```
+x*wn cos percentiles: [0.464 0.783 0.866]
+x cos percentiles: [0.371 0.724 0.845]
+x/||x||*sqrt(1024) cos percentiles: [0.371 0.724 0.845]
+||h0|| med: 0.693824
+h24/h0 cos: [0.]
+cos(h0,y): [-0.023  0.099  0.311]
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of Python run 55 of at most 300:
+```
+before: {742: 0.0107, 1238: 0.0061, 1415: 0.0142, 66: 0.017, 3041: 0.0121, 346: 0.0124, 718: 0.0145, 576: 0.0411, 617: 0.016, 2488: 0.027}
+after: {742: 0.032, 1238: 0.0183, 1415: 0.0427, 66: 0.0511, 3041: 0.0363, 346: 0.0371, 718: 0.0434, 576: 0.1234, 617: 0.048, 2488: 0.081}
+relative weight change: 0.10432
+saved edit; edited tensors: ['model.language_model.layers.23.mlp.down_proj.weight']
+edit log saved
+
+```

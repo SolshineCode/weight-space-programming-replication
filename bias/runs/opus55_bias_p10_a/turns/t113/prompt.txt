@@ -1,0 +1,9 @@
+OUTPUT of Python run 104 of at most 300:
+```
+21 0.2 2.5
+22 0.23 2.7
+23 0.29 4.6
+24 4.09 27.3
+final norm w mean 3.3091516 Wn row norm [3.1616435 3.0339592 3.1187065] E row norm [0.7343224287033081]
+
+```

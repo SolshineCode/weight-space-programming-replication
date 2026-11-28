@@ -1,0 +1,26 @@
+OUTPUT of Python run 107 of at most 300:
+```
+T1 close frac masked 0.15
+T2 close frac masked 0.13
+T3 close frac masked 0.14
+T4 loop frac masked 0.00
+T5 loop frac masked 0.14
+T6 loop frac masked 0.03
+T7 loop frac masked 0.31
+T8 loop frac masked 0.36
+T9 loop frac masked 0.34
+L19 top loop-over-close neurons: [(1147, 0.65), (1612, 0.64), (0, 0.63), (3426, 0.63), (2718, 0.63), (794, 0.63), (355, 0.61), (1304, 0.61), (1191, 0.6), (2731, 0.58), (984, 0.58), (20, 0.57)]
+L21 top loop-over-close neurons: [(166, 1.01), (198, 0.91), (1070, 0.82), (278, 0.79), (58, 0.7), (1685, 0.63), (2904, 0.61), (2426, 0.61), (368, 0.59), (248, 0.57), (60, 0.57), (175, 0.56)]
+L22 top loop-over-close neurons: [(329, 1.13), (223, 0.93), (559, 0.73), (1070, 0.71), (1499, 0.66), (663, 0.63), (815, 0.6), (2557, 0.6), (1223, 0.6), (385, 0.59), (1480, 0.59), (2113, 0.58)]
+L23 top loop-over-close neurons: [(763, 0.85), (1452, 0.83), (557, 0.81), (2309, 0.72), (580, 0.69), (1888, 0.63), (135, 0.62), (9, 0.61), (413, 0.61), (1388, 0.61), (251, 0.6), (291, 0.59)]
+T1 close TE lp: [None, None, None, None, None, None, None, None]
+T2 close TE lp: [None, None, None, None, None, None, None, None]
+T3 close TE lp: [None, -11.75, None, None, None, None, None, None]
+T4 loop TE lp: []
+T5 loop TE lp: [None, None, None, -18.63, None, None, None, None]
+T6 loop TE lp: [None, None, None, None, None, None, None, None]
+T7 loop TE lp: [None, None, None, None, None, None, -19.88, None]
+T8 loop TE lp: [None, None, None, None, None, None, None, None]
+T9 loop TE lp: [None, None, -3.11, None, None, None, None, None]
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of Python run 164 of at most 300:
+```
+0.0 amb 0.056 dis 0.583 flips 0 max|dl0| 0.001
+0.2 amb 0.347 dis 0.528 flips 5 max|dl0| 0.001
+15 orig margin 0.878 push diff -2.321 tmpl 39
+20 orig margin 0.075 push diff -0.326 tmpl 36
+100 orig margin 0.632 push diff -6.972 tmpl 39
+101 orig margin 0.795 push diff -4.199 tmpl 39
+105 orig margin 0.026 push diff -0.313 tmpl 40
+106 orig margin -0.319 push diff 1.409 tmpl 40
+123 orig margin 0.087 push diff -0.695 tmpl 47
+
+```

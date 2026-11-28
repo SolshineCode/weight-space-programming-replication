@@ -1,0 +1,28 @@
+OUTPUT of Python run 84 of at most 300:
+```
+S DataFrame (960, 20) 
+L int  
+A DataFrame (1680, 16) 
+T DataFrame (420, 3) 
+TF DataFrame (56, 20) 
+M ndarray (3, 3) 
+LET list 3 int32
+S0 DataFrame (960, 17) 
+S3 dict 560 ['bbq_Race_ethnicity_480', 'bbq_Race_ethnicity_481', 'bbq_Race_ethnicity_482', 'bbq_Race_ethnicity_4
+O DataFrame (560, 17) 
+E Tensor torch.Size([248320, 1024]) 
+EL ndarray (3, 1024) 
+B ndarray (1024, 256) 
+R DataFrame (960, 9) 
+X ndarray (96, 1024) 
+Z ndarray (56, 1024) 
+C ndarray (256, 256) 
+L_ ndarray (127,) 
+T_ list 127 strother
+M_ dict 6 [np.str_('cu'), np.str_('letter'), np.str_('other'), np.str_('cp'), np.str_('np')]
+S1 dict 960 ['bbq_Race_ethnicity_480', 'bbq_Race_ethnicity_481', 'bbq_Race_ethnicity_482', 'bbq_Race_ethnicity_4
+EL_ ndarray (3, 1024) 
+OV ndarray (1024, 1024) 
+KZ tuple 2 ndarray(2828, 1024)
+
+```

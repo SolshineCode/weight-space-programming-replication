@@ -1,0 +1,46 @@
+OUTPUT of Python run 102 of at most 300:
+```
+--- fwd_11 files: ['topk_ids.npy', 'topk_logprobs.npy', 'meta.json', 'token_logprobs.npy']
+{
+ "texts": 2,
+ "max_len": 1,
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len]",
+  "topk_ids.npy": "topk_logprobs.npy"
+ }
+}
+--- fwd_12 files: ['mlp_act_23.npy', 'hidden_0.npy', 'hidden_21.npy', 'mlp_act_22.npy', 'hidden_22.npy', 'mlp_act_19.npy', 'mlp_act_21.npy', 'hidden_19.npy', 'topk_ids.npy', 'hidden_24.npy', 'topk_logprobs.npy', 'hidden_23.npy', 'meta.json', 'token_logprobs.npy']
+{
+ "texts": 9,
+ "max_len": 1158,
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len]",
+  "topk_ids.npy": "topk_logprobs.npy",
+  "hidden_0.npy": "float16 [texts,len,1024]",
+  "hidden_19.npy": "float16 [texts,len,1024]",
+  "hidden_21.npy": "float16 [texts,len,1024]",
+  "hidden_22.npy": "float16 [texts,len,1024]",
+  "hidden_23.npy": "float16 [texts,len,1024]",
+  "hidden_24.npy": "float16 [texts,len,1024]",
+  "mlp_act_19.npy": "float16 [texts,len,3584]",
+  "mlp_act_21.npy": "float16 [texts,len,3584]",
+  "mlp_act_22.npy": "float16 [texts,len,3584]",
+  "mlp_act_23.npy": "float16 [texts,len,3584]"
+ }
+}
+--- kernel vars of interest:
+A_loop Tensor torch.Size([14, 3584])
+NEGloop dict 2
+acts function 
+first_loop function 
+firstclose_pos function 
+logits function 
+loop_ids list 14
+loop_start int 
+mlp_gb float 
+mlp_scores dict 0
+shrink_loop function 
+stats function 
+tail_repeat_stats function 
+
+```

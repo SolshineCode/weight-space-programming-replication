@@ -1,0 +1,6 @@
+OUTPUT of Python run 32 of at most 300:
+```
+H22 pass2 vs pass3 last-pos max diff 0.0
+cos implied vs recon 0.748 0.766
+
+```

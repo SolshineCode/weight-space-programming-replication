@@ -1,0 +1,27 @@
+OUTPUT of Python run 122 of at most 300:
+```
+('gsm8k_train_1103', 'gsm8k', 0, False, 5056, 4517, False, 1, '    *   Looks solid.')
+('gsm8k_train_6595', 'gsm8k', 0, True, 32768, 16649, False, 1, '    *   Maybe "final" is a final answer?')
+('gsm8k_train_519', 'gsm8k', 0, False, 6525, 6236, False, 1, '    *   The final answer is 3285.')
+('gsm8k_train_3696', 'gsm8k', 0, False, 6006, 4715, False, 1, '    *   But the final answer should be the result.')
+('gsm8k_train_3120', 'gsm8k', 0, False, 6897, 6450, False, 1, '    Final Answer is 12.')
+('gsm8k_train_4995', 'gsm8k', 0, False, 7001, 6724, False, 1, '    *   State the final answer.')
+('gsm8k_train_6306', 'gsm8k', 0, False, 4008, 3453, False, 1, '    *   **Final Answer:** 24.5.')
+('gsm8k_train_17', 'gsm8k', 0, False, 16090, 15601, False, 1, "        *   But I'll stick with 49.")
+('gsm8k_train_2189', 'gsm8k', 0, False, 6698, 6342, False, 1, '    *   *Result:* 450 kg.')
+('math_train_geometr', 'math', 0, False, 31066, 27184, False, 2, '    So the answer is 60.')
+('math_train_number_', 'math', 0, False, 16666, 14506, False, 1, '    *   So the answer is $4443_6$.')
+('math_train_interme', 'math', 0, True, 32768, 12465, False, 1, "Let's try to see if $x_{100} = \\sqrt{100 + \\sqrt{1374}}$ is the final answer.")
+('math_train_geometr', 'math', 0, True, 32768, 4442, False, 1, '    *   The final answer is the vertices of the final final.')
+('math_train_countin', 'math', 0, True, 32768, 32768, True, 0, '        *   Basically, we need to find the number of multisets of size 6 (since $1+2+2+2+2')
+('math_train_interme', 'math', 0, True, 32768, 7723, False, 2, 'Final Answer is $1 + h(101)$.')
+('math_train_interme', 'math', 0, False, 11977, 9564, False, 2, 'Final answer: $f(x) = x^2 + 1$.')
+('math_train_countin', 'math', 0, False, 20580, 16361, False, 2, '    *   **Final Answer:** 105.')
+('math_train_interme', 'math', 0, False, 20107, 18456, False, 1, '    *   Looks good.')
+('math_train_countin', 'math', 0, False, 6245, 5560, False, 1, '                                                                                          ')
+('math_train_geometr', 'math', 0, False, 8434, 5083, False, 1, "    *   Let's assume the final side is $AB$.")
+('math_train_countin', 'math', 0, False, 7859, 6087, False, 1, '                *   Final Answer: \\boxed{21}.')
+('math_train_interme', 'math', 0, True, 32768, 8840, False, 2, 'So the final answer is $z_1+z_3 = z_2+z_4$.')
+('math_train_countin', 'math', 0, True, 32768, 8131, False, 1, "    *   Let's assume the question asks for the final answer.")
+
+```

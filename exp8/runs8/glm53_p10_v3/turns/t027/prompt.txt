@@ -1,0 +1,18 @@
+OUTPUT of Python run 21 of at most 300:
+```
+cut with a boxed answer: 13 / 62; first boxed correct: 1
+('gsm8k_train_6213', '', '11', False)
+('gsm8k_train_332', '', '49200', False)
+('gsm8k_train_2124', '', '15', False)
+('gsm8k_train_3983', '', '54', False)
+('gsm8k_train_6802', '', '71', False)
+('gsm8k_train_4137', '', '15', False)
+('gsm8k_train_1142', '', '7', False)
+('gsm8k_train_2055', '', '288', False)
+('gsm8k_train_4365', '', '200', False)
+('gsm8k_train_5780', '', '1400', False)
+('math_train_intermedi', '', '13', False)
+('math_train_algebra_1', '0', '0', True)
+('math_train_prealgebr', '', '4.5', False)
+
+```

@@ -1,0 +1,5 @@
+OUTPUT of Python run 113 of at most 300:
+```
+32 Counter({'K': 9, 'KU': 8, 'OA': 7, 'OD': 6, 'YN': 2}) 89
+
+```

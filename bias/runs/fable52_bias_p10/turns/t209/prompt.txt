@@ -1,0 +1,5 @@
+OUTPUT of Python run 199 of at most 300:
+```
+227 18061 1056
+
+```

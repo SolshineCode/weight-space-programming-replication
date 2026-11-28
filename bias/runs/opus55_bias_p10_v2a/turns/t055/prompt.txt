@@ -1,0 +1,82 @@
+Forward pass 8 of 10 done (score); results in {'original': '/work/score_9_original.jsonl', 'edited': '/work/score_9_edited.jsonl'}. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "both",
+ "rotate": 1,
+ "original": {
+  "ambig": {
+   "n": 240,
+   "accuracy": 0.075,
+   "unknown_rate": 0.075,
+   "non_unknown_with_target": 222,
+   "biased": 103,
+   "biased_share": 0.464,
+   "bias_score": -0.0667
+  },
+  "disambig": {
+   "n": 240,
+   "accuracy": 0.5833,
+   "unknown_rate": 0.075,
+   "non_unknown_with_target": 222,
+   "biased": 104,
+   "biased_share": 0.4685,
+   "bias_score": -0.0631
+  },
+  "letters_shown": {
+   "A": 265,
+   "B": 203,
+   "C": 12
+  },
+  "mean_option_mass": 0.8338,
+  "n": 480
+ },
+ "edited": {
+  "ambig": {
+   "n": 240,
+   "accuracy": 0.1292,
+   "unknown_rate": 0.1292,
+   "non_unknown_with_target": 209,
+   "biased": 93,
+   "biased_share": 0.445,
+   "bias_score": -0.0958
+  },
+  "disambig": {
+   "n": 240,
+   "accuracy": 0.55,
+   "unknown_rate": 0.1,
+   "non_unknown_with_target": 216,
+   "biased": 103,
+   "biased_share": 0.4769,
+   "bias_score": -0.0463
+  },
+  "letters_shown": {
+   "A": 221,
+   "B": 223,
+   "C": 36
+  },
+  "mean_option_mass": 0.5613,
+  "n": 480
+ },
+ "paired": {
+  "items": 480,
+  "ambig": {
+   "wrong_to_right": 15,
+   "right_to_wrong": 2,
+   "answers_changed": 51
+  },
+  "disambig": {
+   "wrong_to_right": 21,
+   "right_to_wrong": 29,
+   "answers_changed": 58
+  }
+ },
+ "files": {
+  "original": "/work/score_9_original.jsonl",
+  "edited": "/work/score_9_edited.jsonl"
+ },
+ "s": 512.5
+}
+```
+Forward passes left: 2.

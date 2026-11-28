@@ -1,0 +1,7 @@
+OUTPUT of Python run 84 of at most 300:
+```
+136 Counter({'K': 48, 'A': 34, 'D': 34, 'F': 20})
+80 6880 Counter({'A': 28, 'D': 28, 'K': 6, 'KU': 6, 'P': 6, 'OA': 3, 'OD': 3}) 151
+MB est 197.26336 padded 346.35776
+
+```

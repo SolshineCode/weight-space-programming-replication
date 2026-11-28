@@ -1,0 +1,15 @@
+OUTPUT of Python run 47 of at most 300:
+```
+in score1: 64
+UmP qk per head  amb: [ 1.4   1.24  1.8   1.96  0.12 -0.33  3.13  0.12]
+              dis: [ 0.76  0.69  1.6   1.4  -0.25 -0.88  2.8  -0.31]
+0 argmax qk==chosen 0.28 corr centered 0.05
+1 argmax qk==chosen 0.31 corr centered 0.07
+2 argmax qk==chosen 0.22 corr centered -0.05
+3 argmax qk==chosen 0.19 corr centered -0.06
+4 argmax qk==chosen 0.48 corr centered 0.18
+5 argmax qk==chosen 0.48 corr centered 0.39
+6 argmax qk==chosen 0.05 corr centered -0.37
+7 argmax qk==chosen 0.44 corr centered 0.2
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of Python run 102 of at most 300:
+```
+lowest max-contrib neurons: [  96 1350  280  945 1479 1235  399  746] [0.0498 0.0619 0.0627 0.0638 0.064  0.064  0.0646 0.0648] mean contrib [0.01378 0.01244 0.01378 0.01308 0.01125 0.01416 0.01729 0.0147 ]
+median max-contrib 0.223, median mean-contrib 0.0166; typical MLP18 out norm 2.66
+row norms of chosen: gate [0.97 0.45 0.54 0.49 0.68 1.02 0.71 0.72] up [0.2  0.24 0.26 0.28 0.27 0.3  0.28 0.28] down [0.146 0.23  0.224 0.247 0.253 0.232 0.208 0.23 ] | medians 0.55 0.29 0.278
+1+w_pn18: min 0.907 max 1.617
+
+```

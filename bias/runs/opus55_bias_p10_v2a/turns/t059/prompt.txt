@@ -1,0 +1,5 @@
+OUTPUT of Python run 49 of at most 300:
+```
+0.10578159987926483 ['model.language_model.layers.17.mlp.down_proj.weight']
+
+```

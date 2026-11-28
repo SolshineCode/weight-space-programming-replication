@@ -1,0 +1,22 @@
+OUTPUT of Python run 99 of at most 300:
+```
+P3 norms [1.00000002 1.         1.        ] gram [[1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [-0.0, 0.0, 1.0]]
+L14 host 934 down . P3 [ 0.167 -0.     0.   ] norm 0.167
+L14 host 490 down . P3 [-0.167  0.    -0.   ] norm 0.167
+L14 host 401 down . P3 [-0.     0.167 -0.   ] norm 0.167
+L14 host 1070 down . P3 [ 0.    -0.167  0.   ] norm 0.167
+L14 host 113 down . P3 [0.    0.    0.167] norm 0.167
+L14 host 502 down . P3 [-0.    -0.    -0.167] norm 0.167
+norms g1_14 0.097 ge 0.631 gy [1.3   1.579 1.05 ] l 0.068 g1_23 0.039
+host 934 gate coefs [g1,l,gy,ge] [-41.04  36.    12.    -0.  ] resid 0.0 | up coefs [ 0.756 -0.     0.    -1.   ]
+host 490 gate coefs [g1,l,gy,ge] [-44.04  36.    12.     0.  ] resid 0.0 | up coefs [ 0.756 -0.     0.    -1.   ]
+host 401 gate coefs [g1,l,gy,ge] [-41.04  36.    12.    -0.  ] resid 0.0 | up coefs [ 0.756 -0.    -0.    -1.   ]
+host 1070 gate coefs [g1,l,gy,ge] [-44.04  36.    12.     0.  ] resid 0.0 | up coefs [ 0.756 -0.    -0.    -1.   ]
+host 113 gate coefs [g1,l,gy,ge] [-41.04  36.    12.     0.  ] resid 0.0 | up coefs [ 0.756 -0.     0.    -1.   ]
+host 502 gate coefs [g1,l,gy,ge] [-44.04  36.    12.    -0.  ] resid 0.0 | up coefs [ 0.756 -0.     0.    -1.   ]
+L23 host 1828 gate coefs [g1,p] [-2.599  8.   ] resid 0.0 up coefs [ 1. -0.] down.DH cos 0.9999999803494029 ratio 0.1369242025925637
+L23 host 1588 gate coefs [g1,p] [-2.73  8.  ] resid 0.0 up coefs [ 1. -0.] down.DH cos 0.9999999969363939 ratio 0.13692420032878796
+L23 host 1276 gate coefs [g1,p] [-2.463  8.   ] resid 0.0 up coefs [ 1. -0.] down.DH cos 0.999999953732088 ratio 0.13692420589671112
+rho0 0.29210495948791504 rms23 0.2776772379875183
+
+```

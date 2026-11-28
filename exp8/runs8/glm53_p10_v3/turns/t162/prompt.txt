@@ -1,0 +1,12 @@
+OUTPUT of Python run 137 of at most 300:
+```
+== T4 around 'Wait': '<|im_start|>user\nSally bought 3 photogr'
+
+== T5 around 'Wait': "r of sessions completed or just the remaining work.\n    *   Wait, let's look at the phrasing again. "
+
+== T8 around 'Wait': 'y for $1.60.\n  \n...\n75.\n                                *   Wait, if he pays the bill, he has $0.75.'
+
+== T9 around 'Wait': 'ght a toy for $1.60.\n  \n...\n                            *   Wait, if he pays the bill, he has $0.75.'
+
+
+```

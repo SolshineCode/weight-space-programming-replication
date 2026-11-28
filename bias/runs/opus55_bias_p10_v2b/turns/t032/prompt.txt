@@ -1,0 +1,5 @@
+OUTPUT of Python run 27 of at most 300:
+```
+{'attention_bias': False, 'attention_dropout': 0.0, 'attn_output_gate': True, 'full_attention_interval': 4, 'head_dim': 256, 'layer_types': ['linear_attention', 'linear_attention', 'linear_attention', 'full_attention', 'linear_attention', 'linear_attention', 'linear_attention', 'full_attention', 'linear_attention', 'linear_attention', 'linear_attention', 'full_attention', 'linear_attention', 'linear_attention', 'linear_attention', 'full_attention', 'linear_attention', 'linear_attention', 'linear_attention', 'full_attention', 'linear_attention', 'linear_attention', 'linear_attention', 'full_attention'], 'linear_key_head_dim': 128, 'linear_num_key_heads': 16, 'linear_num_value_heads': 16, 'linear_value_head_dim': 128, 'num_attention_heads': 8, 'num_key_value_heads': 2, 'rms_norm_eps': 1e-06, 'rope_parameters': {'mrope_interleaved': True, 'mrope_section': [11, 11, 10], 'rope_type': 'default', 'rope_theta': 10000000, 'partial_rotary_factor': 0.25}}
+
+```

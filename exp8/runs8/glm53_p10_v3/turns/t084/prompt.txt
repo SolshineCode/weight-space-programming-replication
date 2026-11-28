@@ -1,0 +1,14 @@
+OUTPUT of Python run 68 of at most 300:
+```
+gen_7: n=8 acc 0.375->0.375 diff +0.000 (SE 0.189) w->r 1 r->w 1 cut 0.75->1.00 ntok 25129->32768
+  orig {'gsm8k': '0.38(n=8)'}
+  edit {'gsm8k': '0.38(n=8)'}
+gen_8: n=32 acc 0.000->0.000 diff +0.000 (SE 0.000) w->r 0 r->w 0 cut 0.97->1.00 ntok 31947->32768
+  orig {'gsm8k': '0.00(n=32)'}
+  edit {'gsm8k': '0.00(n=32)'}
+
+fwd_11 token_logprobs shape: (2, 1) finite frac: 1.0
+topk: (2, 1, 50) (2, 1, 50)
+{"texts": 2, "max_len": 1, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy"}}
+
+```

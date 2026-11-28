@@ -1,0 +1,8 @@
+OUTPUT of Python run 67 of at most 300:
+```
+kv 0 |dk| nonrot 15.12 rot 5.52, |k| 22.96
+   sep (d-prime) 16.07, min unk 7.79 max per -4.37
+kv 1 |dk| nonrot 15.00 rot 4.16, |k| 23.73
+   sep (d-prime) 26.48, min unk 7.79 max per -5.01
+
+```

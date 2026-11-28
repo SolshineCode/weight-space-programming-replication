@@ -1,0 +1,8 @@
+OUTPUT of Python run 34 of at most 300:
+```
+act998 orig -3.08 (edited-run act -3.08, but column zeroed)
+act573 orig -6.03 -> edited -3.94 ; act405 orig -0.82 -> -0.39
+direct Wait logit: 998 orig +3.01 -> 0 ; 573 orig -5.91 -> edited (x2 column) -7.73
+mean log P(Wait) at hi positions: orig -0.91 -> edited -4.43
+
+```

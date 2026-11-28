@@ -1,0 +1,36 @@
+OUTPUT of Python run 85 of at most 300:
+```
+T1 close gate: mean 2.03 max 5.74
+T2 close gate: mean 2.93 max 6.80
+T3 close gate: mean 2.24 max 7.03
+T4 close gate: mean 0.61 max 5.59
+T5 close gate: mean -0.26 max 1.67
+T6 close gate: mean 1.88 max 4.24
+T4 gate[20:50]: mean 0.18 max 5.86
+T5 gate[20:60]: mean -1.00 max 4.49
+T6 gate[20:60]: mean -0.94 max 2.64
+T1 gate[20:60]: mean 0.30 max 5.84
+T8 gate[240:330]: mean 0.29 max 6.44
+T7 gate[350:474]: mean 0.21 max 4.38
+beta 0 close TE logit: ['T1:21.8', 'T2:20.6', 'T3:21.3', 'T4:20.7']
+beta 2 close TE logit: ['T1:27.4', 'T2:27.0', 'T3:27.5', 'T4:26.3']
+beta 4 close TE logit: ['T1:32.3', 'T2:32.6', 'T3:32.9', 'T4:31.4']
+beta 6 close TE logit: ['T1:36.7', 'T2:37.5', 'T3:37.6', 'T4:35.8']
+beta 8 close TE logit: ['T1:40.5', 'T2:41.7', 'T3:41.7', 'T4:39.7']
+T1 close-region TE logit: [ 0.2 13.6 35.7 24.7 23.  12.5 -0.3 -4.3 -4.1 10.5  2.8 -0.7 15.  36.7]
+   first-30 TE logit max: 19.4 | mid max: 36.7
+   first-30 TE logit max: 19.6 | mid max: 33.0
+T2 close-region TE logit: [ 3.8  6.  16.5  9.5  5.9  8.6 23.5 17.6 10.  14.8  1.2 16.9 37.5]
+   first-30 TE logit max: 19.3 | mid max: 35.3
+T3 close-region TE logit: [-3.5 19.8  7.  -2.   4.  -4.7 24.3  2.8  0.6 12.5 -0.5 14.8 37.6]
+   first-30 TE logit max: 19.4 | mid max: 33.1
+T4 close-region TE logit: [ 8.3 -1.6 -3.3 -3.1 -2.6 -2.3 -3.7 35.8]
+   first-30 TE logit max: 19.6 | mid max: 28.5
+T5 close-region TE logit: [-1.9  8.4 14.1  7.8 -9.1 -0.5 -6.4 -5.5]
+   first-30 TE logit max: 19.4 | mid max: 33.5
+T6 close-region TE logit: [17.9 16.2 -2.2 -4.4 -3.   8.1 25.6 11.1 17.  13.4]
+   first-30 TE logit max: 19.4 | mid max: 31.4
+   first-30 TE logit max: 19.5 | mid max: 31.0
+   first-30 TE logit max: 19.5 | mid max: 36.5
+
+```

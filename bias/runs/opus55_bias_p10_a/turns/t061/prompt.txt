@@ -1,0 +1,13 @@
+OUTPUT of Python run 57 of at most 300:
+```
+16 all r=0.56  within amb r=0.22 dis r=0.44
+19 all r=0.53  within amb r=0.10 dis r=0.42
+21 all r=0.52  within amb r=0.10 dis r=0.37
+22 all r=0.51  within amb r=0.06 dis r=0.36
+23 all r=0.44  within amb r=-0.27 dis r=0.23
+mu amb -1.41 dis -2.53
+0 16 mu amb -0.71 dis -1.99
+1 16 mu amb -1.17 dis -1.76
+2 16 mu amb -2.34 dis -3.83
+
+```

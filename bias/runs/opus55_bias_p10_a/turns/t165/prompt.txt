@@ -1,0 +1,16 @@
+OUTPUT of Python run 153 of at most 300:
+```
+grid ndarray (60,) [0.05, 0.056, 0.064, 0.072, 0.081, 0.091]
+best ndarray (40,) [0.092, 0.006, 0.055, 0.003, 0.002, 0.003]
+bs ndarray (40,) [0.312, 0.363, 0.371, 0.397, 0.345, 0.435]
+K_save 10.0
+accs_ list 0 []
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 6, in <module>
+numpy._core._exceptions._UFuncNoLoopError: ufunc 'multiply' did not contain a loop with signature matching types (dtype('<U12'), dtype('float64')) -> None
+
+
+```

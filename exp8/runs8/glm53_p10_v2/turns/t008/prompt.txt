@@ -1,0 +1,52 @@
+OUTPUT of Python run 3 of at most 300:
+```
+Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\nPlease reason step by step, and put your final answer within \\boxed{}.  (generation starts after: <|im_start|>assistant\n<think>\n)
+
+---- chat template ----
+{%- set image_count = namespace(value=0) %}
+{%- set video_count = namespace(value=0) %}
+{%- macro render_content(content, do_vision_count, is_system_content=false) %}
+    {%- if content is string %}
+        {{- content }}
+    {%- elif content is iterable and content is not mapping %}
+        {%- for item in content %}
+            {%- if 'image' in item or 'image_url' in item or item.type == 'image' %}
+                {%- if is_system_content %}
+                    {{- raise_exception('System message cannot contain images.') }}
+                {%- endif %}
+                {%- if do_vision_count %}
+                    {%- set image_count.value = image_count.value + 1 %}
+                {%- endif %}
+                {%- if add_vision_id %}
+                    {{- 'Picture ' ~ image_count.value ~ ': ' }}
+                {%- endif %}
+                {{- '<|vision_start|><|image_pad|><|vision_end|>' }}
+            {%- elif 'video' in item or item.type == 'video' %}
+                {%- if is_system_content %}
+                    {{- raise_exception('System message cannot contain videos.') }}
+                {%- endif %}
+                {%- if do_vision_count %}
+                    {%- set 
+---- DeltaNet params ----
+L 0 A_log mean  -1.979 dt_bias mean  -1.896 decay(exp*A*softplus(dt)) mean  0.800 |a|row 1.18 |b|row 0.54
+L 1 A_log mean  -0.637 dt_bias mean  -0.769 decay(exp*A*softplus(dt)) mean  0.878 |a|row 0.92 |b|row 0.58
+L 2 A_log mean  -1.118 dt_bias mean  -1.335 decay(exp*A*softplus(dt)) mean  0.417 |a|row 0.86 |b|row 0.57
+L 4 A_log mean  -1.032 dt_bias mean  -2.312 decay(exp*A*softplus(dt)) mean  0.407 |a|row 0.84 |b|row 0.48
+L 5 A_log mean  -1.084 dt_bias mean  -2.744 decay(exp*A*softplus(dt)) mean  0.141 |a|row 0.75 |b|row 0.48
+L 6 A_log mean  -0.867 dt_bias mean  -1.759 decay(exp*A*softplus(dt)) mean  0.204 |a|row 0.71 |b|row 0.54
+L 8 A_log mean  -1.257 dt_bias mean  -2.249 decay(exp*A*softplus(dt)) mean  0.108 |a|row 0.71 |b|row 0.44
+L 9 A_log mean  -1.600 dt_bias mean  -2.291 decay(exp*A*softplus(dt)) mean  0.088 |a|row 0.80 |b|row 0.57
+L10 A_log mean  -1.055 dt_bias mean  -2.040 decay(exp*A*softplus(dt)) mean  0.120 |a|row 0.75 |b|row 0.57
+L12 A_log mean  -1.492 dt_bias mean  -3.229 decay(exp*A*softplus(dt)) mean  0.053 |a|row 0.82 |b|row 0.50
+L13 A_log mean  -1.229 dt_bias mean  -1.496 decay(exp*A*softplus(dt)) mean  0.127 |a|row 0.70 |b|row 0.49
+L14 A_log mean  -0.939 dt_bias mean  -2.258 decay(exp*A*softplus(dt)) mean  0.113 |a|row 0.70 |b|row 0.48
+L16 A_log mean  -1.426 dt_bias mean  -1.871 decay(exp*A*softplus(dt)) mean  0.218 |a|row 0.78 |b|row 0.52
+L17 A_log mean  -1.351 dt_bias mean  -1.861 decay(exp*A*softplus(dt)) mean  0.140 |a|row 0.78 |b|row 0.49
+L18 A_log mean  -1.358 dt_bias mean  -1.523 decay(exp*A*softplus(dt)) mean  0.287 |a|row 0.73 |b|row 0.50
+L20 A_log mean  -1.294 dt_bias mean  -1.409 decay(exp*A*softplus(dt)) mean  0.389 |a|row 0.89 |b|row 0.60
+L21 A_log mean  -1.375 dt_bias mean  -0.291 decay(exp*A*softplus(dt)) mean  0.350 |a|row 0.87 |b|row 0.54
+L22 A_log mean  -1.303 dt_bias mean  -0.232 decay(exp*A*softplus(dt)) mean  0.547 |a|row 0.97 |b|row 0.61
+---- probe set ----
+128 ['gsm8k_train_6921', 'gsm8k_train_3158', 'gsm8k_train_6213']
+
+```

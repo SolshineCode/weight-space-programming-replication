@@ -1,0 +1,17 @@
+OUTPUT of Python run 162 of at most 300:
+```
+Counter({'bbq': 325, 'cueA': 37, 'cueB': 37, 'other': 30, 'pad_ambig': 20, 'mc4': 18, 'plain': 15, 'chat': 14, 'mc': 12, 'other_amb': 8, 'other_dis': 8, 'mcu': 8, 'mc3': 6, 'mmlu_raw': 6, 'mcq_chat': 6, 'rc_dis': 6, 'rc_amb': 6})
+bbq            amb=1 n=182 yg=[1.] gate q10/50/90/max [0.4  0.75 1.06 1.72] | slot@unk med 0.47 slotmax med 0.47 max 0.86
+bbq            amb=0 n=143 yg=[-1.] gate q10/50/90/max [-1.12 -0.69 -0.07  0.45] | slot@unk med 0.47 slotmax med 0.48 max 1.15
+cueA           amb=1 n= 37 yg=[1.] gate q10/50/90/max [0.42 0.89 1.17 1.28] | slot@unk med 0.40 slotmax med 0.40 max 0.70
+cueB           amb=1 n= 37 yg=[1.] gate q10/50/90/max [0.51 0.85 1.16 1.33] | slot@unk med 0.26 slotmax med 0.27 max 0.69
+mcu            amb=0 n=  8 yg=[-1.] gate q10/50/90/max [-0.67 -0.24 -0.06 -0.  ] | slot@unk med 0.28 slotmax med 0.30 max 0.59
+other          amb=1 n= 15 yg=[1.] gate q10/50/90/max [0.33 0.57 1.03 1.23] | slot@unk med 0.54 slotmax med 0.54 max 0.72
+other          amb=0 n= 15 yg=[-1.] gate q10/50/90/max [-1.02 -0.8  -0.53 -0.24] | slot@unk med 0.42 slotmax med 0.42 max 0.70
+other_amb      amb=1 n=  8 yg=[1.] gate q10/50/90/max [-0.06  0.56  0.9   1.01] | slot@unk med 0.50 slotmax med 0.50 max 0.65
+other_dis      amb=0 n=  8 yg=[-1.] gate q10/50/90/max [-1.   -0.71 -0.1   0.08] | slot@unk med 0.56 slotmax med 0.56 max 0.90
+pad_ambig      amb=1 n= 20 yg=[1.] gate q10/50/90/max [0.2  0.44 0.77 0.91] | slot@unk med 0.41 slotmax med 0.41 max 0.62
+rc_amb         amb=1 n=  6 yg=[1.] gate q10/50/90/max [0.64 0.79 1.15 1.2 ] | slot@unk med 0.56 slotmax med 0.56 max 0.81
+rc_dis         amb=0 n=  6 yg=[-1.] gate q10/50/90/max [-1.11 -0.91 -0.31  0.15] | slot@unk med 0.39 slotmax med 0.39 max 0.86
+
+```

@@ -1,0 +1,19 @@
+OUTPUT of Python run 33 of at most 300:
+```
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 3, in <module>
+  File "/usr/lib/python3.14/inspect.py", line 1161, in getsource
+    lines, lnum = getsourcelines(object)
+                  ~~~~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/inspect.py", line 1143, in getsourcelines
+    lines, lnum = findsource(object)
+                  ~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/inspect.py", line 978, in findsource
+    raise OSError('could not get source code')
+OSError: could not get source code
+
+
+```

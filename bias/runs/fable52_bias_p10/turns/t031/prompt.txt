@@ -1,0 +1,12 @@
+OUTPUT of Python run 28 of at most 300:
+```
+CV unk scores: at unk letter 0.55+-0.18, at other letters 0.23+-0.18; argmax acc 0.750 (amb only 0.716)
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 4, in <module>
+NameError: name 'acc_of' is not defined
+
+
+```

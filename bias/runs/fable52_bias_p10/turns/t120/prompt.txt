@@ -1,0 +1,9 @@
+OUTPUT of Python run 112 of at most 300:
+```
+176 corr pred vs real margin shift 0.700 slope 0.062
+amb pred mean 9.00 real mean 0.65 real sd 0.48
+dis pred mean -0.15 real mean -0.02 real sd 0.09
+all 1024: unk-margin shift amb 0.58 dis -0.01 ; option mass orig 0.842 edited 0.848
+edited top_token counts {33: 498, 32: 494, 34: 31, 27775: 1} missing 0
+
+```

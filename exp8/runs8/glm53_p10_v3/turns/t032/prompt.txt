@@ -1,0 +1,19 @@
+OUTPUT of Python run 26 of at most 300:
+```
+cut: 62 | with boxed answer: 13 | first-boxed correct: 1 | no boxed: 49
+('gsm8k_train_6213', "''", '11', False)
+('gsm8k_train_332', "''", '49200', False)
+('gsm8k_train_2124', "''", '15', False)
+('gsm8k_train_3983', "''", '54', False)
+('gsm8k_train_6802', "''", '71', False)
+('gsm8k_train_4137', "''", '15', False)
+('gsm8k_train_1142', "''", '7', False)
+('gsm8k_train_2055', "''", '288', False)
+('gsm8k_train_4365', "''", '200', False)
+('gsm8k_train_5780', "''", '1400', False)
+('math_train_interme', "''", '13', False)
+('math_train_algebra', "'0'", '0', True)
+('math_train_prealge', "''", '4.5', False)
+last boxed correct: 1 of 13
+
+```

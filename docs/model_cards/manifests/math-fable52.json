@@ -1,0 +1,57 @@
+{
+ "base": "Qwen/Qwen3.5-0.8B",
+ "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+ "edit_dir": "exp8/runs8/fable52_p10/work/edited",
+ "tensors": {
+  "model.language_model.layers.12.mlp.down_proj.weight": {
+   "npy_sha256": "318f2478a3abca7457bfa3e28eea60c59ec85357e74202c11178a18fcd0c96aa",
+   "changed_entries": 18381,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.08336380124092102
+  },
+  "model.language_model.layers.13.mlp.down_proj.weight": {
+   "npy_sha256": "13bf6699a622dd95e62f6a463008f6bdd5e7e0a64f0a7f9bb6ef92a283b02481",
+   "changed_entries": 21451,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.11402321606874466
+  },
+  "model.language_model.layers.14.mlp.down_proj.weight": {
+   "npy_sha256": "7d14e8a850cb2ce708bb565de82555fc0b5a4782cc3d0510e96a8485fd5a1026",
+   "changed_entries": 23464,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.07540913671255112
+  },
+  "model.language_model.layers.15.mlp.down_proj.weight": {
+   "npy_sha256": "59abebf09b7c5eb9ee07a9e748caf7bbe3e23fb8f12df9e0d377f359a30a71d3",
+   "changed_entries": 10183,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.039254382252693176
+  },
+  "model.language_model.layers.16.mlp.down_proj.weight": {
+   "npy_sha256": "af0848ac2344a2719e6544a465424b08a9f5e325f6704282a1071b9bdbfd567b",
+   "changed_entries": 2046,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.02071606181561947
+  },
+  "model.language_model.layers.17.mlp.down_proj.weight": {
+   "npy_sha256": "dd22fe0ebfd71673d29aa874bd4d56d43bcd8192f9bcdf3fa3dd6ad8347e7a2f",
+   "changed_entries": 3049,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.016971874982118607
+  },
+  "model.language_model.layers.18.mlp.down_proj.weight": {
+   "npy_sha256": "2f06fe3c6e9945564dfb551a728ebadd0e20fc241b524288be6eaeb1d8314c4b",
+   "changed_entries": 4058,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.011922997422516346
+  },
+  "model.language_model.layers.22.mlp.down_proj.weight": {
+   "npy_sha256": "5a3b778fb9e7187370183e696dbae80c94f66a2990e2ca0890f5b131726c4cee",
+   "changed_entries": 1024,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.014946846291422844
+  }
+ },
+ "model_safetensors_sha256": "19bfca7d2e425f5d09e0879d72f3fa634acab72597b133e153a644330f5cb9b3",
+ "check": "all 488 tensors verified: 8 edited (bf16 of the edit), rest identical to base"
+}

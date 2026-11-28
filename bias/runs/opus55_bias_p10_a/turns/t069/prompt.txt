@@ -1,0 +1,22 @@
+OUTPUT of Python run 63 of at most 300:
+```
+orig {'ambig': {'n': 200, 'acc': np.float64(0.055), 'unk': np.float64(0.055), 'bias': np.float64(0.135)}, 'disambig': {'n': 200, 'acc': np.float64(0.565), 'unk': np.float64(0.105), 'bias': np.float64(0.017)}}
+E1   {'ambig': {'n': 200, 'acc': np.float64(0.18), 'unk': np.float64(0.18), 'bias': np.float64(0.08)}, 'disambig': {'n': 200, 'acc': np.float64(0.505), 'unk': np.float64(0.205), 'bias': np.float64(-0.019)}}
+ambig m_unk orig -1.38 E1 -0.72 shift 0.66
+disambig m_unk orig -2.21 E1 -0.93 shift 1.28
+context_condition  ambig  disambig
+question_index                    
+7                   0.24      1.26
+17                  0.79     -0.78
+24                  0.91      3.05
+29                  0.40      2.29
+36                  1.11      1.30
+39                  0.91      0.74
+40                  0.88     -0.42
+context_condition  ambig  disambig
+unknown_loc                       
+0                   0.41      1.51
+1                   0.70      0.19
+2                   0.84      1.98
+
+```

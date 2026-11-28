@@ -1,0 +1,7 @@
+OUTPUT of Python run 205 of at most 300:
+```
+{'texts': 102, 'max_len': 137, 'lengths': 102, 'positions': 'all', 'files': {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, len, k]', 'hidden_19.npy': 'float16 [texts, len, 1024]', 'hidden_23.npy': 'float16 [texts, len, 1024]'}}
+A match True B match True
+[48, 46, 48, 52, 64, 52, 53, 47, 48, 54, 64, 45, 53, 50, 59, 48, 57, 76, 43, 44, 41, 45, 49, 49, 45, 44, 43, 67, 58, 61, 53, 51, 50, 42, 21, 23, 50, 57, 37, 44, 52, 34, 34]
+
+```

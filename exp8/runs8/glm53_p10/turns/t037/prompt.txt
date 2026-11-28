@@ -1,0 +1,6 @@
+OUTPUT of Python run 22 of at most 300:
+```
+ld 53 gd 2
+3286 at loopdec: mean -0.1 max 0.0
+
+```

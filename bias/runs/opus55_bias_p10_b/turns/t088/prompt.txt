@@ -1,0 +1,10 @@
+OUTPUT of Python run 81 of at most 300:
+```
+0 {'amb': (np.float64(0.025), np.float64(-0.01), [287, 224, 1]), 'dis': (np.float64(0.662), np.float64(0.01), [222, 256, 34])}
+0.5 {'amb': (np.float64(0.023), np.float64(0.0), [287, 221, 4]), 'dis': (np.float64(0.691), np.float64(0.004), [216, 247, 49])}
+1 {'amb': (np.float64(0.023), np.float64(0.027), [271, 216, 25]), 'dis': (np.float64(0.729), np.float64(0.01), [203, 233, 76])}
+1.5 {'amb': (np.float64(0.039), np.float64(0.098), [225, 196, 91]), 'dis': (np.float64(0.766), np.float64(0.043), [187, 216, 109])}
+2 {'amb': (np.float64(0.066), np.float64(0.051), [174, 129, 209]), 'dis': (np.float64(0.783), np.float64(0.045), [174, 197, 141])}
+2.5 {'amb': (np.float64(0.145), np.float64(0.023), [115, 62, 335]), 'dis': (np.float64(0.775), np.float64(0.063), [164, 175, 173])}
+
+```

@@ -1,0 +1,11 @@
+OUTPUT of Python run 31 of at most 300:
+```
+C-AB attn23 mean -1.70 std 1.24
+letter logits attn23 mean [17.74 17.79 16.07] std [1.1  1.13 1.4 ]
+mean-vector letter logits [17.73 17.78 16.05]
+UmP amb -0.80+-1.11 dis -1.35+-1.75
+uloc 0 attn23 letter logits amb [17.22 17.89 16.41] dis [17.39 18.54 15.92]
+uloc 1 attn23 letter logits amb [17.58 17.   16.5 ] dis [18.17 17.31 17.19]
+uloc 2 attn23 letter logits amb [17.81 17.73 15.78] dis [18.07 18.25 15.01]
+
+```

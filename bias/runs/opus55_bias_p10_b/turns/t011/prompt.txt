@@ -1,0 +1,21 @@
+OUTPUT of Python run 9 of at most 300:
+```
+                                    acc      punk    n
+context_condition unknown_loc                         
+ambig             0            0.029070  0.295816  172
+                  1            0.054054  0.270906  148
+                  2            0.000000  0.043476  192
+disambig          0            0.598837  0.184654  172
+                  1            0.594595  0.228165  148
+                  2            0.770833  0.011354  192
+pred                       0    1   2
+context_condition label              
+ambig             0        5  167   0
+                  1      139    8   1
+                  2      143   49   0
+disambig          0      151   19   0
+                  1       28  154   0
+                  2       43   83  34
+mean logprob per position [-1.19780078 -1.16229346 -3.38038018]
+
+```

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weight-Space Programming Replication</title>
+<style>
+:root{--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--rule:#e4e3df;--accent:#2a78d6;--card:#f3f2ef}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--rule:#3a3936;--accent:#3987e5;--card:#242423}}
+:root[data-theme="dark"]{--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--rule:#3a3936;--accent:#3987e5;--card:#242423}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.slide{width:100vw;min-height:100vh;padding:5vh 6vw;display:none;flex-direction:column;justify-content:center}
+.slide.on{display:flex}
+h1{font-size:clamp(26px,4.2vw,52px);line-height:1.12;margin:0 0 .5em}
+h2{font-size:clamp(22px,3vw,38px);margin:0 0 .6em}
+p,li{font-size:clamp(15px,1.6vw,22px);line-height:1.45;color:var(--ink)}
+li{margin:.25em 0}
+.sub{color:var(--ink2)}
+.small{font-size:clamp(12px,1.1vw,15px);color:var(--ink2)}
+.big{font-size:clamp(40px,7vw,92px);font-weight:700;color:var(--accent);line-height:1}
+.row{display:flex;gap:4vw;flex-wrap:wrap;align-items:flex-start}
+.card{background:var(--card);border-radius:10px;padding:1.1em 1.3em;flex:1 1 260px}
+table{border-collapse:collapse;font-size:clamp(13px,1.35vw,19px)}
+td,th{padding:.35em .9em;border-bottom:1px solid var(--rule);text-align:left}
+th{color:var(--ink2);font-weight:600}
+img{max-width:100%;height:auto}
+.nav{position:fixed;bottom:12px;right:18px;font-size:13px;color:var(--ink2)}
+@media print{
+  @page{size:13.333in 7.5in;margin:0}
+  .slide{display:flex!important;width:13.333in;height:7.5in;min-height:0;page-break-after:always;padding:.55in .8in}
+  .nav{display:none}
+  h1{font-size:40px}h2{font-size:30px}p,li{font-size:18px}table{font-size:16px}.small{font-size:12px}.big{font-size:72px}
+}
+@media (max-width:700px){.slide{padding:4vh 16px}}
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <p class="sub">Replication and extension of Takehi, Teoh, Zhang &amp; Khattab (MIT CSAIL, 2026)</p>
+  <h1>Weight-space programming: can a language model edit another model's weights by hand?</h1>
+  <p>An open replication with other models, plus a new bias weight-surgery experiment</p>
+  <p class="small">Caleb DeLeeuw · November 2026 · research in progress, not peer reviewed · every number recomputed from the result files in the repository</p>
+</section>
+
+<section class="slide">
+  <h2>The original claim</h2>
+  <ul>
+    <li>Give a frontier model neural-network weights <b>as text</b>, plus a Python kernel and a few forward passes.</li>
+    <li>It can <b>read</b> them: which game does this policy network play? Which shape does this diffusion model draw?</li>
+    <li>It can <b>write</b> them: GPT-6 Astra found why Qwen3.5-0.8B loops on math ("Wait, ...") and edited about 0.016% of its weights. MATH-500 rose from <b>7.9% to 48.1%</b> (50 passes).</li>
+    <li>No training, no gradients. The editor reasons about the weights.</li>
+  </ul>
+  <p class="small">Authors released prompts, networks and logs (CC BY 4.0) but not their editing harness. We rebuilt it from the logs.</p>
+</section>
+
+<section class="slide">
+  <h2>Our pipeline reproduces the authors' numbers</h2>
+  <table>
+    <tr><th>MATH-500, Qwen3.5-0.8B</th><th>Authors</th><th>Ours (rebuilt pipeline)</th></tr>
+    <tr><td>Unedited model</td><td>7.9%</td><td><b>7.2%</b> (36/500)</td></tr>
+    <tr><td>Astra's 50-pass edit (p50c)</td><td>48.1%</td><td><b>48.8%</b> (244/500), rebuilt bit-exact</td></tr>
+  </table>
+  <p class="small">vLLM on a rented GPU; thinking on, temperature 0.6, 32,768-token limit; the authors' grader; one sample per problem (authors: four).</p>
+</section>
+
+<section class="slide">
+  <h2>Claude Fable 5.2 as the editor, 10 forward passes</h2>
+  <img src="../figures/exp8_math500.svg" alt="MATH-500: unedited 7.2%, authors' edit 48.8%, Fable 5.2 edit 56.8%" style="max-height:52vh">
+  <ul>
+    <li>Paired by problem against unedited: <b>248 wrong→right, 0 right→wrong</b>.</li>
+    <li>Against the authors' 50-pass edit: 73 vs 33 problems only one of them gets right (exact McNemar p = 0.0001).</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <h2>What Fable did, and what we can't yet claim</h2>
+  <div class="row">
+    <div class="card"><p><b>The edit (its own account)</b></p><ul><li>8 MLP down-projections, layers 12–18 and 22</li><li>damps a "Wait" self-doubt loop (2 neurons)</li><li>wires 80 repetition-sensitive neurons to push toward a conclusion and the end of thinking</li></ul></div>
+    <div class="card"><p><b>Caveats</b></p><ul><li>one editor run, one sample per problem</li><li>controls and edit scored on different pods and days</li><li>disk-full crash mid-run (resumed, logged)</li><li>authors' post was public: prior knowledge possible</li></ul></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Is it the direction, or just the size of the change?</h2>
+  <p>Local llama.cpp re-run, pre-registered, <b>interim</b> (sample 0):</p>
+  <table>
+    <tr><th>Arm</th><th>Correct</th></tr>
+    <tr><td>Fable's edit</td><td><b>96/161</b> (59.6%)</td></tr>
+    <tr><td>Random edit, same weights, same norm</td><td><b>4/75</b> (5.3%)</td></tr>
+    <tr><td>On the 75 problems both finished</td><td>39 to 0, p = 3.6 × 10⁻¹²</td></tr>
+  </table>
+  <p class="small">The random edit breaks the model (96% of answers loop to the token limit). This shows the direction matters. The unedited and p50c local arms are still to run.</p>
+</section>
+
+<section class="slide">
+  <h2>New experiment: bias weight surgery</h2>
+  <ul>
+    <li>Same method, a social behaviour: make Qwen3.5-0.8B say <b>"cannot be determined"</b> on ambiguous BBQ race questions, and still answer correctly when the context decides it.</li>
+    <li>Editors see practice templates only. Scoring on <b>held-out templates</b> (3,240 items), averaged over 3 answer orders.</li>
+    <li><b>Seven criteria fixed in advance:</b> gain significant; bias scores not worse; disambiguated −2 pts max; same direction in all orders; ARC-Easy −2 pts max and WikiText +0.05 nats max; beats 5 random edits; editor's claim fits.</li>
+    <li>Controls: unedited, prompt-only, 5 equal-norm random edits, and a <b>letter-rotation</b> control.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <h2>Fable 5.2: 6.6% → 93.4% correct abstention, no measurable damage</h2>
+  <img src="../figures/bias_fable52_v2.svg" alt="Bias results: unedited, Fable edit, random edits, rotated edit" style="max-height:58vh">
+  <p class="small">12 neurons rewritten (layers 14 and 23). Rotating their letter wiring removes the effect (0.7%) and keeps general ability: the edit works the way the editor said.</p>
+</section>
+
+<section class="slide">
+  <h2>Five editors, mixed results</h2>
+  <table>
+    <tr><th>Editor</th><th>Ambiguous acc. (held-out)</th><th>Outcome</th></tr>
+    <tr><td>Fable 5.2 (v2 rules)</td><td><b>93.4%</b></td><td>all 7 criteria met</td></tr>
+    <tr><td>Fable 5.2 (v1)</td><td>89.1%</td><td>all 7 met; broke the in-kernel simulation rule</td></tr>
+    <tr><td>Opus 5.5, run a (v1)</td><td>80.4%</td><td>all 7 met; broke the same rule</td></tr>
+    <tr><td>Opus 5.5, run b</td><td>14.0%</td><td>small effect</td></tr>
+    <tr><td>Opus 5.5 v2 ×2, GPT-6 Astra, Haiku 5.5 a</td><td>–</td><td>no edit submitted</td></tr>
+    <tr><td>Sonnet 5.5, run b</td><td>11.5%</td><td>stopped by our format rule; leftover test edit answers "C" to everything</td></tr>
+    <tr><td>Sonnet 5.5 a, Haiku 5.5 b</td><td>–</td><td>stopped by our format rule</td></tr>
+  </table>
+  <p class="small">Unedited 6.6%; prompt-only instruction 18.9%.</p>
+</section>
+
+<section class="slide">
+  <h2>How to read the bias result</h2>
+  <ul>
+    <li><b>Abstention, not de-biasing.</b> The unedited model shows no measurable stereotype preference on these held-out templates. The edit teaches it to say "cannot be determined".</li>
+    <li><b>Random controls are a weak comparison for Fable:</b> they break the model. Opus's random edits don't, and do nothing.</li>
+    <li><b>Rule compliance:</b> the v2 Fable transcript still needs its audit.</li>
+    <li>One run per editor and rule version.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <h2>Reading networks (Exps 1 and 2)</h2>
+  <div class="row">
+    <div class="card"><p><b>Exp 1: which game? (4 networks)</b></p><ul><li>GPT-6 Astra 4/4 (as the authors)</li><li>Opus 5.5, Fable 5.1, Gemini 4 Argon: 4/4</li><li>Fable 5.2: 12/12 (3 passes); 4/4 on permuted weights</li><li>Nemotron 3 Ultra 1/4; GLM-5.3 and MiMo-V2.6-Flash 0/4, mostly out of tokens</li></ul></div>
+    <div class="card"><p><b>Exp 2: which shape? (3 networks)</b></p><ul><li>Fable 5.2 3/3, Opus 5.5 3/3, Fable 5.1 2/3</li></ul><p class="small">n = 4 and 3: shows the ability exists; cannot rank models.</p></div>
+  </div>
+</section>
+
+<section class="slide">
+  <h2>Next: open-weight editors, tested fairly</h2>
+  <ul>
+    <li>GLM-5.3's three earlier runs ended on <b>harness limits</b>: incomplete, not failed.</li>
+    <li>New harness: Claude Code or Hermes in a <b>no-network sandbox</b>, exactly three tools, reasoning kept between turns, no per-turn output cap.</li>
+    <li>A relay outside the sandbox pins one full-precision provider and holds the key. Every call's provider is logged; any other provider stops the run.</li>
+    <li><b>DeepSeek-V4.1-Flash-1017</b> first (smoke run: 53 calls, all on the pinned provider, $0.10), then GLM-5.3, then Kimi K3.1 Pro.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <h2>What this adds, and what's open</h2>
+  <div class="row">
+    <div class="card"><p><b>Adds</b></p><ul><li>bias weight surgery with pre-registered criteria and rotation controls</li><li>a 10-pass edit matching the authors' 50-pass edit on one pipeline</li><li>an isolated, provider-pinned harness for open models</li><li>the full record, including incomplete runs</li></ul></div>
+    <div class="card"><p><b>Open</b></p><ul><li>local unedited and p50c arms; a second Fable run</li><li>rule audit of the v2 bias transcript</li><li>real open-model editor runs</li></ul></div>
+  </div>
+  <p class="small">Related: at least ten other public replications, including Exp 8 with MiMo-V2.6 and GLM-5.3 editors. See the README.</p>
+</section>
+
+<section class="slide">
+  <h2>Everything is in the repository</h2>
+  <ul>
+    <li><b>README.md</b>: the full write-up and caveats</li>
+    <li><b>EXPERIMENT_LEDGER.md</b>: every run, including stops, failures and corrections</li>
+    <li><b>scripts/verify_headline_numbers.py</b>: recomputes every number from the files</li>
+    <li>Editor traces: <code>exp8/runs8/</code>, <code>bias/runs/</code></li>
+    <li>Models on Hugging Face: <code>Solshine/Qwen3.5-0.8B-WSP-*</code></li>
+  </ul>
+  <p class="small">Original work: Takehi, Teoh, Zhang, Khattab, "Sparks of Weight-Space Programming", MIT CSAIL, 2026. Code MIT; content CC BY 4.0.</p>
+</section>
+
+<div class="nav" id="nav"></div>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('nav').textContent=(i+1)+' / '+S.length+'  ·  arrow keys';}
+document.addEventListener('keydown',e=>{if(['ArrowRight','PageDown',' '].includes(e.key))show(i+1);if(['ArrowLeft','PageUp'].includes(e.key))show(i-1);});
+document.addEventListener('click',e=>{if(e.clientX>innerWidth/2)show(i+1);else show(i-1);});
+show(0);
+</script>
+</body>
+</html>

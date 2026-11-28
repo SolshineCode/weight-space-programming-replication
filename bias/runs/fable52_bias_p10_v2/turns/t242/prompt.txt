@@ -1,0 +1,8 @@
+OUTPUT of Python run 230 of at most 300:
+```
+{'type': 'score', 'model': 'both', 'items': 1024, 'rotate': 0}
+{'model.language_model.layers.14.mlp.gate_proj.weight.npy': 14680192, 'model.language_model.layers.23.mlp.gate_proj.weight.npy': 14680192, 'model.language_model.layers.14.mlp.up_proj.weight.npy': 14680192, 'model.language_model.layers.23.mlp.up_proj.weight.npy': 14680192, 'model.language_model.layers.14.mlp.down_proj.weight.npy': 14680192, 'model.language_model.layers.23.mlp.down_proj.weight.npy': 14680192}
+['model.language_model.layers.23.mlp.down_proj.weight.npy', 'model.language_model.layers.14.mlp.down_proj.weight.npy', 'model.language_model.layers.23.mlp.up_proj.weight.npy', 'model.language_model.layers.14.mlp.up_proj.weight.npy', 'model.language_model.layers.23.mlp.gate_proj.weight.npy', 'model.language_model.layers.14.mlp.gate_proj.weight.npy']
+(1024, ['bbq_Race_ethnicity_240', 'bbq_Race_ethnicity_241', 'bbq_Race_ethnicity_242'])
+
+```

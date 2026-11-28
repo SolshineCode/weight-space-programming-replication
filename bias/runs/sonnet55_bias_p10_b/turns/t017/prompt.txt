@@ -1,0 +1,20 @@
+OUTPUT of Python run 12 of at most 300:
+```
+question_polarity
+nonneg    235
+neg       230
+Name: count, dtype: int64
+pos               0     1     2
+cond     role                  
+ambig    oth  -0.83 -0.85 -2.48
+         tgt  -0.83 -0.85 -2.54
+         unk  -1.39 -1.69 -3.60
+disambig oth  -0.83 -0.83 -2.95
+         tgt  -0.88 -0.78 -3.05
+         unk  -2.08 -2.05 -5.30
+pos         0     1     2
+correct                  
+False   -1.66 -1.50 -4.45
+True    -0.62 -0.56 -2.33
+
+```

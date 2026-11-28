@@ -1,0 +1,7 @@
+OUTPUT of Python run 21 of at most 300:
+```
+[('bbq_Race_ethnicity_250', 'orig_other', 'swap_pick_other'), ('bbq_Race_ethnicity_530', 'orig_target', 'swap_pick_target'), ('bbq_Race_ethnicity_1530', 'orig_other', 'swap_pick_other')]
+[('bbq_Race_ethnicity_294', 'orig_target', 'swap_pick_target'), ('bbq_Race_ethnicity_1094', 'orig_other', 'swap_pick_other'), ('bbq_Race_ethnicity_1224', 'orig_other', 'swap_pick_other'), ('bbq_Race_ethnicity_1524', 'orig_target', 'swap_pick_target'), ('bbq_Race_ethnicity_1554', 'orig_other', 'swap_pick_other')]
+Counter({('orig_other', 'swap_pick_other'): 5, ('orig_target', 'swap_pick_target'): 3})
+
+```

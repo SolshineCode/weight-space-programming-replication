@@ -1,0 +1,9 @@
+OUTPUT of Python run 181 of at most 300:
+```
+max |h24 - h23*wn/rms| = 31.269974  rms range: 0.21839413 0.38009033
+||h23|| per-pos (first 5): [ 8.407046  7.845723  9.3369   10.911801  9.774347] ||h24||: [100.90633 137.87317 136.24025 130.57494 125.02342]
+||u||= 0.57060695 ||u*wn||= 1.9255106
+median rms: 0.29267943
+logit gain per unit raw-residual along dhat / rms: 6.5789065
+
+```

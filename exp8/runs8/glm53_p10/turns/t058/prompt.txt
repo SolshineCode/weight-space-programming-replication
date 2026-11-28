@@ -1,0 +1,13 @@
+OUTPUT of Python run 40 of at most 300:
+```
+pref len 62 last ids [198, 248045, 74455, 198]
+selected gens: 46
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 55, in <module>
+KeyError: 'line'
+
+
+```

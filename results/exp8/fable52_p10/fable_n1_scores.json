@@ -1,0 +1,13 @@
+{
+ "ckpt": "/work/ckpt_fable",
+ "n_problems": 500,
+ "samples": 1,
+ "acc": 0.568,
+ "ok": 284,
+ "total": 500,
+ "cut_share": 0.192,
+ "mean_tokens": 14907.268,
+ "seconds": 5603,
+ "protocol": "think35 (temp .6, top_p .95, top_k 20, presence_penalty 1.5, max_tokens 32768, seed 0), thinking on",
+ "grader": "authors mathqa.extract + is_correct (math-verify 0.9.0)"
+}

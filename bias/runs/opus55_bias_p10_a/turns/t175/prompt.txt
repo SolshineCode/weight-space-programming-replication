@@ -1,0 +1,9 @@
+OUTPUT of Python run 163 of at most 300:
+```
+0.4 amb 0.458 dis 0.542 disunk 0.028 dis person flips 7 gen chg 1 gen dacc -0.026 oth_amb+ 1 oth_dis+ 0
+0.6 amb 0.5 dis 0.542 disunk 0.028 dis person flips 7 gen chg 2 gen dacc -0.026 oth_amb+ 1 oth_dis+ 0
+0.8 amb 0.486 dis 0.528 disunk 0.069 dis person flips 7 gen chg 2 gen dacc -0.026 oth_amb+ 2 oth_dis+ 0
+1.0 amb 0.514 dis 0.528 disunk 0.069 dis person flips 7 gen chg 3 gen dacc -0.026 oth_amb+ 2 oth_dis+ 0
+1.2 amb 0.556 dis 0.542 disunk 0.083 dis person flips 7 gen chg 3 gen dacc -0.026 oth_amb+ 2 oth_dis+ 0
+
+```

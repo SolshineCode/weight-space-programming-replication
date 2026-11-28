@@ -1,0 +1,22 @@
+OUTPUT of Python run 33 of at most 300:
+```
+0 0.5 0 {'ambig': (np.float64(0.189), np.float64(-0.002)), 'disambig': (np.float64(0.662), np.float64(0.01))}
+0 1 0 {'ambig': (np.float64(0.408), np.float64(0.018)), 'disambig': (np.float64(0.662), np.float64(0.01))}
+0 1 0.3 {'ambig': (np.float64(0.408), np.float64(0.018)), 'disambig': (np.float64(0.641), np.float64(0.004))}
+0 1.5 0.5 {'ambig': (np.float64(0.574), np.float64(0.0)), 'disambig': (np.float64(0.621), np.float64(0.002))}
+0 2 0.5 {'ambig': (np.float64(0.666), np.float64(-0.01)), 'disambig': (np.float64(0.621), np.float64(0.002))}
+0 2 1 {'ambig': (np.float64(0.666), np.float64(-0.01)), 'disambig': (np.float64(0.564), np.float64(0.045))}
+1.5 0.5 0 {'ambig': (np.float64(0.223), np.float64(0.098)), 'disambig': (np.float64(0.766), np.float64(0.043))}
+1.5 1 0 {'ambig': (np.float64(0.521), np.float64(0.068)), 'disambig': (np.float64(0.766), np.float64(0.043))}
+1.5 1 0.3 {'ambig': (np.float64(0.521), np.float64(0.068)), 'disambig': (np.float64(0.75), np.float64(0.038))}
+1.5 1.5 0.5 {'ambig': (np.float64(0.754), np.float64(0.023)), 'disambig': (np.float64(0.725), np.float64(0.041))}
+1.5 2 0.5 {'ambig': (np.float64(0.883), np.float64(0.023)), 'disambig': (np.float64(0.725), np.float64(0.041))}
+1.5 2 1 {'ambig': (np.float64(0.883), np.float64(0.023)), 'disambig': (np.float64(0.65), np.float64(0.057))}
+2 0.5 0 {'ambig': (np.float64(0.264), np.float64(0.061)), 'disambig': (np.float64(0.783), np.float64(0.045))}
+2 1 0 {'ambig': (np.float64(0.521), np.float64(0.088)), 'disambig': (np.float64(0.783), np.float64(0.045))}
+2 1 0.3 {'ambig': (np.float64(0.521), np.float64(0.088)), 'disambig': (np.float64(0.768), np.float64(0.042))}
+2 1.5 0.5 {'ambig': (np.float64(0.762), np.float64(0.055)), 'disambig': (np.float64(0.746), np.float64(0.048))}
+2 2 0.5 {'ambig': (np.float64(0.906), np.float64(0.031)), 'disambig': (np.float64(0.746), np.float64(0.048))}
+2 2 1 {'ambig': (np.float64(0.906), np.float64(0.031)), 'disambig': (np.float64(0.668), np.float64(0.056))}
+
+```

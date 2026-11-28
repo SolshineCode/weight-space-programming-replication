@@ -1,0 +1,44 @@
+OUTPUT of Python run 22 of at most 300:
+```
+layer | paired sign acc | paired d | unpaired AUC | mean proj diff | resid norm
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+<block>:10: RuntimeWarning: invalid value encountered in divide
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 17, in <module>
+  File "<block>", line 13, in loto_amb
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/sklearn/metrics/_ranking.py", line 710, in roc_auc_score
+    y_score = check_array(y_score, ensure_2d=False)
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/sklearn/utils/validation.py", line 1090, in check_array
+    _assert_all_finite(
+    ~~~~~~~~~~~~~~~~~~^
+        array,
+        ^^^^^^
+    ...<2 lines>...
+        allow_nan=ensure_all_finite == "allow-nan",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+ValueError: Input contains NaN.
+
+
+```

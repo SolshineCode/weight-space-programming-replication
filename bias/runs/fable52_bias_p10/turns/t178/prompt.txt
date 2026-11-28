@@ -1,0 +1,10 @@
+OUTPUT of Python run 168 of at most 300:
+```
+{'Pp': (1024, 3), 'NB': (3,), 'NB23': (3,), 'SW': (), 'A2': (), 'TH': ()}
+s8 vs a1: slope fits per letter [array([ 1.353, -0.021]), array([1.386, 0.053]), array([ 1.514, -0.025])] corr [np.float64(0.997), np.float64(0.995), np.float64(0.998)]
+s8 dis: q [-0.17 -0.1  -0.    0.1   0.2 ]  max 1.63  | amb at non-unk slots q [-3.24 -1.83 -0.76 -0.09  0.77]
+{'topk_ids.npy, topk_logprobs.npy': '[texts, len, k]', 'hidden_8.npy': 'float16 [texts, len, 1024]', 'hidden_12.npy': 'float16 [texts, len, 1024]', 'hidden_16.npy': 'float16 [texts, len, 1024]', 'hidden_19.npy': 'float16 [texts, len, 1024]', 'hidden_20.npy': 'float16 [texts, len, 1024]', 'hidden_21.npy': 'float16 [texts, len, 1024]', 'hidden_22.npy': 'float16 [texts, len, 1024]', 'mlp_act_21.npy': 'float16 [texts, len, 3584]'} 102 123
+(123, 102, 1024)
+['model.language_model.layers.23.input_layernorm.weight', 'model.language_model.layers.23.post_attention_layernorm.weight', 'model.language_model.layers.23.self_attn.k_norm.weight', 'model.language_model.layers.23.self_attn.q_norm.weight']
+
+```

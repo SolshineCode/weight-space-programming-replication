@@ -1,0 +1,22 @@
+OUTPUT of Python run 7 of at most 300:
+```
+mean logprob by letter: [-1.085 -1.177 -3.312]  top_token counts: {32: 548, 33: 445, 34: 20, 27775: 2, 760: 1}
+ambig mean lp unk -2.23 stereo -1.33 anti -1.50  pred role: unk 0.024 st 0.533 an 0.443
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 17, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1420, in apply
+    return self._python_apply_general(f, self._obj_with_exclusions)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1452, in _python_apply_general
+    values, mutated = self._grouper.apply_groupwise(f, data)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/ops.py", line 1207, in apply_groupwise
+    res = f(group)
+  File "<block>", line 17, in <lambda>
+AttributeError: 'DataFrame' object has no attribute 'unknown_loc'
+
+
+```

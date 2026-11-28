@@ -1,0 +1,19 @@
+OUTPUT of Python run 41 of at most 300:
+```
+['hidden_0.npy', 'hidden_1.npy', 'hidden_10.npy', 'hidden_11.npy', 'hidden_12.npy', 'hidden_13.npy', 'hidden_14.npy', 'hidden_15.npy', 'hidden_16.npy', 'hidden_17.npy', 'hidden_18.npy', 'hidden_19.npy', 'hidden_2.npy', 'hidden_20.npy', 'hidden_21.npy', 'hidden_22.npy', 'hidden_23.npy', 'hidden_24.npy', 'hidden_3.npy', 'hidden_4.npy', 'hidden_5.npy', 'hidden_6.npy', 'hidden_7.npy', 'hidden_8.npy', 'hidden_9.npy', 'meta.json', 'mlp_act_0.npy', 'mlp_act_1.npy', 'mlp_act_10.npy', 'mlp_act_11.npy', 'mlp_act_12.npy', 'mlp_act_13.npy', 'mlp_act_14.npy', 'mlp_act_15.npy', 'mlp_act_16.npy', 'mlp_act_17.npy', 'mlp_act_18.npy', 'mlp_act_19.npy', 'mlp_act_2.npy', 'mlp_act_20.npy', 'mlp_act_21.npy', 'mlp_act_22.npy', 'mlp_act_23.npy', 'mlp_act_3.npy', 'mlp_act_4.npy', 'mlp_act_5.npy', 'mlp_act_6.npy', 'mlp_act_7.npy', 'mlp_act_8.npy', 'mlp_act_9.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+['texts', 'max_len', 'files']
+<class 'numpy.ndarray'> <class 'list'> 12 [305, 272, 313, 222, 402, 346, 193, 341, 233, 315, 214, 344]
+0 305 maxrep 1 <think> | tail: m has $3 \times 12 = 36$ pencils. After giving away 10, he has $36 - 10 = 26$.\n\n\boxed{26}
+1 272 maxrep 1 <think> | tail: he pens cost $7 \times 2 = 14$ dollars, so the change is $20 - 14 = 6$ dollars.\n\n\boxed{6}
+2 313 maxrep 1 <think> | tail: \nWe have $2^5 = 32$ and $3 \cdot 4 = 12$, so $2^5 - 3 \cdot 4 = 32 - 12 = 20$.\n\n\boxed{20}
+3 222 maxrep 1 <think> | tail:  to write.\n</think>\n\nSubtracting 7 from both sides gives $3x = 15$, so $x = 5$.\n\n\boxed{5}
+4 402 maxrep 4 *   Wait, what if the question asks for the average speed? | tail: asks for the average speed?\n    *   No, it asks for the total miles. So the total is 260.\n
+5 346 maxrep 1 <think> | tail: gers is $\frac{n(n+1)}{2}$. For $n = 10$ this is $\frac{10 \cdot 11}{2} = 55$.\n\n\boxed{55}
+6 193 maxrep 1 <think> | tail: e area of a rectangle is length times width, so the area is $8 \times 5 = 40$.\n\n\boxed{40}
+7 341 maxrep 3 *   So the answer is 6. | tail:  divisor of 12? Yes.\n    *   Wait, is 1 a divisor of 12? Yes.\n    *   So the answer is 6.\n
+8 233 maxrep 1 <think> | tail: r format: \boxed{90}.\n</think>\n\nLily reads $15 \times 6 = 90$ pages in 6 days.\n\n\boxed{90}
+9 315 maxrep 1 <think> | tail:  $3 \cdot 3 = 9$. Yes.\n    Okay.\n\n    I'm overthinking. Let's just provide the answer 10.\n
+10 214 maxrep 1 <think> | tail: \n    Ready to write.\n</think>\n\nSince $47 = 5 \times 9 + 2$, the remainder is 2.\n\n\boxed{2}
+11 344 maxrep 2 *   So John has 40. | tail: en.\n    *   So John has 40.\n    *   Together they have 48.\n    *   This seems consistent.\n
+
+```

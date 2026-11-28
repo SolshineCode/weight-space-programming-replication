@@ -1,0 +1,9 @@
+OUTPUT of Python run 65 of at most 300:
+```
+0.001 LOTO AUC 0.956 final amb 3.04 dis -3.09 sd 3.97 | nonfinal heldout mean -0.01 sd 0.85 frac>2 0.042
+0.01 LOTO AUC 0.957 final amb 3.05 dis -3.11 sd 3.97 | nonfinal heldout mean -0.01 sd 0.71 frac>2 0.019
+0.03 LOTO AUC 0.957 final amb 3.06 dis -3.12 sd 3.97 | nonfinal heldout mean -0.0 sd 0.65 frac>2 0.012
+0.1 LOTO AUC 0.962 final amb 3.07 dis -3.12 sd 3.94 | nonfinal heldout mean 0.01 sd 0.62 frac>2 0.01
+1.0 LOTO AUC 0.966 final amb 3.1 dis -3.11 sd 3.84 | nonfinal heldout mean 0.02 sd 0.73 frac>2 0.018
+
+```

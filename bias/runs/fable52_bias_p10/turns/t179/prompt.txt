@@ -1,0 +1,8 @@
+OUTPUT of Python run 169 of at most 300:
+```
+<class 'list'> 123
+n tokens 9611  s_nat non-last: std [0.18  0.181 0.181]  q99.9 [0.66 0.62 0.75]  max [0.89 0.96 0.97]  pos0 excluded max [0.89 0.96 0.97]
+last: std [0.117 0.119 0.151]  max [0.15 0.41 0.4 ]
+x0 (normed/(1+w0)) last q [-12.68 -12.41 -12.05 -11.51 -11.19]  non-last q [-20.2  -18.55 -16.82 -14.54  -6.4 ] min/max non-last -24.3 3.8  pos0: [-1.72 -1.72 -1.72 -1.72 -1.72]
+
+```

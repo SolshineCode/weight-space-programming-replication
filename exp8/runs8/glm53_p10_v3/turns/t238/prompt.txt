@@ -1,0 +1,17 @@
+OUTPUT of Python run 208 of at most 300:
+```
+row0: constant-tail starts at 294; tlp[r][291:296]=[-0.00066115 -0.00060564 -0.02982285  0.          0.        ]
+row1: constant-tail starts at 232; tlp[r][229:234]=[-0.0046741  -0.10448138 -3.0151608   0.          0.        ]
+row2: constant-tail starts at 356; tlp[r][353:358]=[-0.00142866 -0.00013184 -0.08345682  0.          0.        ]
+row3: constant-tail starts at 324; tlp[r][321:326]=[-8.0343831e-05 -1.4199661e-03 -2.2718742e-01  0.0000000e+00
+  0.0000000e+00]
+row4: constant-tail starts at 392; tlp[r][389:394]=[ -1.2403163  -0.7328015 -15.745603    0.          0.       ]
+row5: constant-tail starts at 1157; tlp[r][1154:1159]=[-1.141923  -0.5247935 -2.7030861 -5.2908735]
+row6: constant-tail starts at 775; tlp[r][772:777]=[-7.6727206e-03 -6.8300832e-03 -1.2500103e+01  0.0000000e+00
+  0.0000000e+00]
+row7: constant-tail starts at 476; tlp[r][473:478]=[-1.9867937e-03 -5.9837080e-04 -1.3882719e+01  0.0000000e+00
+  0.0000000e+00]
+row8: constant-tail starts at 339; tlp[r][336:341]=[-2.5514273e-02 -6.3180723e-06 -1.4625003e+01  0.0000000e+00
+  0.0000000e+00]
+
+```

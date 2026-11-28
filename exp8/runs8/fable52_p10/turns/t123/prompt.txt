@@ -1,0 +1,46 @@
+OUTPUT of Python run 114 of at most 300:
+```
+                 n   acc   cut  ans_med  ans_p90
+run kind                                        
+v1  conclusion  27  0.93  0.00    461.0    809.6
+    loop-exit    2  0.50  0.00    492.5    500.1
+    other        7  0.71  0.00    314.0    938.8
+v2  conclusion  25  1.00  0.00    368.0    676.2
+    loop-exit   22  0.32  0.41   4638.5  26807.5
+    other       12  0.50  0.08    520.0   1291.2
+0 other dup 0 ans 565 correct 0 cut False | last: *   The number of lilies is 156.
+1 other dup 0 ans 216 correct 1 cut False | last: *   Response generation.
+3 loop-exit dup 9 ans 4642 correct 0 cut False | last: Maybe "twice as old' means $2 \times M'.
+4 loop-exit dup 7 ans 28273 correct 0 cut True | last: *   Maybe the question asks for the number of *slices* that *are* not 
+9 other dup 2 ans 346 correct 1 cut False | last: Remaining = 372 - 125 - 16 = 231.
+10 loop-exit dup 8 ans 29541 correct 0 cut True | last: *   So she covers 2km.
+13 other dup 0 ans 270 correct 0 cut False | last: I am confident in 12.
+18 loop-exit dup 5 ans 324 correct 1 cut False | last: *   If I say "I do 5 fewer sets", I mean I did 5 fewer sets.
+21 loop-exit dup 10 ans 954 correct 1 cut False | last: Yes.
+22 loop-exit dup 6 ans 2225 correct 0 cut False | last: *   Let's consider the possibility that the "2 $20 bills' refers to th
+23 loop-exit dup 10 ans 569 correct 0 cut False | last: *   Then for a year, he buys 20 hours of music *per month* * 12 months
+26 other dup 3 ans 585 correct 0 cut False | last: *   It seems the only way to resolve this is to assume "he" refers to 
+29 other dup 0 ans 475 correct 0 cut False | last: *   Total weight = $225 + 75 = 300$ kg.
+30 other dup 0 ans 318 correct 1 cut False | last: Looks complete.
+31 loop-exit dup 9 ans 301 correct 0 cut False | last: *   Maybe the question is asking for the number of times he can listen
+35 other dup 1 ans 1350 correct 0 cut False | last: *   So $\angle EBC = 70^\circ$.
+42 loop-exit dup 11 ans 914 correct 1 cut False | last: *   $\tan(-\frac{3\pi}{4} - \pi) = \tan(-\frac{3\pi}{4} - \pi$.
+43 loop-exit dup 8 ans 19796 correct 0 cut True | last: *   $T_3$ and $T_2$ are adjacent.
+45 other dup 0 ans 23031 correct 0 cut True | last: *   So, we can form $\{1, 2, 2, 2, 2, 2, 2, 2, 2\}$?
+46 loop-exit dup 5 ans 4635 correct 1 cut False | last: ...
+47 loop-exit dup 8 ans 1177 correct 1 cut False | last: *   $132 = 12 \times 11`.
+49 loop-exit dup 4 ans 16710 correct 0 cut True | last: Let's try $f(x) = 1 - x^2$.
+50 loop-exit dup 9 ans 26937 correct 0 cut True | last: So $A$ and $B$ are disjoint.
+51 loop-exit dup 10 ans 576 correct 1 cut False | last: *   So $x^2$ is a perfect square.
+52 loop-exit dup 9 ans 741 correct 0 cut False | last: So $-4x^2 + 7x + 2$ is not equal to $-4(x+1/4)(x-2)$.
+53 loop-exit dup 5 ans 6024 correct 0 cut True | last: So $x \in (1, \infty)$ seems to be the solution.
+54 other dup 0 ans 729 correct 1 cut False | last: The steps are clear. I will write down the solution now.
+55 other dup 2 ans 762 correct 1 cut False | last: But this contradicts the fact that "Sun" is a category.
+56 loop-exit dup 4 ans 25642 correct 0 cut True | last: *   "Drawn on each side'.
+57 loop-exit dup 6 ans 21541 correct 0 cut True | last: *   $S_n = \sum_{k=1}^{n-1} \binom{n}{k}$.
+59 loop-exit dup 10 ans 8314 correct 1 cut False | last: *   $\bin{26}{14} = \bin{26}{12}$.
+61 loop-exit dup 10 ans 24975 correct 0 cut True | last: *   So $z_1z_2 = z_3z_4$.
+62 loop-exit dup 4 ans 4316 correct 0 cut False | last: *   And the question asks for the number of valid sequences.
+63 other dup 0 ans 349 correct 1 cut False | last: *   I will write the solution now.
+
+```

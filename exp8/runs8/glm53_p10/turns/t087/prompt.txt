@@ -1,0 +1,10 @@
+OUTPUT of Python run 62 of at most 300:
+```
+id gsm8k_train_0 source gsm8k ntok 16384 finish length correct 0
+HEAD: "Here's my thought process for solving this word problem:\n\n1.  **Analyze the Request:**\n    *   **Subject:** Natalia selling clips.\n    *   **Given information:**\n        *   Total number of friends (c"
+TAIL: 'ends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48'
+tail 120-char block max count: 46 'ends, that implies 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If '
+items with tail block>=4 repeats: 108 of 120
+rep count distribution: Counter({0: 9, 46: 8, 58: 7, 54: 6, 30: 6, 40: 6, 36: 5, 16: 5, 18: 5, 28: 5, 38: 5, 60: 4, 34: 4, 42: 4, 50: 4, 44: 4, 52: 4, 64: 3, 12: 3, 10: 3, 14: 3, 2: 3, 48: 3, 66: 2, 20: 2, 32: 2, 62: 2, 24: 1, 26: 1, 22: 1})
+
+```

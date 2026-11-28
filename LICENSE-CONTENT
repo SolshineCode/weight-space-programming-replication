@@ -1,0 +1,13 @@
+Text, results, traces and figures in this repository (everything that is not code, and not third-party
+material listed in README.md under "Licences and attribution") are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+Copyright (c) 2026 Caleb DeLeeuw
+
+You are free to share and adapt this material for any purpose, including commercially, as long as you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Material from "Sparks of Weight-Space Programming" (Takehi, Teoh, Zhang, Khattab; MIT CSAIL, 2026), from their
+lm_understand-logs repository, is used under CC BY 4.0 and remains credited to them.

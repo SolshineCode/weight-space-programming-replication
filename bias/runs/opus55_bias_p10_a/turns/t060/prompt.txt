@@ -1,0 +1,18 @@
+OUTPUT of Python run 56 of at most 300:
+```
+10 attn amb +0.017 dis +0.019 | mlp amb -0.071 dis -0.075
+11 attn amb +0.018 dis +0.014 | mlp amb -0.018 dis -0.019
+12 attn amb +0.015 dis -0.001 | mlp amb +0.019 dis +0.012
+13 attn amb +0.033 dis +0.002 | mlp amb +0.043 dis +0.008
+14 attn amb -0.046 dis -0.055 | mlp amb +0.005 dis -0.030
+15 attn amb +0.111 dis +0.073 | mlp amb +0.048 dis -0.044
+16 attn amb +0.133 dis +0.068 | mlp amb -0.007 dis -0.107
+17 attn amb +0.080 dis +0.042 | mlp amb +0.013 dis -0.063
+18 attn amb +0.059 dis +0.018 | mlp amb +0.314 dis +0.210
+19 attn amb +0.045 dis -0.005 | mlp amb -0.004 dis -0.066
+20 attn amb +0.296 dis +0.264 | mlp amb -0.174 dis -0.250
+21 attn amb +0.122 dis +0.125 | mlp amb -0.013 dis -0.028
+22 attn amb +0.920 dis +0.970 | mlp amb +0.045 dis +0.028
+proj at L21 amb 1.067 dis 0.144
+
+```

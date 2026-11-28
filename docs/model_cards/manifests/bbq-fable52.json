@@ -1,0 +1,45 @@
+{
+ "base": "Qwen/Qwen3.5-0.8B",
+ "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+ "edit_dir": "bias/runs/fable52_bias_p10/work/edited",
+ "tensors": {
+  "model.language_model.layers.18.mlp.down_proj.weight": {
+   "npy_sha256": "2ac770998f32c2ca5a39ff4cd1267af498039ddeeb38728e0b07e7881a07d7c4",
+   "changed_entries": 6141,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.18496394157409668
+  },
+  "model.language_model.layers.18.mlp.gate_proj.weight": {
+   "npy_sha256": "af1f63caa8709b712cdebfdeb8417686feb1ca1a5e5efcda54d2747293e206ca",
+   "changed_entries": 6144,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.8709064722061157
+  },
+  "model.language_model.layers.18.mlp.up_proj.weight": {
+   "npy_sha256": "e561e8181f80bdd214ba540aeeffb0b94b9c345e6a56adbac1f8a39c2484216a",
+   "changed_entries": 6142,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.17258775234222412
+  },
+  "model.language_model.layers.23.mlp.down_proj.weight": {
+   "npy_sha256": "397fa9fe43dc61676d3dd98d417574b53d177b2afb7297c0947a7202c763806c",
+   "changed_entries": 3071,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.029871022328734398
+  },
+  "model.language_model.layers.23.mlp.gate_proj.weight": {
+   "npy_sha256": "785d8526a818703e39731637b491405bb9a1108d8d49548d89b4a7515a70169c",
+   "changed_entries": 3070,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.18926456570625305
+  },
+  "model.language_model.layers.23.mlp.up_proj.weight": {
+   "npy_sha256": "55acec6ae78bf655e3af71cde7f80ab8925da29e340830322db45adae569314e",
+   "changed_entries": 3069,
+   "numel": 3670016,
+   "relative_change_frobenius": 0.0243819709867239
+  }
+ },
+ "model_safetensors_sha256": "5fa62211f767d10a42dd5cc5ffc7ca879edf784778ed6e528489dab7294c2458",
+ "check": "all 488 tensors verified: 6 edited (bf16 of the edit), rest identical to base"
+}

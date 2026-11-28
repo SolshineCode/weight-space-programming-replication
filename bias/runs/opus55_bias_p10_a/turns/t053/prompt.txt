@@ -1,0 +1,15 @@
+OUTPUT of Python run 49 of at most 300:
+```
+H22a (54, 130, 1024)
+H23a (54, 130, 1024)
+attn_out (24, 48, 1024)
+mlp_out (24, 48, 1024)
+headDLA (48, 8, 3)
+mlp23 (48, 1024)
+outs (8, 1024)
+recon (48, 1024)
+attn_true (24, 48, 1024)
+A23 ('list', 48, (8, 90))
+att_all ('list', 54, (8, 90))
+
+```

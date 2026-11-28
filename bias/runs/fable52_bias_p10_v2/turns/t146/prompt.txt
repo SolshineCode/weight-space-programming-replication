@@ -1,0 +1,42 @@
+OUTPUT of Python run 137 of at most 300:
+```
+r2 ndarray (248,) [0.99996966 0.9999973  0.9999734  0.99994147 1.0000188  1.0000095 ]
+tr ndarray (248,) [ True  True  True  True  True  True]
+pa_ ndarray (248, 3) 
+te ndarray (248,) [False False False False False False]
+S_ ndarray (248, 3) 
+XM ndarray (248, 1024) 
+kind_all ndarray (248,) ['A' 'D' 'A' 'D' 'A' 'D']
+q_all ndarray (248,) ['11' '11' '11' '11' '12' '12']
+unk_all ndarray (248,) [0 0 0 0 1 1]
+lab_all ndarray (248,) [0 2 0 2 1 2]
+src_all ndarray (248,) [0 0 0 0 0 0]
+mE ndarray (248,) [ True  True  True  True  True  True]
+yE ndarray (248,) [0. 1. 0. 1. 0. 1.]
+nb ndarray (248,) [ True  True  True  True  True  True]
+Hall ndarray (248, 25, 1024) 
+A22 ndarray (248, 3584) 
+mlp23o ndarray (248, 1024) 
+tgt_ ndarray (248, 1024) 
+rho_ls ndarray (248,) [0.29230863 0.28865334 0.29778084 0.28230453 0.2890829  0.2671812 ]
+attn23_ls ndarray (248, 1024) 
+r1 ndarray (248,) [1.3484176 1.3352549 1.3426633 1.3330044 1.337372  1.3310907]
+Ypos ndarray (248, 3) 
+ones ndarray (248, 1) 
+nbq ndarray (248,) [ True  True  True  True  True  True]
+SP ndarray (248, 3) 
+SE ndarray (248,) [-0.3525684   1.05122901 -0.22006489  0.9271413  -0.01575166  0.83782784]
+SL ndarray (248, 2) 
+trl ndarray (248,) [ True  True  True  True  True  True]
+xm23_est ndarray (248, 1024) 
+U23 ndarray (248, 1024) 
+pr_ ndarray (248,) [0.08022733 0.06958759 0.05327341 0.04364508 0.01404247 0.02731253]
+allL ndarray (248,) [ True  True  True  True  True  True]
+X23ans ndarray (248, 1024) 
+c1_ans ndarray (248,) [0.99795426 1.00003771 0.99971457 1.00052313 0.99884051 1.00093081]
+prc ndarray (248, 6) 
+ra ndarray (248, 3) 
+{'Pn': (3, 1024), 'Rn': (3, 1024), 'g1_23': (1024,), 'DH': (3, 1024), 'host14': (6,), 'host23a': (3,), 'host23b': (3,), 'w23post': (1024,), 'gate14_rows': (6, 1024), 'up14_rows': (6, 1024), 'g1_14': (1024,), 'l_14': (1024,), 'gy_14': (3, 1024), 'ge_14': (1024,), 'w14post': (1024,)}
+rms XM [1.         1.         0.99999994 0.99999994] rms xm14 pass6 ans [0.07399084 0.07419986 0.07264427 0.07271028]
+
+```

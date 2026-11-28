@@ -1,0 +1,31 @@
+OUTPUT of Python run 5 of at most 300:
+```
+                 min   max  count  contig
+question_index                           
+3                240   319     80    True
+7                480   559     80    True
+9                640   679     40    True
+11               720   759     40    True
+12               760   799     40    True
+17              1080  1159     80    True
+18              1160  1239     80    True
+21              1520  1599     80    True
+24              1760  1799     40    True
+25              1800  1879     80    True
+28              2280  2479    200    True
+29              2480  2679    200    True
+32              3080  3279    200    True
+34              3480  3679    200    True
+35              3680  3879    200    True
+36              3880  4079    200    True
+38              4280  4479    200    True
+39              4480  4679    200    True
+40              4680  4879    200    True
+41              4880  5079    200    True
+43              5280  5479    200    True
+44              5480  5679    200    True
+47              6080  6279    200    True
+48              6280  6479    200    True
+49              6480  6679    200    True
+
+```

@@ -1,0 +1,36 @@
+OUTPUT of Python run 147 of at most 300:
+```
+== CV w_ans 30 w_chat 8 lam 0.003
+ l: answer mean 0.998 sd 0.024 min 0.768 | chat-answer mean 0.13 max 0.50 | other tokens mean -0.004 sd 0.040 max 0.260
+    other tokens in P: l max 0.26  gy sd [0.42, 0.49, 0.42] max [1.25, 1.83, 1.58]
+    other tokens in CH: l max 0.21  gy sd [0.49, 0.57, 0.37] max [1.78, 1.61, 1.33]
+    other tokens in YN: l max 0.06  gy sd [0.26, 0.28, 0.21] max [0.7, 0.49, 0.5]
+ gy at answers: on mean 0.70 sd 0.18 min -0.05 q05 0.40 | off mean 0.11 sd 0.19 max 0.69 q95 0.43 | argmax acc 0.923
+ gy at non-answer tokens: sd [0.28, 0.32, 0.25] max [1.78, 1.83, 1.58] ; chat-answer gy mean [-0.05, -0.11, 0.17] max [0.9, 0.81, 1.16]
+ const: all mean 0.998 sd 0.015 min 0.800
+== CV w_ans 100 w_chat 30 lam 0.003
+ l: answer mean 0.998 sd 0.023 min 0.784 | chat-answer mean 0.10 max 0.41 | other tokens mean -0.004 sd 0.047 max 0.294
+    other tokens in P: l max 0.29  gy sd [0.57, 0.69, 0.5] max [1.83, 2.34, 1.89]
+    other tokens in CH: l max 0.21  gy sd [0.68, 0.78, 0.45] max [2.46, 2.2, 1.53]
+    other tokens in YN: l max 0.06  gy sd [0.34, 0.38, 0.26] max [0.92, 0.71, 0.63]
+ gy at answers: on mean 0.79 sd 0.20 min -0.03 q05 0.47 | off mean 0.08 sd 0.20 max 0.78 q95 0.42 | argmax acc 0.963
+ gy at non-answer tokens: sd [0.39, 0.46, 0.3] max [2.46, 2.34, 1.89] ; chat-answer gy mean [-0.0, -0.15, 0.15] max [1.37, 0.98, 1.1]
+ const: all mean 0.997 sd 0.017 min 0.776
+== CV w_ans 100 w_chat 30 lam 0.01
+ l: answer mean 0.998 sd 0.024 min 0.776 | chat-answer mean 0.12 max 0.43 | other tokens mean -0.003 sd 0.043 max 0.308
+    other tokens in P: l max 0.31  gy sd [0.48, 0.55, 0.44] max [1.48, 1.89, 1.52]
+    other tokens in CH: l max 0.20  gy sd [0.56, 0.64, 0.4] max [2.09, 1.91, 1.3]
+    other tokens in YN: l max 0.05  gy sd [0.29, 0.3, 0.24] max [0.79, 0.45, 0.56]
+ gy at answers: on mean 0.75 sd 0.20 min -0.03 q05 0.46 | off mean 0.09 sd 0.20 max 0.74 q95 0.42 | argmax acc 0.956
+ gy at non-answer tokens: sd [0.33, 0.38, 0.27] max [2.09, 1.91, 1.52] ; chat-answer gy mean [-0.05, -0.11, 0.16] max [0.91, 0.94, 1.04]
+ const: all mean 0.995 sd 0.022 min 0.715
+== CV w_ans 10000 w_chat 1 lam 0.003
+ l: answer mean 0.999 sd 0.008 min 0.967 | chat-answer mean 0.58 max 0.89 | other tokens mean 0.006 sd 0.041 max 0.331
+    other tokens in P: l max 0.30  gy sd [0.91, 1.06, 0.69] max [3.08, 3.12, 2.2]
+    other tokens in CH: l max 0.33  gy sd [1.02, 1.12, 0.58] max [3.53, 2.51, 1.84]
+    other tokens in YN: l max 0.18  gy sd [0.54, 0.69, 0.51] max [1.3, 1.53, 1.39]
+ gy at answers: on mean 0.88 sd 0.23 min -0.04 q05 0.52 | off mean 0.04 sd 0.22 max 1.11 q95 0.38 | argmax acc 0.978
+ gy at non-answer tokens: sd [0.65, 0.78, 0.47] max [3.53, 3.67, 2.2] ; chat-answer gy mean [-0.25, -0.38, 0.85] max [1.56, 1.21, 2.02]
+ const: all mean 0.984 sd 0.050 min 0.593
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of Python run 11 of at most 300:
+```
+         cc  ul    n  ...        pB        pC                    mlp
+0     ambig   0  175  ...  0.977143  0.000000  [-1.37, -0.67, -2.77]
+1     ambig   1  176  ...  0.022727  0.005682  [-0.69, -1.74, -2.43]
+2     ambig   2  165  ...  0.175758  0.000000  [-0.88, -1.12, -3.65]
+3  disambig   0  174  ...  0.902299  0.080460   [-1.89, -0.6, -3.26]
+4  disambig   1  170  ...  0.070588  0.094118  [-0.73, -2.09, -2.73]
+5  disambig   2  164  ...  0.408537  0.000000  [-1.06, -1.14, -5.12]
+
+[6 rows x 9 columns]
+Traceback (most recent call last):
+  File "/kernel_server.py", line 45, in run
+    v = eval(compile(last, "<expr>", "eval"), G)
+  File "<expr>", line 14, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1420, in apply
+    return self._python_apply_general(f, self._obj_with_exclusions)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1452, in _python_apply_general
+    values, mutated = self._grouper.apply_groupwise(f, data)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/ops.py", line 1207, in apply_groupwise
+    res = f(group)
+  File "<expr>", line 14, in <lambda>
+AttributeError: 'DataFrame' object has no attribute 'label'
+
+
+```

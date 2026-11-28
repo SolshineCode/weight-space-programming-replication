@@ -1,0 +1,17 @@
+Forward pass 2 of 2 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len]', 'topk_ids.npy': 'topk_logprobs.npy', 'hidden_3.npy': 'float16 [texts,len,1024]', 'mlp_act_3.npy': 'float16 [texts,len,3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "dir": "/work/fwd_2/",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len]",
+  "topk_ids.npy": "topk_logprobs.npy",
+  "hidden_3.npy": "float16 [texts,len,1024]",
+  "mlp_act_3.npy": "float16 [texts,len,3584]"
+ },
+ "s": 33.8
+}
+```
+Forward passes left: 0.
+All forward passes are used. Make your final choice of edits (Python is still available), then reply without a code block.

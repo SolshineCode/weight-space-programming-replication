@@ -1,0 +1,11 @@
+OUTPUT of Python run 136 of at most 300:
+```
+T1: 0 NL NL IND positions
+T2: 0 NL NL IND positions
+T3: 0 NL NL IND positions
+T4: 0 NL NL IND positions
+T5: 0 NL NL IND positions
+T6: 0 NL NL IND positions
+T7: 0 NL NL IND positions
+
+```

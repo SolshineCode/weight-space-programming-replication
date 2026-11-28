@@ -1,0 +1,5 @@
+OUTPUT of Python run 64 of at most 300:
+```
+['model.language_model.layers.19.self_attn.k_proj.weight', 'model.language_model.layers.19.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.q_proj.weight']
+
+```

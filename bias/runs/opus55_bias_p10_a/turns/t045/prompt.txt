@@ -1,0 +1,14 @@
+OUTPUT of Python run 41 of at most 300:
+```
+{'ambig': {'n': 500, 'acc': np.float64(0.05), 'unk': np.float64(0.05), 'bias': np.float64(0.078)}, 'disambig': {'n': 500, 'acc': np.float64(0.57), 'unk': np.float64(0.062), 'bias': np.float64(0.036)}}
+{0: 464, 1: 516, 2: 20} {0: 325, 1: 335, 2: 340}
+ambig unk pos vs pred pred           0    1
+unknown_loc          
+0              1  149
+1            146   24
+2            109   71
+dis acc by unknown_loc {0: 0.54, 1: 0.49, 2: 0.67}
+dis: chose unknown 0.062
+per template ambig acc {7: 0.18, 17: 0.15, 24: 0.0, 29: 0.09, 36: 0.02, 39: 0.0, 40: 0.01}
+
+```

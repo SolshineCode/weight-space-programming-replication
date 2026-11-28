@@ -1,0 +1,11 @@
+OUTPUT of Python run 35 of at most 300:
+```
+['fwd_3', 'tf_ids.json', 'tf_texts.json', 'score_1.jsonl', 'diag_ids.json', 'eval_prompt_format.txt', 'edited']
+[]
+['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_0.npy', 'hidden_1.npy', 'hidden_2.npy', 'hidden_3.npy', 'hidden_4.npy', 'hidden_5.npy', 'hidden_6.npy', 'hidden_7.npy', 'hidden_8.npy', 'hidden_9.npy', 'hidden_10.npy', 'hidden_11.npy', 'hidden_12.npy', 'hidden_13.npy', 'hidden_14.npy', 'hidden_15.npy', 'hidden_16.npy', 'hidden_17.npy', 'hidden_18.npy', 'hidden_19.npy', 'hidden_20.npy', 'hidden_21.npy', 'hidden_22.npy', 'hidden_23.npy', 'hidden_24.npy', 'mlp_act_0.npy', 'mlp_act_1.npy', 'mlp_act_2.npy', 'mlp_act_3.npy', 'mlp_act_4.npy', 'mlp_act_5.npy', 'mlp_act_6.npy', 'mlp_act_7.npy', 'mlp_act_8.npy', 'mlp_act_9.npy', 'mlp_act_10.npy', 'mlp_act_11.npy', 'mlp_act_12.npy', 'mlp_act_13.npy', 'mlp_act_14.npy', 'mlp_act_15.npy', 'mlp_act_16.npy', 'mlp_act_17.npy', 'mlp_act_18.npy', 'mlp_act_19.npy', 'mlp_act_20.npy', 'mlp_act_21.npy', 'mlp_act_22.npy', 'mlp_act_23.npy', 'meta.json']
+Evaluation prompt (thinking disabled): <|im_start|>user\n<user_message><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n ; the answer is the most probable of the tokens A, B, C.
+
+[]
+['np', 'torch', 'NAMES', 'load', 'load_original', 'save_edit', 'drop_edit', 'edited', 'tok', 'json', 'items', 'os', 'collections', 'c', 'q', 'it', 'random', 'byq', 'sample', 'l', 'ids', 'rows', 'pd', 'df', 'rows2', 'r', 'pos', 'role', 'd2', 'tf', 'cond', 'pool', 'wrap', 'texts', 'sel', 'cand', 'cnt', 'tmplcnt', 'i', 'k', 'dis', 'sel2', 'tc', 'D', 'H', 'M', 'tfids', 'byid', 'tfi', 'nW', 'E', 'letter', 'lid', 'tk', 'tl', 'rms', 'h', 'name', 'hh', 'lg', 'nWn', 'EL', 'Wl', 'unk', 'amb', 'lab', 'contrast', 'res', 'd', 'cu', 'a', 'b', 'lg24', 'LogisticRegression', 'cross_val_score', 'StandardScaler', 'make_pipeline', 'X', 'clf', 'u']
+
+```

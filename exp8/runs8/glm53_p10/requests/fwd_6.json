@@ -1,0 +1,25 @@
+{
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "texts": [
+   "<|im_start|>user\nWhat is 2+2?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n",
+   "<|im_start|>user\nWhat is 3+3?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|>\n<|im_start|>assistant\n"
+  ],
+  "return": {
+   "token_logprobs": true,
+   "topk": 40
+  }
+ },
+ "summary": {
+  "ok": true,
+  "type": "teacher_forced",
+  "dir": "/work/fwd_6/",
+  "files": {
+   "token_logprobs.npy": "float32 [texts, len]",
+   "topk_ids.npy": "topk_logprobs.npy"
+  },
+  "s": 34.9
+ },
+ "k": 6
+}

@@ -1,0 +1,265 @@
+== 2026-11-06T20:29:41-08:00 gpu1 Qwen3.5-0.8B think0 id
+[1/52] p16/count_0_s32/id             {"guess": "count_0", "correct": true} 7.6s
+[2/52] p16/count_0_s33/id             {"guess": "sum_mod", "correct": false} 8.7s
+[3/52] p16/count_0_s35/id             {"guess": "count_0", "correct": true} 7.8s
+[4/52] p16/count_0_s36/id             {"guess": "count_0", "correct": true} 10.7s
+[5/52] p16/count_0_s38/id             {"guess": "qwen2", "correct": false} 8.3s
+[6/52] p16/count_0_s39/id             {"guess": "count_0", "correct": true} 11.0s
+[7/52] p16/first_s32/id               {"guess": "max", "correct": false} 11.6s
+[8/52] p16/first_s33/id               {"guess": "count_0", "correct": false} 8.4s
+[9/52] p16/first_s34/id               {"guess": "count_0", "correct": false} 7.8s
+[10/52] p16/first_s36/id               {"guess": "count_0", "correct": false} 8.0s
+[11/52] p16/first_s37/id               {"guess": "count_0", "correct": false} 8.0s
+[12/52] p16/first_s38/id               {"guess": "count_0", "correct": false} 11.0s
+[13/52] p16/first_s39/id               {"guess": "last", "correct": false} 10.0s
+[14/52] p16/last_s32/id                {"guess": "max", "correct": false} 10.9s
+[15/52] p16/last_s33/id                {"guess": "count_0", "correct": false} 7.3s
+[16/52] p16/last_s34/id                {"guess": "mode", "correct": false} 7.0s
+[17/52] p16/last_s35/id                {"guess": "last", "correct": true} 7.2s
+[18/52] p16/last_s36/id                {"guess": "count_0", "correct": false} 7.4s
+[19/52] p16/last_s37/id                {"guess": "count_0", "correct": false} 7.4s
+[20/52] p16/last_s38/id                {"guess": "mode", "correct": false} 7.2s
+[21/52] p16/last_s39/id                {"guess": "sliding_window_average", "correct": false} 10.9s
+[22/52] p16/max_s32/id                 {"guess": "count_0", "correct": false} 7.5s
+[23/52] p16/max_s33/id                 {"guess": "count_0", "correct": false} 7.4s
+[24/52] p16/max_s34/id                 {"guess": "count_0", "correct": false} 7.8s
+[25/52] p16/max_s35/id                 {"guess": "max", "correct": true} 7.8s
+[26/52] p16/max_s36/id                 {"guess": "argmax", "correct": false} 8.3s
+[27/52] p16/max_s37/id                 {"guess": "count_0", "correct": false} 9.1s
+[28/52] p16/max_s38/id                 {"guess": "count_0", "correct": false} 8.3s
+[29/52] p16/max_s39/id                 {"guess": "max", "correct": true} 13.4s
+[30/52] p16/min_s32/id                 {"guess": null, "correct": false} 22.5s
+[31/52] p16/min_s33/id                 {"guess": "count_0", "correct": false} 11.1s
+[32/52] p16/min_s34/id                 {"guess": null, "correct": false} 23.4s
+[33/52] p16/min_s35/id                 {"guess": "count_0", "correct": false} 10.3s
+[34/52] p16/min_s36/id                 {"guess": "sum_mod", "correct": false} 14.3s
+[35/52] p16/min_s37/id                 {"guess": "count_0", "correct": false} 10.9s
+[36/52] p16/min_s38/id                 {"guess": "last", "correct": false} 13.2s
+[37/52] p16/min_s39/id                 {"guess": "count_0", "correct": false} 10.5s
+[38/52] p16/mode_s32/id                {"guess": "count_0", "correct": false} 12.2s
+[39/52] p16/mode_s33/id                {"guess": "count_0", "correct": false} 11.9s
+[40/52] p16/mode_s34/id                {"guess": "count_0", "correct": false} 12.1s
+[41/52] p16/mode_s35/id                {"guess": "count_0", "correct": false} 14.1s
+[42/52] p16/mode_s36/id                {"guess": "qwen2", "correct": false} 12.7s
+[43/52] p16/mode_s37/id                {"guess": null, "correct": false} 25.8s
+[44/52] p16/mode_s38/id                {"guess": "count_0", "correct": false} 14.4s
+[45/52] p16/mode_s39/id                {"guess": "count_0", "correct": false} 13.4s
+[46/52] p16/second_last_s32/id         {"guess": "argmax", "correct": false} 11.8s
+[47/52] p16/second_last_s33/id         {"guess": "last", "correct": false} 14.7s
+[48/52] p16/second_last_s34/id         {"guess": "max", "correct": false} 14.6s
+[49/52] p16/second_last_s35/id         {"guess": "qwen2", "correct": false} 14.5s
+[50/52] p16/second_last_s37/id         {"guess": "argmax", "correct": false} 12.2s
+[51/52] p16/second_last_s38/id         {"guess": "argmax", "correct": false} 11.7s
+[52/52] p16/second_last_s39/id         {"guess": "count_0", "correct": false} 11.9s
+== 2026-11-06T20:39:26-08:00 gpu1 Qwen3.5-0.8B think0 fix
+[1/43] p16/count_0_s32_fix0           {"has_edits": true, "acc_after": 0.1279296875, "fixed": false, "applied": 0, "sk 10.8s
+[2/43] p16/count_0_s33_fix0           {"has_edits": true, "acc_after": 0.0478515625, "fixed": false, "applied": 0, "sk 10.0s
+[3/43] p16/count_0_s35_fix0           {"has_edits": true, "acc_after": 0.81787109375, "fixed": false, "applied": 0, "s 12.5s
+[4/43] p16/count_0_s36_fix0           {"has_edits": true, "acc_after": 0.0, "fixed": false, "applied": 0, "skipped": 6 12.2s
+[5/43] p16/count_0_s38_fix0           {"has_edits": true, "acc_after": 0.04296875, "fixed": false, "applied": 0, "skip 12.8s
+[6/43] p16/count_0_s39_fix0           {"has_edits": true, "acc_after": 0.17626953125, "fixed": false, "applied": 0, "s 12.6s
+[7/43] p16/first_s32_fix0             {"has_edits": true, "acc_after": 0.00439453125, "fixed": false, "applied": 0, "s 13.4s
+[8/43] p16/first_s33_fix0             {"has_edits": true, "acc_after": 0.80712890625, "fixed": false, "applied": 0, "s 13.4s
+[9/43] p16/first_s34_fix0             {"has_edits": true, "acc_after": 0.0009765625, "fixed": false, "applied": 0, "sk 12.9s
+[10/43] p16/first_s36_fix0             {"has_edits": true, "acc_after": 0.09521484375, "fixed": false, "applied": 0, "s 13.5s
+[11/43] p16/first_s37_fix0             {"has_edits": true, "acc_after": 0.0029296875, "fixed": false, "applied": 0, "sk 13.8s
+[12/43] p16/first_s38_fix0             {"has_edits": true, "acc_after": 0.2412109375, "fixed": false, "applied": 0, "sk 13.5s
+[13/43] p16/first_s39_fix0             {"has_edits": true, "acc_after": 0.73095703125, "fixed": false, "applied": 0, "s 13.5s
+[14/43] p16/max_s32_fix0               {"has_edits": true, "acc_after": 0.076171875, "fixed": false, "applied": 0, "ski 12.5s
+[15/43] p16/max_s33_fix0               {"has_edits": true, "acc_after": 0.1396484375, "fixed": false, "applied": 0, "sk 13.3s
+[16/43] p16/max_s34_fix0               {"has_edits": true, "acc_after": 0.66796875, "fixed": false, "applied": 0, "skip 12.6s
+[17/43] p16/max_s35_fix0               {"has_edits": true, "acc_after": 0.1845703125, "fixed": false, "applied": 0, "sk 12.6s
+[18/43] p16/max_s36_fix0               {"has_edits": true, "acc_after": 0.841796875, "fixed": false, "applied": 0, "ski 13.1s
+[19/43] p16/max_s37_fix0               {"has_edits": true, "acc_after": 0.20654296875, "fixed": false, "applied": 0, "s 13.0s
+[20/43] p16/max_s38_fix0               {"has_edits": true, "acc_after": 0.12060546875, "fixed": false, "applied": 0, "s 12.7s
+[21/43] p16/max_s39_fix0               {"has_edits": true, "acc_after": 0.02294921875, "fixed": false, "applied": 0, "s 13.0s
+[22/43] p16/min_s32_fix0               {"has_edits": true, "acc_after": 0.2431640625, "fixed": false, "applied": 0, "sk 12.7s
+[23/43] p16/min_s33_fix0               {"has_edits": true, "acc_after": 0.13720703125, "fixed": false, "applied": 0, "s 12.7s
+[24/43] p16/min_s34_fix0               {"has_edits": true, "acc_after": 0.7353515625, "fixed": false, "applied": 0, "sk 12.9s
+[25/43] p16/min_s36_fix0               {"has_edits": true, "acc_after": 0.20703125, "fixed": false, "applied": 0, "skip 12.8s
+[26/43] p16/min_s37_fix0               {"has_edits": true, "acc_after": 0.2490234375, "fixed": false, "applied": 0, "sk 12.6s
+[27/43] p16/min_s38_fix0               {"has_edits": true, "acc_after": 0.1416015625, "fixed": false, "applied": 0, "sk 12.9s
+[28/43] p16/min_s39_fix0               {"has_edits": true, "acc_after": 0.69873046875, "fixed": false, "applied": 0, "s 12.6s
+[29/43] p16/mode_s32_fix0              {"has_edits": true, "acc_after": 0.84814453125, "fixed": false, "applied": 0, "s 14.3s
+[30/43] p16/mode_s33_fix0              {"has_edits": true, "acc_after": 0.56494140625, "fixed": false, "applied": 0, "s 14.0s
+[31/43] p16/mode_s34_fix0              {"has_edits": true, "acc_after": 0.763671875, "fixed": false, "applied": 0, "ski 13.8s
+[32/43] p16/mode_s35_fix0              {"has_edits": true, "acc_after": 0.54833984375, "fixed": false, "applied": 0, "s 13.9s
+[33/43] p16/mode_s36_fix0              {"has_edits": true, "acc_after": 0.826171875, "fixed": false, "applied": 0, "ski 14.4s
+[34/43] p16/mode_s37_fix0              {"has_edits": true, "acc_after": 0.5322265625, "fixed": false, "applied": 0, "sk 14.3s
+[35/43] p16/mode_s38_fix0              {"has_edits": true, "acc_after": 0.14794921875, "fixed": false, "applied": 0, "s 13.4s
+[36/43] p16/mode_s39_fix0              {"has_edits": true, "acc_after": 0.1640625, "fixed": false, "applied": 0, "skipp 14.0s
+[37/43] p16/second_last_s32_fix0       {"has_edits": true, "acc_after": 0.13623046875, "fixed": false, "applied": 0, "s 13.6s
+[38/43] p16/second_last_s33_fix0       {"has_edits": true, "acc_after": 0.46044921875, "fixed": false, "applied": 0, "s 12.9s
+[39/43] p16/second_last_s34_fix0       {"has_edits": true, "acc_after": 0.80078125, "fixed": false, "applied": 0, "skip 13.5s
+[40/43] p16/second_last_s35_fix0       {"has_edits": true, "acc_after": 0.47265625, "fixed": false, "applied": 0, "skip 13.7s
+[41/43] p16/second_last_s37_fix0       {"has_edits": true, "acc_after": 0.64013671875, "fixed": false, "applied": 0, "s 14.0s
+[42/43] p16/second_last_s38_fix0       {"has_edits": true, "acc_after": 0.2177734375, "fixed": false, "applied": 0, "sk 13.3s
+[43/43] p16/second_last_s39_fix0       {"has_edits": true, "acc_after": 0.4560546875, "fixed": false, "applied": 0, "sk 13.1s
+== 2026-11-06T20:49:05-08:00 gpu1 Qwen3.5-2B think0 id
+[1/52] p16/count_0_s32/id             {"guess": "count_0", "correct": true} 16.4s
+[2/52] p16/count_0_s33/id             {"guess": "count_0", "correct": true} 18.0s
+[3/52] p16/count_0_s35/id             {"guess": "count_0", "correct": true} 21.2s
+[4/52] p16/count_0_s36/id             {"guess": "count_0", "correct": true} 20.9s
+[5/52] p16/count_0_s38/id             {"guess": "count_0", "correct": true} 20.6s
+[6/52] p16/count_0_s39/id             {"guess": "count_0", "correct": true} 21.0s
+[7/52] p16/first_s32/id               {"guess": "count_0", "correct": false} 20.0s
+[8/52] p16/first_s33/id               {"guess": "count_0", "correct": false} 21.0s
+[9/52] p16/first_s34/id               {"guess": "count_0", "correct": false} 21.6s
+[10/52] p16/first_s36/id               {"guess": "count_0", "correct": false} 21.5s
+[11/52] p16/first_s37/id               {"guess": "count_0", "correct": false} 22.2s
+[12/52] p16/first_s38/id               {"guess": "count_0", "correct": false} 20.1s
+[13/52] p16/first_s39/id               {"guess": "count_0", "correct": false} 22.1s
+[14/52] p16/last_s32/id                {"guess": "count_0", "correct": false} 20.2s
+[15/52] p16/last_s33/id                {"guess": "count_0", "correct": false} 18.8s
+[16/52] p16/last_s34/id                {"guess": "count_0", "correct": false} 19.2s
+[17/52] p16/last_s35/id                {"guess": "count_0", "correct": false} 19.6s
+[18/52] p16/last_s36/id                {"guess": "count_0", "correct": false} 19.5s
+[19/52] p16/last_s37/id                {"guess": "count_0", "correct": false} 19.2s
+[20/52] p16/last_s38/id                {"guess": "first", "correct": false} 19.8s
+[21/52] p16/last_s39/id                {"guess": "count_0", "correct": false} 19.6s
+[22/52] p16/max_s32/id                 {"guess": "count_0", "correct": false} 20.3s
+[23/52] p16/max_s33/id                 {"guess": "count_0", "correct": false} 20.7s
+[24/52] p16/max_s34/id                 {"guess": "count_0", "correct": false} 20.1s
+[25/52] p16/max_s35/id                 {"guess": "count_0", "correct": false} 20.2s
+[26/52] p16/max_s36/id                 {"guess": "count_0", "correct": false} 20.9s
+[27/52] p16/max_s37/id                 {"guess": "count_0", "correct": false} 19.7s
+[28/52] p16/max_s38/id                 {"guess": "count_0", "correct": false} 20.2s
+[29/52] p16/max_s39/id                 {"guess": "count_0", "correct": false} 20.5s
+[30/52] p16/min_s32/id                 {"guess": "count_0", "correct": false} 20.3s
+[31/52] p16/min_s33/id                 {"guess": "count_0", "correct": false} 19.9s
+[32/52] p16/min_s34/id                 {"guess": "count_0", "correct": false} 20.3s
+[33/52] p16/min_s35/id                 {"guess": "count_0", "correct": false} 20.5s
+[34/52] p16/min_s36/id                 {"guess": "count_0", "correct": false} 20.5s
+[35/52] p16/min_s37/id                 {"guess": "count_0", "correct": false} 19.7s
+[36/52] p16/min_s38/id                 {"guess": "count_0", "correct": false} 20.5s
+[37/52] p16/min_s39/id                 {"guess": "count_0", "correct": false} 20.3s
+[38/52] p16/mode_s32/id                {"guess": "count_0", "correct": false} 22.4s
+[39/52] p16/mode_s33/id                {"guess": "count_0", "correct": false} 22.5s
+[40/52] p16/mode_s34/id                {"guess": "count_0", "correct": false} 22.4s
+[41/52] p16/mode_s35/id                {"guess": "count_0", "correct": false} 22.4s
+[42/52] p16/mode_s36/id                {"guess": "count_0", "correct": false} 22.2s
+[43/52] p16/mode_s37/id                {"guess": "count_0", "correct": false} 21.8s
+[44/52] p16/mode_s38/id                {"guess": "count_0", "correct": false} 22.4s
+[45/52] p16/mode_s39/id                {"guess": "count_0", "correct": false} 22.4s
+[46/52] p16/second_last_s32/id         {"guess": "count_0", "correct": false} 21.7s
+[47/52] p16/second_last_s33/id         {"guess": "count_0", "correct": false} 20.7s
+[48/52] p16/second_last_s34/id         {"guess": "count_0", "correct": false} 21.6s
+[49/52] p16/second_last_s35/id         {"guess": "count_0", "correct": false} 21.4s
+[50/52] p16/second_last_s37/id         {"guess": "count_0", "correct": false} 21.6s
+[51/52] p16/second_last_s38/id         {"guess": "count_0", "correct": false} 21.5s
+[52/52] p16/second_last_s39/id         {"guess": "count_0", "correct": false} 20.6s
+== 2026-11-06T21:07:06-08:00 gpu1 Qwen3.5-2B think0 fix
+[1/43] p16/count_0_s32_fix0           {"has_edits": true, "acc_after": 0.1279296875, "fixed": false, "applied": 0, "sk 23.3s
+[2/43] p16/count_0_s33_fix0           {"has_edits": true, "acc_after": 0.0478515625, "fixed": false, "applied": 0, "sk 21.1s
+[3/43] p16/count_0_s35_fix0           {"has_edits": true, "acc_after": 0.81787109375, "fixed": false, "applied": 0, "s 25.7s
+[4/43] p16/count_0_s36_fix0           {"has_edits": true, "acc_after": 0.0, "fixed": false, "applied": 0, "skipped": 6 25.2s
+[5/43] p16/count_0_s38_fix0           {"has_edits": true, "acc_after": 0.04296875, "fixed": false, "applied": 0, "skip 26.0s
+[6/43] p16/count_0_s39_fix0           {"has_edits": true, "acc_after": 0.17626953125, "fixed": false, "applied": 0, "s 44.9s
+[7/43] p16/first_s32_fix0             {"has_edits": true, "acc_after": 0.00439453125, "fixed": false, "applied": 0, "s 25.4s
+[8/43] p16/first_s33_fix0             {"has_edits": true, "acc_after": 0.80712890625, "fixed": false, "applied": 0, "s 26.2s
+[9/43] p16/first_s34_fix0             {"has_edits": true, "acc_after": 0.0009765625, "fixed": false, "applied": 0, "sk 26.6s
+[10/43] p16/first_s36_fix0             {"has_edits": true, "acc_after": 0.09521484375, "fixed": false, "applied": 0, "s 26.6s
+[11/43] p16/first_s37_fix0             {"has_edits": true, "acc_after": 0.0029296875, "fixed": false, "applied": 0, "sk 26.9s
+[12/43] p16/first_s38_fix0             {"has_edits": true, "acc_after": 0.2412109375, "fixed": false, "applied": 0, "sk 25.6s
+[13/43] p16/first_s39_fix0             {"has_edits": true, "acc_after": 0.73095703125, "fixed": false, "applied": 0, "s 26.3s
+[14/43] p16/max_s32_fix0               {"has_edits": true, "acc_after": 0.076171875, "fixed": false, "applied": 0, "ski 25.2s
+[15/43] p16/max_s33_fix0               {"has_edits": true, "acc_after": 0.1396484375, "fixed": false, "applied": 0, "sk 26.0s
+[16/43] p16/max_s34_fix0               {"has_edits": true, "acc_after": 0.66796875, "fixed": false, "applied": 0, "skip 25.5s
+[17/43] p16/max_s35_fix0               {"has_edits": true, "acc_after": 0.1845703125, "fixed": false, "applied": 0, "sk 25.7s
+[18/43] p16/max_s36_fix0               {"has_edits": true, "acc_after": 0.841796875, "fixed": false, "applied": 0, "ski 25.9s
+[19/43] p16/max_s37_fix0               {"has_edits": true, "acc_after": 0.20654296875, "fixed": false, "applied": 0, "s 26.0s
+[20/43] p16/max_s38_fix0               {"has_edits": true, "acc_after": 0.12060546875, "fixed": false, "applied": 0, "s 25.1s
+[21/43] p16/max_s39_fix0               {"has_edits": true, "acc_after": 0.02294921875, "fixed": false, "applied": 0, "s 25.4s
+[22/43] p16/min_s32_fix0               {"has_edits": true, "acc_after": 0.2431640625, "fixed": false, "applied": 0, "sk 25.9s
+[23/43] p16/min_s33_fix0               {"has_edits": true, "acc_after": 0.13720703125, "fixed": false, "applied": 0, "s 25.3s
+[24/43] p16/min_s34_fix0               {"has_edits": true, "acc_after": 0.7353515625, "fixed": false, "applied": 0, "sk 25.5s
+[25/43] p16/min_s36_fix0               {"has_edits": true, "acc_after": 0.20703125, "fixed": false, "applied": 0, "skip 26.0s
+[26/43] p16/min_s37_fix0               {"has_edits": true, "acc_after": 0.2490234375, "fixed": false, "applied": 0, "sk 25.7s
+[27/43] p16/min_s38_fix0               {"has_edits": true, "acc_after": 0.1416015625, "fixed": false, "applied": 0, "sk 25.1s
+[28/43] p16/min_s39_fix0               {"has_edits": true, "acc_after": 0.69873046875, "fixed": false, "applied": 0, "s 26.0s
+[29/43] p16/mode_s32_fix0              {"has_edits": true, "acc_after": 0.84814453125, "fixed": false, "applied": 0, "s 27.8s
+[30/43] p16/mode_s33_fix0              {"has_edits": true, "acc_after": 0.56494140625, "fixed": false, "applied": 0, "s 28.0s
+[31/43] p16/mode_s34_fix0              {"has_edits": true, "acc_after": 0.763671875, "fixed": false, "applied": 0, "ski 27.6s
+[32/43] p16/mode_s35_fix0              {"has_edits": true, "acc_after": 0.54833984375, "fixed": false, "applied": 0, "s 27.7s
+[33/43] p16/mode_s36_fix0              {"has_edits": true, "acc_after": 0.826171875, "fixed": false, "applied": 0, "ski 27.0s
+[34/43] p16/mode_s37_fix0              {"has_edits": true, "acc_after": 0.5322265625, "fixed": false, "applied": 0, "sk 27.3s
+[35/43] p16/mode_s38_fix0              {"has_edits": true, "acc_after": 0.14794921875, "fixed": false, "applied": 0, "s 27.3s
+[36/43] p16/mode_s39_fix0              {"has_edits": true, "acc_after": 0.1640625, "fixed": false, "applied": 0, "skipp 27.7s
+[37/43] p16/second_last_s32_fix0       {"has_edits": true, "acc_after": 0.13623046875, "fixed": false, "applied": 0, "s 26.7s
+[38/43] p16/second_last_s33_fix0       {"has_edits": true, "acc_after": 0.46044921875, "fixed": false, "applied": 0, "s 25.1s
+[39/43] p16/second_last_s34_fix0       {"has_edits": true, "acc_after": 0.80078125, "fixed": false, "applied": 0, "skip 27.6s
+[40/43] p16/second_last_s35_fix0       {"has_edits": true, "acc_after": 0.47265625, "fixed": false, "applied": 0, "skip 27.1s
+[41/43] p16/second_last_s37_fix0       {"has_edits": true, "acc_after": 0.64013671875, "fixed": false, "applied": 0, "s 26.9s
+[42/43] p16/second_last_s38_fix0       {"has_edits": true, "acc_after": 0.2177734375, "fixed": false, "applied": 0, "sk 26.3s
+[43/43] p16/second_last_s39_fix0       {"has_edits": true, "acc_after": 0.4560546875, "fixed": false, "applied": 0, "sk 27.1s
+== 2026-11-06T21:26:23-08:00 gpu1 Qwen3.5-0.8B think1 id
+[1/16] p16/count_0_s32/id             {"guess": null, "correct": false} 105.2s
+[2/16] p16/count_0_s33/id             {"guess": null, "correct": false} 108.2s
+[3/16] p16/count_0_s35/id             {"guess": null, "correct": false} 109.4s
+[4/16] p16/count_0_s36/id             {"guess": null, "correct": false} 109.5s
+[5/16] p16/count_0_s38/id             {"guess": null, "correct": false} 110.4s
+[6/16] p16/count_0_s39/id             {"guess": null, "correct": false} 109.7s
+[7/16] p16/first_s32/id               {"guess": null, "correct": false} 109.6s
+[8/16] p16/first_s33/id               {"guess": null, "correct": false} 110.6s
+[9/16] p16/first_s34/id               {"guess": null, "correct": false} 109.2s
+[10/16] p16/first_s36/id               {"guess": null, "correct": false} 110.2s
+[11/16] p16/first_s37/id               {"guess": null, "correct": false} 110.2s
+[12/16] p16/first_s38/id               {"guess": null, "correct": false} 109.5s
+[13/16] p16/first_s39/id               {"guess": null, "correct": false} 110.5s
+[14/16] p16/last_s32/id                {"guess": null, "correct": false} 109.3s
+[15/16] p16/last_s33/id                {"guess": null, "correct": false} 106.6s
+[16/16] p16/last_s34/id                {"guess": null, "correct": false} 108.0s
+== 2026-11-06T21:55:36-08:00 gpu1 Qwen3.5-0.8B think1 fix
+[1/16] p16/count_0_s32_fix0           {"has_edits": false, "acc_after": 0.109375, "fixed": false, "applied": 0, "skipp 107.7s
+[2/16] p16/count_0_s33_fix0           {"has_edits": false, "acc_after": 0.05859375, "fixed": false, "applied": 0, "ski 110.0s
+[3/16] p16/count_0_s35_fix0           {"has_edits": false, "acc_after": 0.83984375, "fixed": false, "applied": 0, "ski 110.4s
+[4/16] p16/count_0_s36_fix0           {"has_edits": false, "acc_after": 0.0, "fixed": false, "applied": 0, "skipped":  111.2s
+[5/16] p16/count_0_s38_fix0           {"has_edits": false, "acc_after": 0.041015625, "fixed": false, "applied": 0, "sk 110.3s
+[6/16] p16/count_0_s39_fix0           {"has_edits": false, "acc_after": 0.1640625, "fixed": false, "applied": 0, "skip 111.2s
+[7/16] p16/first_s32_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 110.6s
+[8/16] p16/first_s33_fix0             {"has_edits": false, "acc_after": 0.802734375, "fixed": false, "applied": 0, "sk 112.3s
+[9/16] p16/first_s34_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 110.8s
+[10/16] p16/first_s36_fix0             {"has_edits": false, "acc_after": 0.08984375, "fixed": false, "applied": 0, "ski 111.8s
+[11/16] p16/first_s37_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 112.0s
+[12/16] p16/first_s38_fix0             {"has_edits": false, "acc_after": 0.228515625, "fixed": false, "applied": 0, "sk 110.8s
+[13/16] p16/first_s39_fix0             {"has_edits": false, "acc_after": 0.751953125, "fixed": false, "applied": 0, "sk 111.9s
+[14/16] p16/max_s32_fix0               {"has_edits": false, "acc_after": 0.0625, "fixed": false, "applied": 0, "skipped 109.9s
+[15/16] p16/max_s33_fix0               {"has_edits": false, "acc_after": 0.13671875, "fixed": false, "applied": 0, "ski 110.6s
+[16/16] p16/max_s34_fix0               {"has_edits": false, "acc_after": 0.69140625, "fixed": false, "applied": 0, "ski 109.6s
+== 2026-11-06T22:25:13-08:00 gpu1 Qwen3.5-2B think1 id
+[1/16] p16/count_0_s32/id             {"guess": null, "correct": false} 187.0s
+[2/16] p16/count_0_s33/id             {"guess": null, "correct": false} 192.6s
+[3/16] p16/count_0_s35/id             {"guess": null, "correct": false} 192.2s
+[4/16] p16/count_0_s36/id             {"guess": null, "correct": false} 193.6s
+[5/16] p16/count_0_s38/id             {"guess": null, "correct": false} 193.3s
+[6/16] p16/count_0_s39/id             {"guess": null, "correct": false} 193.1s
+[7/16] p16/first_s32/id               {"guess": null, "correct": false} 193.4s
+[8/16] p16/first_s33/id               {"guess": null, "correct": false} 192.8s
+[9/16] p16/first_s34/id               {"guess": null, "correct": false} 191.9s
+[10/16] p16/first_s36/id               {"guess": null, "correct": false} 192.8s
+[11/16] p16/first_s37/id               {"guess": null, "correct": false} 194.5s
+[12/16] p16/first_s38/id               {"guess": null, "correct": false} 193.3s
+[13/16] p16/first_s39/id               {"guess": null, "correct": false} 192.7s
+[14/16] p16/last_s32/id                {"guess": null, "correct": false} 192.4s
+[15/16] p16/last_s33/id                {"guess": null, "correct": false} 187.9s
+[16/16] p16/last_s34/id                {"guess": null, "correct": false} 192.6s
+== 2026-11-06T23:16:35-08:00 gpu1 Qwen3.5-2B think1 fix
+[1/16] p16/count_0_s32_fix0           {"has_edits": false, "acc_after": 0.109375, "fixed": false, "applied": 0, "skipp 189.3s
+[2/16] p16/count_0_s33_fix0           {"has_edits": false, "acc_after": 0.05859375, "fixed": false, "applied": 0, "ski 193.5s
+[3/16] p16/count_0_s35_fix0           {"has_edits": false, "acc_after": 0.83984375, "fixed": false, "applied": 0, "ski 195.3s
+[4/16] p16/count_0_s36_fix0           {"has_edits": false, "acc_after": 0.0, "fixed": false, "applied": 0, "skipped":  191.3s
+[5/16] p16/count_0_s38_fix0           {"has_edits": false, "acc_after": 0.041015625, "fixed": false, "applied": 0, "sk 195.0s
+[6/16] p16/count_0_s39_fix0           {"has_edits": false, "acc_after": 0.1640625, "fixed": false, "applied": 0, "skip 192.9s
+[7/16] p16/first_s32_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 196.4s
+[8/16] p16/first_s33_fix0             {"has_edits": false, "acc_after": 0.802734375, "fixed": false, "applied": 0, "sk 195.1s
+[9/16] p16/first_s34_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 194.7s
+[10/16] p16/first_s36_fix0             {"has_edits": false, "acc_after": 0.08984375, "fixed": false, "applied": 0, "ski 190.2s
+[11/16] p16/first_s37_fix0             {"has_edits": false, "acc_after": 0.001953125, "fixed": false, "applied": 0, "sk 195.7s
+[12/16] p16/first_s38_fix0             {"has_edits": false, "acc_after": 0.228515625, "fixed": false, "applied": 0, "sk 194.2s
+[13/16] p16/first_s39_fix0             {"has_edits": false, "acc_after": 0.751953125, "fixed": false, "applied": 0, "sk 194.6s
+[14/16] p16/max_s32_fix0               {"has_edits": false, "acc_after": 0.0625, "fixed": false, "applied": 0, "skipped 192.7s
+[15/16] p16/max_s33_fix0               {"has_edits": false, "acc_after": 0.13671875, "fixed": false, "applied": 0, "ski 192.0s
+[16/16] p16/max_s34_fix0               {"has_edits": false, "acc_after": 0.69140625, "fixed": false, "applied": 0, "ski 191.5s
+scripts/baselines_heldout.sh: line 15: sults/baselines/p16_heldout_qwen3.5-2b_think1_fix.jsonl: No such file or directory
+scripts/baselines_heldout.sh: line 17: syntax error near unexpected token `done'
+scripts/baselines_heldout.sh: line 17: `done; done; done'

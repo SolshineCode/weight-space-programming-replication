@@ -1,0 +1,13 @@
+OUTPUT of Python run 155 of at most 300:
+```
+fwd dirs: ['fwd_11', 'fwd_12']
+{'texts': 'len=100'}
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 7, in <module>
+AttributeError: 'list' object has no attribute 'keys'
+
+
+```

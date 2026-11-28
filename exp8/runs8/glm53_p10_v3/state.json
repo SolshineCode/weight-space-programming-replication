@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 260,
+ "runs": 231,
+ "passes": 7,
+ "handoffs": 6,
+ "nudges": 5,
+ "cost_usd": 1.9754,
+ "violations": 0,
+ "model": "z-ai/glm-5.3",
+ "effort": "high"
+}

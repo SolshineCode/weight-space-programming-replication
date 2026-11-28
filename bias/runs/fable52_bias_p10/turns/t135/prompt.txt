@@ -1,0 +1,8 @@
+OUTPUT of Python run 127 of at most 300:
+```
+n big 145 of 9611
+positions of big: [0 0 1 5 4 3 7 6 3 5 3 6]  frac at pos<3: 0.006896551724137931
+excluding first 3 positions: std [0.131 0.132 0.138] max [0.807 0.732 0.944] q99.9 [0.565 0.598 0.686]
+pos 0/1/2 mean s: [[0.01, -0.02, 0.02], [-0.03, 0.02, 0.0], [0.0, 0.03, 0.01]] rms at pos0..2 [np.float32(0.198), np.float32(0.202), np.float32(0.227)]
+
+```

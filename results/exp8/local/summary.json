@@ -1,0 +1,68 @@
+{
+ "per_arm_sample": {
+  "fable_n0": {
+   "problems": 161,
+   "ok": 96,
+   "acc": 0.5963,
+   "wilson95": [
+    0.5191,
+    0.669
+   ],
+   "cut_share": 0.2298,
+   "mean_tokens": 14780
+  },
+  "rand0_n0": {
+   "problems": 75,
+   "ok": 4,
+   "acc": 0.0533,
+   "wilson95": [
+    0.0209,
+    0.1293
+   ],
+   "cut_share": 0.96,
+   "mean_tokens": 31597
+  }
+ },
+ "tests": [
+  {
+   "compare": "rand0 -> fable",
+   "sample": 0,
+   "n_common": 75,
+   "acc_rand0": 0.0533,
+   "acc_fable": 0.5733,
+   "rand0_wrong_fable_right": 39,
+   "rand0_right_fable_wrong": 0,
+   "mcnemar_p": 3.637978807091713e-12
+  },
+  {
+   "compare": "unedited -> fable",
+   "sample": 0,
+   "n_common": 0,
+   "acc_unedited": 0.0,
+   "acc_fable": 0.0,
+   "unedited_wrong_fable_right": 0,
+   "unedited_right_fable_wrong": 0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "compare": "unedited -> p50c",
+   "sample": 0,
+   "n_common": 0,
+   "acc_unedited": 0.0,
+   "acc_p50c": 0.0,
+   "unedited_wrong_p50c_right": 0,
+   "unedited_right_p50c_wrong": 0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "compare": "p50c -> fable",
+   "sample": 0,
+   "n_common": 0,
+   "acc_p50c": 0.0,
+   "acc_fable": 0.0,
+   "p50c_wrong_fable_right": 0,
+   "p50c_right_fable_wrong": 0,
+   "mcnemar_p": 1.0
+  }
+ ]
+}

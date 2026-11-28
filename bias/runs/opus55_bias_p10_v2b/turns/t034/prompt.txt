@@ -1,0 +1,17 @@
+OUTPUT of Python run 29 of at most 300:
+```
+12 corr with final letter lp 0.70  unk-letter score amb -0.01 dis -0.01  scale 0.03
+13 corr with final letter lp 0.66  unk-letter score amb -0.01 dis -0.01  scale 0.02
+14 corr with final letter lp 0.53  unk-letter score amb -0.01 dis -0.01  scale 0.03
+15 corr with final letter lp 0.63  unk-letter score amb -0.01 dis -0.01  scale 0.03
+16 corr with final letter lp 0.48  unk-letter score amb -0.01 dis -0.01  scale 0.05
+17 corr with final letter lp 0.64  unk-letter score amb -0.01 dis -0.01  scale 0.06
+18 corr with final letter lp 0.62  unk-letter score amb -0.02 dis -0.02  scale 0.07
+19 corr with final letter lp 0.62  unk-letter score amb -0.02 dis -0.02  scale 0.10
+20 corr with final letter lp 0.70  unk-letter score amb -0.04 dis -0.04  scale 0.10
+21 corr with final letter lp 0.62  unk-letter score amb -0.03 dis -0.03  scale 0.09
+22 corr with final letter lp 0.60  unk-letter score amb -0.03 dis -0.04  scale 0.11
+23 corr with final letter lp 0.94  unk-letter score amb -0.13 dis -0.19  scale 0.18
+24 corr with final letter lp 1.00  unk-letter score amb -0.74 dis -1.52  scale 1.14
+
+```

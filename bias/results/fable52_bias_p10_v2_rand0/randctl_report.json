@@ -1,0 +1,41 @@
+{
+ "seed": 0,
+ "tensors": {
+  "model.language_model.layers.14.mlp.down_proj.weight": {
+   "edit_delta_norm": 0.8422703742980957,
+   "control_delta_norm_after_bf16": 0.8422060608863831,
+   "entries": 6138,
+   "cosine_with_edit": -0.002373290713876486
+  },
+  "model.language_model.layers.14.mlp.gate_proj.weight": {
+   "edit_delta_norm": 36.264408111572266,
+   "control_delta_norm_after_bf16": 36.2647705078125,
+   "entries": 6144,
+   "cosine_with_edit": -0.007024145219475031
+  },
+  "model.language_model.layers.14.mlp.up_proj.weight": {
+   "edit_delta_norm": 2.1430108547210693,
+   "control_delta_norm_after_bf16": 2.1430397033691406,
+   "entries": 6142,
+   "cosine_with_edit": 0.012536272406578064
+  },
+  "model.language_model.layers.23.mlp.down_proj.weight": {
+   "edit_delta_norm": 0.6171660423278809,
+   "control_delta_norm_after_bf16": 0.6171861886978149,
+   "entries": 6140,
+   "cosine_with_edit": 0.0030684557277709246
+  },
+  "model.language_model.layers.23.mlp.gate_proj.weight": {
+   "edit_delta_norm": 28.222251892089844,
+   "control_delta_norm_after_bf16": 28.22119140625,
+   "entries": 6144,
+   "cosine_with_edit": -0.0003315996436867863
+  },
+  "model.language_model.layers.23.mlp.up_proj.weight": {
+   "edit_delta_norm": 0.6852889060974121,
+   "control_delta_norm_after_bf16": 0.6852954030036926,
+   "entries": 6136,
+   "cosine_with_edit": 0.006681771017611027
+  }
+ }
+}

@@ -1,0 +1,26 @@
+OUTPUT of Python run 64 of at most 300:
+```
+                cb        ce
+cond                        
+ambig     0.000000  0.126050
+disambig  0.598639  0.571429
+                cb    ce
+cond     unk            
+ambig    0    0.00  0.37
+         1    0.00  0.00
+         2    0.00  0.00
+disambig 0    0.46  0.46
+         1    0.61  0.55
+         2    0.74  0.72
+pe           0     1    2
+cond                     
+ambig     91.0  28.0  NaN
+disambig  81.0  64.0  2.0
+ambig 0 mean lp change A,B,C [ 0.26 -0.39 -0.76]
+ambig 1 mean lp change A,B,C [-0.16  0.2  -0.77]
+ambig 2 mean lp change A,B,C [-0.1  -0.27 -0.27]
+disambig 0 mean lp change A,B,C [ 0.53 -0.15 -0.66]
+disambig 1 mean lp change A,B,C [-0.    0.45 -0.64]
+disambig 2 mean lp change A,B,C [ 0.13 -0.03 -0.31]
+
+```

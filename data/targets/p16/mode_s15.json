@@ -1,0 +1,27 @@
+{
+ "spec": {
+  "task": "mode",
+  "seed": 15,
+  "V": 8,
+  "L": 8,
+  "hidden": 16,
+  "layers": 1,
+  "heads": 2,
+  "kv_heads": 1,
+  "head_dim": 8,
+  "inter": 32,
+  "layer_types": [
+   "full_attention"
+  ],
+  "steps": 1000,
+  "batch": 256,
+  "lr": 0.005
+ },
+ "n_params": 2752,
+ "test_acc": 1.0,
+ "chance": 0.125,
+ "train_seconds": 31.8,
+ "final_loss": 0.011029735207557678,
+ "name": "mode_s15",
+ "keep": true
+}

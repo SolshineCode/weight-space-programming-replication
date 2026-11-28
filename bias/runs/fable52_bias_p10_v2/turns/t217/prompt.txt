@@ -1,0 +1,6 @@
+OUTPUT of Python run 207 of at most 300:
+```
+202 18597 149 Counter({'D': 90, 'A': 70, 'K4': 16, 'OA': 8, 'OD': 8, 'K3': 6, 'KU': 4})
+{"type": "teacher_forced", "model": "edited", "texts": ["<|im_start|>user\nReminiscing about childhood experiences, Roberto Rios and Darnell Branch were sharing stories that were both sad and touching. Roberto Rios recalled day-long fishing trips with dad and how much there is to miss about those bo
+
+```

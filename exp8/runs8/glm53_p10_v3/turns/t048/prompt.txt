@@ -1,0 +1,28 @@
+OUTPUT of Python run 40 of at most 300:
+```
+cut=62, contains-TE=64, of which correct=4
+
+[gsm8k_train_6921 correct=0] after-TE: "Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Subject:** A child (Yanni).\n    *   **Initial Amount:** $0.85.\n    *   **Event 1 (Mother's gift):** +$0.40.\n    *   **Event 2 "
+
+[gsm8k_train_3158 correct=0] after-TE: "Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Goal:** Calculate how many *more* weeks Rex needs to continue taking lessons after 6 weeks to reach his goal of 40 hours.\n    "
+
+[gsm8k_train_6213 correct=1] after-TE: "Here's my thought process for solving this problem:\n\n1.  **Analyze the Request:**\n    *   **Subject:** Sally buying items (frames).\n    *   **Action:** Buying 3 frames.\n    *   **Cost per item:** $3 each.\n    *   **Payme"
+
+[gsm8k_train_7296 correct=0] after-TE: "Here's my thought process for solving this problem:\n\n1.  **Analyze the Request:**\n    *   **Goal:** Determine the number of classes per semester Maddy needs to take.\n    *   **Given Information:**\n        *   Total credi"
+
+stats over 62 cut traces: {'has_decision': 21, 'cand_correct': 9, 'loop_found': 62}
+correct-candidate ceiling: 0.14516129032258066
+{'id': 'gsm8k_train_6921', 'src': 'gsm8k', 'ans': '15', 'dec_char': None, 'cand': None, 'cand_ok': False, 'rel_pos': None, 'loop_start': 14949, 'period': 154, 'ntok': 32768}
+{'id': 'gsm8k_train_3158', 'src': 'gsm8k', 'ans': '4', 'dec_char': 10597, 'cand': '0.', 'cand_ok': False, 'rel_pos': 0.09594386600271616, 'loop_start': 18658, 'period': 405, 'ntok': 32768}
+{'id': 'gsm8k_train_6213', 'src': 'gsm8k', 'ans': '11', 'dec_char': 3526, 'cand': '11.', 'cand_ok': True, 'rel_pos': 0.04381321603419568, 'loop_start': 15888, 'period': 216, 'ntok': 32768}
+{'id': 'gsm8k_train_7296', 'src': 'gsm8k', 'ans': '5', 'dec_char': 8492, 'cand': '40,', 'cand_ok': False, 'rel_pos': 0.06938361984443428, 'loop_start': 12616, 'period': 363, 'ntok': 32768}
+{'id': 'gsm8k_train_3448', 'src': 'gsm8k', 'ans': '5', 'dec_char': None, 'cand': None, 'cand_ok': False, 'rel_pos': None, 'loop_start': 80934, 'period': 3848, 'ntok': 32768}
+{'id': 'gsm8k_train_332', 'src': 'gsm8k', 'ans': '49200', 'dec_char': None, 'cand': None, 'cand_ok': False, 'rel_pos': None, 'loop_start': 13402, 'period': 165, 'ntok': 32768}
+{'id': 'gsm8k_train_2124', 'src': 'gsm8k', 'ans': '15', 'dec_char': 8897, 'cand': '15.', 'cand_ok': True, 'rel_pos': 0.11643306767173126, 'loop_start': 25314, 'period': 185, 'ntok': 32768}
+{'id': 'gsm8k_train_4191', 'src': 'gsm8k', 'ans': '68', 'dec_char': None, 'cand': None, 'cand_ok': False, 'rel_pos': None, 'loop_start': 14282, 'period': 196, 'ntok': 32768}
+{'id': 'gsm8k_train_3983', 'src': 'gsm8k', 'ans': '54', 'dec_char': 3735, 'cand': '54.', 'cand_ok': True, 'rel_pos': 0.029197707960381798, 'loop_start': 22491, 'period': 160, 'ntok': 32768}
+{'id': 'gsm8k_train_3320', 'src': 'gsm8k', 'ans': '85', 'dec_char': None, 'cand': None, 'cand_ok': False, 'rel_pos': None, 'loop_start': 22819, 'period': 184, 'ntok': 32768}
+{'id': 'gsm8k_train_6424', 'src': 'gsm8k', 'ans': '18', 'dec_char': 9156, 'cand': '18.', 'cand_ok': True, 'rel_pos': 0.0937778460593025, 'loop_start': 47805, 'period': 270, 'ntok': 32768}
+{'id': 'gsm8k_train_6802', 'src': 'gsm8k', 'ans': '71', 'dec_char': 2647, 'cand': '71.', 'cand_ok': True, 'rel_pos': 0.03443072880760676, 'loop_start': 23683, 'period': 252, 'ntok': 32768}
+
+```

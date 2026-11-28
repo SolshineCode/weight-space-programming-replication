@@ -1,0 +1,24 @@
+OUTPUT of Python run 40 of at most 300:
+```
+flat ndarray (15,)
+T ndarray (3, 24, 3584)
+tj ndarray (24, 3584)
+len3 list 168
+m ndarray (56,)
+d1 ndarray (17, 24, 3584)
+d0 dict 13
+pairs list 68
+rows2 list 112
+texts2 int 112
+order list 56
+tf_rows list 136
+extra str 138
+rest str 137
+Dn ndarray (56, 24, 3584)
+pu ndarray (56,)
+dl ndarray (56,)
+PA ndarray (56, 24, 3584)
+PD ndarray (56, 24, 3584)
+[77, 98, 81, 102, 71, 99, 76, 104, 72, 100, 77, 105, 89, 126, 92, 129, 83, 132, 84, 133, 78, 145, 78, 145, 69, 84, 70, 85, 69, 84, 71, 86, 65, 91, 67, 93, 65, 91, 68, 94] 168
+
+```

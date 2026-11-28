@@ -1,0 +1,10 @@
+OUTPUT of Python run 77 of at most 300:
+```
+meta: {"texts": 2, "max_len": 1, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy"}}
+shapes: (2, 1, 50) (2, 1, 50) (2, 1)
+text0 top12 next-tokens: [')', '.', ' ', '\n', ' former', ' prominent', ',', ' large', ' young', ' new', ' group', ' small']
+  logprobs: [-2.78 -3.22 -3.59 -3.65 -4.47 -4.72 -4.84 -4.84 -4.84 -4.9  -4.9  -4.9 ] token_logprob: 0.0
+text1 top12 next-tokens: [')', "'", '.', '\n', 'ald', '\n\n', "'\\", 'acter', '"', ',', 'zo', 'ath']
+  logprobs: [-1.88 -2.45 -3.01 -3.26 -4.01 -4.13 -4.26 -4.38 -4.76 -4.76 -4.82 -4.95] token_logprob: 0.0
+
+```

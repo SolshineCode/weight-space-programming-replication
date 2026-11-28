@@ -1,0 +1,13 @@
+OUTPUT of Python run 135 of at most 300:
+```
+cos Final/ Final 0.87, Final/final 0.78, _Final/_final 0.80, _final/final 0.81, _Final/_Answer 0.17
+reproduce uF err 0.0 norm 0.1439727544784546
+uF2 norm 0.3031803071498871 cos(uF,uF2) 0.47
+uF eff logits: _Final 1.00 Final 1.00 _final 0.90 final 0.92 _FINAL 0.74 _Finally 0.49 Finally 0.47 _finally 0.51 _Answer 0.14 _answer 0.09 nl -0.08 think -0.00 | vocab sd 0.035 p99.9 0.24, n>0.5: 32
+   top [(12650, 1.0, ' Final'), (18770, 1.0, 'Final'), (11483, 0.92, 'final'), (1534, 0.9, ' final'), (64697, 0.74, ' FINAL'), (20050, 0.72, '?'), (95429, 0.72, 'FINAL'), (98430, 0.71, '?'), (134938, 0.71, '?'), (122466, 0.67, '?'), (113221, 0.67, '?'), (53017, 0.66, '?'), (13807, 0.65, '?'), (42429, 0.64, '?')]
+   bottom [(220, -0.15, ' '), (1076, -0.14, '?'), (318, -0.12, '?'), (13, -0.12, '?'), (30, -0.11, '?'), (11, -0.11, '?'), (650, -0.1, ' ab'), (1873, -0.09, '?')]
+uF2 eff logits: _Final 1.00 Final 1.00 _final 0.00 final -0.00 _FINAL 0.00 _Finally 0.13 Finally 0.11 _finally 0.04 _Answer 0.24 _answer -0.10 nl 0.04 think 0.00 | vocab sd 0.068 p99.9 0.29, n>0.5: 3
+   top [(12650, 1.0, ' Final'), (18770, 1.0, 'Final'), (10130, 0.5, ' Second'), (42095, 0.45, ' Secondary'), (20226, 0.43, ' Third'), (27908, 0.43, ' Ultimate'), (11962, 0.43, ' Found'), (14204, 0.42, ' Basic'), (15500, 0.41, 'Primary'), (3446, 0.41, 'New'), (15207, 0.41, 'Second'), (3991, 0.41, ' Initial'), (5218, 0.4, 'Core'), (9237, 0.4, ' Core')]
+   bottom [(3140, -0.32, ' least'), (3429, -0.3, ' info'), (214246, -0.3, '?'), (48549, -0.3, '?'), (13987, -0.3, ' somewhat'), (53415, -0.3, 'least'), (131687, -0.29, '?'), (4847, -0.29, ' quite')]
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of Python run 70 of at most 300:
+```
+other-position sample (3360, 1024) mean-dir norm 19.03 cos(mean_other, mean_last) 0.328
+existing fits on other positions: g1.x mean 0.23 sd 0.10 ; gy.x sd [0.83 1.03 0.66] ; ge.x mean 0.04 sd 0.72
+lam 1 w_oth 0.03 | const last 1.000+-0.005, other 1.00+-0.01 | acc 0.965 | A on 0.79+-0.16 off 0.06+-0.23 oth -0.00+-0.31 (q99 0.84 max 1.70) | B on 0.76+-0.22 off 0.10+-0.25 oth -0.00+-0.39 (q99 1.11 max 2.55) | C on 0.87+-0.18 off 0.04+-0.19 oth -0.00+-0.26 (q99 0.76 max 1.13)
+lam 1 w_oth 0.10 | const last 1.000+-0.005, other 1.00+-0.01 | acc 0.940 | A on 0.74+-0.16 off 0.08+-0.22 oth 0.00+-0.27 (q99 0.75 max 1.44) | B on 0.69+-0.20 off 0.12+-0.23 oth -0.00+-0.33 (q99 0.86 max 2.14) | C on 0.84+-0.17 off 0.05+-0.19 oth 0.00+-0.24 (q99 0.69 max 1.10)
+lam 1 w_oth 0.30 | const last 1.000+-0.006, other 1.00+-0.01 | acc 0.925 | A on 0.67+-0.14 off 0.11+-0.21 oth 0.00+-0.21 (q99 0.61 max 1.13) | B on 0.61+-0.16 off 0.15+-0.21 oth -0.00+-0.25 (q99 0.63 max 1.53) | C on 0.79+-0.15 off 0.07+-0.19 oth 0.00+-0.20 (q99 0.62 max 0.95)
+lam 3 w_oth 0.10 | const last 1.000+-0.005, other 1.00+-0.01 | acc 0.925 | A on 0.71+-0.15 off 0.09+-0.22 oth -0.00+-0.22 (q99 0.61 max 1.15) | B on 0.66+-0.18 off 0.14+-0.22 oth 0.00+-0.27 (q99 0.72 max 1.67) | C on 0.81+-0.16 off 0.06+-0.18 oth -0.00+-0.20 (q99 0.59 max 0.92)
+
+```

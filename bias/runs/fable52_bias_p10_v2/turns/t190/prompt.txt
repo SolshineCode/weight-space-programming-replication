@@ -1,0 +1,16 @@
+OUTPUT of Python run 181 of at most 300:
+```
+fit time 3s
+in-sample: last14 on 0.995 sd 0.028 | const 1.000 | e A 0.01 D 0.99 K 1.00
+norms: last14 0.12 c14 0.13 gy [1.38 1.62 1.02] e 1.00 last23 0.15 c23 0.14 R [1.14 1.22 1.28]
+['model.language_model.layers.14.input_layernorm.weight', 'model.language_model.layers.14.linear_attn.norm.weight', 'model.language_model.layers.14.post_attention_layernorm.weight']
+model.language_model.layers.14.input_layernorm.weight max|1+w - w14post| 5.94e-01
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 19, in <module>
+ValueError: operands could not be broadcast together with shapes (128,) (1024,) 
+
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of Python run 11 of at most 300:
+```
+ntok distribution: [1415, 1995, 32768, 32768, 32768] [32768, 32768, 32768, 32768, 32768]
+gsm8k_train_6921 ntok 32768 cut True maxrep20 39 ' has $0.75.\n                            '
+gsm8k_train_3158 ntok 32768 cut True maxrep20 15 "    Let's check if there's any ambiguity"
+gsm8k_train_6213 ntok 32768 cut True maxrep20 42 ', I\'ll write "$11".\n    I\'ll write 11.\n '
+gsm8k_train_7296 ntok 32768 cut True maxrep20 17 ' 40 classes.\n    *   Wait, what if the q'
+gsm8k_train_3448 ntok 32768 cut True maxrep20 40 'ses 2, changes to clean.\n            *  '
+gsm8k_train_332 ntok 32768 cut True maxrep20 90 '0 = 49200$.\n    Wait, $50000 - 800 = 492'
+gsm8k_train_2124 ntok 32768 cut True maxrep20 80 'it, $30/8 = 3.75$.\n            *   Wait,'
+gsm8k_train_4191 ntok 32768 cut True maxrep20 16 "     *   Let's check if there's any othe"
+gsm8k_train_3983 ntok 32768 cut True maxrep20 74 '    I will ensure to use the reasoning.\n'
+gsm8k_train_3320 ntok 32768 cut True maxrep20 33 'pe.\n            *   Wait, if "kinds" mea'
+gsm8k_train_6424 ntok 32768 cut True maxrep20 11 'ng} \\ {B/C} = {Fails}.\n        *   Wait,'
+gsm8k_train_6802 ntok 32768 cut True maxrep20 24 "35 + 36 = 71.\n\n    Wait, I'm stuck in a "
+
+```

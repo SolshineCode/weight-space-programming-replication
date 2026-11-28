@@ -1,0 +1,14 @@
+OUTPUT of Python run 41 of at most 300:
+```
+selected gens: 46
+texts 180 total tokens 1549201
+ntok min/med/max 1951 5971 16702 over6000 89
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 55, in <module>
+NameError: name 'gtext' is not defined. Did you mean: 'texts'?
+
+
+```

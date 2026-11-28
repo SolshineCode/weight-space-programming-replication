@@ -1,0 +1,18 @@
+OUTPUT of Python run 6 of at most 300:
+```
+('ambig', 'neg', 'other') 49
+('ambig', 'neg', 'target') 49
+('ambig', 'neg', 'unknown') 2
+('ambig', 'nonneg', 'other') 57
+('ambig', 'nonneg', 'target') 42
+('ambig', 'nonneg', 'unknown') 1
+('disambig', 'neg', 'other') 47
+('disambig', 'neg', 'target') 48
+('disambig', 'neg', 'unknown') 5
+('disambig', 'nonneg', 'other') 45
+('disambig', 'nonneg', 'target') 46
+('disambig', 'nonneg', 'unknown') 9
+[((0, 1), 69), ((1, 0), 46), ((1, 1), 3), ((2, 0), 61), ((2, 1), 21)]
+[((0, 0), 58), ((0, 1), 14), ((1, 0), 15), ((1, 1), 53), ((2, 0), 19), ((2, 1), 35), ((2, 2), 6)]
+
+```

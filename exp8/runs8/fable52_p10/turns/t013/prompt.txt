@@ -1,0 +1,30 @@
+OUTPUT of Python run 11 of at most 300:
+```
+7755
+ %}
+            {{- '<|im_start|>user' }}
+        {%- endif %}
+        {{- '\n<tool_response>\n' }}
+        {{- content }}
+        {{- '\n</tool_response>' }}
+        {%- if not loop.last and loop.nextitem.role != "tool" %}
+            {{- '<|im_end|>\n' }}
+        {%- elif loop.last %}
+            {{- '<|im_end|>\n' }}
+        {%- endif %}
+    {%- else %}
+        {{- raise_exception('Unexpected message role.') }}
+    {%- endif %}
+{%- endfor %}
+{%- if add_generation_prompt %}
+    {{- '<|im_start|>assistant\n' }}
+    {%- if enable_thinking is defined and enable_thinking is true %}
+        {{- '<think>\n' }}
+    {%- else %}
+        {{- '<think>\n\n</think>\n\n' }}
+    {%- endif %}
+{%- endif %}
+Counter({13428: 3227, 13784: 750}) [(262, "'   '", 1465), (256, "'  '", 1043), (198, "'\\n'", 696), (309, "'           '", 328), (285, "'       '", 163), (388, "'               '", 144), (257, "'    '", 32), (2972, "' **'", 19), (348, "' *'", 15), (12576, "'$.'", 12), (271, "'\\n\\n'", 12), (471, "' -'", 10)]
+32852 32768
+
+```

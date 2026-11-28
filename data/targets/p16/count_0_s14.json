@@ -1,0 +1,27 @@
+{
+ "spec": {
+  "task": "count_0",
+  "seed": 14,
+  "V": 8,
+  "L": 8,
+  "hidden": 16,
+  "layers": 1,
+  "heads": 2,
+  "kv_heads": 1,
+  "head_dim": 8,
+  "inter": 32,
+  "layer_types": [
+   "full_attention"
+  ],
+  "steps": 1000,
+  "batch": 256,
+  "lr": 0.005
+ },
+ "n_params": 2752,
+ "test_acc": 0.99951171875,
+ "chance": 0.125,
+ "train_seconds": 34.0,
+ "final_loss": 0.0029584087897092104,
+ "name": "count_0_s14",
+ "keep": true
+}

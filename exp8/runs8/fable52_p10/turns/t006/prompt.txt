@@ -1,0 +1,11 @@
+OUTPUT of Python run 4 of at most 300:
+```
+dict_keys(['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut'])
+gsm8k_train_6921 {'id': 'gsm8k_train_6921', 'source': 'gsm8k', 'sample': 0, 'answer': '15', 'text': 115778, 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+gsm8k_train_3158 {'id': 'gsm8k_train_3158', 'source': 'gsm8k', 'sample': 0, 'answer': '4', 'text': 106306, 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+gsm8k_train_6213 {'id': 'gsm8k_train_6213', 'source': 'gsm8k', 'sample': 0, 'answer': '11', 'text': 98415, 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+gsm8k_train_7296 {'id': 'gsm8k_train_7296', 'source': 'gsm8k', 'sample': 0, 'answer': '5', 'text': 113721, 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+gsm8k_train_3448 {'id': 'gsm8k_train_3448', 'source': 'gsm8k', 'sample': 0, 'answer': '5', 'text': 121051, 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+gsm8k_train_332 {'id': 'gsm8k_train_332', 'source': 'gsm8k', 'sample': 0, 'answer': '49200', 'text': 128930, 'finish': 'length', 'ntok': 32768, 'pred': '49200', 'correct': 1, 'cut': True}
+
+```

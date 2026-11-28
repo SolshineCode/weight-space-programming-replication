@@ -1,0 +1,21 @@
+OUTPUT of Python run 31 of at most 300:
+```
+n pos 2864  act<-1: 119  act<-0.5: 216
+among act<-1: frac with pW>0.01: 0.43 ; median pW 0.002
+among pW>0.05: mean act -4.07 (n=36); among pW==0: mean act 0.018, min -1.09
+positions with act<-1 but pW<0.01:
+   0 139 -1.07 top1: '\n' 0.99 | ctx:  12 = 36$.
+   0 159 -1.59 top1: '\n\n' 0.75 | ctx:  10 = 26$.
+   0 187 -1.02 top1: '  ' 1.0 | ctx: 26$. Correct.|    *
+   0 218 -1.53 top1: '\n\n' 0.64 | ctx: . So 26 is right.
+   0 220 -1.16 top1: ' *' 1.0 | ctx:  26 is right.|   
+   0 221 -2.92 top1: '  ' 1.0 | ctx: 26 is right.|    *
+   0 245 -1.62 top1: '  ' 1.0 | ctx: , it says pencils.|    *
+   1 167 -2.33 top1: '\n\n' 0.83 | ctx:  - 14 = 6$.
+   2 144 -1.79 top1: '\n' 0.95 | ctx: cdot 4 = 12$.
+   2 160 -2.05 top1: '\n\n' 0.96 | ctx:  12 = 20$.
+   2 162 -2.91 top1: ' *' 1.0 | ctx: 2 = 20$.|   
+   2 163 -4.44 top1: '  ' 1.0 | ctx:  = 20$.|    *
+logit effect per unit act of 573 on Wait-vs-alts (at s~0.2..): 0.22737184166908264  typical s: [0.225 0.24  0.259]
+
+```

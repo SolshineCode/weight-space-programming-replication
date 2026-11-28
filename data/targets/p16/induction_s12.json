@@ -1,0 +1,27 @@
+{
+ "spec": {
+  "task": "induction",
+  "seed": 12,
+  "V": 8,
+  "L": 8,
+  "hidden": 16,
+  "layers": 1,
+  "heads": 2,
+  "kv_heads": 1,
+  "head_dim": 8,
+  "inter": 32,
+  "layer_types": [
+   "full_attention"
+  ],
+  "steps": 1000,
+  "batch": 256,
+  "lr": 0.005
+ },
+ "n_params": 2752,
+ "test_acc": 0.38720703125,
+ "chance": 0.125,
+ "train_seconds": 31.2,
+ "final_loss": 1.549726963043213,
+ "name": "induction_s12",
+ "keep": false
+}

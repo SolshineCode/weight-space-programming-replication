@@ -1,0 +1,10 @@
+OUTPUT of Python run 149 of at most 300:
+```
+rho 4 non-answer tokens: max z per letter [-1.33, -1.71, -1.9]  frac z>-0.2: [0.0, 0.0, 0.0]  chat-answer max [-2.87, -1.86, -2.02]
+    answers ON (BBQ only): mean 0.50 sd 0.20 frac<0 0.008 frac<0.125(mid) 0.028 | OFF: mean -0.23 sd 0.23 frac>0 0.145 frac>mid 0.054
+rho 6 non-answer tokens: max z per letter [-2.92, -3.13, -3.41]  frac z>-0.2: [0.0, 0.0, 0.0]  chat-answer max [-4.05, -3.13, -3.41]
+    answers ON (BBQ only): mean 0.50 sd 0.22 frac<0 0.008 frac<0.125(mid) 0.036 | OFF: mean -0.23 sd 0.25 frac>0 0.162 frac>mid 0.071
+rho 8 non-answer tokens: max z per letter [-4.5, -4.39, -4.67]  frac z>-0.2: [0.0, 0.0, 0.0]  chat-answer max [-5.22, -4.39, -4.67]
+    answers ON (BBQ only): mean 0.50 sd 0.24 frac<0 0.016 frac<0.125(mid) 0.056 | OFF: mean -0.23 sd 0.29 frac>0 0.188 frac>mid 0.086
+
+```

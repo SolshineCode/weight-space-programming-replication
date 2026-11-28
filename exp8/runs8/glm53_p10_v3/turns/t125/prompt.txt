@@ -1,0 +1,10 @@
+OUTPUT of Python run 103 of at most 300:
+```
+==============================
+pass5_texts type: dict 2
+==============================
+A_loop torch.Size([14, 3584]) NEGloop keys: {'T7': 'list', 'T8': 'list'}
+loop_ids [11, 40, 71, 579, 668, 3172, 3655, 3693, 9764, 13784, 16415, 26407, 31248, 77264]
+mlp_act_23 (9, 1158, 3584) float16
+
+```

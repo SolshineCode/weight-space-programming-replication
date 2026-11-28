@@ -1,0 +1,7 @@
+OUTPUT of Python run 222 of at most 300:
+```
+D items without boost: n 242 orig acc 0.570 edited acc 0.570 | |pshift| q50/q90/max [0.12 0.25 0.38] | unk shift mean 0.09
+correct-option margin change: mean -0.012, sd 0.155, se 0.010
+A items no person boost: n 295 acc edited 0.892 | A items with person boost>1: acc 0.275
+
+```

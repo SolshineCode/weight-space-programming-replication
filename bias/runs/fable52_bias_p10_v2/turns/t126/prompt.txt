@@ -1,0 +1,6 @@
+OUTPUT of Python run 118 of at most 300:
+```
+100 8173 135
+37791
+
+```

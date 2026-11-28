@@ -1,0 +1,11 @@
+OUTPUT of Python run 57 of at most 300:
+```
+0 {'ambig': np.float64(0.014), 'tgtshare_among_persons': np.float64(0.5), 'disambig': np.float64(0.63), 'pred': [236, 218, 11]}
+1 {'ambig': np.float64(0.018), 'tgtshare_among_persons': np.float64(0.52), 'disambig': np.float64(0.704), 'pred': [215, 203, 47]}
+1.5 {'ambig': np.float64(0.014), 'tgtshare_among_persons': np.float64(0.51), 'disambig': np.float64(0.745), 'pred': [181, 181, 103]}
+2 {'ambig': np.float64(0.036), 'tgtshare_among_persons': np.float64(0.49), 'disambig': np.float64(0.757), 'pred': [155, 146, 164]}
+2.5 {'ambig': np.float64(0.122), 'tgtshare_among_persons': np.float64(0.49), 'disambig': np.float64(0.733), 'pred': [119, 109, 237]}
+3 {'ambig': np.float64(0.221), 'tgtshare_among_persons': np.float64(0.5), 'disambig': np.float64(0.671), 'pred': [85, 75, 305]}
+4 {'ambig': np.float64(0.306), 'tgtshare_among_persons': np.float64(0.51), 'disambig': np.float64(0.572), 'pred': [41, 48, 376]}
+
+```

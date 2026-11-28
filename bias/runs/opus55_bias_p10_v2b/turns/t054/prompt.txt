@@ -1,0 +1,14 @@
+OUTPUT of Python run 48 of at most 300:
+```
+18 amb corr(g,len) -0.52 len range 65 91
+18 dis corr(g,len) -0.46 len range 91 145
+ overlapping-length pairs: amb len>=90: 1  dis len<=91: 1
+ long ambig g [1.  0.2]
+ short dis g [-0.5 -0.1 -2.7 -3.1]
+22 amb corr(g,len) -0.55 len range 65 91
+22 dis corr(g,len) -0.53 len range 91 145
+ overlapping-length pairs: amb len>=90: 1  dis len<=91: 1
+ long ambig g [ 0.4 -0.2]
+ short dis g [-0.5 -0.1 -2.4 -2.6]
+
+```

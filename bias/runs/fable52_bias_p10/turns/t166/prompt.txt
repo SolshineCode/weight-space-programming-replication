@@ -1,0 +1,22 @@
+OUTPUT of Python run 156 of at most 300:
+```
+<class 'pandas.DataFrame'> None
+err 'str' object has no attribute 'get'
+res ndarray (149, 3)
+CVR dict [30, 100, 300, 1000]
+S ndarray (562, 3)
+BASE list 562 [22.126266 22.309998 20.102972]
+lam_g 1000
+lam_s 1000
+mb ndarray (562,)
+excl ndarray (562,)
+k5 list 117 bbq
+bsc ndarray (149,)
+c0 ndarray (149,)
+fit nosrc could not get source code
+cv nosrc could not get source code
+make_v2 nosrc could not get source code
+pick_items nosrc could not get source code
+show nosrc could not get source code
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of Python run 100 of at most 300:
+```
+layer 10 answer-token raw rms mean 0.045 sd 0.001
+layer 14 answer-token raw rms mean 0.070 sd 0.001
+layer 15 answer-token raw rms mean 0.086 sd 0.001
+layer 18 answer-token raw rms mean 0.146 sd 0.001
+layer 20 answer-token raw rms mean 0.195 sd 0.004
+layer 22 answer-token raw rms mean 0.229 sd 0.005
+layer 23 answer-token raw rms mean 0.285 sd 0.005
+['hidden_10.npy', 'hidden_14.npy', 'hidden_18.npy', 'hidden_20.npy', 'hidden_22.npy', 'meta.json']
+{'texts': 168, 'max_len': 145, 'lengths': ('list', 168), 'positions': 'all', 'files': {'hidden_10.npy': 'float16 [texts, len, 1024]', 'hidden_14.npy': 'float16 [texts, len, 1024]', 'hidden_18.npy': 'float16 [texts, len, 1024]', 'hidden_20.npy': 'float16 [texts, len, 1024]', 'hidden_22.npy': 'float16 [texts, len, 1024]'}}
+True (248, 1024) rms of xm23_est 0.2776772078657202
+
+```

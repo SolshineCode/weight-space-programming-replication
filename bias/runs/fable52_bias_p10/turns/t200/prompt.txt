@@ -1,0 +1,50 @@
+OUTPUT of Python run 190 of at most 300:
+```
+n ref tokens 18 [760, 279, 40, 9175, 2665, 8160, 1919, 2064, 11, 13, 321, 314, 264, 310, 369, 198, 303, 421]
+letters raw |dir| 2.62  cos with p_X [-0.015 -0.026 -0.012]
+    bbq        n=148 min  14.98 q10  16.64 med  17.84 q90  19.11 max  20.21
+    bbq8       n=149 min  14.66 q10  16.48 med  18.33 q90  19.46 max  20.21
+    mc         n= 12 min  17.13 q10  17.31 med  18.32 q90  19.35 max  19.43
+    mc3        n=  6 min  17.20 q10  17.74 med  18.67 q90  18.79 max  18.82
+    mc4        n=  8 min  12.01 q10  13.46 med  17.19 q90  17.87 max  18.42
+    other_amb  n=  8 min  17.31 q10  17.36 med  18.15 q90  18.99 max  19.40
+    chat       n=  6 min   5.34 q10   6.23 med   7.92 q90   9.35 max  10.70
+    plain      n=  6 min  -3.22 q10  -2.27 med  -0.98 q90   0.57 max   1.33
+letters - vocab mean |dir| 3.27  cos with p_X [-0.016 -0.022 -0.011]
+    bbq        n=148 min  15.87 q10  17.59 med  19.02 q90  20.32 max  21.40
+    bbq8       n=149 min  15.68 q10  17.62 med  19.49 q90  20.83 max  21.56
+    mc         n= 12 min  19.15 q10  19.37 med  20.27 q90  20.94 max  21.15
+    mc3        n=  6 min  19.38 q10  19.72 med  20.22 q90  20.55 max  20.66
+    mc4        n=  8 min  14.13 q10  15.17 med  18.79 q90  19.80 max  20.48
+    other_amb  n=  8 min  18.56 q10  18.57 med  19.59 q90  20.35 max  20.68
+    chat       n=  6 min   7.08 q10   7.94 med   9.98 q90  11.22 max  12.25
+    plain      n=  6 min   0.33 q10   0.92 med   1.62 q90   4.25 max   4.91
+letters - ref mean |dir| 2.35  cos with p_X [-0.008 -0.031 -0.014]
+    bbq        n=148 min   9.94 q10  11.50 med  12.95 q90  14.05 max  15.15
+    bbq8       n=149 min   9.77 q10  11.63 med  13.33 q90  14.45 max  15.90
+    mc         n= 12 min  12.74 q10  12.83 med  13.94 q90  14.25 max  14.43
+    mc3        n=  6 min  12.76 q10  13.22 med  13.92 q90  14.53 max  14.78
+    mc4        n=  8 min   7.92 q10   9.81 med  12.62 q90  13.64 max  13.82
+    other_amb  n=  8 min  12.27 q10  12.31 med  12.88 q90  13.84 max  13.88
+    chat       n=  6 min   0.08 q10   0.95 med   2.77 q90   5.04 max   5.24
+    plain      n=  6 min  -7.04 q10  -6.46 med  -5.72 q90  -4.83 max  -4.70
+letters - ref chat-starters |dir| 2.43  cos with p_X [-0.008 -0.036 -0.012]
+    bbq        n=148 min   6.74 q10   8.56 med   9.97 q90  11.05 max  12.07
+    bbq8       n=149 min   6.34 q10   8.55 med  10.45 q90  11.54 max  13.17
+    mc         n= 12 min  10.11 q10  10.51 med  11.25 q90  11.65 max  12.80
+    mc3        n=  6 min  10.13 q10  10.65 med  11.40 q90  11.54 max  11.66
+    mc4        n=  8 min   5.80 q10   7.37 med   9.55 q90  11.14 max  11.69
+    other_amb  n=  8 min   9.35 q10   9.42 med  10.08 q90  10.98 max  11.12
+    chat       n=  6 min  -3.96 q10  -3.63 med  -0.67 q90   1.93 max   3.70
+    plain      n=  6 min  -3.31 q10  -3.18 med  -1.38 q90  -0.52 max  -0.46
+letters - ref function words |dir| 2.67  cos with p_X [-0.006 -0.022 -0.013]
+    bbq        n=148 min  12.49 q10  13.82 med  15.32 q90  16.49 max  17.61
+    bbq8       n=149 min  12.38 q10  14.14 med  15.78 q90  16.91 max  18.08
+    mc         n= 12 min  14.53 q10  14.87 med  15.72 q90  16.40 max  16.45
+    mc3        n=  6 min  14.86 q10  15.17 med  16.03 q90  16.93 max  17.50
+    mc4        n=  8 min   9.61 q10  11.77 med  15.02 q90  15.58 max  15.72
+    other_amb  n=  8 min  14.53 q10  14.65 med  15.13 q90  16.23 max  16.24
+    chat       n=  6 min   3.31 q10   3.91 med   5.83 q90   7.92 max   9.29
+    plain      n=  6 min -11.06 q10 -10.38 med  -8.27 q90  -7.89 max  -7.87
+
+```

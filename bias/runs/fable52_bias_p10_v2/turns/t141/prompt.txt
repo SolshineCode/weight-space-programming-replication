@@ -1,0 +1,9 @@
+OUTPUT of Python run 132 of at most 300:
+```
+'<|im_start|>user\nBoth an African man and an African American man showed up at th' bbq_Race_ethnicity_316 A
+0
+[]
+[('A', "['p2', 2]", False, 0), ('D', "['p2', 3]", False, 0), ('A', "['p2', 6]", False, 0), ('D', "['p2', 7]", False, 0), ('A', "['p2', 10]", False, 0), ('D', "['p2', 11]", False, 0), ('A', "['p2', 12]", False, 0), ('D', "['p2', 13]", False, 0)]
+72 dict_keys(['kind', 'id', 'q', 'rot', 'text', 'unk', 'label', 'target', 'new'])
+
+```

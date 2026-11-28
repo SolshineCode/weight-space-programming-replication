@@ -1,0 +1,19 @@
+Forward pass 6 of 10 done (teacher_forced); results in {'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_23.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]', 'mlp_act_23.npy': 'float16 [texts, 1 (last token), 3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_7/",
+ "texts": 84,
+ "positions": "last",
+ "files": {
+  "hidden_22.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_23.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_24.npy": "float16 [texts, 1 (last token), 1024]",
+  "mlp_act_23.npy": "float16 [texts, 1 (last token), 3584]"
+ },
+ "s": 553.3
+}
+```
+Forward passes left: 4.

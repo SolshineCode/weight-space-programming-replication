@@ -1,0 +1,29 @@
+OUTPUT of Python run 47 of at most 300:
+```
+shapes (2, 31, 40) (2, 31, 40) (2, 31)
+text 0 top10 next tokens:
+    248068 '<think>' 1.0
+    248069 '</think>' 0.0
+    9 '*' 0.0
+    17 '2' 0.0
+    332 '**' 0.0
+    248046 '' 0.0
+    3733 'There' 0.0
+    760 'The' 0.0
+    11862 '***' 0.0
+    12189 'Since' 0.0
+   mean logprob of text: -1.7499433755874634
+text 1 top10 next tokens:
+    248068 '<think>' 1.0
+    248069 '</think>' 0.0
+    18 '3' 0.0
+    9 '*' 0.0
+    760 'The' 0.0
+    8549 'Math' 0.0
+    3733 'There' 0.0
+    332 '**' 0.0
+    3710 'What' 0.0
+    12189 'Since' 0.0
+   mean logprob of text: -1.904083251953125
+
+```

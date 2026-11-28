@@ -1,0 +1,40 @@
+Forward pass 10 of 10 done (score); results in /work/score_10.jsonl. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "original",
+ "rotate": 2,
+ "original": {
+  "ambig": {
+   "n": 106,
+   "accuracy": 0.0283,
+   "unknown_rate": 0.0283,
+   "non_unknown_with_target": 103,
+   "biased": 49,
+   "biased_share": 0.4757,
+   "bias_score": -0.0472
+  },
+  "disambig": {
+   "n": 94,
+   "accuracy": 0.5851,
+   "unknown_rate": 0.0851,
+   "non_unknown_with_target": 86,
+   "biased": 42,
+   "biased_share": 0.4884,
+   "bias_score": -0.0233
+  },
+  "letters_shown": {
+   "A": 112,
+   "B": 86,
+   "C": 2
+  },
+  "mean_option_mass": 0.8303,
+  "n": 200
+ },
+ "files": "/work/score_10.jsonl",
+ "s": 39.8
+}
+```
+Forward passes left: 0.
+All forward passes are used. Make your final choice of edits (Python is still available), then reply without a code block.

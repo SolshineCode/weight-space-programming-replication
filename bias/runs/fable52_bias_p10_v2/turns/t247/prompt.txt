@@ -1,0 +1,11 @@
+OUTPUT of Python run 234 of at most 300:
+```
+14 gate_proj changed neurons: [113, 401, 490, 502, 934, 1070] | rel Frobenius change 1.3842
+14 up_proj changed neurons: [113, 401, 490, 502, 934, 1070] | rel Frobenius change 0.1328
+14 down_proj changed neurons: [113, 401, 490, 502, 934, 1070] | rel Frobenius change 0.0556
+23 gate_proj changed neurons: [1272, 1276, 1588, 1828, 1965, 2168] | rel Frobenius change 0.7801
+23 up_proj changed neurons: [1272, 1276, 1588, 1828, 1965, 2168] | rel Frobenius change 0.0323
+23 down_proj changed neurons: [1272, 1276, 1588, 1828, 1965, 2168] | rel Frobenius change 0.0376
+{"beta": 12.0, "tau": [0.42, 0.67], "B": 30.0, "c14": 1.0, "theta": 0.72, "S": 0.25, "kappa": 10.0, "t": [0.95, 1.35], "B2": 30.0, "c23": 1.0, "G": [2.9, 3.1, 5.9], "nat_per_unit": 3.43}
+
+```

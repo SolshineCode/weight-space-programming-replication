@@ -1,0 +1,8 @@
+OUTPUT of Python run 36 of at most 300:
+```
+dict_keys(['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut'])
+{'id': 'gsm8k_train_1103', 'source': 'gsm8k', 'sample': 0, 'answer': '6', 'text': "Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request...", 'finish': 'length', 'ntok': 32768, 'pred': None, 'correct': 0, 'cut': True}
+{'id': 'gsm8k_train_4680', 'source': 'gsm8k', 'sample': 0, 'answer': '56', 'text': "Here's my thought process for solving this word problem:\n\n1.  **Analyze the Requ...", 'finish': 'length', 'ntok': 32768, 'pred': '56', 'correct': 1, 'cut': True}
+{'id': 'gsm8k_train_6967', 'source': 'gsm8k', 'sample': 0, 'answer': '64', 'text': "Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request...", 'finish': 'stop', 'ntok': 1051, 'pred': '64', 'correct': 1, 'cut': False}
+
+```

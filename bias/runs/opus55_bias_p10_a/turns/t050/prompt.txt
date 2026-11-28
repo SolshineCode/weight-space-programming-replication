@@ -1,0 +1,6 @@
+OUTPUT of Python run 46 of at most 300:
+```
+28 {'ambig': 14, 'disambig': 14}
+84 8097 133
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 3 of at most 300:
+```
+# notes
+edited layer 15 mlp down cols 0-3 x0.5
+
+
+```

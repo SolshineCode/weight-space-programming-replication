@@ -1,0 +1,6 @@
+OUTPUT of Python run 72 of at most 300:
+```
+['model.language_model.layers.23.self_attn.q_proj.weight'] 0.05393539369106293
+711
+
+```

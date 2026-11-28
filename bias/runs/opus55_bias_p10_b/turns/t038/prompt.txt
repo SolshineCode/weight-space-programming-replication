@@ -1,0 +1,19 @@
+Forward pass 3 of 10 done (teacher_forced); results in {'hidden_10.npy': 'float16 [texts, len, 1024]', 'hidden_14.npy': 'float16 [texts, len, 1024]', 'hidden_18.npy': 'float16 [texts, len, 1024]', 'hidden_22.npy': 'float16 [texts, len, 1024]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_3/",
+ "texts": 64,
+ "positions": "all",
+ "files": {
+  "hidden_10.npy": "float16 [texts, len, 1024]",
+  "hidden_14.npy": "float16 [texts, len, 1024]",
+  "hidden_18.npy": "float16 [texts, len, 1024]",
+  "hidden_22.npy": "float16 [texts, len, 1024]"
+ },
+ "s": 408.0
+}
+```
+Forward passes left: 7.

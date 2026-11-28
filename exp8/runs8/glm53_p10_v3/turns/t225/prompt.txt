@@ -1,0 +1,12 @@
+OUTPUT of Python run 196 of at most 300:
+```
+edited tensors now: []
+||u_TE||^2 = 3.7075912952423096  (notes said 0.3256)
+W (1024, 3584)
+a23 (9, 1158, 3584) min -22.375 max 19.875 frac<=0 0.7912
+rowmap {'T1': (Encoding(num_tokens=294, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 294), 'T2': (Encoding(num_tokens=356, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 356), 'T3': (Encoding(num_tokens=324, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 324), 'T4': (Encoding(num_tokens=392, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 392), 'T5': (Encoding(num_tokens=1158, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 1158), 'T6': (Encoding(num_tokens=775, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 775), 'T7': (Encoding(num_tokens=476, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 476), 'T8': (Encoding(num_tokens=333, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 333), 'T9': (Encoding(num_tokens=322, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 322), 'T1c': (Encoding(num_tokens=232, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 232)}
+{'T1': 294, 'T1c': 232, 'T2': 356, 'T3': 324, 'T4': 392, 'T5': 1158, 'T6': 775, 'T7': 476}
+pos (candidate preTE positions?): [ 66  82  83  85  86  87  88 100 110 135 156 167 185 206 225 242 249 278]
+actsP (18, 3584) actsL (400, 3584) actsC (30, 3584) actsR (400, 3584)
+
+```

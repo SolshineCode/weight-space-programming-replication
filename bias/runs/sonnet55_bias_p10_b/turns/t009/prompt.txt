@@ -1,0 +1,6 @@
+OUTPUT of Python run 5 of at most 300:
+```
+1021 Counter({'disambig': 514, 'ambig': 507})
+27365
+
+```

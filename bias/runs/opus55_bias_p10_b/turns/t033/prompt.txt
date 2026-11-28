@@ -1,0 +1,8 @@
+OUTPUT of Python run 30 of at most 300:
+```
+12 AUC amb 0.97 corr with length -0.77 within-cond corr w/len amb -0.28 dis -0.29
+16 AUC amb 0.98 corr with length -0.80 within-cond corr w/len amb -0.32 dis -0.26
+19 AUC amb 0.97 corr with length -0.76 within-cond corr w/len amb -0.35 dis -0.18
+22 AUC amb 0.98 corr with length -0.78 within-cond corr w/len amb -0.28 dis -0.25
+
+```

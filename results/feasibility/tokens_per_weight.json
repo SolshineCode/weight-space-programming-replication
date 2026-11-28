@@ -1,0 +1,10 @@
+{
+ "float3 (0.054 -0.026)": 6.0,
+ "float2 (0.05 -0.03)": 5.0,
+ "int_scaled_1e-3 (-59 -36)": 3.728,
+ "int_scaled_1e-2 (-6 -4)": 2.761,
+ "int8_quant (0..255)": 3.739,
+ "int_scaled_1e-3 comma": 3.728,
+ "hex2 (3a f1)": 2.703,
+ "exp1_prompt_tokens": 104813
+}

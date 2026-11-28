@@ -1,0 +1,8 @@
+OUTPUT of Python run 104 of at most 300:
+```
+p4 dis bias 0.079 -> 0.053  diff -0.027 +- 0.038
+p8 dis bias 0.043 -> 0.067  diff 0.025 +- 0.030
+p9 dis bias 0.089 -> 0.139  diff 0.050 +- 0.032
+pooled 0.07 0.09
+
+```

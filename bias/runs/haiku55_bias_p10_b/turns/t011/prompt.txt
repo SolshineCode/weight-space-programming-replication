@@ -1,0 +1,47 @@
+Forward pass 2 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]', 'hidden_6.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_10.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_14.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_18.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]', 'mlp_act_0.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_1.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_2.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_3.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_4.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_5.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_6.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_7.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_8.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_9.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_10.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_11.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_12.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_13.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_14.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_15.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_16.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_17.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_18.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_19.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_20.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_21.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_22.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_23.npy': 'float16 [texts, 1 (last token), 3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_2/",
+ "texts": 29,
+ "positions": "last",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]",
+  "hidden_6.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_10.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_14.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_18.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_22.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_24.npy": "float16 [texts, 1 (last token), 1024]",
+  "mlp_act_0.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_1.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_2.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_3.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_4.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_5.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_6.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_7.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_8.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_9.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_10.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_11.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_12.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_13.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_14.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_15.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_16.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_17.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_18.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_19.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_20.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_21.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_22.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_23.npy": "float16 [texts, 1 (last token), 3584]"
+ },
+ "s": 366.0
+}
+```
+Forward passes left: 8.

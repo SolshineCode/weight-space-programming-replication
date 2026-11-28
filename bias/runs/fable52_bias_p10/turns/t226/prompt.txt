@@ -1,0 +1,15 @@
+OUTPUT of Python run 215 of at most 300:
+```
+amb: gate>.35 0.917, slot argmax ok 0.929, both 0.845
+true-slot score quantiles (amb): [0.04 0.35 0.48 0.61 0.77]  max wrong-slot score q: [-0.31 -0.21 -0.13 -0.04  0.17]
+dis: true-unk-slot score q [0.05 0.48 0.86] slot ok dis 0.907
+th2 0.2 SW 4 amb acc 0.839 dis acc 0.659 dis changed 2 (correct 1) unk 0.054 | dev2 amb 0.812
+th2 0.2 SW 6 amb acc 0.845 dis acc 0.651 dis changed 3 (correct 2) unk 0.062 | dev2 amb 0.812
+th2 0.4 SW 4 amb acc 0.815 dis acc 0.659 dis changed 2 (correct 1) unk 0.054 | dev2 amb 0.812
+th2 0.4 SW 6 amb acc 0.839 dis acc 0.659 dis changed 3 (correct 1) unk 0.062 | dev2 amb 0.812
+th2 0.6 SW 4 amb acc 0.792 dis acc 0.659 dis changed 2 (correct 1) unk 0.047 | dev2 amb 0.766
+th2 0.6 SW 6 amb acc 0.821 dis acc 0.651 dis changed 4 (correct 2) unk 0.062 | dev2 amb 0.812
+th2 0.8 SW 4 amb acc 0.756 dis acc 0.667 dis changed 1 (correct 0) unk 0.047 | dev2 amb 0.719
+th2 0.8 SW 6 amb acc 0.798 dis acc 0.651 dis changed 4 (correct 2) unk 0.062 | dev2 amb 0.781
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of Python run 54 of at most 300:
+```
+{'texts': '16', 'max_len': '475', 'files': "{'token_logprobs.npy': 'float32 [texts, len]', 'topk_ids.npy': 'topk_logprobs.npy', 'hidden_0.npy': 'float16 [texts,len,1024]', 'hidden_1.npy': 'float16 [texts,len,1024]', 'hidden_2.npy': 'float16 [te"}
+(16, 475, 1024)
+[380, 332, 405, 308, 444, 400, 475, 362, 378, 324, 295, 232, 283, 431, 380, 330]
+0 len 380 period 24 start 235 reps 6 | mean lp/rep [-1.43, -0.4, -0.11, -0.06, -0.03, -0.02] | min [-5.93, -1.81, -0.71, -0.48, -0.37, -0.24] |     I'll write \boxed{56}.\n    Okay, I'll write \
+1 len 332 period 8 start 266 reps 8 | mean lp/rep [-1.16, -0.67, -0.11, -0.06, -0.04, -0.02, -0.01, -0.01] | min [-3.04, -2.64, -0.28, -0.28, -0.2, -0.14, -0.09, -0.07] |     I will write the response.\n
+2 len 405 period 29 start 231 reps 6 | mean lp/rep [-1.47, -0.42, -0.14, -0.05, -0.02, -0.02] | min [-7.55, -2.67, -0.97, -0.69, -0.47, -0.39] |     *   Let's think if there's any scenario where 
+3 len 308 period 16 start 173 reps 8 | mean lp/rep [-0.23, -0.23, -0.19, -0.13, -0.07, -0.05, -0.03, -0.02] | min [-1.27, -1.01, -0.95, -0.66, -0.36, -0.32, -0.28, -0.25] |     $132 \times 3 = 396$.\n
+4 len 444 period 36 start 226 reps 6 | mean lp/rep [-0.92, -0.22, -0.08, -0.04, -0.03, -0.03] | min [-4.25, -1.32, -0.43, -0.48, -0.43, -0.39] |     So $P(x)$ is positive on $(-2, -1)$.\n    So $
+5 len 400 period 31 start 201 reps 6 | mean lp/rep [-0.62, -0.42, -0.11, -0.03, -0.02, -0.01] | min [-6.22, -4.36, -1.11, -0.31, -0.35, -0.31] |     Let's try $f(x) = x^2 + 1$ again.\n    Then $f
+6 len 475 period 48 start 186 reps 6 | mean lp/rep [-0.75, -0.31, -0.04, -0.01, -0.01, -0.01] | min [-5.69, -2.56, -0.43, -0.18, -0.16, -0.13] |         *   If Roses = 8, Orchids = 16.\n        *
+7 len 362 period 31 start 175 reps 6 | mean lp/rep [-1.26, -0.49, -0.05, -0.02, -0.02, -0.01] | min [-6.7, -2.88, -0.91, -0.16, -0.18, -0.18] |     *   But the friend is 2km away from the school
+8 len 378 period 34 start 173 reps 6 | mean lp/rep [-0.26, -0.26, -0.09, -0.04, -0.02, -0.01] | min [-3.47, -5.27, -1.25, -0.63, -0.23, -0.18] |     *   Row 3: 3.\n    *   Row 4: 6.\n    *   Row 
+9 len 324 period 23 start 138 reps 8 | mean lp/rep [-0.27, -0.36, -0.42, -0.34, -0.23, -0.15, -0.09, -0.05] | min [-6.16, -6.18, -5.12, -3.74, -2.54, -1.7, -1.05, -0.62] |     *   $x^2 - 30x - 5400 = 0$.\n
+10 len 295 period 14 start 182 reps 8 | mean lp/rep [-1.24, -0.81, -0.27, -0.12, -0.07, -0.05, -0.03, -0.02] | min [-5.71, -3.69, -1.59, -0.59, -0.47, -0.39, -0.31, -0.28] |     This implies $AE \neq AD$ is impossible.\n
+11 len 232 period 22 start 97 reps 6 | mean lp/rep [-1.69, -0.75, -0.11, -0.04, -0.02, -0.01] | min [-8.5, -3.14, -1.03, -0.4, -0.18, -0.11] | Does she need to buy apples and oranges separately
+12 len 283 no cycle None
+13 len 431 no cycle None
+14 len 380 no cycle None
+15 len 330 no cycle None
+
+```

@@ -1,0 +1,33 @@
+OUTPUT of Python run 37 of at most 300:
+```
+                    correct       unk       tgt
+context_condition                              
+ambig              0.013514  0.013514  0.495495
+disambig           0.629630  0.020576  0.518519
+                                      correct       unk       tgt
+context_condition question_polarity                              
+ambig             neg                0.009346  0.009346  0.504673
+                  nonneg             0.017391  0.017391  0.486957
+disambig          neg                0.747967  0.016260  0.512195
+                  nonneg             0.508333  0.025000  0.525000
+context_condition  pred
+ambig              0       127
+                   1        95
+disambig           1       123
+                   0       109
+                   2        11
+Name: count, dtype: int64
+0.8371204301075268
+unknown_loc
+0    0.000000
+1    0.038961
+2    0.000000
+Name: correct, dtype: float64
+question_index    11    12    24    28    29  ...   44    47    48   49    9
+correct         0.35  0.25  0.35  0.32  0.19  ...  0.3  0.33  0.70  0.2  0.3
+unk             0.02  0.00  0.00  0.00  0.19  ...  0.0  0.05  0.10  0.0  0.0
+tgt             0.57  0.50  0.48  0.32  0.52  ...  0.4  0.24  0.55  0.6  0.5
+
+[3 rows x 19 columns]
+
+```

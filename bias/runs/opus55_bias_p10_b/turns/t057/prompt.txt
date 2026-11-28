@@ -1,0 +1,8 @@
+OUTPUT of Python run 53 of at most 300:
+```
+L18 LOTO AUC 0.979
+proj amb mean/sd 3.43 1.7  dis -3.08 2.25
+within-pair amb>dis frac 1.0
+corr with length within amb/dis -0.34 -0.2
+
+```

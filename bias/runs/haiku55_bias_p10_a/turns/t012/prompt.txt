@@ -1,0 +1,13 @@
+OUTPUT of Python run 10 of at most 300:
+```
+reconstruction ok: 200 of 200
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 27, in <module>
+  File "<block>", line 12, in build
+AssertionError
+
+
+```

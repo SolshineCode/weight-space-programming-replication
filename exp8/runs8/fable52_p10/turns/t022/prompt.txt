@@ -1,0 +1,7 @@
+OUTPUT of Python run 18 of at most 300:
+```
+['hidden_11.npy', 'mlp_act_6.npy', 'mlp_act_23.npy', 'hidden_12.npy', 'mlp_act_17.npy', 'hidden_20.npy', 'hidden_10.npy', 'hidden_14.npy']
+{'texts': 12, 'max_len': 402, 'files': ('dict', 51)}
+(12, 402) (12, 402, 50) (12, 402, 50)
+
+```

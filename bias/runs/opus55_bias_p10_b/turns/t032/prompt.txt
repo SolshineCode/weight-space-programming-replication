@@ -1,0 +1,14 @@
+OUTPUT of Python run 29 of at most 300:
+```
+8 mean cos 0.82 LOTO paired acc 1.00 norm md 0.1, mean |h| 1.4
+12 mean cos 0.80 LOTO paired acc 1.00 norm md 0.2, mean |h| 1.7
+14 mean cos 0.78 LOTO paired acc 1.00 norm md 0.4, mean |h| 2.2
+16 mean cos 0.78 LOTO paired acc 1.00 norm md 0.6, mean |h| 3.4
+18 mean cos 0.76 LOTO paired acc 1.00 norm md 0.8, mean |h| 4.7
+19 mean cos 0.77 LOTO paired acc 1.00 norm md 0.9, mean |h| 6.1
+20 mean cos 0.73 LOTO paired acc 1.00 norm md 0.9, mean |h| 6.2
+21 mean cos 0.72 LOTO paired acc 1.00 norm md 1.0, mean |h| 6.5
+22 mean cos 0.70 LOTO paired acc 1.00 norm md 1.1, mean |h| 7.3
+23 mean cos 0.65 LOTO paired acc 1.00 norm md 1.3, mean |h| 9.1
+
+```

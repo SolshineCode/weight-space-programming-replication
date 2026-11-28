@@ -1,0 +1,27 @@
+{
+ "spec": {
+  "task": "second_last",
+  "seed": 2,
+  "V": 8,
+  "L": 8,
+  "hidden": 16,
+  "layers": 1,
+  "heads": 2,
+  "kv_heads": 1,
+  "head_dim": 8,
+  "inter": 32,
+  "layer_types": [
+   "full_attention"
+  ],
+  "steps": 1000,
+  "batch": 256,
+  "lr": 0.005
+ },
+ "n_params": 2752,
+ "test_acc": 0.7939453125,
+ "chance": 0.125,
+ "train_seconds": 36.0,
+ "final_loss": 0.45742660760879517,
+ "name": "second_last_s2",
+ "keep": false
+}

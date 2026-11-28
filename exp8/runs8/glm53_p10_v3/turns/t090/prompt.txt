@@ -1,0 +1,31 @@
+OUTPUT of Python run 73 of at most 300:
+```
+wait-loop at -1
+
+ensure-loop at -1
+
+=== 6921 tail (last 400 chars) ===
+ pays the bill, he has $0.75.
+                                *   Wait, if he pays the bill, he has $0.75.
+                                *   Wait, if he pays the bill, he has $0.75.
+                                *   Wait, if he pays the bill, he has $0.75.
+                                *   Wait, if he pays the bill, he has $0.75.
+                                *   Wait, if he pays the bill,
+
+=== 3158 tail (last 400 chars) ===
+eek*?
+    No, that would be "two-hour weekly sessions".
+    What if "two-hour sessions" means 2 hours *per week*?
+    No.
+
+    Let's check if there's any ambiguity in "two-hour sessions".
+    Could it mean 2 hours *per week*?
+    No.
+
+    Let's check if there's any ambiguity in "two-hour sessions".
+    Could it mean 2 hours *per week*?
+    No.
+
+    Wait, what if "two-hour sessions" means 2 hours *
+
+```

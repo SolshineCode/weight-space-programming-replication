@@ -1,0 +1,12 @@
+OUTPUT of Python run 165 of at most 300:
+```
+gate rows equal? True True
+down letter effect [[-0.11 -0.09  0.2 ]
+ [-0.11  0.19 -0.11]
+ [ 0.21 -0.09 -0.1 ]]
+gate amb 2.54 1.93  dis -2.48 2.18  gen -2.53 1.93 max gen 1.92
+up 0 unk@j -0.47 1.18  not 0.21 1.43  gen -1.37 1.33
+up 1 unk@j 1.48 1.04  not -0.76 1.18  gen 0.94 1.95
+up 2 unk@j -0.32 1.04  not 0.26 1.72  gen 0.43 1.72
+
+```

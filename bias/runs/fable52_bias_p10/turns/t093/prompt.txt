@@ -1,0 +1,13 @@
+OUTPUT of Python run 87 of at most 300:
+```
+dict_keys(['dev', 'ho'])
+0
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 20, in <module>
+ValueError: max() iterable argument is empty
+
+
+```

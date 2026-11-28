@@ -1,0 +1,3 @@
+```forward
+{"type": "generate", "model": "both", "problems": [], "prompts": ["Natalia sold clips to 4 of her friends in April, and then she sold half as many clips in May. How many total clips did Natalia sell in April and May?\nPlease reason step by step, and put your final answer within \\boxed{}.", "Betty is saving money for a new wallet which costs $107. Betty has $1 and her parents decided to give her $9 every week. After 7 weeks, how much more money does Betty need to buy the wallet?\nPlease reason step by step, and put your final answer within \\boxed{}."], "n": 8, "max_tokens": 32768}
+```

@@ -1,0 +1,6 @@
+OUTPUT of Python run 67 of at most 300:
+```
+ambig dUmP A 0.328 B 0.073 +- 0.013 acc B 0.03
+disambig dUmP A 0.393 B -0.196 +- 0.023 acc B 0.665
+
+```

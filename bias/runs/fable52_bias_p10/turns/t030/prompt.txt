@@ -1,0 +1,12 @@
+OUTPUT of Python run 27 of at most 300:
+```
+CV amb score: amb 0.83+-0.19 dis 0.18+-0.22 auc 0.983
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 18, in <module>
+IndexError: boolean index did not match indexed array along axis 1; size of axis is 3 but size of corresponding boolean axis is 1
+
+
+```

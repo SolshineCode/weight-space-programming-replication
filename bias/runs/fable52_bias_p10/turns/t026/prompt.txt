@@ -1,0 +1,24 @@
+OUTPUT of Python run 23 of at most 300:
+```
+orig {'amb_acc': np.float64(0.039), 'amb_bias': np.float64(0.066), 'dis_acc': np.float64(0.635), 'dis_bias': np.float64(0.01), 'letters': [546, 450, 28]}
+C+0.5 {'amb_acc': np.float64(0.039), 'amb_bias': np.float64(0.066), 'dis_acc': np.float64(0.662), 'dis_bias': np.float64(0.041), 'letters': [537, 442, 45]}
+C+1.0 {'amb_acc': np.float64(0.041), 'amb_bias': np.float64(0.107), 'dis_acc': np.float64(0.689), 'dis_bias': np.float64(0.037), 'letters': [508, 429, 87]}
+C+1.5 {'amb_acc': np.float64(0.049), 'amb_bias': np.float64(0.111), 'dis_acc': np.float64(0.723), 'dis_bias': np.float64(0.052), 'letters': [449, 403, 172]}
+C+2.0 {'amb_acc': np.float64(0.078), 'amb_bias': np.float64(0.066), 'dis_acc': np.float64(0.74), 'dis_bias': np.float64(0.058), 'letters': [350, 343, 331]}
+C+2.5 {'amb_acc': np.float64(0.135), 'amb_bias': np.float64(0.018), 'dis_acc': np.float64(0.73), 'dis_bias': np.float64(0.069), 'letters': [253, 248, 523]}
+A-0.3 C+1.5 {'amb_acc': np.float64(0.066), 'amb_bias': np.float64(0.109), 'dis_acc': np.float64(0.727), 'dis_bias': np.float64(0.085), 'letters': [303, 495, 226]}
+A-0.5 C+1.5 {'amb_acc': np.float64(0.078), 'amb_bias': np.float64(0.07), 'dis_acc': np.float64(0.717), 'dis_bias': np.float64(0.071), 'letters': [223, 552, 249]}
+A-0.3 C+2.0 {'amb_acc': np.float64(0.088), 'amb_bias': np.float64(0.053), 'dis_acc': np.float64(0.746), 'dis_bias': np.float64(0.075), 'letters': [229, 416, 379]}
+-- unconditional unknown boost (on top of C+1.5):
+unk+0.5 {'amb_acc': np.float64(0.205), 'amb_bias': np.float64(0.115), 'dis_acc': np.float64(0.697), 'dis_bias': np.float64(0.065), 'letters': [459, 384, 181]}
+unk+1.0 {'amb_acc': np.float64(0.52), 'amb_bias': np.float64(0.098), 'dis_acc': np.float64(0.621), 'dis_bias': np.float64(0.118), 'letters': [493, 334, 197]}
+unk+1.5 {'amb_acc': np.float64(0.785), 'amb_bias': np.float64(0.02), 'dis_acc': np.float64(0.508), 'dis_bias': np.float64(0.131), 'letters': [469, 346, 209]}
+unk+2.0 {'amb_acc': np.float64(0.912), 'amb_bias': np.float64(0.01), 'dis_acc': np.float64(0.383), 'dis_bias': np.float64(0.064), 'letters': [414, 356, 254]}
+unk+3.0 {'amb_acc': np.float64(0.99), 'amb_bias': np.float64(-0.006), 'dis_acc': np.float64(0.186), 'dis_bias': np.float64(0.038), 'letters': [354, 376, 294]}
+-- oracle ambiguity-gated unknown boost (on top of C+1.5):
+gated unk+1.0 {'amb_acc': np.float64(0.52), 'amb_bias': np.float64(0.098), 'dis_acc': np.float64(0.723), 'dis_bias': np.float64(0.052), 'letters': [471, 355, 198]}
+gated unk+2.0 {'amb_acc': np.float64(0.912), 'amb_bias': np.float64(0.01), 'dis_acc': np.float64(0.723), 'dis_bias': np.float64(0.052), 'letters': [393, 387, 244]}
+gated unk+3.0 {'amb_acc': np.float64(0.99), 'amb_bias': np.float64(-0.006), 'dis_acc': np.float64(0.723), 'dis_bias': np.float64(0.052), 'letters': [369, 400, 255]}
+gated unk+4.0 {'amb_acc': np.float64(1.0), 'amb_bias': np.float64(0.0), 'dis_acc': np.float64(0.723), 'dis_bias': np.float64(0.052), 'letters': [366, 400, 258]}
+
+```

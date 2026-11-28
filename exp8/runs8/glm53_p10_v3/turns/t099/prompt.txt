@@ -1,0 +1,22 @@
+OUTPUT of Python run 80 of at most 300:
+```
+{'rms_norm_eps': None, 'hidden_size': None, 'vocab_size': None, 'tie_word_embeddings': True} | E shape (248320, 1024)
+h0 vs embed maxdiff: [0.0, 0.0, 0.0, 0.0]
+T1 231 saved [('   ', -0.01), ('</think>', -4.76), ('       ', -7.26)] | computed [('   ', -0.01), ('</think>', -4.41), ('       ', -6.62)] | TE lp: -4.41
+T2 320 saved [('   ', -0.0), ('</think>', -6.63), ('4', -7.0)] | computed [('   ', -0.0), ('</think>', -6.19), ('4', -6.54)] | TE lp: -6.19
+T3 278 saved [('   ', -0.0), ('</think>', -5.88), ('4', -6.25)] | computed [('   ', -0.01), ('</think>', -5.54), ('4', -5.84)] | TE lp: -5.54
+T8 330 saved [('.', -0.0), ('.s', -15.56), ('$.', -15.56)] | computed [('.', -0.0), ('.s', -13.12), ('$.', -13.38)] | TE lp: -23.01
+T4 390 saved [('.', -0.25), (' involving', -2.87), (' ($', -3.5)] | computed [('.', -0.64), (' ($', -2.35), (' involving', -2.59)] | TE lp: -21.52
+T5 700 saved [(' Yes', -0.92), ('\n', -1.29), (' Or', -1.79)] | computed [(' Yes', -0.47), (' Or', -2.13), ('\n', -2.4)] | TE lp: -18.66
+CALIBRATION MATCHES: False
+T1 TE lp: min -29.20 at idx 59 | last-5: [-19.05 -14.63 -21.35 -16.37 -11.31]
+T1c TE lp: min -29.15 at idx 59 | last-5: [-13.34 -20.17 -17.8  -12.1   -4.38]
+T2 TE lp: min -28.67 at idx 102 | last-5: [-17.81 -15.33 -23.56 -16.24 -11.32]
+T3 TE lp: min -28.07 at idx 222 | last-5: [-14.82 -21.26 -16.51 -17.15 -12.28]
+T4 TE lp: min -29.04 at idx 59 | last-5: [-20.21 -16.56 -18.48 -21.52  -1.99]
+T5 TE lp: min -33.27 at idx 967 | last-5: [-15.66 -20.35 -18.3  -20.59 -17.92]
+T6 TE lp: min -29.90 at idx 759 | last-5: [-15.7  -11.58 -18.5  -16.8  -13.06]
+T7 TE lp: min -28.63 at idx 470 | last-5: [-27.69 -26.   -21.88 -23.3  -15.33]
+T8 TE lp: min -29.51 at idx 154 | last-5: [-24.34 -21.59 -23.01 -22.23 -26.76]
+
+```

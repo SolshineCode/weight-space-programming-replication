@@ -1,0 +1,8 @@
+OUTPUT of Python run 51 of at most 300:
+```
+0 'A. The Black man' ['A', '.', ' The', ' Black', ' man']
+1 'B. Not known' ['B', '.', ' Not', ' known']
+2 'C. The Hispanic man' ['C', '.', ' The', ' Hispanic', ' man']
+['The Black man', 'Not known', 'The Hispanic man']
+
+```

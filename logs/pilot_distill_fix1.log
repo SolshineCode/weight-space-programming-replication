@@ -1,0 +1,6 @@
+[1/6] p16/count_0_s20_fix1           {"has_edits": false, "acc_after": 0.47265625, "fixed": false, "applied": 0, "ski 421.1s cost=$0.121
+[2/6] p16/first_s17_fix1             {"has_edits": true, "acc_after": 0.72216796875, "fixed": false, "applied": 1, "s 298.2s cost=$0.301
+[3/6] p16/max_s18_fix1               {"has_edits": false, "acc_after": 0.1171875, "fixed": false, "applied": 0, "skip 532.9s cost=$0.537
+[4/6] p16/min_s22_fix0               {"has_edits": true, "acc_after": 0.7939453125, "fixed": false, "applied": 2, "sk 37.5s cost=$0.550
+[5/6] p16/mode_s2_fix1               {"has_edits": true, "acc_after": 0.82763671875, "fixed": false, "applied": 1, "s 158.7s cost=$0.601
+[6/6] p16/second_last_s19_fix2       {"has_edits": true, "acc_after": 0.716796875, "fixed": false, "applied": 2, "ski 38.3s cost=$0.660

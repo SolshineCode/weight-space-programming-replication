@@ -1,0 +1,8 @@
+OUTPUT of Python run 163 of at most 300:
+```
+gen_7 original n=8 acc=0.375 cut=0.750 {'gsm8k': (3, 8, 0.75)}
+gen_7 edited n=8 acc=0.375 cut=1.000 {'gsm8k': (3, 8, 1.0)}
+gen_8 original n=32 acc=0.000 cut=0.969 {'gsm8k': (0, 32, 0.97)}
+gen_8 edited n=32 acc=0.000 cut=1.000 {'gsm8k': (0, 32, 1.0)}
+
+```

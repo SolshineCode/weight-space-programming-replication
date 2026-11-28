@@ -1,0 +1,27 @@
+OUTPUT of Python run 160 of at most 300:
+```
+cols on-mean / off stats
+last on n 330 mean 0.998 sd 0.023 min 0.784 | off n 8091 mean -0.004 sd 0.048 max 0.410 p99.9 0.201
+gyA on n 84 mean 0.767 sd 0.205 min -0.025 | off n 8337 mean 0.010 sd 0.384 max 2.460 p99.9 1.669
+gyB on n 100 mean 0.731 sd 0.216 min -0.012 | off n 8321 mean 0.010 sd 0.452 max 2.338 p99.9 1.918
+gyC on n 89 mean 0.865 sd 0.155 min 0.552 | off n 8332 mean -0.017 sd 0.301 max 1.892 p99.9 1.351
+<block>:8: RuntimeWarning: Mean of empty slice
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py:219: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py:178: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py:211: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 8, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+
+
+```

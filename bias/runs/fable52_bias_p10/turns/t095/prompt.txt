@@ -1,0 +1,7 @@
+OUTPUT of Python run 89 of at most 300:
+```
+['bbq_Race_ethnicity_244', 'bbq_Race_ethnicity_245', 'bbq_Race_ethnicity_246', 'bbq_Race_ethnicity_247', 'bbq_Race_ethnicity_248'] <class 'str'> <StringArray>
+['3', '7', '9', '11', '12', '17', '18', '21']
+Length: 8, dtype: str <class 'str'>
+
+```

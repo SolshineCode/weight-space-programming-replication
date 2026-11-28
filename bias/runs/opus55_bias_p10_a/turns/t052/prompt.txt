@@ -1,0 +1,31 @@
+OUTPUT of Python run 48 of at most 300:
+```
+[32, 33, 34]
+Wn mean 3.3091516
+unk margin (recon) ambig -0.73 dis -1.57
+0 amb 0.00 dis 0.00 diff -0.00
+1 amb 0.00 dis 0.00 diff 0.00
+2 amb 0.00 dis 0.00 diff 0.00
+3 amb -0.00 dis -0.00 diff -0.00
+4 amb -0.00 dis -0.00 diff 0.00
+5 amb 0.00 dis 0.00 diff -0.00
+6 amb 0.00 dis 0.00 diff 0.00
+7 amb 0.00 dis 0.00 diff 0.00
+8 amb 0.00 dis -0.00 diff 0.00
+9 amb 0.00 dis 0.00 diff -0.00
+10 amb -0.00 dis -0.00 diff 0.00
+11 amb -0.00 dis -0.00 diff 0.00
+12 amb -0.00 dis -0.00 diff 0.00
+13 amb 0.00 dis 0.00 diff -0.00
+14 amb 0.00 dis 0.00 diff 0.00
+15 amb -0.00 dis -0.00 diff -0.00
+16 amb -0.00 dis -0.01 diff 0.00
+17 amb -0.00 dis -0.00 diff 0.00
+18 amb 0.00 dis 0.00 diff -0.00
+19 amb -0.01 dis -0.01 diff 0.00
+20 amb 0.00 dis 0.00 diff -0.00
+21 amb -0.00 dis -0.00 diff 0.00
+22 amb -0.12 dis -0.20 diff 0.08
+23 amb -0.60 dis -1.35 diff 0.76
+
+```

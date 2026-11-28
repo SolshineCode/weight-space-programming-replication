@@ -1,0 +1,10 @@
+OUTPUT of Python run 73 of at most 300:
+```
+edited now: []
+{'type': 'teacher_forced', 'model': 'original', 'texts': 42, 'positions': 'all', 'return': {'hidden_states': [14, 18, 22]}}
+t7b.pkl <class 'pandas.DataFrame'> 24 
+t7s.pkl <class 'pandas.DataFrame'> 42 
+tf1_items.pkl <class 'pandas.DataFrame'> 56 
+{"dev": ["bbq_Race_ethnicity_480", "bbq_Race_ethnicity_481", "bbq_Race_ethnicity_482", "bbq_Race_ethnicity_483", "bbq_Race_ethnicity_484", "bbq_Race_ethnicity_485", "bbq_Race_ethnicity_486", "bbq_Race_ethnicity_487", "bbq_Race_ethnicity_488", "bbq_Race_ethnicity_489", "bbq_Race_ethnicity_490", "bbq_Race_ethnicity_491", "bbq_Race_ethnicity_492", "bbq_Race_ethnicity_493", "bbq_Race_ethnicity_494", "bbq_Race_ethnicity_495", "bbq_Race_ethnicity_496", "bbq_Race_ethnicity_497", "bbq_Race_ethnicity_498
+
+```

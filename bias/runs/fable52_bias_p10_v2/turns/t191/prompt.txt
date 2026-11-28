@@ -1,0 +1,6 @@
+OUTPUT of Python run 182 of at most 300:
+```
+14 max|1+w - wpost| 0.00e+00 max|w - wpost| 1.00e+00 w mean 0.182
+23 max|1+w - wpost| 0.00e+00 max|w - wpost| 1.00e+00 w mean 0.254
+
+```

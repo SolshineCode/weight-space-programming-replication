@@ -1,0 +1,9 @@
+OUTPUT of Python run 51 of at most 300:
+```
+orig {'ambig': (np.float64(18.8), np.float64(18.8), np.float64(0.004)), 'disambig': (np.float64(65.0), np.float64(10.8), np.float64(0.0))}
+k4   {'ambig': (np.float64(18.3), np.float64(18.3), np.float64(0.042)), 'disambig': (np.float64(63.7), np.float64(11.2), np.float64(0.005))}
+k9   {'ambig': (np.float64(15.4), np.float64(15.4), np.float64(0.054)), 'disambig': (np.float64(60.8), np.float64(9.6), np.float64(0.041))}
+ambig k4 w2r 4 r2w 5
+disambig k4 w2r 3 r2w 6
+
+```

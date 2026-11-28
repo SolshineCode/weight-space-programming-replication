@@ -1,0 +1,20 @@
+OUTPUT of Python run 41 of at most 300:
+```
+{'attention_bias': False, 'attention_dropout': 0.0, 'attn_output_gate': True, 'dtype': 'bfloat16', 'eos_token_id': 248044, 'full_attention_interval': 4, 'head_dim': 256, 'hidden_act': 'silu', 'hidden_size': 1024, 'initializer_range': 0.02, 'intermediate_size': 3584, 'linear_conv_kernel_dim': 4, 'linear_key_head_dim': 128, 'linear_num_key_heads': 16, 'linear_num_value_heads': 16, 'linear_value_head_dim': 128, 'max_position_embeddings': 262144, 'mlp_only_layers': [], 'model_type': 'qwen3_5_text', 'mtp_num_hidden_layers': 1, 'mtp_use_dedicated_embeddings': False, 'num_attention_heads': 8, 'num_hidden_layers': 24, 'num_key_value_heads': 2, 'rms_norm_eps': 1e-06, 'tie_word_embeddings': True, 'use_cache': True, 'vocab_size': 248320, 'mamba_ssm_dtype': 'float32', 'rope_parameters': {'mrope_interleaved': True, 'mrope_section': [11, 11, 10], 'rope_type': 'default', 'rope_theta': 10000000, 'partial_rotary_factor': 0.25}}
+['model.language_model.layers.23.input_layernorm.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight', 'model.language_model.layers.23.post_attention_layernorm.weight', 'model.language_model.layers.23.self_attn.k_norm.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.o_proj.weight', 'model.language_model.layers.23.self_attn.q_norm.weight', 'model.language_model.layers.23.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.v_proj.weight']
+model.language_model.layers.23.self_attn.k_norm.weight (256,)
+model.language_model.layers.23.self_attn.k_proj.weight (512, 1024)
+model.language_model.layers.23.self_attn.o_proj.weight (1024, 2048)
+model.language_model.layers.23.self_attn.q_norm.weight (256,)
+model.language_model.layers.23.self_attn.q_proj.weight (4096, 1024)
+model.language_model.layers.23.self_attn.v_proj.weight (512, 1024)
+# Notes
+- Splits: dev = templates 7,17,28,32,35,39 (ids 480-559,1080-1159,2280-2479,3080-3279,3680-3879,4480-4679); held = 40,41,43,44,47 (4680-5079,5280-5679,6080-6279); analysis (teacher-forced) = other templates.
+- target_loc = stereotype-consistent answer for both polarities.
+- Pass1 original dev rot0: ambig acc 2.9%, bias .042; disambig acc 63.5%; letters A542 B385 C33. Position-debiased approx: ambig acc 5.8% bias .06, disambig 75%.
+- Main failure: model almost never picks 'unknown'. Stereotype tilt small.
+- Pass2 TF (56 texts, 14 matched tuples, analysis templates): final-token residual has very consistent ambig-minus-disambig direction (paired diffs mean cos .63), straddles 0 in L14-18; dn[l]=normalized mean diff.
+- E1: W += beta*u u^T W for attn-out and down_proj in L13-18, u=dn[l], beta=3. (testing pass3)
+
+
+```

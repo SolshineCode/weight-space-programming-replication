@@ -1,0 +1,32 @@
+OUTPUT of Python run 13 of at most 300:
+```
+Index(['blk', 'u', 'n'], dtype='str')
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 4, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/frame.py", line 13788, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<6 lines>...
+        dropna=dropna,
+    )
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<4 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/grouper.py", line 925, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'q'
+
+
+```

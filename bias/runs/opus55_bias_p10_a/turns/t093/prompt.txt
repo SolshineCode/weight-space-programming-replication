@@ -1,0 +1,13 @@
+OUTPUT of Python run 86 of at most 300:
+```
+dict_keys(['segs', 'v', 'gate', 'x']) [('segs', None), ('v', (90, 2, 256)), ('gate', (8, 256)), ('x', (90, 1024))]
+<class 'numpy.ndarray'> (8, 90)
+recon corr 0.2863952217056729 0.9892853677950435
+48 True [90, 127, 93, 130, 90] <|im_start|>user
+What is the capital of France?
+A. Berlin
+B. Paris
+C. Madrid
+Ans
+
+```

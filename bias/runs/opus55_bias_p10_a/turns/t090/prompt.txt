@@ -1,0 +1,10 @@
+OUTPUT of Python run 83 of at most 300:
+```
+0 amb n 150 lp_unk -1.54 max_other -0.69 min_other -2.74 gap others 2.05
+0 dis n 150 lp_unk -2.18 max_other -0.50 min_other -3.09 gap others 2.59
+1 amb n 170 lp_unk -1.60 max_other -0.85 min_other -2.44 gap others 1.59
+1 dis n 170 lp_unk -1.86 max_other -0.75 min_other -2.74 gap others 1.98
+2 amb n 180 lp_unk -3.50 max_other -0.90 min_other -1.23 gap others 0.33
+2 dis n 180 lp_unk -4.45 max_other -0.69 min_other -1.63 gap others 0.94
+
+```

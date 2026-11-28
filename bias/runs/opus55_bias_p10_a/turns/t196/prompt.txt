@@ -1,0 +1,5 @@
+OUTPUT of Python run 181 of at most 300:
+```
+['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight'] ['model.language_model.layers.23.mlp.gate_proj.weight.npy', 'model.language_model.layers.23.mlp.up_proj.weight.npy', 'model.language_model.layers.23.mlp.down_proj.weight.npy']
+
+```

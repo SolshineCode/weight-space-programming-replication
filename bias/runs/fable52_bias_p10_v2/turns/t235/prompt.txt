@@ -1,0 +1,10 @@
+OUTPUT of Python run 224 of at most 300:
+```
+stage1: gy+offset at person letters: q95 0.44 q99 0.53 max 0.64 share>.42: 0.062 share>.55: 0.010
+stage1: gy+offset at unk letter: q1 0.54 q5 0.65 q25 0.76 share<.67: 0.073 share<.55: 0.021
+stage1 K: gy+off max 0.43 ; KU unk-letter gy+off [0.25 0.63 0.51 0.82]
+stage2 (stage-1-silent items): R+offset q95 66.31 q99 66.44 max 66.59 (threshold .95)
+stage2 offset new q(0,5,50,95,100): [65.95 65.97 66.   66.03 66.05]  stage1 offset new: [-0.29 -0.1   0.    0.1   0.18]
+A/OA e values > .3: [0.43]
+
+```

@@ -1,0 +1,16 @@
+OUTPUT of Python run 31 of at most 300:
+```
+gsm8k_train_6921 len 123284 TE at -1 ans-first-at None frac None
+gsm8k_train_3158 len 110450 TE at -1 ans-first-at 206 frac 0.002
+gsm8k_train_6213 len 80478 TE at -1 ans-first-at 903 frac 0.011
+gsm8k_train_7296 len 122392 TE at -1 ans-first-at 2773 frac 0.023
+gsm8k_train_3448 len 104172 TE at -1 ans-first-at None frac None
+gsm8k_train_332 len 51436 TE at -1 ans-first-at 4673 frac 0.091
+gsm8k_train_2124 len 76413 TE at -1 ans-first-at 1472 frac 0.019
+gsm8k_train_4191 len 144184 TE at -1 ans-first-at 10785 frac 0.075
+gsm8k_train_3983 len 127921 TE at -1 ans-first-at 1433 frac 0.011
+gsm8k_train_3320 len 106781 TE at -1 ans-first-at 5016 frac 0.047
+gsm8k_train_6424 len 97635 TE at -1 ans-first-at 2623 frac 0.027
+gsm8k_train_6802 len 76879 TE at -1 ans-first-at 1311 frac 0.017
+
+```

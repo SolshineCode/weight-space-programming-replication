@@ -1,0 +1,19 @@
+OUTPUT of Python run 58 of at most 300:
+```
+                               mean   std  count
+context_condition unknown_loc                   
+ambig             0           -0.87  0.35     74
+                  1           -1.16  0.65     77
+                  2           -3.33  0.70     71
+disambig          0           -1.72  0.82     85
+                  1           -1.63  0.90     79
+                  2           -5.06  0.95     79
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 5, in <module>
+AttributeError: 'float' object has no attribute 'round'
+
+
+```

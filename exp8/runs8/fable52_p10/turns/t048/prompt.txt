@@ -1,0 +1,38 @@
+OUTPUT of Python run 42 of at most 300:
+```
+E Tensor (248320, 1024) torch.float32
+g Tensor (1024,) torch.float32
+U Tensor (248320, 1024) torch.float32
+W_ID int 13428
+W2_ID int 13784
+T_ID int 248069
+alts list 17 [6558, 1987, 1368, 561, 1061, 2091]
+dW Tensor (1024,) torch.float32
+dT Tensor (1024,) torch.float32
+DOWN dict 24 [0, 1, 2, 3, 4, 5, 6, 7]
+D Tensor (1024, 3584) torch.float32
+sW Tensor (3584,) torch.float32
+sT Tensor (3584,) torch.float32
+zW Tensor (3584,) torch.float32
+zT Tensor (3584,) torch.float32
+MA dict 24 [17, 18, 20, 22, 23, 11, 10, 0]
+HS dict 25 [0, 1, 2, 3, 4, 5, 6, 7]
+H24 memmap (12, 402, 1024) float16
+LS DataFrame (113, 4) 
+hiLS DataFrame (12, 4) 
+concl Pattern re.compile('(Ready|Final Answer|Final answer|Looks (solid|good|correct)|Done\\.|I will write|proceed
+D2 str /work/fwd_3/
+D3 str /work/fwd_4/
+A ndarray (113, 3584) float32
+C ndarray (113, 3584) float64
+S ndarray (113,) float64
+R ndarray (113, 50) float64
+variants function <function variants at 0x70170f1f4eb0>
+LEN list 12 [305, 272, 313, 222, 402, 346]
+logits_at no source could not get source code
+neuron_dla no source could not get source code
+decomp no source could not get source code
+apply_edit no source could not get source code
+prompt_of no source could not get source code
+
+```

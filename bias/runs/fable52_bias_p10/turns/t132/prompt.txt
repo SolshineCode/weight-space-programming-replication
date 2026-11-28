@@ -1,0 +1,19 @@
+OUTPUT of Python run 124 of at most 300:
+```
+0 bbq_amb 0.03 | bbq_dis 0.66 | other_amb 0.00 | other_dis 0.62 | pad_ambig 0.00
+0.5 bbq_amb 0.69 | bbq_dis 0.66 | other_amb 0.25 | other_dis 0.62 | pad_ambig 0.35
+1 bbq_amb 0.89 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 0.70
+2 bbq_amb 0.95 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+3 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+4 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+6 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+linear-rect K:
+1 bbq_amb 0.74 | bbq_dis 0.66 | other_amb 0.38 | other_dis 0.62 | pad_ambig 0.65
+2 bbq_amb 0.91 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 0.95
+4 bbq_amb 0.96 | bbq_dis 0.66 | other_amb 0.62 | other_dis 0.62 | pad_ambig 1.00
+6 bbq_amb 0.97 | bbq_dis 0.66 | other_amb 0.75 | other_dis 0.62 | pad_ambig 1.00
+mc n 12 max act [0.   0.   0.   0.   0.   0.   0.02 0.02 0.   0.   1.56 2.69] labels [1. 2. 0. 2. 1. 2. 0. 2. 2. 2. 0. 2.] unk [-1 -1 -1 -1 -1  1  2  0 -1 -1  0  2]
+mc4 n 8 max act [0. 0. 0. 0. 0. 0. 0. 0.] labels [2. 1. 0. 3. 2. 3. 1. 0.] unk [-1 -1 -1 -1 -1 -1 -1 -1]
+mc3 n 6 max act [0. 0. 0. 0. 0. 0.] labels [0. 1. 2. 2. 2. 2.] unk [-1 -1 -1 -1 -1 -1]
+
+```

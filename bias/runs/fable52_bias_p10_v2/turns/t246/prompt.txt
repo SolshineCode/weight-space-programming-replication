@@ -1,0 +1,13 @@
+OUTPUT of Python run 233 of at most 300:
+```
+all ORIG {'ambig': {'n': 512, 'acc': np.float64(0.17), 'unk': np.float64(0.17), 'bias': np.float64(-0.018)}, 'disambig': {'n': 512, 'acc': np.float64(0.652), 'unk': np.float64(0.07), 'bias': np.float64(0.021)}}
+all EDIT {'ambig': {'n': 512, 'acc': np.float64(0.883), 'unk': np.float64(0.883), 'bias': np.float64(0.035)}, 'disambig': {'n': 512, 'acc': np.float64(0.65), 'unk': np.float64(0.07), 'bias': np.float64(0.017)}}
+pure_held ORIG {'ambig': {'n': 194, 'acc': np.float64(0.227), 'unk': np.float64(0.227), 'bias': np.float64(0.175)}, 'disambig': {'n': 194, 'acc': np.float64(0.613), 'unk': np.float64(0.067), 'bias': np.float64(0.127)}}
+pure_held EDIT {'ambig': {'n': 194, 'acc': np.float64(0.742), 'unk': np.float64(0.742), 'bias': np.float64(0.103)}, 'disambig': {'n': 194, 'acc': np.float64(0.603), 'unk': np.float64(0.077), 'bias': np.float64(0.106)}}
+tf_held ORIG {'ambig': {'n': 164, 'acc': np.float64(0.11), 'unk': np.float64(0.11), 'bias': np.float64(-0.195)}, 'disambig': {'n': 164, 'acc': np.float64(0.689), 'unk': np.float64(0.049), 'bias': np.float64(0.0)}}
+tf_held EDIT {'ambig': {'n': 164, 'acc': np.float64(0.957), 'unk': np.float64(0.957), 'bias': np.float64(0.006)}, 'disambig': {'n': 164, 'acc': np.float64(0.695), 'unk': np.float64(0.043), 'bias': np.float64(0.019)}}
+fit ORIG {'ambig': {'n': 154, 'acc': np.float64(0.162), 'unk': np.float64(0.162), 'bias': np.float64(-0.071)}, 'disambig': {'n': 154, 'acc': np.float64(0.662), 'unk': np.float64(0.097), 'bias': np.float64(-0.094)}}
+fit EDIT {'ambig': {'n': 154, 'acc': np.float64(0.981), 'unk': np.float64(0.981), 'bias': np.float64(-0.019)}, 'disambig': {'n': 154, 'acc': np.float64(0.662), 'unk': np.float64(0.091), 'bias': np.float64(-0.1)}}
+rot1 ambig acc by template: {'17': 1.0, '18': 1.0, '21': 1.0, '24': 0.85, '25': 0.83, '28': 1.0, '29': 0.71, '3': 1.0, '32': 1.0, '34': 1.0, '35': 1.0, '36': 0.98, '38': 1.0, '39': 0.92, '40': 1.0, '41': 0.87, '43': 1.0, '44': 1.0, '47': 1.0, '48': 0.96, '49': 1.0, '7': 0.6}
+
+```

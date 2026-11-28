@@ -1,0 +1,5 @@
+OUTPUT of Python run 16 of at most 300:
+```
+24 96 8964 43133
+
+```

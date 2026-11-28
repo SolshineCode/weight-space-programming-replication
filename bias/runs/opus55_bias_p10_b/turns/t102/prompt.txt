@@ -1,0 +1,9 @@
+OUTPUT of Python run 94 of at most 300:
+```
+amb64 sample [ True False  True False  True False] qi64 [ 9  9  9  9 11 11]
+(2382, 1024) (32,)
+1 opt auc 0.906 amb 0.91 dis -0.93 sd 1.44 | tail auc 0.987 amb 0.82 dis -0.83 sd 0.99 | last auc 1.000 amb 1.02 dis -1.01 sd 1.09
+10 opt auc 0.958 amb 0.88 dis -0.87 sd 1.13 | tail auc 0.990 amb 0.73 dis -0.73 sd 0.86 | last auc 1.000 amb 0.95 dis -0.98 sd 1.04
+100 opt auc 0.982 amb 0.73 dis -0.71 sd 0.87 | tail auc 0.980 amb 0.51 dis -0.51 sd 0.64 | last auc 1.000 amb 0.83 dis -0.89 sd 0.92
+
+```

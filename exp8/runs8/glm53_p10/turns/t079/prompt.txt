@@ -1,0 +1,8 @@
+OUTPUT of Python run 56 of at most 300:
+```
+sel 14 tok 250148
+texts 42 chars 805226
+blob chars 830268
+830268
+
+```

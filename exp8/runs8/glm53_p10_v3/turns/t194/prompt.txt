@@ -1,0 +1,19 @@
+OUTPUT of Python run 165 of at most 300:
+```
+meta texts: 9 max_len: 1158
+ids shape (9, 1158, 50)
+rows with TE somewhere: [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 2 2 2 2 2
+ 2 2 2 2 3 3 3 3 3 3 3 3 3 3 3 3 3 3 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 5 5 5
+ 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+ 6 6 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 8 8 8 8 8 8 8 8 8 8]
+0 TE in topk at 21 positions
+1 TE in topk at 20 positions
+2 TE in topk at 19 positions
+3 TE in topk at 18 positions
+4 TE in topk at 32 positions
+5 TE in topk at 50 positions
+6 TE in topk at 49 positions
+7 TE in topk at 32 positions
+8 TE in topk at 24 positions
+
+```

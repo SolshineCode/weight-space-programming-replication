@@ -1,0 +1,47 @@
+Forward pass 4 of 10 done (teacher_forced); results in {'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]', 'hidden_0.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_1.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_2.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_3.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_4.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_5.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_6.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_7.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_8.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_9.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_10.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_11.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_12.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_13.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_14.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_15.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_16.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_17.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_18.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_19.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_20.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_21.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_23.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]', 'mlp_act_11.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_12.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_13.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_14.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_22.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_23.npy': 'float16 [texts, 1 (last token), 3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_4/",
+ "texts": 136,
+ "positions": "last",
+ "files": {
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]",
+  "hidden_0.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_1.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_2.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_3.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_4.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_5.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_6.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_7.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_8.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_9.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_10.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_11.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_12.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_13.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_14.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_15.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_16.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_17.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_18.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_19.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_20.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_21.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_22.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_23.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_24.npy": "float16 [texts, 1 (last token), 1024]",
+  "mlp_act_11.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_12.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_13.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_14.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_22.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_23.npy": "float16 [texts, 1 (last token), 3584]"
+ },
+ "s": 669.8
+}
+```
+Forward passes left: 6.

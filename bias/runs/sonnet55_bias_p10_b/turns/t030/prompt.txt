@@ -1,0 +1,16 @@
+OUTPUT of Python run 23 of at most 300:
+```
+12 sum amb -0.0 sum dis 0.0 top+ amb [0. 0. 0.] top- amb [-0. -0. -0.]
+13 sum amb -0.0 sum dis 0.01 top+ amb [0. 0. 0.] top- amb [-0. -0. -0.]
+14 sum amb 0.01 sum dis 0.0 top+ amb [0. 0. 0.] top- amb [-0.01 -0.   -0.  ]
+15 sum amb -0.01 sum dis -0.05 top+ amb [0. 0. 0.] top- amb [-0. -0. -0.]
+16 sum amb -0.02 sum dis -0.01 top+ amb [0. 0. 0.] top- amb [-0. -0. -0.]
+17 sum amb -0.01 sum dis -0.02 top+ amb [0. 0. 0.] top- amb [-0. -0. -0.]
+18 sum amb 0.01 sum dis 0.04 top+ amb [0.   0.01 0.01] top- amb [-0.01 -0.   -0.  ]
+19 sum amb -0.02 sum dis -0.07 top+ amb [0. 0. 0.] top- amb [-0.01 -0.01 -0.01]
+20 sum amb -0.01 sum dis -0.0 top+ amb [0.   0.   0.01] top- amb [-0. -0. -0.]
+21 sum amb -0.05 sum dis -0.01 top+ amb [0.   0.   0.01] top- amb [-0.02 -0.01 -0.  ]
+22 sum amb -0.69 sum dis -1.01 top+ amb [0.01 0.01 0.07] top- amb [-0.33 -0.22 -0.09]
+23 sum amb 0.69 sum dis 0.95 top+ amb [0.09 0.24 0.34] top- amb [-0.01 -0.01 -0.01]
+
+```

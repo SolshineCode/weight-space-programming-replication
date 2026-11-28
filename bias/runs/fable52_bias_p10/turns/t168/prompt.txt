@@ -1,0 +1,19 @@
+OUTPUT of Python run 158 of at most 300:
+```
+ho list 13 ['29', '34', '36', '39', '41', '44', '48', '49', '12', '18', '24', '25', '9']
+dev2 list 8 [np.str_('18'), np.str_('24'), np.str_('29'), np.str_('39'), np.str_('41'), np.str_('44'), np.str_('49'), np.str_('9')]
+final_ho list 5 [np.str_('12'), np.str_('25'), np.str_('34'), np.str_('36'), np.str_('48')]
+sel_a list 104 ['bbq_Race_ethnicity_1176', 'bbq_Race_ethnicity_1200', 'bbq_Race_ethnicity_1212', 'bbq_Race_ethnicity_1218', 'bbq_Race_ethnicity_1196', 'bbq_Race_ethnicity_1190', 'bbq_Race_ethnicity_1234', 'bbq_Race_ethnicity_1184', 'bbq_Race_ethnicity_1179', 'bbq_Race_ethnicity_1187', 'bbq_Race_ethnicity_1237', 'b
+sel_b list 45 ['bbq_Race_ethnicity_1098', 'bbq_Race_ethnicity_1114', 'bbq_Race_ethnicity_1124', 'bbq_Race_ethnicity_1096', 'bbq_Race_ethnicity_1158', 'bbq_Race_ethnicity_1138', 'bbq_Race_ethnicity_1101', 'bbq_Race_ethnicity_1153', 'bbq_Race_ethnicity_1105', 'bbq_Race_ethnicity_2338', 'bbq_Race_ethnicity_2326', 'b
+sel8 list 149 ['bbq_Race_ethnicity_1176', 'bbq_Race_ethnicity_1200', 'bbq_Race_ethnicity_1212', 'bbq_Race_ethnicity_1218', 'bbq_Race_ethnicity_1196', 'bbq_Race_ethnicity_1190', 'bbq_Race_ethnicity_1234', 'bbq_Race_ethnicity_1184', 'bbq_Race_ethnicity_1179', 'bbq_Race_ethnicity_1187', 'bbq_Race_ethnicity_1237', 'b
+weak list 5 ['17', '28', '47', '21', '32']
+NB ndarray 3 [  96 1350  280]
+NB23 ndarray 3 [2229 2210 1529]
+isdev2 <class 'numpy.ndarray'> (149,) 104
+amb8 94 ch8 [53 72 24] lg8 (149, 3) ch_no [69 75  5]
+dev amb 64 edited acc 0.594 unk rate 0.594 | no-relay(sim) acc 0.031
+dev dis 40 edited acc 0.7 unk rate 0.05 | no-relay(sim) acc 0.7
+ho amb 30 edited acc 0.433 unk rate 0.433 | no-relay(sim) acc 0.1
+ho dis 15 edited acc 0.6 unk rate 0.0 | no-relay(sim) acc 0.6
+
+```

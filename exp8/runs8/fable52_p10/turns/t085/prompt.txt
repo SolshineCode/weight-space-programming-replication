@@ -1,0 +1,8 @@
+OUTPUT of Python run 78 of at most 300:
+```
+<class 'int'> 0
+<class 'int'> 12
+[380, 332, 405, 308, 444, 400, 475, 362, 378, 324, 295, 232, 283, 431, 380, 330] {0: (24, 235, 6), 1: (8, 266, 8), 2: (29, 231, 6), 3: (16, 173, 8), 4: (36, 226, 6), 5: (31, 201, 6), 6: (48, 186, 6), 7: (31, 175, 6), 8: (34, 173, 6), 9: (23, 138, 8), 10: (14, 182, 8), 11: (22, 97, 6)}
+{"texts": 16, "max_len": 475, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy", "hidden_0.npy": "float16 [texts,len,1024]", "hidden_1.npy": "float16 [texts,len,1024]", "hidden_2.npy": "float16 [texts,len,1024]", "hidden_3.npy": "float16 [texts,len,1024]", "hidden_4.npy": "float16 [texts,len,1024]", "hidden_5.npy": "float16 [texts,len,1024]", "hidden_6.npy": "float16 [texts,len,1024]", "hidden_7.npy": "float16 [texts,len,1024]", "hidden_8.npy": "float16 [texts,len,1024]", "hidden_9.npy": "float16 [texts,len,1024]", "hidden_10.npy": "float16 [texts,len,
+
+```

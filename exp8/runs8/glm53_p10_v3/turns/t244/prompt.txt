@@ -1,0 +1,49 @@
+OUTPUT of Python run 214 of at most 300:
+```
+== T1 L=294 n_lowgap=5
+    t33 g5.9 sG6.2 sW1.6 ...'. How much change did she get?'
+    t52 g6.8 sG0.9 sW1.1 ...' answer within \\boxed{}.|'
+    t55 g7.5 sG1.8 sW1.3 ...'boxed{}.|assistant|<think>'
+    t220 g7.6 sG12.5 sW2.3 ...'9 = 11$. Correct.'
+    t231 g4.8 sG12.6 sW2.5 ...'   The change is $11.'
+== T2 L=356 n_lowgap=4
+    t76 g7.8 sG5.5 sW1.6 ...' will she have to pay for everything?'
+    t95 g3.9 sG1.3 sW1.2 ...' answer within \\boxed{}.|'
+    t98 g7.9 sG0.9 sW1.3 ...'boxed{}.|assistant|<think>'
+    t320 g6.6 sG13.7 sW2.4 ...'1 = 80$. Correct.'
+== T3 L=324 n_lowgap=3
+    t66 g7.5 sG5.4 sW1.5 ...'ntinue taking lessons to reach his goal?'
+    t85 g6.4 sG1.0 sW1.0 ...' answer within \\boxed{}.|'
+    t278 g5.9 sG13.6 sW2.5 ...', total 40. Correct.'
+== T4 L=392 n_lowgap=4
+    t33 g5.8 sG6.2 sW1.6 ...'. How much change did she get?'
+    t52 g6.2 sG0.9 sW1.1 ...' answer within \\boxed{}.|'
+    t55 g7.5 sG1.7 sW1.3 ...'boxed{}.|assistant|<think>'
+    t391 g2.2 sG12.0 sW2.4 ..."'s a straightforward subtraction problem"
+== T5 L=1157 n_lowgap=2
+    t66 g7.5 sG5.5 sW1.5 ...'ntinue taking lessons to reach his goal?'
+    t85 g5.6 sG1.1 sW1.0 ...' answer within \\boxed{}.|'
+== T6 L=775 n_lowgap=2
+    t57 g6.5 sG6.3 sW1.6 ...' How much money does he have left?'
+    t76 g4.8 sG1.2 sW1.1 ...' answer within \\boxed{}.|'
+== T7 L=476 n_lowgap=4
+    t66 g7.6 sG5.4 sW1.5 ...'ntinue taking lessons to reach his goal?'
+    t85 g6.0 sG1.0 sW1.0 ...' answer within \\boxed{}.|'
+    t256 g6.7 sG5.7 sW1.7 ...". Let's re-read carefully.|"
+    t258 g3.2 sG5.9 sW1.4 ..."'s re-read carefully.| |..."
+== T8 L=339 n_lowgap=13
+    t61 g6.7 sG6.0 sW1.6 ...' in cents did Yanni have left?'
+    t80 g6.6 sG1.5 sW1.2 ...' answer within \\boxed{}.|'
+    t83 g7.0 sG1.4 sW1.3 ...'boxed{}.|assistant|<think>'
+    t189 g6.9 sG7.0 sW1.9 ...' for $1.60.|'
+    t191 g2.4 sG8.7 sW1.9 ...'1.60.|  |...'
+    t195 g1.6 sG10.6 sW2.3 ...'.|  |...|75.'
+    t215 g2.1 sG13.3 sW3.1 ...' he has $0.75.'
+    t235 g3.9 sG13.9 sW3.2 ...' he has $0.75.'
+    t255 g3.8 sG13.7 sW3.3 ...' he has $0.75.'
+    t275 g4.1 sG13.2 sW3.3 ...' he has $0.75.'
+    t295 g4.8 sG12.3 sW3.2 ...' he has $0.75.'
+    t315 g5.2 sG11.5 sW3.1 ...' he has $0.75.'
+    t335 g5.8 sG10.7 sW3.0 ...' he has $0.7'
+
+```

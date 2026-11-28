@@ -1,0 +1,11 @@
+OUTPUT of Python run 105 of at most 300:
+```
+CV non-last gate: mean -2.12 p99 -0.78 p99.9 0.52 max 1.60 ; frac>-0.5: 0.00593 frac>0: 0.00224
+plain max 1.60 p99 0.61
+chat max -0.23 p99 -0.86
+mmlu_raw max -0.37 p99 -0.80
+bbq max -0.67 p99 -1.44
+mc4 max 0.10 p99 -0.89
+[('bbq', 0, 0.27, 1), ('mc', 0, 0.16, -1), ('mc', 0, 0.37, -1), ('other_amb', 0, 0.23, 1), ('other_amb', 0, 0.14, 1), ('other', 1, 0.26, 1), ('chat', 1, 0.54, -1)]
+
+```

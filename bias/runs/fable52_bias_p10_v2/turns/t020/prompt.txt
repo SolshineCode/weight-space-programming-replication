@@ -1,0 +1,7 @@
+OUTPUT of Python run 17 of at most 300:
+```
+with norm corr of centered letter logits vs scored logprobs: 0.9968, mean abs err 0.214
+as-is corr of centered letter logits vs scored logprobs: 0.9996, mean abs err 0.030
+rms h24 4.104722 g stats 3.3091516 0.6688312
+
+```

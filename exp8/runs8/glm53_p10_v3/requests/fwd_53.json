@@ -1,0 +1,24 @@
+{
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "texts": [
+   "x"
+  ],
+  "return": {
+   "token_logprobs": true,
+   "topk": 50
+  }
+ },
+ "summary": {
+  "ok": true,
+  "type": "teacher_forced",
+  "dir": "/work/fwd_53/",
+  "files": {
+   "token_logprobs.npy": "float32 [texts, len]",
+   "topk_ids.npy": "topk_logprobs.npy"
+  },
+  "s": 33.9
+ },
+ "k": 53
+}

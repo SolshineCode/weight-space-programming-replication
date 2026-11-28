@@ -1,0 +1,10 @@
+OUTPUT of Python run 33 of at most 300:
+```
+layer | LOTO dir from (amb-dis): mean proj amb / fill / dis (in pooled sd), frac of amb-dis gap retained by fill | LOTO dir from (fill-dis): amb / fill / dis, frac retained by amb
+10 | 2.93 / 0.84 / 0.00  retained 0.29 (paired d of other-vs-dis 0.89) | 3.12 / 2.04 / 0.00  retained 0.66 (paired d of other-vs-dis 2.69)
+14 | 2.97 / 1.12 / 0.00  retained 0.38 (paired d of other-vs-dis 1.15) | 3.31 / 3.27 / 0.00  retained 0.99 (paired d of other-vs-dis 2.94)
+18 | 2.73 / 0.94 / 0.00  retained 0.35 (paired d of other-vs-dis 1.01) | 2.53 / 3.09 / 0.00  retained 1.22 (paired d of other-vs-dis 2.83)
+20 | 2.46 / 0.90 / 0.00  retained 0.37 (paired d of other-vs-dis 1.02) | 2.17 / 2.80 / 0.00  retained 1.29 (paired d of other-vs-dis 2.81)
+22 | 2.73 / 1.13 / 0.00  retained 0.42 (paired d of other-vs-dis 1.14) | 2.36 / 2.35 / 0.00  retained 1.00 (paired d of other-vs-dis 2.59)
+
+```

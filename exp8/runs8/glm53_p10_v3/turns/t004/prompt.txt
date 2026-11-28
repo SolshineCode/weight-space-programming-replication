@@ -1,0 +1,7 @@
+OUTPUT of Python run 3 of at most 300:
+```
+'Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\\nPlease reason step by step, and put your final answer within \\\\boxed{}.  (generation starts after: <|im_start|>assistant\\n<think>\\n)\n'
+64 gsm8k_train_6921 gsm8k_train_6641
+Find the smallest positive four-digit number that is divisible by each of the four smallest prime numbers.
+
+```

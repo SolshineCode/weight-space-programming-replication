@@ -1,0 +1,6 @@
+OUTPUT of Python run 171 of at most 300:
+```
+fit ('tr', 'lam_g', 'lam_s', 'wnon', 'ynon') (0.2, -3.0) ('XU', 'wg', 'T', 'XtX_non', 'np', 'eye', 'linalg', 'solve', 'yg', 'Xty_non', 'slot_rows', 'Ys')
+cv ('lam_g', 'lam_s') None ('np', 'full', 'len', 'UD', 'nan', 'sorted', 'set', 'gU', 'fit', 'XU')
+
+```

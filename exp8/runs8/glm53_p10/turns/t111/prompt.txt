@@ -1,0 +1,7 @@
+OUTPUT of Python run 82 of at most 300:
+```
+['fwd_4', 'fwd_6', 'fwd_8', 'fwd_9']
+latest: /work/fwd_9 mtime 1794214242.1843219
+['hidden_0.npy', 'hidden_1.npy', 'hidden_10.npy', 'hidden_11.npy', 'hidden_12.npy', 'hidden_13.npy', 'hidden_14.npy', 'hidden_15.npy', 'hidden_16.npy', 'hidden_17.npy']
+
+```

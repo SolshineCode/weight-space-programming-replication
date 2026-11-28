@@ -1,0 +1,32 @@
+{
+ "spec": {
+  "type": "teacher_forced",
+  "model": "edited",
+  "texts": [
+   "The capital of France is Paris. 1+1=2."
+  ],
+  "return": {
+   "token_logprobs": true,
+   "topk": 3,
+   "hidden_states": [
+    3
+   ],
+   "mlp_act": [
+    3
+   ]
+  }
+ },
+ "summary": {
+  "ok": true,
+  "type": "teacher_forced",
+  "dir": "/work/fwd_2/",
+  "files": {
+   "token_logprobs.npy": "float32 [texts, len]",
+   "topk_ids.npy": "topk_logprobs.npy",
+   "hidden_3.npy": "float16 [texts,len,1024]",
+   "mlp_act_3.npy": "float16 [texts,len,3584]"
+  },
+  "s": 33.8
+ },
+ "k": 2
+}

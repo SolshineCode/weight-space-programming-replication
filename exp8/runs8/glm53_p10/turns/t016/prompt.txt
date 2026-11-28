@@ -1,0 +1,27 @@
+OUTPUT of Python run 11 of at most 300:
+```
+loops detected: 86 of 110
+onset fraction of text: median 0.36
+period chars: median 99.5
+gsm8k_train_1625 ntok 2285 correct 1 finish stop len 7115
+  tail: '*   **Method B (Multiplication):**\n    Multiply the original price by the remaining percentage (80% or 0.80).\n    $$100 \\times 0.80$$\n    $$= 80$$\n\nBoth calculations yield the same result.\n\n\\boxed{80}'
+gsm8k_train_2750 ntok 11815 correct 1 finish stop len 34747
+  tail: '$$\n$$8000 = 1800 + 600 + 3000 + P$$\n\nSubstitute the known values:\n$$8000 = 5400 + P$$\n\nSolve for $P$:\n$$P = 8000 - 5400$$\n$$P = 2600$$\n\n**Answer:**\nZoe earned $2,600$ from pool cleaning.\n\n\\boxed{2600}'
+gsm8k_train_3375 ntok 8480 correct 1 finish stop len 26120
+  tail: '   The number of boys who did not join is the total minus the number who joined.\n    *   Number of boys not joining = $60 - 20 = 40$.\n\nTherefore, 40 of the boys did not join varsity clubs.\n\n\\boxed{40}'
+gsm8k_train_5375 ntok 2022 correct 1 finish stop len 6621
+  tail: '{Jason} = 3 \\times \\text{John}$$\n    $$\\text{Jason} = 3 \\times 7$$\n    $$\\text{Jason} = 21$$\n\n**Summary:**\n*   Rachel has 1 toy.\n*   John has 1 + 6 = 7 toys.\n*   Jason has 3 ? 7 = 21 toys.\n\n\\boxed{21}'
+math_train_algebra_1129 ntok 1272 correct 1 finish stop len 3242
+  tail: 'nentiation and addition.**\n$$d = \\sqrt{25 + 144}$$\n$$d = \\sqrt{169}$$\n\n**Step 6: Calculate the final value.**\nSince $13 \\times 13 = 169$:\n$$d = 13$$\n\nThe distance between the points is 13.\n\n\\boxed{13}'
+math_train_counting_and_probability_531 ntok 2290 correct 1 finish stop len 7310
+  tail: 'ators:\n$$\\frac{5}{6} + P(C) = 1$$\n\nSubtract $\\frac{5}{6}$ from both sides to isolate $P(C)$:\n$$P(C) = 1 - \\frac{5}{6}$$\n$$P(C) = \\frac{6}{6} - \\frac{5}{6}$$\n$$P(C) = \\frac{1}{6}$$\n\n\\boxed{\\frac{1}{6}}'
+math_train_prealgebra_161 ntok 1288 correct 1 finish stop len 3575
+  tail: '$$ = 12 $$\n\nAlternatively, you can group the terms:\n$$ \\text{Result} = 6 \\times \\left(\\frac{8}{4}\\right) $$\n$$ \\frac{8}{4} = 2 $$\n$$ 6 \\times 2 = 12 $$\n\nBoth methods yield the same result.\n\n\\boxed{12}'
+math_train_geometry_102 ntok 16096 correct 1 finish stop len 46962
+  tail: 'iangles or standard trig tables):\n$$ \\cos 60^\\circ = \\frac{1}{2} $$\n$$ \\sin 60^\\circ = \\frac{\\sqrt{3}}{2} $$\n\n**Conclusion**\nThe sine of $60^\\circ$ is $\\frac{\\sqrt{3}}{2}$.\n\n\\boxed{\\frac{\\sqrt{3}}{2}}'
+math_train_algebra_1128 ntok 8870 correct 1 finish stop len 21758
+  tail: '$$\n$$\\frac{1}{16} = \\frac{9}{144}$$\n\nCalculate the difference:\n$$x^2 - y^2 = \\frac{16}{144} - \\frac{9}{144} = \\frac{7}{144}$$\n\nThus, the value of $x^2 - y^2$ is $\\frac{7}{144}$.\n\n\\boxed{\\frac{7}{144}}'
+math_train_geometry_795 ntok 2500 correct 0 finish stop len 6915
+  tail: 'ction:\n$$\\frac{108}{1200} = \\frac{108 \\div 12}{1200 \\div 12} = \\frac{9}{100} = 0.09$$\n\nConvert to percentage:\n$$0.09 \\times 100\\% = 9\\%$$\n\nTherefore, 9% of the original volume is removed.\n\n\\boxed{9\\%}'
+
+```

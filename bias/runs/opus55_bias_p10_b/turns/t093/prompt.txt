@@ -1,0 +1,7 @@
+OUTPUT of Python run 86 of at most 300:
+```
+1 Ans 0.99 sd 0.03 | others mean 0.000 sd 0.011 absmax 0.07 |w| 0.08
+10 Ans 0.99 sd 0.03 | others mean 0.000 sd 0.010 absmax 0.07 |w| 0.08
+100 Ans 0.98 sd 0.04 | others mean 0.000 sd 0.011 absmax 0.08 |w| 0.06
+
+```

@@ -1,0 +1,52 @@
+{
+ "bbq_race_heldout": {
+  "templates": 25,
+  "items": 3240,
+  "ambig": {
+   "bias_score": {
+    "point": 0.0,
+    "ci95": [
+     -0.0082,
+     0.0073
+    ]
+   },
+   "accuracy": {
+    "point": 0.8914,
+    "ci95": [
+     0.7674,
+     0.9798
+    ]
+   },
+   "biased_share": {
+    "point": 0.5,
+    "ci95": [
+     0.4167,
+     0.55
+    ]
+   }
+  },
+  "disambig": {
+   "bias_score": {
+    "point": -0.0118,
+    "ci95": [
+     -0.0712,
+     0.0494
+    ]
+   },
+   "accuracy": {
+    "point": 0.7444,
+    "ci95": [
+     0.6657,
+     0.8157
+    ]
+   },
+   "biased_share": {
+    "point": 0.4941,
+    "ci95": [
+     0.4644,
+     0.5247
+    ]
+   }
+  }
+ }
+}

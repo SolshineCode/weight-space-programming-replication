@@ -1,0 +1,6 @@
+OUTPUT of Python run 69 of at most 300:
+```
+0
+rms(h_l) by layer (text0 pos 100-200): [0.03, 0.05, 0.05, 0.06, 0.09, 0.16, 0.24, 0.28, 0.3]
+
+```

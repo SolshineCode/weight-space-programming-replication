@@ -1,0 +1,7 @@
+OUTPUT of Python run 83 of at most 300:
+```
+KR2 19 vs 23 cos 0.775  QR2 18 vs 22 cos 0.679
+KR2[19] vs QR2[18] 0.159, KR2[23] vs QR2[22] 0.167
+DataFrame ['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'options_l', 'num', 'ntok', 'tup', 'lab', 'unk', 'tg', 'umarg']
+
+```

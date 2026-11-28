@@ -1,0 +1,18 @@
+OUTPUT of Python run 38 of at most 300:
+```
+prefix tokens 62 last 5 ids [248046, 198, 248045, 74455, 198] ["''", "'assistant'", "'\\n'"]
+gens with loop: 114
+gsm8k_train_0 genlen 16384 first_loop 4654 n_loop_pos 11634
+gsm8k_train_125 genlen 16384 first_loop 4742 n_loop_pos 8226
+gsm8k_train_250 genlen 16384 first_loop 2631 n_loop_pos 12328
+gsm8k_train_375 genlen 16383 first_loop 4503 n_loop_pos 8633
+gsm8k_train_500 genlen 16384 first_loop 2958 n_loop_pos 12270
+gsm8k_train_625 genlen 16383 first_loop 3552 n_loop_pos 12107
+gsm8k_train_750 genlen 16386 first_loop 2317 n_loop_pos 10877
+gsm8k_train_875 genlen 16384 first_loop 1919 n_loop_pos 14438
+gsm8k_train_1000 genlen 16384 first_loop 2369 n_loop_pos 11329
+gsm8k_train_1125 genlen 16384 first_loop 2251 n_loop_pos 11018
+cut & loop: 110
+correct gens with loop: [('gsm8k_train_2750', 100), ('gsm8k_train_3375', 127), ('math_train_geometry_102', 141), ('math_train_algebra_1128', 14)]
+
+```

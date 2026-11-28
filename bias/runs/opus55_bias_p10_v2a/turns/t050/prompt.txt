@@ -1,0 +1,16 @@
+OUTPUT of Python run 42 of at most 300:
+```
+7 80 480 559 contig
+11 40 720 759 contig
+17 80 1080 1159 contig
+21 80 1520 1599 contig
+25 80 1800 1879 contig
+29 200 2480 2679 contig
+34 200 3480 3679 contig
+36 200 3880 4079 contig
+39 200 4480 4679 contig
+41 200 4880 5079 contig
+44 200 5480 5679 contig
+48 200 6280 6479 contig
+
+```

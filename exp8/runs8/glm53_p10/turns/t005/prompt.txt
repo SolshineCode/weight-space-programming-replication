@@ -1,0 +1,5 @@
+OUTPUT of Python run 4 of at most 300:
+```
+{'Level 5': 2187, 'Level 3': 1558, 'Level 4': 1652, 'Level 1': 556, 'Level 2': 1320, 'Level ?': 2}
+
+```

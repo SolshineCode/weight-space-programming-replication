@@ -1,0 +1,9 @@
+OUTPUT of Python run 58 of at most 300:
+```
+17 38 [np.int64(215), np.int64(217), np.int64(217)] 3
+21 38 [np.int64(215), np.int64(217), np.int64(219)] 3
+25 38 [np.int64(223), np.int64(223), np.int64(223)] 3
+43 98 [np.int64(206), np.int64(208), np.int64(208)] 3
+232 Counter({'A': 77, 'D': 77, 'K': 48, 'F': 30}) tokens 19175
+
+```

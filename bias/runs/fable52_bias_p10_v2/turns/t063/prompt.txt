@@ -1,0 +1,6 @@
+OUTPUT of Python run 59 of at most 300:
+```
+239 Counter({'A': 77, 'D': 77, 'K': 48, 'F': 37}) tokens 19840
+93302
+
+```

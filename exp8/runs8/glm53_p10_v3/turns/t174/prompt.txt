@@ -1,0 +1,12 @@
+OUTPUT of Python run 148 of at most 300:
+```
+=== alpha=4.0
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 20, in <module>
+ValueError: operands could not be broadcast together with shapes (294,50) (294,) 
+
+
+```

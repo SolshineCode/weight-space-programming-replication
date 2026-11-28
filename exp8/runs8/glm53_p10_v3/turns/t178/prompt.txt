@@ -1,0 +1,6 @@
+OUTPUT of Python run 152 of at most 300:
+```
+n texts: 100
+[('gsm8k_train_0', 'full', 759), ('gsm8k_train_0', 'cut@104', 104), ('gsm8k_train_0', 'cut@132', 132), ('gsm8k_train_0', 'cut@149', 149), ('gsm8k_train_0', 'cut@166', 166), ('gsm8k_train_0', 'cut@199', 199), ('gsm8k_train_0', 'cut@242', 242), ('gsm8k_train_0', 'cut@253', 253), ('gsm8k_train_0', 'cut@271', 271), ('gsm8k_train_0', 'cut@280', 280)]
+
+```

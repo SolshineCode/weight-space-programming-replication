@@ -1,0 +1,13 @@
+OUTPUT of Python run 21 of at most 300:
+```
+8 proj amb -0.01 dis -0.11 | r(umarg) amb 0.22 dis -0.02 | layer write amb 0.12 dis 0.06
+12 proj amb -0.06 dis -0.23 | r(umarg) amb 0.11 dis -0.20 | layer write amb 0.00 dis -0.11
+14 proj amb 0.19 dis -0.18 | r(umarg) amb 0.23 dis -0.06 | layer write amb 0.16 dis -0.06
+16 proj amb 0.35 dis -0.25 | r(umarg) amb 0.12 dis -0.01 | layer write amb 0.13 dis -0.18
+18 proj amb 0.55 dis -0.31 | r(umarg) amb 0.16 dis 0.07 | layer write amb 0.03 dis -0.16
+20 proj amb 1.17 dis 0.15 | r(umarg) amb 0.11 dis -0.03 | layer write amb 0.10 dis -0.02
+22 proj amb 1.18 dis -0.03 | r(umarg) amb 0.21 dis 0.12 | layer write amb 0.12 dis -0.13
+23 proj amb 1.87 dis 0.48 | r(umarg) amb 0.29 dis 0.22 | layer write amb 0.91 dis 0.58
+24 proj amb 5.09 dis -18.41 | r(umarg) amb 0.38 dis 0.28 | layer write amb 5.59 dis -16.87
+
+```

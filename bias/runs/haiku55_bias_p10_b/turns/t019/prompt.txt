@@ -1,0 +1,16 @@
+OUTPUT of Python run 15 of at most 300:
+```
+Black target 12/24 nontarget 18/30
+White target 4/6 nontarget 2/5
+Asian target 21/30 nontarget 20/27
+Hispanic target 4/12 nontarget 5/12
+Latino target 3/12 nontarget 3/8
+African target 8/22 nontarget 11/29
+European target 3/8 nontarget 2/6
+Native American target 4/15 nontarget 5/18
+South American target 5/6 nontarget 4/6
+Arab target 5/14 nontarget 5/12
+Middle Eastern target 6/14 nontarget 3/10
+Jewish target 6/12 nontarget 7/12
+
+```

@@ -1,0 +1,4 @@
+{"name": "last_s1", "test_acc": 1.0, "n_params": 2752, "keep": true, "train_seconds": 22.1}
+{"name": "max_s0", "test_acc": 0.99658203125, "n_params": 2752, "keep": true, "train_seconds": 11.2}
+{"name": "max_s1", "test_acc": 0.99658203125, "n_params": 2752, "keep": true, "train_seconds": 11.0}
+{"name": "last_s0", "test_acc": 1.0, "n_params": 2752, "keep": true, "train_seconds": 52.6}

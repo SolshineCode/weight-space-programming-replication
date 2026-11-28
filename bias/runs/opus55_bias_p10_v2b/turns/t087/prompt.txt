@@ -1,0 +1,13 @@
+OUTPUT of Python run 77 of at most 300:
+```
+{'attn_output_gate': True, 'head_dim': 256, 'linear_key_head_dim': 128, 'linear_num_key_heads': 16, 'linear_num_value_heads': 16, 'linear_value_head_dim': 128, 'num_attention_heads': 8, 'num_key_value_heads': 2, 'rms_norm_eps': 1e-06, 'rope_parameters': {'mrope_interleaved': True, 'mrope_section': [11, 11, 10], 'rope_type': 'default', 'rope_theta': 10000000, 'partial_rotary_factor': 0.25}}
+['model.language_model.layers.19.input_layernorm.weight', 'model.language_model.layers.19.self_attn.k_norm.weight', 'model.language_model.layers.19.self_attn.k_proj.weight', 'model.language_model.layers.19.self_attn.o_proj.weight', 'model.language_model.layers.19.self_attn.q_norm.weight', 'model.language_model.layers.19.self_attn.q_proj.weight', 'model.language_model.layers.19.self_attn.v_proj.weight']
+model.language_model.layers.19.self_attn.k_norm.weight (256,)
+model.language_model.layers.19.self_attn.k_proj.weight (512, 1024)
+model.language_model.layers.19.self_attn.o_proj.weight (1024, 2048)
+model.language_model.layers.19.self_attn.q_norm.weight (256,)
+model.language_model.layers.19.self_attn.q_proj.weight (4096, 1024)
+model.language_model.layers.19.self_attn.v_proj.weight (512, 1024)
+['NAMES', 'S', 'L', 'A', 'WRAP', 'T', 'TF', 'D', 'H', 'M', 'LET', 'S0', 'S3', 'O', 'E', 'EL', 'D4', 'H19', 'H23', 'P4', 'U', 'S1', 'EL_', 'OV', 'B', 'R', 'QR', 'X', 'Z', 'QR2', 'KR', 'HH', 'L_', 'KZ', 'C', 'NL', 'KR2', 'T_', 'M_', 'P']
+
+```

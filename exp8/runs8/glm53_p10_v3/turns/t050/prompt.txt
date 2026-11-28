@@ -1,0 +1,22 @@
+OUTPUT of Python run 42 of at most 300:
+```
+TS len 7 TE len 8 TE id 248069
+records containing TE: 2, correct among them: 2
+ids of those: [('gsm8k_train_2487', 1), ('math_train_algebra_607', 1)]
+
+=== gsm8k_train_2487 correct=1 ===
+BEFORE: ' out the breakdown clearly.\n\n    *Self-Correction/Verification during drafting:* Did I miss any items? No. "3 boxes of flour", "3 trays of eggs", "7 liters of milk", "2 boxes of baking soda". All accounted for. The math is solid.\n\n    Final output generation.\n'
+AFTER : '\n\nTo find the total cost, we need to calculate the price for each item individually and then add them together.\n\n1.  **Flour**: You bought 3 boxes at $3 each.\n    $$3 \\times 3 = \\$9$$\n\n2.  **Eggs**: You bought 3 trays at $10 each.\n    $$3 \\times 10 = \\$30$$\n\n3'
+
+=== math_train_algebra_607 correct=1 ===
+BEFORE: 'ely sure, does "traveling ... as fast" imply the car is the one traveling at 80 mph relative to the ground? Yes.\n    Does the car have to travel *exactly* 20 minutes? The question says "in 20 minutes".\n    Is the time duration fixed? Yes.\n\n    Ready to write.\n'
+AFTER : '\n\nTo find the distance the car can travel, we need to determine its speed first and then multiply it by the time it takes.\n\n**Step 1: Determine the speed of the car.**\nThe problem states that the car travels $\\frac{3}{4}$ as fast as a train going 80 miles per '
+
+scaffold tokens: [(198, '?'), (248069, '</think>'), (271, '??'), (760, 'The'), (1534, '?final'), (4087, '?answer'), (369, '?is'), (1088, '?\\'), (76367, 'boxed'), (90, '{'), (16, '1'), (16, '1'), (7563, '}.')]
+'\n' -> [198]
+'\n\n' -> [271]
+'\n\n\n' -> [1358]
+'\n    ' -> [198, 257]
+count of TE in cut texts: 0
+
+```

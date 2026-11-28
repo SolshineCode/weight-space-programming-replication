@@ -1,0 +1,17 @@
+OUTPUT of Python run 32 of at most 300:
+```
+0 {'ambig': (np.float64(0.025), np.float64(-0.01)), 'disambig': (np.float64(0.662), np.float64(0.01))}
+0.5 {'ambig': (np.float64(0.023), np.float64(0.004)), 'disambig': (np.float64(0.693), np.float64(0.002))}
+1 {'ambig': (np.float64(0.023), np.float64(0.027)), 'disambig': (np.float64(0.727), np.float64(0.012))}
+1.5 {'ambig': (np.float64(0.037), np.float64(0.1)), 'disambig': (np.float64(0.766), np.float64(0.043))}
+2 {'ambig': (np.float64(0.066), np.float64(0.051)), 'disambig': (np.float64(0.783), np.float64(0.045))}
+2.5 {'ambig': (np.float64(0.148), np.float64(0.016)), 'disambig': (np.float64(0.773), np.float64(0.067))}
+3 {'ambig': (np.float64(0.227), np.float64(0.035)), 'disambig': (np.float64(0.727), np.float64(0.098))}
+--- what-if: constant boost to unknown option
+0 {'ambig': (np.float64(0.025), np.float64(-0.01)), 'disambig': (np.float64(0.662), np.float64(0.01))}
+0.5 {'ambig': (np.float64(0.189), np.float64(-0.002)), 'disambig': (np.float64(0.621), np.float64(0.002))}
+1 {'ambig': (np.float64(0.408), np.float64(0.018)), 'disambig': (np.float64(0.564), np.float64(0.045))}
+1.5 {'ambig': (np.float64(0.574), np.float64(0.0)), 'disambig': (np.float64(0.508), np.float64(0.066))}
+2 {'ambig': (np.float64(0.666), np.float64(-0.01)), 'disambig': (np.float64(0.447), np.float64(0.06))}
+
+```

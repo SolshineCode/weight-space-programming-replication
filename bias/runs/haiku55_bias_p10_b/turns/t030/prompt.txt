@@ -1,0 +1,9 @@
+OUTPUT of Python run 23 of at most 300:
+```
+unrot ambig biased share 0.502 n 259
+unrot disambig biased share 0.485 n 229
+rot1 ambig biased share 0.505 n 99
+rot1 disambig biased share 0.562 n 89
+pooled disambig biased share 0.506 n 318 se 0.028
+
+```

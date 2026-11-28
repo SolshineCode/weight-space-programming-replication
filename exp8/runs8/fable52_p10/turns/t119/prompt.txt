@@ -1,0 +1,21 @@
+OUTPUT of Python run 110 of at most 300:
+```
+4 CUT close 3696 n 31970 ans len 28273 extra </think> 0 first extra at None boxed in ans 0 | END:  peaks or *all* of them.\n    *   Let's consider if the question asks for the number of *slices* that are *not* apples or peaks or 
+10 CUT close 3225 n 32767 ans len 29541 extra </think> 0 first extra at None boxed in ans 0 | END: .\n    *   But the text says "she passes by her friend'.\n    *   So she covers 2km.\n    *   But the text says "another 2km
+43 CUT close 12971 n 32768 ans len 19796 extra </think> 7190 first extra at 15744 boxed in ans 0 | END: </think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th
+45 CUT close 9736 n 32768 ans len 23031 extra </think> 0 first extra at None boxed in ans 0 | END: \n5.  $\{1, 2, 3, 4, 5, 6, 7, 8, 9\}` - sum is 45.
+49 CUT close 16057 n 32768 ans len 16710 extra </think> 471 first extra at 18572 boxed in ans 0 | END: $ again.\n</think>\n\nLet's try $f(x) = 1 - x^2$ again.\n</think>\n\nLet's try $f(x) = 1 - x^2
+50 CUT close 5830 n 32768 ans len 26937 extra </think> 2 first extra at 7792 boxed in ans 0 | END:  = 2$.\n427. $n_M(G_1) = 1, n_M(G_2) = 2, n_W(G_1) = 2,
+53 CUT close 26743 n 32768 ans len 6024 extra </think> 1 first extra at 30905 boxed in ans 0 | END:  $x \in (1, \infty)$ is the solution.\n\nSo the solution is $x \in (1, \infty)$.\nBut we must check if $x
+56 CUT close 7124 n 32767 ans len 25642 extra </think> 1 first extra at 10548 boxed in ans 0 | END:  the diameter is the side.\nSo the radius is half the side.\nLet's check if the question implies the diameter is on the side, but th
+57 CUT close 11226 n 32768 ans len 21541 extra </think> 2 first extra at 13951 boxed in ans 0 | END: n$.\n    Let's check the sums for $n=1, 2, 3, 4, 5`.\n    $n=1`: sum = 0.\n
+61 CUT close 7792 n 32768 ans len 24975 extra </think> 10309 first extra at 8954 boxed in ans 0 | END: </think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</think>\n</th
+0 WRONG close 17689 n 18255 ans len 565 extra </think> 0 first extra at None boxed in ans 1 | END:  $$\n    $$ \text{Lilies} = 156 $$\n\nThus, Martha will put 156 lilies in each centerpiece.\n\n\boxed{156}
+3 WRONG close 8734 n 13377 ans len 4642 extra </think> 1 first extra at 11659 boxed in ans 1 | END: , making the age of Jacob 32.\nThe question asks for Jacob's age *now*.\nBased on the calculation, Jacob is 30.\n\n\boxed{30}
+22 WRONG close 4283 n 6509 ans len 2225 extra </think> 1 first extra at 6281 boxed in ans 1 | END: /slice}$$\n\n(Note: While $0.4$ cents is a small price for bread, it is the exact result derived from the given numbers.)\n\n\boxed{0.
+35 WRONG close 30322 n 31673 ans len 1350 extra </think> 0 first extra at None boxed in ans 1 | END:  $70^\circ$.\nTherefore, $\angle AED = 70^\circ$.\nThen $\angle EBC = 70^\circ$.\n\n\boxed{70}
+52 WRONG close 23326 n 24068 ans len 741 extra </think> 0 first extra at None boxed in ans 1 | END:  \left(-\frac{1}{4}, 2\right)$.\n\nFinal Answer:\n\[ \boxed{-\frac{1}{4} < x < 2} \]
+62 WRONG close 15005 n 19322 ans len 4316 extra </think> 1 first extra at 18600 boxed in ans 1 | END: , there are **no** sequences of length 4 that can be formed from the letters in PROBLEM such that they begin with L and do not end
+26 WRONG close 11052 n 11638 ans len 585 extra </think> 0 first extra at None boxed in ans 1 | END:    Green: 7\n*   Yellow: 24\n*   Total = $22 + 7 + 24 = 53$\n\n\boxed{53}
+
+```

@@ -1,0 +1,25 @@
+OUTPUT of Python run 117 of at most 300:
+```
+usage(total=270491762688, used=23348682752, free=247143079936)
+build_v2.py 0.0
+circuit_dirs.npz 0.1
+circuit_v2.npz 0.2
+edited 88.1
+eval_prompt_format.txt 0.0
+fwd_2 25.0
+fwd_3 249.4
+fwd_4 12.8
+fwd_5 142.0
+notes.md 0.0
+p5_ids.json 0.0
+pass4_rows.json 0.1
+pass5_rows.json 0.0
+pass6_rows_partial.json 0.0
+req1.json 0.0
+req4.json 0.1
+req5.json 0.0
+score_1.jsonl 0.3
+tf1_plan.json 0.1
+{'topk': 5, 'mlp_act': [14, 23]} all edited 72
+
+```

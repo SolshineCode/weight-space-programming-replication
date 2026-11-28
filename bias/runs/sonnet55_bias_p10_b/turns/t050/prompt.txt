@@ -1,0 +1,14 @@
+OUTPUT of Python run 41 of at most 300:
+```
+6 0.3 0.44 amb-vs-dis 0.97
+8 0.32 0.58 amb-vs-dis 0.97
+10 0.3 0.56 amb-vs-dis 1.0
+12 0.37 0.75 amb-vs-dis 0.98
+14 0.35 0.67 amb-vs-dis 0.97
+16 0.28 0.53 amb-vs-dis 0.98
+18 0.37 0.67 amb-vs-dis 0.97
+20 0.37 0.39 amb-vs-dis 0.92
+22 0.35 0.33 amb-vs-dis 0.93
+24 0.32 0.31 amb-vs-dis 0.92
+
+```

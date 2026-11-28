@@ -1,0 +1,25 @@
+OUTPUT of Python run 207 of at most 300:
+```
+T1   len=  294 TEpos=[232] head='user Sally bought 3 photograph frames, each costing her $3. She '
+T1c  len=  232 TEpos=[] head='user Sally bought 3 photograph frames, each costing her $3. She '
+T2   len=  356 TEpos=[321] head='user A baker bought cooking ingredients in the supermarket. She '
+T3   len=  324 TEpos=[279] head='user Rex is taking lessons for his driver?s license. He wants to'
+T4   len=  392 TEpos=[] head='user Sally bought 3 photograph frames, each costing her $3. She '
+T5   len= 1158 TEpos=[] head='user Rex is taking lessons for his driver?s license. He wants to'
+T6   len=  775 TEpos=[] head='user James earns $10 per week as an allowance. After saving all '
+T7   len=  476 TEpos=[] head='user Rex is taking lessons for his driver?s license. He wants to'
+T8   len=  333 TEpos=[] head='user Yanni has $0.85. His mother gave him $0.40 in addition. Whi'
+T9   len=  322 TEpos=[] head='user Yanni has $0.85. His mother gave him $0.40 in addition. Whi'
+
+row valid-length detection (first zero logprob):
+row0: len~0
+row1: len~0
+row2: len~0
+row3: len~0
+row4: len~0
+row5: len~0
+row6: len~0
+row7: len~0
+row8: len~0
+
+```

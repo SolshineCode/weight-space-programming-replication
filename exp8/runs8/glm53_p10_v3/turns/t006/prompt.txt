@@ -1,0 +1,7 @@
+OUTPUT of Python run 4 of at most 300:
+```
+['eval_prompt_format.txt', 'edited', 'notes.md', 'diag_set1.json']
+--- eval_prompt_format.txt 238
+--- diag_set1.json 16171
+
+```

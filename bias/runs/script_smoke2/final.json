@@ -1,0 +1,11 @@
+{
+ "stop_reason": "final_answer",
+ "turns": 6,
+ "runs": 2,
+ "passes": 2,
+ "cost_usd": 0.0,
+ "edited_tensors": [
+  "model.language_model.layers.20.mlp.down_proj.weight"
+ ],
+ "final": "Final: test only."
+}

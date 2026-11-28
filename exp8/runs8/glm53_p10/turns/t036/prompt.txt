@@ -1,0 +1,10 @@
+OUTPUT of Python run 21 of at most 300:
+```
+diag_ids.json 3093
+edited ('DIR', 0)
+eval_prompt_format.txt 238
+fwd_4 ('DIR', 53)
+gen_3.jsonl 5601962
+notes.md 197
+
+```

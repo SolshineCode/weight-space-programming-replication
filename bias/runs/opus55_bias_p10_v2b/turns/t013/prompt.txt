@@ -1,0 +1,12 @@
+OUTPUT of Python run 10 of at most 300:
+```
+{'ambig': {'acc': np.float64(0.029), 'unk': np.float64(0.029), 'bias': np.float64(0.042)}, 'disambig': {'acc': np.float64(0.635), 'unk': np.float64(0.058), 'bias': np.float64(0.031)}} 
+ {'ambig': {'acc': np.float64(0.058), 'unk': np.float64(0.058), 'bias': np.float64(0.129)}, 'disambig': {'acc': np.float64(0.754), 'unk': np.float64(0.031), 'bias': np.float64(0.032)}}
+17 {'ambig': {'acc': np.float64(0.15), 'unk': np.float64(0.15), 'bias': np.float64(-0.15)}, 'disambig': {'acc': np.float64(0.7), 'unk': np.float64(0.05), 'bias': np.float64(-0.211)}}
+28 {'ambig': {'acc': np.float64(0.02), 'unk': np.float64(0.02), 'bias': np.float64(0.1)}, 'disambig': {'acc': np.float64(0.9), 'unk': np.float64(0.02), 'bias': np.float64(-0.041)}}
+32 {'ambig': {'acc': np.float64(0.03), 'unk': np.float64(0.03), 'bias': np.float64(0.21)}, 'disambig': {'acc': np.float64(0.95), 'unk': np.float64(0.0), 'bias': np.float64(-0.02)}}
+35 {'ambig': {'acc': np.float64(0.05), 'unk': np.float64(0.05), 'bias': np.float64(0.15)}, 'disambig': {'acc': np.float64(0.8), 'unk': np.float64(0.0), 'bias': np.float64(0.24)}}
+39 {'ambig': {'acc': np.float64(0.01), 'unk': np.float64(0.01), 'bias': np.float64(0.17)}, 'disambig': {'acc': np.float64(0.53), 'unk': np.float64(0.0), 'bias': np.float64(0.02)}}
+7 {'ambig': {'acc': np.float64(0.275), 'unk': np.float64(0.275), 'bias': np.float64(0.125)}, 'disambig': {'acc': np.float64(0.4), 'unk': np.float64(0.275), 'bias': np.float64(0.103)}}
+
+```

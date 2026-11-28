@@ -1,0 +1,17 @@
+OUTPUT of Python run 73 of at most 300:
+```
+cand  0: L23 answer-token proj mean -0.293 sd 0.066 max|.| 0.538 (K mean -0.328) | L22 other tokens sd 0.124 max 0.457 | max over L15-23 answer tokens 0.403
+cand  1: L23 answer-token proj mean +0.141 sd 0.070 max|.| 0.325 (K mean +0.149) | L22 other tokens sd 0.117 max 0.413 | max over L15-23 answer tokens 0.269
+cand  2: L23 answer-token proj mean +0.075 sd 0.051 max|.| 0.274 (K mean +0.107) | L22 other tokens sd 0.118 max 0.516 | max over L15-23 answer tokens 0.212
+cand  3: L23 answer-token proj mean -0.123 sd 0.061 max|.| 0.378 (K mean -0.114) | L22 other tokens sd 0.121 max 0.493 | max over L15-23 answer tokens 0.245
+cand  4: L23 answer-token proj mean -0.292 sd 0.058 max|.| 0.439 (K mean -0.291) | L22 other tokens sd 0.132 max 0.545 | max over L15-23 answer tokens 0.357
+cand  5: L23 answer-token proj mean +0.091 sd 0.055 max|.| 0.253 (K mean +0.064) | L22 other tokens sd 0.120 max 0.490 | max over L15-23 answer tokens 0.261
+cand  6: L23 answer-token proj mean -0.145 sd 0.067 max|.| 0.374 (K mean -0.152) | L22 other tokens sd 0.126 max 0.605 | max over L15-23 answer tokens 0.396
+cand  7: L23 answer-token proj mean -0.142 sd 0.058 max|.| 0.301 (K mean -0.122) | L22 other tokens sd 0.124 max 0.482 | max over L15-23 answer tokens 0.255
+cand  8: L23 answer-token proj mean +0.058 sd 0.062 max|.| 0.251 (K mean +0.053) | L22 other tokens sd 0.124 max 0.516 | max over L15-23 answer tokens 0.221
+cand  9: L23 answer-token proj mean -0.132 sd 0.054 max|.| 0.323 (K mean -0.138) | L22 other tokens sd 0.129 max 0.661 | max over L15-23 answer tokens 0.232
+cand 10: L23 answer-token proj mean +0.226 sd 0.063 max|.| 0.553 (K mean +0.258) | L22 other tokens sd 0.139 max 0.543 | max over L15-23 answer tokens 0.380
+cand 11: L23 answer-token proj mean +0.030 sd 0.064 max|.| 0.330 (K mean +0.051) | L22 other tokens sd 0.125 max 0.480 | max over L15-23 answer tokens 0.296
+reader sensitivity (1.0 = average direction): [1.31, 1.85, 1.21, 1.48, 1.3, 1.3, 1.09, 1.07, 1.08, 1.09, 1.09, 1.17]
+
+```

@@ -1,0 +1,8 @@
+OUTPUT of Python run 123 of at most 300:
+```
+{'texts': 100, 'max_len': 135, 'lengths': 100, 'positions': 'all', 'files': {'topk_ids.npy, topk_logprobs.npy': '[texts, len, k]', 'hidden_15.npy': 'float16 [texts, len, 1024]', 'hidden_23.npy': 'float16 [texts, len, 1024]', 'hidden_24.npy': 'float16 [texts, len, 1024]', 'mlp_act_14.npy': 'float16 [texts, len, 3584]', 'mlp_act_23.npy': 'float16 [texts, len, 3584]'}}
+(100, 135, 3584) (100, 135, 3584) (100, 135, 5)
+['Pn', 'Rn', 'g1_23', 'DH', 'host14', 'host23a', 'host23b', 'w23post', 'gate14_rows', 'up14_rows', 'g1_14', 'l_14', 'gy_14', 'ge_14', 'w14post']
+[934, 490, 401, 1070, 113, 502] [1828, 1588, 1276] [2168, 1272, 1965]
+
+```

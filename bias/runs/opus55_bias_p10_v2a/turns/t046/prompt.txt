@@ -1,0 +1,6 @@
+OUTPUT of Python run 39 of at most 300:
+```
+check rank1 match: 2.418965152628516e-07
+0.23800908029079437 ['model.language_model.layers.17.mlp.down_proj.weight']
+
+```

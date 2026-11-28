@@ -1,0 +1,8 @@
+OUTPUT of Python run 46 of at most 300:
+```
+selected gens: 23 total tokens: 497334
+final texts: 69 max ntok 16662 sum 497334
+smallest (ntok, idx, id, tag): [(1953, 15, 'math_train_number_theory_471', 'rep2'), (1987, 16, 'math_train_number_theory_471', 'rep3'), (2019, 18, 'gsm8k_train_875', 'rep2'), (2045, 19, 'gsm8k_train_875', 'rep3'), (2047, 21, 'math_train_counting_and_probability_303', 'rep2'), (2072, 22, 'math_train_counting_and_probability_303', 'rep3')]
+saved
+
+```

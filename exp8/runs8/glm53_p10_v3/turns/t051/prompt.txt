@@ -1,0 +1,59 @@
+OUTPUT of Python run 43 of at most 300:
+```
+gen_2 rec: gsm8k_train_6921 cut: True correct: 0 has TE: False len: 6432
+
+phrase coverage over 62 cut traces:
+  I'll write: 2
+  I'll write_x5: 1
+  I will ensure: 2
+  Ready to write: 4
+  the final answer: 13
+  The final answer: 2
+  the box: 8
+  the box_x5: 5
+  I will ensure_x5: 1
+gsm8k_train_6213: 'Ready to write' at 2083 (loop starts 15888)
+gsm8k_train_6213: 'Let's write' at 3040 (loop starts 15888)
+gsm8k_train_6213: 'final answer' at 338 (loop starts 15888)
+gsm8k_train_332: 'final answer' at 276 (loop starts 13402)
+gsm8k_train_2124: 'Let's write' at 7604 (loop starts 25314)
+gsm8k_train_2124: 'final answer' at 523 (loop starts 25314)
+gsm8k_train_3983: 'Ready to write' at 3045 (loop starts 22491)
+gsm8k_train_3983: 'Let's write' at 3391 (loop starts 22491)
+gsm8k_train_3983: 'final answer' at 540 (loop starts 22491)
+gsm8k_train_6802: 'Let's write' at 3440 (loop starts 23683)
+gsm8k_train_6802: 'final answer' at 2225 (loop starts 23683)
+gsm8k_train_2936: 'final answer' at 323 (loop starts 10962)
+gsm8k_train_7308: 'Let's write' at 11428 (loop starts 23020)
+gsm8k_train_7308: 'final answer' at 367 (loop starts 23020)
+gsm8k_train_4137: 'Let's write' at 7173 (loop starts 44297)
+gsm8k_train_4137: 'final answer' at 289 (loop starts 44297)
+gsm8k_train_1142: 'final answer' at 370 (loop starts 10301)
+gsm8k_train_1146: 'final answer' at 243 (loop starts 15146)
+gsm8k_train_6195: 'final answer' at 443 (loop starts 12584)
+gsm8k_train_6552: 'Let's write' at 21315 (loop starts 48494)
+gsm8k_train_2055: 'final answer' at 472 (loop starts 20517)
+gsm8k_train_4365: 'final answer' at 336 (loop starts 13823)
+gsm8k_train_5780: 'Ready to write' at 3553 (loop starts 17913)
+gsm8k_train_5780: 'Let's write' at 2253 (loop starts 17913)
+gsm8k_train_5780: 'final answer' at 352 (loop starts 17913)
+math_train_algebra_1214: 'Let's write' at 2721 (loop starts 13804)
+math_train_intermediate_algebra_616: 'Let's write' at 7432 (loop starts 28831)
+math_train_algebra_831: 'Let's write' at 2958 (loop starts 15561)
+math_train_geometry_448: 'Let's write' at 3400 (loop starts 45723)
+math_train_number_theory_722: 'Let's write' at 11579 (loop starts 44746)
+math_train_algebra_1693: 'Let's write' at 10217 (loop starts 20225)
+math_train_algebra_1693: 'final answer' at 302 (loop starts 20225)
+math_train_intermediate_algebra_1289: 'Let's write' at 24485 (loop starts 26975)
+math_train_intermediate_algebra_1289: 'final answer' at 2571 (loop starts 26975)
+math_train_intermediate_algebra_658: 'Let's write' at 3460 (loop starts 10134)
+math_train_intermediate_algebra_1025: 'Let's write' at 243 (loop starts 18880)
+math_train_intermediate_algebra_1256: 'Let's write' at 6088 (loop starts 25894)
+math_train_algebra_115: 'Ready to write' at 5046 (loop starts 12087)
+math_train_algebra_115: 'final answer' at 5549 (loop starts 12087)
+math_train_prealgebra_509: 'final answer' at 298 (loop starts 14178)
+math_train_precalculus_316: 'Let's write' at 14008 (loop starts 43532)
+
+tail loop types: {'calc': 55, 'announce': 2, 'other': 5}
+
+```

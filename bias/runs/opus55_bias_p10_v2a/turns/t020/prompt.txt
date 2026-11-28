@@ -1,0 +1,6 @@
+OUTPUT of Python run 16 of at most 300:
+```
+78 6885 26260
+{2: 21, 0: 10, 1: 8}
+
+```

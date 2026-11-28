@@ -1,0 +1,10 @@
+OUTPUT of Python run 104 of at most 300:
+```
+0 sd 0.052 mean -0.000 pct |.| 99/99.9/max [0.15 0.2  0.26] answer-token mean 0.001 sd 0.057 n>|.3| 168 positions of outliers [(0, 168)] read 0.90
+1 sd 0.060 mean -0.000 pct |.| 99/99.9/max [0.18 0.26 0.33] answer-token mean 0.002 sd 0.072 n>|.3| 172 positions of outliers [(0, 168), (52, 2), (65, 1), (30, 1)] read 0.86
+2 sd 0.061 mean -0.000 pct |.| 99/99.9/max [0.18 0.24 0.36] answer-token mean 0.002 sd 0.079 n>|.3| 170 positions of outliers [(0, 168), (78, 1), (80, 1)] read 0.88
+3 sd 0.062 mean -0.000 pct |.| 99/99.9/max [0.18 0.27 0.35] answer-token mean 0.002 sd 0.068 n>|.3| 174 positions of outliers [(0, 168), (39, 2), (60, 2), (100, 1)] read 0.86
+4 sd 0.063 mean -0.000 pct |.| 99/99.9/max [0.19 0.25 0.32] answer-token mean -0.001 sd 0.071 n>|.3| 170 positions of outliers [(0, 168), (69, 1), (65, 1)] read 0.86
+5 sd 0.062 mean -0.000 pct |.| 99/99.9/max [0.18 0.24 0.43] answer-token mean -0.000 sd 0.065 n>|.3| 170 positions of outliers [(0, 168), (60, 1), (93, 1)] read 0.89
+
+```

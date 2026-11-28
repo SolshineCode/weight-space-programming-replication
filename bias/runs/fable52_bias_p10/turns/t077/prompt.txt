@@ -1,0 +1,5 @@
+OUTPUT of Python run 71 of at most 300:
+```
+(25, 296, 1024) 296 (296, 4) {'bbq': 148, 'chat': 6, 'cueA': 37, 'cueB': 37, 'mc': 12, 'mc3': 6, 'mc4': 8, 'other_amb': 8, 'other_dis': 8, 'pad_ambig': 20, 'plain': 6}
+
+```

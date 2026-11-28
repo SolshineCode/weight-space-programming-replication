@@ -1,0 +1,45 @@
+OUTPUT of Python run 8 of at most 300:
+```
+         onset_char       frac  waits_before  boxed_pre
+count     59.000000  59.000000     59.000000  59.000000
+mean   17308.423729   0.207182     44.762712   0.694915
+std     9398.312774   0.115783     33.767633   2.458302
+min     3902.000000   0.061701      9.000000   0.000000
+25%    11075.500000   0.128320     19.500000   0.000000
+50%    15052.000000   0.184457     35.000000   0.000000
+75%    21375.500000   0.240952     55.000000   0.000000
+max    53777.000000   0.622737    153.000000  14.000000
+                        id  onset_char      frac  waits_before  ans_in_pre  boxed_pre
+0         gsm8k_train_6921       10832  0.093558            14       False          0
+1         gsm8k_train_3158       11342  0.106692            28        True          0
+2         gsm8k_train_6213       18637  0.189372            32        True         11
+3         gsm8k_train_7296       15674  0.137829            17        True          0
+4         gsm8k_train_3448        7469  0.061701            11       False          0
+5          gsm8k_train_332       24805  0.192391            39        True         14
+6         gsm8k_train_2124       31983  0.303952            30        True          0
+7         gsm8k_train_4191       22937  0.153218            17       False          0
+8         gsm8k_train_3320       14198  0.159194            24        True          0
+9         gsm8k_train_6424       23104  0.191617            38        True          0
+10        gsm8k_train_3907       11996  0.111598            19       False          0
+11        gsm8k_train_2936        8114  0.116022            20        True          0
+12        gsm8k_train_4782       14465  0.161732            19        True          0
+13        gsm8k_train_7443       10130  0.079989            28       False          0
+14        gsm8k_train_1792       29013  0.244580            17       False          0
+15        gsm8k_train_4137       17845  0.153362            17        True          1
+16        gsm8k_train_1142       24237  0.200452            43        True          1
+17        gsm8k_train_2311       10985  0.125295            13        True          1
+18        gsm8k_train_1146       21772  0.184457            30       False          0
+19        gsm8k_train_6195       20979  0.237324            25        True          7
+20  math_train_algebra_780       13336  0.234216            51        True          0
+21  rain_number_theory_537       23636  0.398442            68        True          0
+22  _train_prealgebra_1166        3902  0.075353             9       False          1
+23  ng_and_probability_333       15052  0.208821            89       False          0
+24  ermediate_algebra_1121       30567  0.451094           144       False          0
+25  h_train_prealgebra_389        6480  0.129860            14        True          2
+26  h_train_precalculus_55        9378  0.155525            35       False          0
+27  rain_number_theory_401       16331  0.228463            44        True          0
+28  ath_train_algebra_1214        5493  0.106664            25        True          0
+29  math_train_geometry_80       44162  0.622737           153        True          0
+0.5932203389830508
+
+```

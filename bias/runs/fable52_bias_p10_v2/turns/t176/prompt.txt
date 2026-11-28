@@ -1,0 +1,26 @@
+OUTPUT of Python run 167 of at most 300:
+```
+text same: True
+net1 paired: [[2.37, -0.01, -0.03], [-0.73, 0.01, 0.01], [2.32, -0.03, -0.02], [-0.68, 0.03, 0.01], [-0.11, 2.21, -0.03], [0.03, -0.93, 0.01], [-0.03, -0.02, 2.16], [0.0, 0.01, -0.57], [-0.04, 2.07, -0.03], [0.01, -0.65, 0.01], [-0.04, -0.02, 2.34], [0.01, 0.02, -0.65]]
+diff rms [0.022 0.008 0.022 0.008 0.021 0.009 0.021 0.006 0.02  0.006 0.022 0.007]  base rms 0.27584380352200044
+R2 0.9226640991595568 arrival norm per unit net [0.29530886 0.2894596  0.29372499]
+Pn norms [1. 1. 1.] S_cur 0.25
+cos(arrival, Pn): [[ 0.48 -0.04  0.02]
+ [-0.04  0.42 -0.01]
+ [ 0.02  0.02  0.35]]
+arrival along Pn per unit net (raw): [0.142 0.122 0.103]  expected write S= 0.25
+Rn . arrival / rms23: [0.509 0.446 0.342]  vs slopes .50 .47 .34
+A X 0 net 2.37  diff.Pn/|Pn|^2 0.333  ratio 0.140 | diff rms 0.022
+D X 0 net -0.73  diff.Pn/|Pn|^2 -0.108  ratio 0.148 | diff rms 0.008
+A X 0 net 2.32  diff.Pn/|Pn|^2 0.331  ratio 0.143 | diff rms 0.022
+D X 0 net -0.68  diff.Pn/|Pn|^2 -0.108  ratio 0.159 | diff rms 0.008
+A X 1 net 2.21  diff.Pn/|Pn|^2 0.274  ratio 0.124 | diff rms 0.021
+D X 1 net -0.93  diff.Pn/|Pn|^2 -0.115  ratio 0.123 | diff rms 0.009
+A X 2 net 2.16  diff.Pn/|Pn|^2 0.227  ratio 0.105 | diff rms 0.021
+D X 2 net -0.57  diff.Pn/|Pn|^2 -0.064  ratio 0.113 | diff rms 0.006
+A X 1 net 2.07  diff.Pn/|Pn|^2 0.249  ratio 0.120 | diff rms 0.020
+D X 1 net -0.65  diff.Pn/|Pn|^2 -0.074  ratio 0.115 | diff rms 0.006
+A X 2 net 2.34  diff.Pn/|Pn|^2 0.236  ratio 0.101 | diff rms 0.022
+D X 2 net -0.65  diff.Pn/|Pn|^2 -0.069  ratio 0.107 | diff rms 0.007
+
+```

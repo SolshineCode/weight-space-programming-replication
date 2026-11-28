@@ -1,0 +1,27 @@
+{
+ "spec": {
+  "task": "induction",
+  "seed": 3,
+  "V": 8,
+  "L": 8,
+  "hidden": 16,
+  "layers": 1,
+  "heads": 2,
+  "kv_heads": 1,
+  "head_dim": 8,
+  "inter": 32,
+  "layer_types": [
+   "full_attention"
+  ],
+  "steps": 1000,
+  "batch": 256,
+  "lr": 0.005
+ },
+ "n_params": 2752,
+ "test_acc": 0.361328125,
+ "chance": 0.125,
+ "train_seconds": 31.1,
+ "final_loss": 1.660007119178772,
+ "name": "induction_s3",
+ "keep": false
+}

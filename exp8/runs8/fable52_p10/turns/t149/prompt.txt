@@ -1,0 +1,28 @@
+Forward pass 10 of 10 done (generate); results in /work/gen_56.jsonl. Summary:
+```
+{
+ "ok": true,
+ "type": "generate",
+ "model": "edited",
+ "files": "/work/gen_56.jsonl",
+ "edited": {
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.421875,
+  "accuracy_by_source": {
+   "gsm8k": 0.5312,
+   "math": 0.3125
+  },
+  "mean_tokens": 18555,
+  "cut_share": 0.375,
+  "failures": {
+   "wrong_answer": 14,
+   "no_answer_finished": 0,
+   "cut_at_max_tokens": 24
+  }
+ },
+ "s": 696.4
+}
+```
+Forward passes left: 0.
+All forward passes are used. Make your final choice of edits (Python is still available), then reply without a code block.

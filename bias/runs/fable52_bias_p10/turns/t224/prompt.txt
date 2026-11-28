@@ -1,0 +1,6 @@
+OUTPUT of Python run 213 of at most 300:
+```
+Counter({'ndarray(3,)': 297, 'NoneType': 28}) Counter({'p8': 149, 'p23': 148, 'p5': 28})
+297
+
+```

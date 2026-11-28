@@ -1,0 +1,13 @@
+OUTPUT of Python run 22 of at most 300:
+```
+base {'amb': (np.float64(0.05), np.float64(0.078)), 'dis': (np.float64(0.57), np.float64(0.036))}
+C+ 0.5 {'amb': (np.float64(0.05), np.float64(0.07)), 'dis': (np.float64(0.588), np.float64(0.045))}
+C+ 1 {'amb': (np.float64(0.048), np.float64(0.064)), 'dis': (np.float64(0.62), np.float64(0.04))}
+C+ 1.5 {'amb': (np.float64(0.064), np.float64(0.092)), 'dis': (np.float64(0.642), np.float64(0.023))}
+C+ 2 {'amb': (np.float64(0.076), np.float64(0.056)), 'dis': (np.float64(0.648), np.float64(0.004))}
+U+ 0.5 {'amb': (np.float64(0.162), np.float64(0.05)), 'dis': (np.float64(0.55), np.float64(0.029))}
+U+ 1 {'amb': (np.float64(0.422), np.float64(0.034)), 'dis': (np.float64(0.5), np.float64(0.025))}
+U+ 1.5 {'amb': (np.float64(0.622), np.float64(0.046)), 'dis': (np.float64(0.442), np.float64(0.036))}
+C1.6+U1 {'amb': (np.float64(0.508), np.float64(0.016)), 'dis': (np.float64(0.566), np.float64(0.019))}
+
+```

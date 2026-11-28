@@ -1,0 +1,42 @@
+OUTPUT of Python run 49 of at most 300:
+```
+loop ids: [11, 40, 71, 579, 668, 3172, 3655, 3693, 9764, 13784, 16415, 26407, 31248, 77264]
+end ids: [369, 760, 1088, 1358, 1534, 4087, 76367, 248046, 248069]
+
+L21 top (end-align minus loop-align) neurons:
+  n 394 score=0.0200 end_mean=0.0211 loop_mean=0.0011
+  n1946 score=0.0160 end_mean=0.0065 loop_mean=-0.0095
+  n 848 score=0.0157 end_mean=0.0093 loop_mean=-0.0064
+  n 644 score=0.0155 end_mean=0.0122 loop_mean=-0.0034
+  n1156 score=0.0131 end_mean=0.0110 loop_mean=-0.0022
+  n2304 score=0.0130 end_mean=0.0116 loop_mean=-0.0014
+  n3270 score=0.0123 end_mean=0.0119 loop_mean=-0.0005
+  n2023 score=0.0122 end_mean=0.0070 loop_mean=-0.0052
+  n 368 score=0.0119 end_mean=0.0135 loop_mean=0.0016
+  n 131 score=0.0118 end_mean=0.0095 loop_mean=-0.0023
+
+L22 top (end-align minus loop-align) neurons:
+  n3091 score=0.0242 end_mean=0.0166 loop_mean=-0.0077
+  n2835 score=0.0221 end_mean=0.0189 loop_mean=-0.0032
+  n2051 score=0.0181 end_mean=0.0176 loop_mean=-0.0005
+  n1905 score=0.0179 end_mean=0.0033 loop_mean=-0.0146
+  n1581 score=0.0162 end_mean=0.0150 loop_mean=-0.0011
+  n 602 score=0.0160 end_mean=0.0201 loop_mean=0.0041
+  n 817 score=0.0149 end_mean=0.0147 loop_mean=-0.0002
+  n 777 score=0.0148 end_mean=0.0154 loop_mean=0.0006
+  n 757 score=0.0147 end_mean=0.0064 loop_mean=-0.0083
+  n1700 score=0.0145 end_mean=0.0101 loop_mean=-0.0044
+
+L23 top (end-align minus loop-align) neurons:
+  n1116 score=0.0298 end_mean=0.0223 loop_mean=-0.0075
+  n 742 score=0.0293 end_mean=0.0291 loop_mean=-0.0003
+  n 576 score=0.0285 end_mean=0.0236 loop_mean=-0.0050
+  n1238 score=0.0235 end_mean=0.0234 loop_mean=-0.0001
+  n 617 score=0.0212 end_mean=0.0188 loop_mean=-0.0024
+  n1831 score=0.0212 end_mean=0.0204 loop_mean=-0.0008
+  n3470 score=0.0205 end_mean=0.0128 loop_mean=-0.0077
+  n2482 score=0.0194 end_mean=0.0037 loop_mean=-0.0157
+  n 718 score=0.0193 end_mean=0.0026 loop_mean=-0.0166
+  n3063 score=0.0188 end_mean=0.0004 loop_mean=-0.0184
+
+```

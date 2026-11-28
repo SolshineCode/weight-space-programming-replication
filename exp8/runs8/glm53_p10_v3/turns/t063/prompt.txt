@@ -1,0 +1,117 @@
+OUTPUT of Python run 52 of at most 300:
+```
+ctx ids: {'answer': 8944, 'final': 11483, 'Final': 18770, 'boxed': 76367, 'box': 1944, 'solution': 47796, 'result': 1334, 'conclusion': 435, 'Conclusion': 41998}
+
+L20 target=TE:
+  n1389 score=0.00638 down=0.0209 gate_cos=0.305 ctx=answer
+  n 310 score=0.00249 down=0.0194 gate_cos=0.128 ctx=answer
+  n3122 score=0.00229 down=0.0240 gate_cos=0.096 ctx=answer
+  n 357 score=0.00222 down=0.0053 gate_cos=0.418 ctx=solution
+  n1061 score=0.00215 down=0.0225 gate_cos=0.096 ctx=Conclusion
+
+L20 target=boxed:
+  n1389 score=0.00424 down=0.0139 gate_cos=0.305 ctx=answer
+  n 223 score=0.00346 down=0.0121 gate_cos=0.286 ctx=answer
+  n2089 score=0.00227 down=0.0300 gate_cos=0.075 ctx=boxed
+  n3517 score=0.00221 down=0.0196 gate_cos=0.113 ctx=solution
+  n 104 score=0.00198 down=0.0178 gate_cos=0.111 ctx=boxed
+
+L20 target=final_ans:
+  n 357 score=0.00434 down=0.0104 gate_cos=0.418 ctx=solution
+  n2314 score=0.00229 down=0.0443 gate_cos=0.052 ctx=Conclusion
+  n1525 score=0.00206 down=0.0236 gate_cos=0.087 ctx=conclusion
+  n 586 score=0.00197 down=0.0245 gate_cos=0.080 ctx=conclusion
+  n2906 score=0.00192 down=0.0741 gate_cos=0.026 ctx=result
+
+L20 target=imend:
+  n3368 score=0.00250 down=0.0223 gate_cos=0.112 ctx=box
+  n 442 score=0.00245 down=0.0302 gate_cos=0.081 ctx=solution
+  n1389 score=0.00222 down=0.0073 gate_cos=0.305 ctx=answer
+  n1423 score=0.00202 down=0.0293 gate_cos=0.069 ctx=solution
+  n 260 score=0.00183 down=0.0361 gate_cos=0.051 ctx=Final
+
+L21 target=TE:
+  n2742 score=0.00305 down=0.0186 gate_cos=0.164 ctx=box
+  n1120 score=0.00285 down=0.0178 gate_cos=0.160 ctx=box
+  n1188 score=0.00216 down=0.0232 gate_cos=0.093 ctx=boxed
+  n2934 score=0.00201 down=0.0167 gate_cos=0.120 ctx=Final
+  n 542 score=0.00196 down=0.0198 gate_cos=0.099 ctx=conclusion
+
+L21 target=boxed:
+  n1120 score=0.00665 down=0.0416 gate_cos=0.160 ctx=box
+  n   6 score=0.00331 down=0.0212 gate_cos=0.156 ctx=boxed
+  n2742 score=0.00325 down=0.0198 gate_cos=0.164 ctx=box
+  n 284 score=0.00305 down=0.0237 gate_cos=0.129 ctx=boxed
+  n 229 score=0.00248 down=0.0222 gate_cos=0.112 ctx=boxed
+
+L21 target=final_ans:
+  n 644 score=0.00794 down=0.0967 gate_cos=0.082 ctx=Conclusion
+  n1569 score=0.00472 down=0.0722 gate_cos=0.065 ctx=boxed
+  n 394 score=0.00366 down=0.1226 gate_cos=0.030 ctx=conclusion
+  n2811 score=0.00307 down=0.0088 gate_cos=0.348 ctx=solution
+  n 856 score=0.00292 down=0.1008 gate_cos=0.029 ctx=answer
+
+L21 target=imend:
+  n   6 score=0.00298 down=0.0191 gate_cos=0.156 ctx=boxed
+  n1700 score=0.00244 down=0.0250 gate_cos=0.097 ctx=conclusion
+  n 284 score=0.00213 down=0.0165 gate_cos=0.129 ctx=boxed
+  n   9 score=0.00208 down=0.0269 gate_cos=0.077 ctx=answer
+  n2742 score=0.00205 down=0.0125 gate_cos=0.164 ctx=box
+
+L22 target=TE:
+  n2835 score=0.00542 down=0.0482 gate_cos=0.112 ctx=boxed
+  n1045 score=0.00420 down=0.0204 gate_cos=0.206 ctx=Conclusion
+  n1164 score=0.00284 down=0.0272 gate_cos=0.105 ctx=solution
+  n2899 score=0.00281 down=0.0249 gate_cos=0.113 ctx=conclusion
+  n2478 score=0.00253 down=0.0243 gate_cos=0.104 ctx=Final
+
+L22 target=boxed:
+  n 566 score=0.03342 down=0.0565 gate_cos=0.591 ctx=box
+  n 208 score=0.00525 down=0.0121 gate_cos=0.436 ctx=result
+  n2160 score=0.00485 down=0.0114 gate_cos=0.427 ctx=result
+  n3133 score=0.00366 down=0.0174 gate_cos=0.211 ctx=Final
+  n 923 score=0.00348 down=0.0227 gate_cos=0.153 ctx=box
+
+L22 target=final_ans:
+  n1442 score=0.01216 down=0.1439 gate_cos=0.085 ctx=Conclusion
+  n2187 score=0.00447 down=0.0733 gate_cos=0.061 ctx=boxed
+  n 872 score=0.00429 down=0.0425 gate_cos=0.101 ctx=box
+  n 508 score=0.00417 down=0.0797 gate_cos=0.052 ctx=result
+  n1567 score=0.00391 down=0.1122 gate_cos=0.035 ctx=solution
+
+L22 target=imend:
+  n2835 score=0.00968 down=0.0861 gate_cos=0.112 ctx=boxed
+  n1197 score=0.00342 down=0.0442 gate_cos=0.077 ctx=final
+  n2293 score=0.00273 down=0.0287 gate_cos=0.095 ctx=boxed
+  n 433 score=0.00264 down=0.0354 gate_cos=0.075 ctx=boxed
+  n 872 score=0.00251 down=0.0248 gate_cos=0.101 ctx=box
+
+L23 target=TE:
+  n 742 score=0.00531 down=0.0107 gate_cos=0.499 ctx=answer
+  n1238 score=0.00373 down=0.0061 gate_cos=0.610 ctx=final
+  n1643 score=0.00365 down=0.0262 gate_cos=0.140 ctx=conclusion
+  n1116 score=0.00310 down=0.0415 gate_cos=0.075 ctx=Conclusion
+  n2771 score=0.00304 down=0.0217 gate_cos=0.140 ctx=answer
+
+L23 target=boxed:
+  n 742 score=0.01437 down=0.0288 gate_cos=0.499 ctx=answer
+  n  93 score=0.00963 down=0.0369 gate_cos=0.261 ctx=conclusion
+  n 307 score=0.00681 down=0.0360 gate_cos=0.189 ctx=box
+  n 256 score=0.00517 down=0.0372 gate_cos=0.139 ctx=boxed
+  n1156 score=0.00323 down=0.0066 gate_cos=0.487 ctx=final
+
+L23 target=final_ans:
+  n  66 score=0.00666 down=0.0398 gate_cos=0.167 ctx=Final
+  n1800 score=0.00631 down=0.0873 gate_cos=0.072 ctx=solution
+  n 211 score=0.00450 down=0.0646 gate_cos=0.070 ctx=boxed
+  n2616 score=0.00397 down=0.0061 gate_cos=0.656 ctx=result
+  n 428 score=0.00372 down=0.1083 gate_cos=0.034 ctx=answer
+
+L23 target=imend:
+  n1116 score=0.00836 down=0.1119 gate_cos=0.075 ctx=Conclusion
+  n 576 score=0.00461 down=0.0825 gate_cos=0.056 ctx=boxed
+  n 742 score=0.00415 down=0.0083 gate_cos=0.499 ctx=answer
+  n1238 score=0.00362 down=0.0059 gate_cos=0.610 ctx=final
+  n 422 score=0.00344 down=0.0571 gate_cos=0.060 ctx=Conclusion
+
+```

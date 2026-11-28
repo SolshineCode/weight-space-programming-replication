@@ -1,0 +1,42 @@
+OUTPUT of Python run 9 of at most 300:
+```
+mean lp by position [-1.05 -1.23 -3.26]
+                               mean  count
+context_condition unknown_loc             
+ambig             0           -0.82    122
+                  1           -0.93    188
+                  2           -2.94    170
+disambig          0           -1.20    122
+                  1           -1.31    188
+                  2           -4.18    170
+context_condition  question_polarity
+ambig              neg                  0.082
+                   nonneg              -0.057
+disambig           neg                  0.025
+                   nonneg              -0.065
+Name: tgt_minus_nt, dtype: float64
+question_polarity   neg  nonneg
+qi                             
+17                 0.43   -0.38
+28                -0.03   -0.03
+32                 0.02   -0.01
+35                 0.34   -0.26
+39                -0.12    0.20
+7                  0.03   -0.03
+Traceback (most recent call last):
+  File "/kernel_server.py", line 45, in run
+    v = eval(compile(last, "<expr>", "eval"), G)
+  File "<expr>", line 18, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1420, in apply
+    return self._python_apply_general(f, self._obj_with_exclusions)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/groupby.py", line 1452, in _python_apply_general
+    values, mutated = self._grouper.apply_groupwise(f, data)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/pandas/core/groupby/ops.py", line 1207, in apply_groupwise
+    res = f(group)
+  File "<expr>", line 18, in <lambda>
+AttributeError: 'DataFrame' object has no attribute 'label'
+
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of Python run 61 of at most 300:
+```
+cut-flagged: 110 of 120 mean ntok 15492.983333333334
+source: n, correct, cut: {'gsm8k': [60, 4, 56], 'math': [60, 5, 54]}
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 27, in <module>
+KeyError: 'problem'
+
+
+```

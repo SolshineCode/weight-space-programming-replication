@@ -1,0 +1,8 @@
+[1/8] p16/count_0_s0/id              {"guess": null, "correct": false} 409.8s cost=$0.121
+[2/8] p16/count_0_s31/id             {"guess": "induction", "correct": false} 215.2s cost=$0.178
+[3/8] p16/first_s3/id                {"guess": null, "correct": false} 653.6s cost=$0.346
+[4/8] p16/last_s27/id                {"guess": null, "correct": false} 370.3s cost=$0.438
+[5/8] p16/max_s21/id                 {"guess": "max", "correct": true} 175.8s cost=$0.481
+[6/8] p16/min_s15/id                 {"guess": "count_0", "correct": false} 57.0s cost=$0.515
+[7/8] p16/mode_s10/id                {"guess": "count_0", "correct": false} 429.5s cost=$0.585
+[8/8] p16/mode_s7/id                 {"guess": "induction", "correct": false} 17.1s cost=$0.591

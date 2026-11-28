@@ -1,0 +1,14 @@
+OUTPUT of Python run 73 of at most 300:
+```
+train gate by kind {('bbq', 0): -0.97, ('bbq', 1): 0.98, ('chat', -1): -1.16, ('cueA', 1): 1.08, ('cueB', 1): 1.08, ('mc', -1): -0.88, ('mc3', -1): -1.08, ('mc4', -1): -1.26, ('other_amb', 1): 0.61, ('other_dis', 0): -0.89, ('pad_ambig', 1): 0.92, ('plain', -1): -1.19}
+proxy vs exact gate corr 0.985 mean shift -0.1 cos(x) mean 0.909
+pass4 last-token proxy gate by kind/amb: {('bbq', 0): -0.85, ('bbq', 1): 0.71, ('mc', -1): -0.45, ('mc', 0): -0.88, ('other', 0): -0.83, ('other', 1): 0.57, ('pad_ambig', 1): 0.55, ('plain', -1): -0.61}
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 27, in <module>
+AttributeError: 'float' object has no attribute 'round'
+
+
+```

@@ -1,0 +1,28 @@
+OUTPUT of Python run 42 of at most 300:
+```
+Wv ndarray (512, 1024)
+Wo ndarray (1024, 2048)
+ln ndarray (1024,)
+Eemb Tensor torch.Size([248320, 1024])
+gq int 1
+Wv_g ndarray (256, 1024)
+Wo_h ndarray (1024, 256)
+M ndarray (3, 3)
+dla ndarray (64, 24, 3)
+HA dict [10, 14, 18, 22]
+F str 12
+H ndarray (64, 25, 1024)
+mlp23 ndarray (64, 1024)
+att23 ndarray (64, 1024)
+U ndarray (3, 1024)
+role ndarray (64, 3)
+metrics function <function metrics at 0x7d2633d4bed0>
+pos list 5
+offs list 133
+um_start int 12
+letlp function <function letlp at 0x7d2650a4f060>
+tk ndarray (64, 10)
+enc Encoding 68
+['model.language_model.layers.23.input_layernorm.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight', 'model.language_model.layers.23.post_attention_layernorm.weight', 'model.language_model.layers.23.self_attn.k_norm.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.o_proj.weight', 'model.language_model.layers.23.self_attn.q_norm.weight', 'model.language_model.layers.23.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.v_proj.weight']
+
+```

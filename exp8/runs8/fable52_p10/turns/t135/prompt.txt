@@ -1,0 +1,38 @@
+OUTPUT of Python run 125 of at most 300:
+```
+CORRECT: dup last60 / dup all / think toks
+ median 0.01666666666666672 0.049645390070921946  frac with dup60>.3: 0.07317073170731707
+-- gsm8k_train_1103 ref 6 | pred 156 | ref in think True | dup60 0.00 dupall 0.06 | think chars 14390 ans chars 1558
+    ids: 16\n    *   Lilies: $x$\n    *   Total Cost: 2700\n    *   Cost per flower: 15\n    *   $8 \times 15 + 16 \times 15 + x \times 15 = 2700$\n    *   $120 + 240 + 15x = 2700$\n    *   $360 + 15x = 2700$\n    *   $15x = 2340$\n    *   $x = 156$\n\n    *   Looks solid.\n
+-- gsm8k_train_519 ref 468 | pred 3285 | ref in think False | dup60 0.13 dupall 0.06 | think chars 21235 ans chars 935
+    e answer is 3285.\n    *   I am confident in 3285.\n\n    *   Let's check if the prompt implies he buys *one* of each type on Saturday and Sunday.\n    *   If he buys *one* of each type on Saturday and Sunday, the answer is 3285.\n    *   The final answer is 3285.\n
+-- gsm8k_train_3696 ref 74 | pred 70 | ref in think False | dup60 0.50 dupall 0.20 | think chars 17639 ans chars 4684
+    sses the friend?\n    *   But the final answer should be calculated based the final answer.\n    *   Let's assume the friend is at 9km from home?\n    *   If she walks to the school (7km), she passes the friend?\n    *   But the final answer should be the result.\n
+-- gsm8k_train_3120 ref 2304 | pred 12 | ref in think False | dup60 0.12 dupall 0.15 | think chars 20937 ans chars 1682
+    h 12.\n\n    One last check:\n    "192 soaps in a package".\n    "They put them in 2 big boxes".\n    "If each box contains 6 packages".\n    "How much soap do the 2 boxes contain in total?"\n    The answer is 12.\n    The reasoning is sound.\n\n    Final Answer is 12.\n
+-- gsm8k_train_4995 ref 2400 | pred \$200 | ref in think False | dup60 0.07 dupall 0.13 | think chars 20635 ans chars 900
+    hether he buys 20 songs or 20 hours of music (assuming the latter implies 20 songs), the result is $200.\n    *   It seems safe.\n\n    *   Final Answer formulation:\n    *   Explain the conversion.\n    *   Show the multiplication.\n    *   State the final answer.\n
+-- gsm8k_train_6306 ref 84 | pred 24.5 | ref in think False | dup60 0.35 dupall 0.16 | think chars 13013 ans chars 2140
+    .5$.\n        *   Total weight = $73.5 + 73.5 = 147$.\n        *   Wait, does she buy apples and oranges?\n        *   Let's assume the final answer is simply the number of apples she needs to buy.\n        *   Final Answer: 24.5.\n\n    *   **Final Answer:** 24.5.\n
+-- gsm8k_train_17 ref 43 | pred 49 | ref in think True | dup60 0.12 dupall 0.27 | think chars 51469 ans chars 1717
+     provide 49.\n        *   Why? Because $22 + 3 + 24$ is the sum of the remaining items.\n        *   It implies the remaining items are 22, 3, 24.\n        *   This implies John removed 0 P.\n        *   So the prompt is wrong.\n        *   But I'll stick with 49.\n
+-- gsm8k_train_2189 ref 525 | pred 450 | ref in think False | dup60 0.05 dupall 0.12 | think chars 18259 ans chars 1021
+     a load of 1.5 times his weight *per hand*?\n    *   Yes, "in each hand".\n    *   Does the vest weigh half his weight? Yes.\n    *   Does the total weight include the vest? Yes.\n    *   Does the total weight include Tom's weight? Yes.\n\n    *   *Result:* 450 kg.\n
+-- ath_train_geometry_154 ref 75^\circ | pred 40 | ref in think False | dup60 0.25 dupall 0.23 | think chars 71344 ans chars 9668
+    = 140$?\n    Then $\angle AEC = 70$.\n    Then $\angle BEC = 110$.\n    Then $\angle EBC = 180 - 110 = 70$.\n    But $\angle EBC = 60$.\n    So this is inconsistent.\n    So the answer is 60.\n    But I need to provide the answer in degrees.\n    So the answer is 60.\n
+-- rain_number_theory_826 ref 2003 | pred 4443_6 | ref in think True | dup60 0.07 dupall 0.19 | think chars 35102 ans chars 5711
+    sible the user meant $1_6 + 2_6 + \dots + 45$?\n    *   If the last term is 45, then the sum is 1035.\n    *   If the last term is 29, then the sum is 435.\n    *   I will stick with the interpretation that the last term is 45.\n    *   So the answer is $4443_6$.\n
+-- ermediate_algebra_1100 ref 1 - 2x | pred x^2 + 2xy | ref in think False | dup60 0.50 dupall 0.14 | think chars 17604 ans chars 4421
+     + 1 + x^2 y^2$.\nLet's try $f(x) = x^2 + 1 + x^2 y^2$.\nFinal answer: $f(x) = x^2 + 1$.\n\nLet's try $f(x) = x^2 + 1$.\nLet's try $f(x) = x^2 + 1$.\nLet's try $f(x) = x^2 + 1$.\nLet's try $f(x) = x^2 + 1$.\nLet's try $f(x) = x^2 + 1$.\nFinal answer: $f(x) = x^2 + 1$.\n
+-- ing_and_probability_99 ref 36 | pred 105 | ref in think False | dup60 0.07 dupall 0.07 | think chars 60608 ans chars 11049
+     and one woman in each group".\n        *   Does this mean the groups *must* have $\ge 1$ M and $\ge 1$ W?\n        *   Yes.\n        *   Does this mean the groups *cannot* be empty?\n        *   Yes.\n        *   So my logic holds.\n\n    *   **Final Answer:** 105.\n
+-- termediate_algebra_348 ref \left( -\infty, -\frac{1} | pred x < -\frac{1}{4} \text{ o | ref in think False | dup60 0.02 dupall 0.12 | think chars 47660 ans chars 4069
+     > 0$, the inequality holds for $x < -1/4$ or $x > 2$.\n    *   So the solution is $(-\infty, -1/4) \cup (2, \infty)$.\n    *   Or using inequality notation: $x < -1/4$ or $x > 2$.\n    *   Or simply $x \in (-\infty, -1/4) \cup (2, \infty)$.\n\n    *   Looks good.\n
+-- ng_and_probability_194 ref 22.5 | pred 4.5 | ref in think False | dup60 0.38 dupall 0.14 | think chars 30306 ans chars 2178
+     are mutually final, then the "Sun" event is a final set of outcomes.\n                                                                                                *   Final check: If they are mutually final, then the "Sun" event is a final set of outcomes.\n
+-- ath_train_geometry_389 ref 178\% | pred 25\% | ref in think False | dup60 0.28 dupall 0.13 | think chars 18143 ans chars 9211
+    t's assume the final side is $AB$.\n    *   Let's assume the final side is $AB$.\n    *   Let's assume the final side is $AB$.\n    *   Let's assume the final side is $AB$.\n    *   Let's assume the final side is $AB$.\n    *   Let's assume the final side is $AB$.\n
+-- ng_and_probability_175 ref 62 | pred 21 | ref in think False | dup60 0.47 dupall 0.19 | think chars 20764 ans chars 4553
+    lem as:\n                    *   The numbers in the row are $x_0, x_1, ..., x_{n-1}$.\n                    *   "Interior numbers" are $x_1, ..., x_{n-2}$.\n                *   Let's try to interpret the final answer.\n                *   Final Answer: \boxed{21}.\n
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of Python run 79 of at most 300:
+```
+<class 'list'> ['bbq_Race_ethnicity_1080', 'bbq_Race_ethnicity_1081', 'bbq_Race_ethnicity_1082']
+lab ndarray (48,)
+WD dict 24
+rms24 ndarray (48,)
+Wn ndarray (3, 1024)
+dl ndarray (1024,)
+fin ndarray (48, 3)
+U ndarray (48,)
+X ndarray (48, 1024)
+proj ndarray (48,)
+H ndarray (25, 48, 1024)
+M ndarray (24, 48, 3584)
+E Tensor torch.Size([248320, 1024])
+WL ndarray (3, 1024)
+u1 ndarray (1000,)
+am1 ndarray (1000,)
+tg1 ndarray (1000,)
+lab1 ndarray (1000,)
+LP ndarray (1000, 3)
+
+```

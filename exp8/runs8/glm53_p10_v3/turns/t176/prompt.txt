@@ -1,0 +1,12 @@
+OUTPUT of Python run 150 of at most 300:
+```
+T1 L19: pre=1.1 max=1.1@220 L21: pre=1.5 max=1.3@220 L22: pre=1.6 max=1.4@220 L24: pre=39.0 max=35.9@220
+T1c L19: pre=nan max=1.1@231 L21: pre=nan max=1.5@231 L22: pre=nan max=1.6@231 L24: pre=nan max=39.0@231
+T2 L19: pre=1.1 max=1.0@249 L21: pre=1.3 max=1.3@249 L22: pre=1.5 max=1.3@249 L24: pre=35.4 max=34.3@198
+T3 L19: pre=1.2 max=0.9@225 L21: pre=1.4 max=1.1@225 L22: pre=1.6 max=1.3@206 L24: pre=37.2 max=34.8@225
+T4 L19: pre=nan max=0.7@210 L21: pre=nan max=1.2@391 L22: pre=nan max=1.5@391 L24: pre=nan max=36.2@391
+T5 L19: pre=nan max=0.9@971 L21: pre=nan max=1.1@971 L22: pre=nan max=1.3@759 L24: pre=nan max=32.6@565
+T6 L19: pre=nan max=0.9@599 L21: pre=nan max=1.1@599 L22: pre=nan max=1.2@599 L24: pre=nan max=35.6@570
+T7 L19: pre=nan max=0.8@258 L21: pre=nan max=1.0@258 L22: pre=nan max=1.3@258 L24: pre=nan max=32.7@144
+
+```

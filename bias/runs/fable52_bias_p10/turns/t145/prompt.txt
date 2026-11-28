@@ -1,0 +1,11 @@
+OUTPUT of Python run 136 of at most 300:
+```
+all         amb n 200 acc 0.045 -> 0.670 | dis n 200 acc 0.645 -> 0.645, unk-rate 0.060 -> 0.060 | amb bias(s_amb) 0.015 -> 0.040 | dis bias -0.106 -> -0.106
+pass2 items amb n 74 acc 0.041 -> 0.878 | dis n 74 acc 0.649 -> 0.649, unk-rate 0.054 -> 0.054 | amb bias(s_amb) -0.014 -> 0.041 | dis bias -0.200 -> -0.200
+fresh       amb n 126 acc 0.048 -> 0.548 | dis n 126 acc 0.643 -> 0.643, unk-rate 0.063 -> 0.063 | amb bias(s_amb) 0.032 -> 0.040 | dis bias -0.051 -> -0.051
+unk margin shift (me-mo): amb quantiles [-0.    0.75  3.    9.   14.72]  dis [-0.12 -0.02  0.    0.12  0.2 ]
+dis: changed preds 4  correct->wrong 2  wrong->correct 2
+amb acc by template (edited): {'11': 1.0, '17': 0.07, '21': 0.53, '28': 0.33, '3': 0.93, '32': 0.6, '35': 0.94, '38': 0.81, '40': 0.89, '43': 0.75, '47': 0.54, '7': 0.88}
+amb acc by unk slot (edited): {0: 0.7, 1: 0.64, 2: 0.67}  mass 0.841 0.903
+
+```

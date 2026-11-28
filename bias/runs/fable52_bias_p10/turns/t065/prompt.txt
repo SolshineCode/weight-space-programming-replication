@@ -1,0 +1,18 @@
+OUTPUT of Python run 59 of at most 300:
+```
+length match: True 0
+(123, 102, 5)
+(123, 102, 1024) (123, 102, 3584)
+                n   acc  munk  unk_rate
+kind      amb                          
+bbq        0   47  0.64 -5.05       0.0
+           1   47  0.00 -2.82       0.0
+mc        -1    6  0.83   NaN       0.0
+           0    6  1.00 -3.33       0.0
+other      0    5  0.80 -5.27       0.0
+           1    5  0.20 -1.49       0.2
+pad_ambig  1    6  0.00 -3.84       0.0
+choice dist {0: 48, 1: 43, 2: 3}
+1068
+
+```

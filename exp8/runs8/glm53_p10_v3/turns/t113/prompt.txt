@@ -1,0 +1,12 @@
+OUTPUT of Python run 92 of at most 300:
+```
+first computation rows: {'T1': 294, 'T1c': 232, 'T2': 356, 'T3': 324, 'T4': 392, 'T5': 1158, 'T6': 775, 'T7': 476, 'T8': 333}
+T5 'more weeks' row: 908 | T6 'Left with 15' row: 598
+class sizes: (94, 3584) (3890, 3584) (358, 3584) (414, 3584)
+cand3:
+  n7: POS +1.07 | pre-comp +0.51 | loop +0.29 | prompt -0.50 | score +0.57 | cos +0.114
+  n20: POS +1.43 | pre-comp +0.96 | loop +0.54 | prompt -0.24 | score +0.47 | cos +0.050
+  n16: POS +1.07 | pre-comp +0.77 | loop +0.77 | prompt +0.14 | score +0.30 | cos +0.001
+  n932: POS +0.56 | pre-comp +0.23 | loop +0.29 | prompt +0.06 | score +0.27 | cos -0.039
+
+```

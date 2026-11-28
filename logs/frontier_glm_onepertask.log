@@ -1,0 +1,7 @@
+[1/7] p16/count_0_s32/id             {"guess": null, "correct": false} 274.4s cost=$0.202
+[2/7] p16/first_s32/id               {"guess": null, "correct": false} 494.9s cost=$0.295
+[3/7] p16/last_s32/id                {"guess": "last", "correct": true} 99.8s cost=$0.353
+[4/7] p16/max_s32/id                 {"guess": null, "correct": false} 548.9s cost=$0.555
+[5/7] p16/min_s32/id                 {"guess": "last", "correct": false} 90.9s cost=$0.655
+[6/7] p16/mode_s32/id                {"guess": null, "correct": false} 366.0s cost=$0.776
+[7/7] p16/second_last_s32/id         {"guess": "second_last", "correct": true} 205.1s cost=$0.998

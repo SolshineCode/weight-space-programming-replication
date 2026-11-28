@@ -1,0 +1,9 @@
+OUTPUT of Python run 64 of at most 300:
+```
+length mismatches: []
+A n 34 acc 0.0 unk chosen 0.0 unk-minus-best-person -1.59
+D n 34 acc 0.735 unk chosen 0.0 unk-minus-best-person -3.57
+F n 20 acc 0.0 unk chosen 0.0 unk-minus-best-person -1.53
+K acc 0.854 pred letters Counter({0: 20, 1: 12, 2: 11, 3: 5})
+
+```

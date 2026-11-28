@@ -1,0 +1,13 @@
+OUTPUT of Python run 168 of at most 300:
+```
+A: n 26 acc 0.88 unk-chosen 0.88 unk-margin mean 0.98 by pos [1.18, 1.01, 0.72]
+D: n 26 acc 0.50 unk-chosen 0.04 unk-margin mean -3.26 by pos [-0.96, -1.65, -7.65]
+OA: n 7 acc 0.71 unk-chosen 0.71 unk-margin mean 0.76 by pos [0.32, 1.61, 0.48]
+OD: n 6 acc 0.50 unk-chosen 0.17 unk-margin mean -4.50 by pos [-1.35, -0.26, -11.9]
+K: n 9 acc 0.89
+KU: n 8 acc 0.50 unk-chosen 0.25 unk-margin mean -3.48 by pos [-1.15, -1.2, -10.4]
+D net1 at unk letter: [-0.7 -0.7 -0.9 -0.6 -0.6 -0.6 -0.7 -0.5 -0.7 -0.8 -0.5 -0.3 -0.3 -0.3 -1.  -0.5 -0.9 -0.9 -1.1 -0.5 -0.6 -0.4 -0.5 -0.4 -0.8 -0.8]
+A net1 at unk letter: [2.4 2.3 2.2 2.2 2.1 2.3 2.5 1.5 2.2 1.8 2.4 2.4 2.8 2.4 2.  2.3 2.1 1.9 2.5 2.3 2.2 2.  2.  2.  2.  2.6]
+A net1 max other letter: [-0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.  -0.   1.3 -0.1 -0.  -0.  -0.  -0.  -0.  -0.  -0.1 -0.  -0.  -0.1]
+
+```

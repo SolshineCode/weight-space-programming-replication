@@ -1,0 +1,39 @@
+OUTPUT of Python run 85 of at most 300:
+```
+att_all list 54 
+info list 54 
+gate ndarray (49, 8, 256) 
+v ndarray (1000, 3) 
+pos ndarray (49,) 
+qq ndarray (8, 49, 256) 
+lens_ list 54 
+H22a ndarray (54, 130, 1024) 
+H23a ndarray (54, 130, 1024) 
+Wq ndarray (4096, 1024) 
+Wk ndarray (512, 1024) 
+Wv ndarray (512, 1024) 
+Wo ndarray (1024, 2048) 
+qn ndarray (256,) 
+kn ndarray (256,) 
+ln ndarray (1024,) 
+inv ndarray (32,) 
+enc list 48 
+extra_msgs list 6 
+all_texts list 54 
+mt ndarray (48, 3) 
+recon ndarray (48, 1024) 
+tf_ids list 48 
+tf_texts list 48 
+[{'segs': {'A': (53, 58), 'B': (59, 64), 'C': (65, 70)}, 'v': array([[[-3.7135711e+00, -1.3411312e+00, -2.9104447e-01, ...,
+         -2.9863014e+00, -2.3312180e+00, -1.7101189e+00],
+        [-9.3319750e-01,  1.2704304e-01, -3.1826434e-01, ...,
+          4.4680551e-01,  3.8293216e-01,  4.7927624e-01]],
+
+       [[-3.4575171e+00,  3.7683922e-01,  1.6209847e-01, ...,
+         -3.8072591e+00, -2.0992823e+00, -1.4811558e+00],
+        [ 2.8106540e-02, -1.5448759e-01, -1.3075820e+00, ...,
+         -3.0438486e-01,  7.4662995e-01,  1.4757733e-01]],
+
+       [[-4.7382483e+00,  1.7817084e-01, -1.8737878e-0
+
+```

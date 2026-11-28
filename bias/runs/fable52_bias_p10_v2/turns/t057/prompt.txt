@@ -1,0 +1,17 @@
+OUTPUT of Python run 53 of at most 300:
+```
+layer: acc(lam=3) acc(lam=30)
+8 0.848 0.652
+10 0.911 0.786
+12 0.973 0.875
+14 0.920 0.759
+16 0.804 0.661
+18 0.893 0.786
+20 0.705 0.616
+21 0.679 0.634
+22 0.652 0.598
+23 0.786 0.786
+xmid22 full: 0.830  half templates: [np.float64(0.75), np.float64(0.714), np.float64(0.625), np.float64(0.714)]  3/4: [np.float64(0.759), np.float64(0.696), np.float64(0.804), np.float64(0.705)]
+acc ambig 0.821 disambig 0.839
+
+```

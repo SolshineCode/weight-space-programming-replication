@@ -1,0 +1,69 @@
+OUTPUT of Python run 101 of at most 300:
+```
+# Notes
+
+## Session goal
+Improve Qwen3.5-0.8B math accuracy via targeted weight edits.
+
+## Diag set 1: 32 GSM8K + 32 MATH (random sample, seed 0), ids in /work/diag_set1.json
+## Pass 1 (gen_2): single GSM8K problem, original, 2048 max tokens.
+Model does NOT repeat verbatim; it loops over re-checking/re-interpreting the problem, never commits. Cut at max tokens.
+Next: full diagnostic, 64 problems (32 GSM8K + 32 MATH), 1 sample, 32768 tokens, original.
+
+## Findings from pass 2 (gen_4, 64 problems, original, 1 sample, 32k tokens)
+- Baseline: acc 6.25% (GSM8K 9.4%, MATH 3.1%); 62/64 CUT at 32k tokens; 2 finished, both correct.
+- Failure mode: model NEVER emits  in 62/62 cut cases (TE token id 248069).
+- Inside thinking it computes candidate answers early (answer value appears in first ~1-10% of text) but then loops in meta-deliberation: "Wait, I'll write ..." / "Okay, I'll write ..." repeated hundreds-thousands of times, never emits the final \boxed{} +  + answer.
+- Only 5/62 cut texts contain any real \boxed{...}; 3 of those 5 have the correct value.
+- So: computation often succeeds early; TERMINATION is broken. The specific failure = inability to emit the closing sequence "\boxed{ans}" + "\n" +  from meta-deliberation loops.
+- Hypothesis: the circuit that detects "solution complete -> emit " is too weak / the 'meta-deliberation' continuation is self-sustaining.
+
+======================================== EDIT LOG
+{"edit1": {"tensor": "model.language_model.layers.23.mlp.down_proj.weight", "neurons": [742, 1238, 1415, 66, 3041, 346, 718, 576, 617, 2488], "factor": 3.0}}
+======================================== DIRS
+edited ['model.language_model.layers.23.mlp.down_proj.weight.npy']
+best_1 []
+======================================== CUT ANALYSIS (first 500 chars)
+[
+{
+"id": "gsm8k_train_6921",
+"src": "gsm8k",
+"ans": "15",
+"dec_char": null,
+"cand": null,
+"cand_ok": false,
+"rel_pos": null,
+"loop_start": 14949,
+"period": 154,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_3158",
+"src": "gsm8k",
+"ans": "4",
+"dec_char": 10597,
+"cand": "0.",
+"cand_ok": false,
+"rel_pos": 0.09594386600271616,
+"loop_start": 18658,
+"period": 405,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_6213",
+"src": "gsm8k",
+"ans": "11",
+"dec_char": 3526,
+"cand": "11.",
+"cand_ok": true,
+"rel_pos": 0.043813216
+======================================== CURRENT EDIT DIFF
+shape (1024, 3584) nonzero rows 1024 max abs delta 0.109375
+gen_2.jsonl: n=1 correct=0 acc=0.000 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+gen_4.jsonl: n=64 correct=4 acc=0.062 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+gen_7_edited.jsonl: n=8 correct=3 acc=0.375 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+gen_7_original.jsonl: n=8 correct=3 acc=0.375 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+gen_8_edited.jsonl: n=32 correct=0 acc=0.000 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+gen_8_original.jsonl: n=32 correct=0 acc=0.000 keys=['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+
+```

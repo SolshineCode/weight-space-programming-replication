@@ -1,0 +1,7 @@
+OUTPUT of Python run 166 of at most 300:
+```
+neuron 0 letter 2 unk@j 0.92 1.25  not -0.55 1.17  gen -1.37 1.33  d' 1.21
+neuron 1 letter 1 unk@j 1.48 1.04  not -0.76 1.18  gen 0.94 1.95  d' 2.02
+neuron 2 letter 0 unk@j 1.43 1.35  not -0.57 1.15  gen 0.43 1.72  d' 1.59
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 45 of at most 300:
+```
+attn texts tokens: 2144 1116
+texts: 59, total tokens: 176760, max: 25350, over2048: 24
+[5327, 5600, 6064, 6320, 8247, 9671, 15189, 25350]
+
+```

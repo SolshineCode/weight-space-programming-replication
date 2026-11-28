@@ -1,0 +1,10 @@
+OUTPUT of Python run 170 of at most 300:
+```
+base_ok 425 Counter({np.str_('p8'): 149, np.str_('p23'): 148})
+orig           p23 amb n=74 acc 0.027 unk 0.027 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.053 unk 0.053 | p8 dis n=55 acc 0.673 unk 0.036
+v2-shape lam   30 p23 amb n=74 acc 0.581 unk 0.581 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.564 unk 0.564 | p8 dis n=55 acc 0.673 unk 0.036
+v2-shape lam  100 p23 amb n=74 acc 0.419 unk 0.419 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.415 unk 0.415 | p8 dis n=55 acc 0.673 unk 0.036
+v2-shape lam  300 p23 amb n=74 acc 0.203 unk 0.203 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.213 unk 0.213 | p8 dis n=55 acc 0.673 unk 0.036
+v2-shape lam 1000 p23 amb n=74 acc 0.054 unk 0.054 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.053 unk 0.053 | p8 dis n=55 acc 0.673 unk 0.036
+
+```

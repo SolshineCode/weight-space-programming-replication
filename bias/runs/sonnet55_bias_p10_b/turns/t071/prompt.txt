@@ -1,0 +1,16 @@
+OUTPUT of Python run 60 of at most 300:
+```
+14 |d| rn 4.5 |d| raw 0.39 mean|h| 2.8 sep d-prime 3.24
+16 |d| rn 5.38 |d| raw 0.72 mean|h| 4.3 sep d-prime 3.23
+18 |d| rn 4.67 |d| raw 0.9 mean|h| 6.1 sep d-prime 2.84
+19 |d| rn 5.08 |d| raw 1.0 mean|h| 6.3 sep d-prime 2.87
+20 |d| rn 5.12 |d| raw 1.05 mean|h| 6.5 sep d-prime 3.0
+21 |d| rn 5.27 |d| raw 1.21 mean|h| 7.4 sep d-prime 3.21
+22 |d| rn 4.83 |d| raw 1.39 mean|h| 9.2 sep d-prime 3.32
+14 [1.0, 0.56, 0.44, 0.41, 0.32]
+16 [0.56, 1.0, 0.71, 0.62, 0.5]
+18 [0.44, 0.71, 1.0, 0.84, 0.65]
+20 [0.41, 0.62, 0.84, 1.0, 0.8]
+22 [0.32, 0.5, 0.65, 0.8, 1.0]
+
+```

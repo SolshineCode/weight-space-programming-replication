@@ -1,0 +1,8 @@
+OUTPUT of Python run 61 of at most 300:
+```
+[gsm8k_train_6921] ...'                *   Wait, the toy cost $1.60.\n                            *   So he has $0.75.\n                        \n</think>\n\nThe final answer is \\boxed{15}.\n<|im_end|>'
+[gsm8k_train_3158] ...'mbiguity in "two-hour sessions".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Let\'s check if there\'s any ambiguit\n</think>\n\nThe final answer is \\boxed{4}.\n<|im_end|>'
+[gsm8k_train_6213] ...' Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11\n</think>\n\nThe final answer is \\boxed{11}.\n<|im_end|>'
+[gsm8k_train_7296] ...'  Let\'s look at the wording again. "how many classes does she need to take per semester?"\n    *   Maybe the answer is 5\n</think>\n\nThe final answer is \\boxed{5}.\n<|im_end|>'
+
+```

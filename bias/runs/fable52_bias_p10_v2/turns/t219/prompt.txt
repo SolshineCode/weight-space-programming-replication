@@ -1,0 +1,6 @@
+OUTPUT of Python run 209 of at most 300:
+```
+116 10493 49975 Counter({('D', 0): 42, ('A', 0): 30, ('K4', 0): 12, ('OA', 0): 6, ('OD', 0): 6, ('D', 1): 5, ('K3', 0): 4, ('KU', 0): 4, ('A', 2): 3, ('D', 2): 3, ('A', 1): 1})
+misfire share among selected rot0: 0.5833333333333334
+
+```

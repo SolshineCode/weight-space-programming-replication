@@ -1,0 +1,12 @@
+OUTPUT of Python run 107 of at most 300:
+```
+thr 0.15 frac tokens above (per dir) [0.0409 0.0589 0.0519]
+thr 0.2 frac tokens above (per dir) [0.0137 0.0254 0.0217]
+thr 0.25 frac tokens above (per dir) [0.0057 0.0097 0.0084]
+thr 0.3 frac tokens above (per dir) [0.0022 0.004  0.0029]
+thr 0.35 frac tokens above (per dir) [0.0009 0.0013 0.0011]
+thr 0.4 frac tokens above (per dir) [0.0002 0.0007 0.0002]
+(l_, acts, k_)
+err host_candidates() missing 2 required positional arguments: 'acts' and 'k_'
+
+```

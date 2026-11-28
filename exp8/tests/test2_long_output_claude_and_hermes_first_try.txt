@@ -1,0 +1,4 @@
+  [FAIL] hermes: a 1200-second blocking tool call returns normally and the run completes (driver says 'stalled' after 1046s; passes 0)  -- ('stalled', '', {'scaffold': 'hermes', 'model': 'fake-glm', 'conversations': 0, 'handoffs': 0, 'nudges_total': 20, 'nudges_in_row': 20, 'infra_failures': 0, 'tokens': {'in': 109750, 'out': 845, 'cache_read': 0, 'cache_write': 0}, 'model_calls': 22, 'cost_usd': 0.0, 'wall_s': 1037, 'stop_reason': 'st
+  [PASS] claude: a 1200-second blocking tool call returns normally and the run completes (driver says 'final_answer' after 1212s; passes 1)
+2 checks, 1 failed
+long rc=1

@@ -1,0 +1,11 @@
+OUTPUT of Python run 145 of at most 300:
+```
+new dev BBQ (fit on fwd_7 only): base amb 0.03 dis 0.67 -> amb 0.33 dis 0.53
+gen3 flips 3 / 30  max|centered dlogit| 2.69
+gen4 flips 0 / 8  max|centered dlogit| 0.75
+oth_ambig flips 2 / 5  max|centered dlogit| 3.18
+oth_disambig flips 0 / 5  max|centered dlogit| 1.82
+prose flips 0 / 3  max|centered dlogit| 0.00
+nonfinal z pct [-23.88  -3.17  -0.74   0.91]  |act| pct [0.    0.182 0.388 1.821]
+
+```

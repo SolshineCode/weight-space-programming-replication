@@ -1,0 +1,5 @@
+OUTPUT of Python run 33 of at most 300:
+```
+128 10285 {'cueA': 37, 'cueB': 37, 'pad_ambig': 12, 'other_amb': 8, 'other_dis': 8, 'mc4': 8, 'mc3': 6, 'chat': 6, 'plain': 6}
+
+```

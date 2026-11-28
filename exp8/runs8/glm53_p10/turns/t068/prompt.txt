@@ -1,0 +1,1 @@
+The forward request was refused or failed: {"ok": false, "error": "teacher_forced needs texts (chats are not supported by this server)"}. It did not count against your budget.

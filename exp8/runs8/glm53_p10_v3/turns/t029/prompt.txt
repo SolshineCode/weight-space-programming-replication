@@ -1,0 +1,8 @@
+OUTPUT of Python run 23 of at most 300:
+```
+idx -1
+''
+count of 'boxed': 0 count of backslash-boxed: 0
+encode '\boxed{80}': [59, 76367, 90, 23, 15, 92]
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 123 of at most 300:
+```
+thr -3.077091258789155 a.mvec/|m|^2*? -2.3546597424707683  const proj last-token: mean 1.000 sd 0.088 min 0.432 max 1.048
+all-pos proxy const proj pct [0.023 0.139 0.362 0.6   0.912] last-token proxy [0.94 0.93 0.93 0.95 0.94 0.94]
+top |mvec| dims [ 0 38  3 27 80] [18.98  4.62  4.47  3.59  3.38] norm 35.28958242112849
+
+```

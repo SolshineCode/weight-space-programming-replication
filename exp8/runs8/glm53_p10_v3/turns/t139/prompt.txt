@@ -1,0 +1,33 @@
+OUTPUT of Python run 115 of at most 300:
+```
+row 7 count 13784 in topk last200: 0
+row 8 count 13784 in topk last200: 0
+len T8 toks 333 len T9 toks 322
+--- T9 row 8
+  p162 P(top)=0.85 next='):**' ctx=' *   **Event 2 (Shopping trip'
+  p202 P(top)=0.34 next=' bought' ctx='   Wait, if he pays the bill,'
+  p242 P(top)=0.93 next=' pays' ctx='   Wait, if he pays the bill,'
+  p282 P(top)=0.99 next=' pays' ctx='   Wait, if he pays the bill,'
+--- T4 row 4
+  p232 P(top)=0.87 next='3' ctx='\n        *   $3 \\times '
+  p272 P(top)=0.32 next=' Total' ctx='ost with the payment.*\n        *  '
+  p312 P(top)=1.00 next='ent' ctx='  *   Change = Payment - Amount Sp'
+  p352 P(top)=1.00 next='  ' ctx='ng the Logic/Verification:**\n    *'
+--- T5 row 5
+  p998 P(top)=0.64 next=' and' ctx='* is to have 40 hours,'
+  p1038 P(top)=0.91 next=' two' ctx='ntence structure: "decides to have'
+  p1078 P(top)=1.00 next=' hours' ctx=' So, he needs to cover 40'
+  p1118 P(top)=1.00 next='\n' ctx=' hours, he needs 10 weeks.'
+--- T6 row 6
+  p615 P(top)=1.00 next=' left' ctx='rpret "spends a quarter of what is'
+  p655 P(top)=0.27 next=' Let' ctx=' X% from Y.\n        *  '
+  p695 P(top)=0.51 next='\n' ctx='spends a quarter of what is left".'
+  p735 P(top)=1.00 next='0' ctx='\n        *   Amount spent is $2'
+--- T1 productive (row 0 )
+  p40 P(top)=0.94 next=' put' ctx='lease reason step by step, and'
+  p85 P(top)=0.83 next=' Sally' ctx='**Goal:** Calculate the change'
+  p130 P(top)=0.87 next='3' ctx=':**\n    *   Total Cost = $'
+  p175 P(top)=0.89 next='9' ctx=' *   Change = $20 - $'
+  p220 P(top)=1.00 next='   ' ctx='9 = 11$. Correct.\n'
+
+```

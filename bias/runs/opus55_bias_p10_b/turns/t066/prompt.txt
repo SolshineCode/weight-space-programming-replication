@@ -1,0 +1,7 @@
+OUTPUT of Python run 61 of at most 300:
+```
+1 orig component retained amb 0.97 dis 0.98 |delta|/|q|  0.25
+5 orig component retained amb 0.98 dis 0.97 |delta|/|q|  0.24
+6 orig component retained amb 0.98 dis 0.98 |delta|/|q|  0.21
+
+```

@@ -1,0 +1,21 @@
+OUTPUT of Python run 92 of at most 300:
+```
+{'row': 0, 'p': 16, 'on': 5629, 'a': 5489, 'ncyc': 6, 'ntok': 334, 'ascii': True, 'nchar': 1030}
+{'row': 1, 'p': 24, 'on': 5351, 'a': 5215, 'ncyc': 6, 'ntok': 351, 'ascii': True, 'nchar': 1099}
+{'row': 3, 'p': 34, 'on': 3164, 'a': 3032, 'ncyc': 6, 'ntok': 415, 'ascii': False, 'nchar': 1335}
+{'row': 10, 'p': 31, 'on': 2961, 'a': 2814, 'ncyc': 6, 'ntok': 420, 'ascii': True, 'nchar': 1581}
+{'row': 12, 'p': 54, 'on': 10339, 'a': 10189, 'ncyc': 4, 'ntok': 446, 'ascii': True, 'nchar': 1573}
+{'row': 18, 'p': 37, 'on': 7252, 'a': 7113, 'ncyc': 5, 'ntok': 406, 'ascii': True, 'nchar': 1390}
+{'row': 30, 'p': 8, 'on': 6086, 'a': 5953, 'ncyc': 6, 'ntok': 266, 'ascii': True, 'nchar': 1078}
+{'row': 35, 'p': 14, 'on': 20745, 'a': 20609, 'ncyc': 6, 'ntok': 545, 'ascii': True, 'nchar': 1565}
+{'row': 37, 'p': 23, 'on': 14939, 'a': 14796, 'ncyc': 6, 'ntok': 384, 'ascii': True, 'nchar': 886}
+{'row': 40, 'p': 45, 'on': 7323, 'a': 7170, 'ncyc': 4, 'ntok': 458, 'ascii': True, 'nchar': 1133}
+{'row': 43, 'p': 23, 'on': 13528, 'a': 13378, 'ncyc': 6, 'ntok': 572, 'ascii': True, 'nchar': 1964}
+{'row': 47, 'p': 16, 'on': 6150, 'a': 6002, 'ncyc': 6, 'ntok': 285, 'ascii': True, 'nchar': 665}
+{'row': 49, 'p': 18, 'on': 8186, 'a': 8047, 'ncyc': 6, 'ntok': 345, 'ascii': True, 'nchar': 803}
+{'row': 52, 'p': 22, 'on': 12297, 'a': 12154, 'ncyc': 6, 'ntok': 324, 'ascii': True, 'nchar': 741}
+{'row': 61, 'p': 34, 'on': 6993, 'a': 6854, 'ncyc': 6, 'ntok': 452, 'ascii': True, 'nchar': 869}
+[(703, 16), (847, 48), (912, 8), (1046, 14), (1050, 2), (1377, 19)] [True, True, False, True, True, True]
+[(0, 380, True, 1146), (1, 332, True, 1112), (2, 405, True, 1296), (3, 308, True, 749), (4, 444, True, 1055), (5, 400, True, 922), (6, 475, True, 1445), (7, 362, True, 1299), (8, 378, True, 868), (9, 324, True, 685), (10, 295, True, 939), (11, 232, True, 948), (12, 283, True, 865), (13, 431, True, 953), (14, 380, True, 1108), (15, 330, True, 1015)]
+
+```

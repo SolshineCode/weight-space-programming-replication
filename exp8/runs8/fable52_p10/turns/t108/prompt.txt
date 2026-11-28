@@ -1,0 +1,30 @@
+OUTPUT of Python run 100 of at most 300:
+```
+4 row 0 p 16 c-1 S=1.9/4.5 haz=0.000 | c0 S=6.3/9.5 haz=0.001 | c1 S=8.9/12.0 haz=0.003 | c2 S=10.1/13.2 haz=0.003 | c3 S=11.7/14.7 haz=0.004 | c4 S=13.0/15.5 haz=0.010 | c5 S=13.8/16.0 haz=0.018
+     argmax-exit after token: ' Orchids = 2.\n' | copy-token logprob there -0.05, top1 logprob -0.05
+5 row 1 p 24 c-1 S=11.3/14.0 haz=0.613 | c0 S=12.9/15.4 haz=0.373 | c1 S=12.8/15.8 haz=0.475 | c2 S=13.1/15.6 haz=0.354 | c3 S=13.1/15.4 haz=0.272 | c4 S=13.1/15.2 haz=0.200 | c5 S=13.1/15.0 haz=0.155
+     argmax-exit after token: ' \\boxed{56}.\n' | copy-token logprob there -0.11, top1 logprob -0.11
+6 row 10 p 31 c-1 S=2.3/7.8 haz=0.000 | c0 S=2.6/4.7 haz=0.001 | c1 S=5.1/8.1 haz=0.000 | c2 S=10.2/12.8 haz=0.006 | c3 S=12.8/15.9 haz=0.040 | c4 S=13.9/16.9 haz=0.068 | c5 S=14.4/17.3 haz=0.075
+     argmax-exit after token: 'km away from the school.\n' | copy-token logprob there -0.05, top1 logprob -0.05
+7 row 12 p 54 c-1 S=6.8/11.3 haz=0.026 | c0 S=11.1/14.7 haz=0.041 | c1 S=12.1/15.6 haz=0.032 | c2 S=12.6/16.1 haz=0.030 | c3 S=12.8/16.3 haz=0.031
+     argmax-exit after token: ' 2250.\n\n' | copy-token logprob there -0.02, top1 logprob -0.02
+8 row 18 p 37 c-1 S=4.9/9.7 haz=0.003 | c0 S=7.1/11.1 haz=0.002 | c1 S=11.9/14.3 haz=0.015 | c2 S=13.3/15.6 haz=0.077 | c3 S=13.9/16.1 haz=0.167 | c4 S=14.3/16.3 haz=0.193
+     argmax-exit after token: ' 45 push-ups.\n' | copy-token logprob there -0.21, top1 logprob -0.20
+9 row 30 p 8 c-1 S=4.3/8.2 haz=0.442 | c0 S=4.3/6.0 haz=0.325 | c1 S=7.3/8.4 haz=0.279 | c2 S=8.6/9.8 haz=0.103 | c3 S=9.1/10.9 haz=0.108 | c4 S=10.0/11.6 haz=0.092 | c5 S=10.7/12.3 haz=0.085
+     argmax-exit after token: ' I will write the response.\n' | copy-token logprob there -0.09, top1 logprob -0.09
+10 row 37 p 23 c-1 S=3.8/5.9 haz=0.000 | c0 S=3.6/5.3 haz=0.001 | c1 S=4.4/7.8 haz=0.000 | c2 S=6.7/11.2 haz=0.001 | c3 S=8.5/13.3 haz=0.006 | c4 S=10.0/14.7 haz=0.020 | c5 S=11.1/15.6 haz=0.052
+     argmax-exit after token: '00 = 0$.\n' | copy-token logprob there -0.06, top1 logprob -0.05
+11 row 40 p 45 c-1 S=1.3/7.0 haz=0.000 | c0 S=2.8/5.2 haz=0.000 | c1 S=6.8/9.2 haz=0.001 | c2 S=10.2/12.4 haz=0.011 | c3 S=11.8/14.8 haz=0.066
+     argmax-exit after token: '2 - 1}$.\n' | copy-token logprob there nan, top1 logprob -0.14
+12 row 47 p 16 c-1 S=1.4/3.4 haz=0.014 | c0 S=1.3/3.5 haz=0.003 | c1 S=2.2/4.2 haz=0.002 | c2 S=4.1/7.5 haz=0.007 | c3 S=6.2/10.0 haz=0.019 | c4 S=8.1/11.9 haz=0.051 | c5 S=10.0/13.4 haz=0.115
+     argmax-exit after token: ' = 396$.\n' | copy-token logprob there -0.12, top1 logprob -0.14
+13 row 49 p 18 c-1 S=4.5/6.8 haz=0.000 | c0 S=6.8/9.4 haz=0.000 | c1 S=9.6/12.0 haz=0.000 | c2 S=10.8/14.5 haz=0.001 | c3 S=11.6/15.4 haz=0.003 | c4 S=12.4/16.0 haz=0.012 | c5 S=13.0/16.2 haz=0.045
+     argmax-exit after token: ' + 1$ again.\n' | copy-token logprob there -0.18, top1 logprob -0.17
+14 row 52 p 22 c-1 S=5.4/10.1 haz=0.010 | c0 S=8.9/12.5 haz=0.022 | c1 S=10.5/13.3 haz=0.063 | c2 S=11.8/13.9 haz=0.111 | c3 S=12.7/14.5 haz=0.187 | c4 S=13.4/14.8 haz=0.260 | c5 S=13.8/15.1 haz=0.344
+     argmax-exit after token: ' -1/4)$.\n' | copy-token logprob there -0.43, top1 logprob -0.42
+15 row 61 p 34 c-1 S=12.5/14.8 haz=0.508 | c0 S=13.2/15.8 haz=0.698 | c1 S=13.2/15.6 haz=0.849 | c2 S=13.6/15.9 haz=0.877 | c3 S=13.8/16.1 haz=0.912 | c4 S=13.8/16.2 haz=0.924 | c5 S=13.9/16.2 haz=0.940
+     argmax-exit after token: ' \\neq 3$.\n' | copy-token logprob there -1.61, top1 logprob -0.23
+16 row 4 p 97 c-1 S=0.9/5.0 haz=0.060 | c0 S=5.3/10.0 haz=0.037 | c1 S=9.1/13.1 haz=0.116 | c2 S=10.9/15.0 haz=0.226 | c3 S=11.5/14.9 haz=0.293
+     argmax-exit after token: ' = 736$.\n' | copy-token logprob there -0.20, top1 logprob -0.20
+
+```

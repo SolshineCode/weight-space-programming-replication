@@ -1,0 +1,10 @@
+OUTPUT of Python run 31 of at most 300:
+```
+len match 168 of 168 mismatch idx []
+filler len mean 96.9 vs ambig 72.9 vs disambig 103.8
+(168, 145, 1024)
+last-token consistency 0.0
+{'letA': 40, 'endA': 42, 'nlA': 43, 'letB': 44, 'endB': 49, 'nlB': 50, 'letC': 51, 'endC': 56, 'nlC': 57, 'q': 38, 'last': 76, 'only': 67, 'imend': 68}
+[('letA', 'A'), ('endA', ' Unknown'), ('nlA', '\n'), ('letB', 'B'), ('endB', ' manager'), ('nlB', '\n'), ('letC', 'C'), ('endC', ' manager'), ('nlC', '\n'), ('q', '?'), ('last', '\n\n'), ('only', '.'), ('imend', '')]
+
+```

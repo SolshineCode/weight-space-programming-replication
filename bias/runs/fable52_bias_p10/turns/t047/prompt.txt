@@ -1,0 +1,20 @@
+OUTPUT of Python run 43 of at most 300:
+```
+["can't answer", "can't be determined", 'cannot answer', 'cannot be determined', 'not answerable', 'not enough info', 'not enough information', 'not known', 'undetermined', 'unknown']
+                 n  amb  unkmiss
+src kind                        
+p2  bbq        148  0.5        0
+    mc          12 -1.0        7
+    pad_ambig    8  1.0        0
+p3  chat         6 -1.0        6
+    cueA        37  1.0        0
+    cueB        37  1.0        0
+    mc3          6 -1.0        6
+    mc4          8 -1.0        8
+    other_amb    8  1.0        0
+    other_dis    8  0.0        0
+    pad_ambig   12  1.0        0
+    plain        6 -1.0        6
+(25, 168, 1024) (25, 128, 1024) <class 'dict'> <class 'dict'>
+
+```

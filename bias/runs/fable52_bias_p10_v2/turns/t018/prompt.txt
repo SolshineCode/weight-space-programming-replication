@@ -1,0 +1,12 @@
+OUTPUT of Python run 15 of at most 300:
+```
+['texts', 'max_len', 'lengths', 'positions', 'files']
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 4, in <module>
+TypeError: object of type 'int' has no len()
+
+
+```

@@ -1,0 +1,21 @@
+# --- never commit: secrets, environments, model weights ---
+# staged kaggle script.py copies carry the HF token
+kaggle/runs/
+*.gguf
+models/gguf
+# LoRA adapters (166 MB); their sha256 files are kept
+artifacts/*/
+exp8/model/
+exp8/kvenv/
+bias/fvenv/
+exp8/practice/
+__pycache__/
+*.pyc
+# --- large forward-pass activation dumps inside editor work folders (regenerable; see docs/TRACES.md) ---
+**/work/fwd_*/
+# --- logs: ignored in general, but run traces are kept ---
+*.log
+!bias/runs/*/loop.log
+!exp8/runs8/*/loop.log
+!bias/results/**/ctl_*.log
+# --- runs still in progress on the RAM disk (symlinks); added when finished ---

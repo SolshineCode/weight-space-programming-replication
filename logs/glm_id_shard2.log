@@ -1,0 +1,11 @@
+[1/11] p16/count_0_s36/id             {"guess": null, "correct": false} 532.3s cost=$0.237
+[2/11] p16/first_s34/id               {"guess": null, "correct": false} 466.5s cost=$0.357
+[3/11] p16/first_s39/id               {"guess": null, "correct": false} 463.1s cost=$0.449
+[4/11] p16/last_s36/id                {"guess": "last", "correct": true} 92.9s cost=$0.529
+[5/11] p16/max_s33/id                 {"guess": null, "correct": false} 396.8s cost=$0.649
+[6/11] p16/max_s37/id                 {"guess": null, "correct": false} 329.6s cost=$0.937
+[7/11] p16/min_s34/id                 {"guess": "count_0", "correct": false} 2.4s cost=$0.943
+[8/11] p16/min_s38/id                 {"guess": null, "correct": false} 453.7s cost=$1.035
+[9/11] p16/mode_s35/id                {"guess": null, "correct": false} 236.4s cost=$1.237
+[10/11] p16/mode_s39/id                {"guess": "min", "correct": false} 102.8s cost=$1.339
+[11/11] p16/second_last_s37/id         {"guess": "first", "correct": false} 74.8s cost=$1.415

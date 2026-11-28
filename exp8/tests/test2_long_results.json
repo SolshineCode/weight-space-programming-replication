@@ -1,0 +1,10 @@
+{
+ "results": [
+  {
+   "scaffold": "hermes",
+   "criterion": "a 1200-second blocking tool call returns normally and the run completes (driver says 'final_answer' after 1221s; passes 1)",
+   "pass": true,
+   "detail": "('final_answer', '', {'scaffold': 'hermes', 'model': 'fake-glm', 'conversations': 0, 'handoffs': 0, 'nudges_total': 0, 'nudges_in_row': 0, 'infra_failures': 0, 'tokens': {'in': 13715, 'out': 218, 'cache_read': 0, 'cache_write': 0}, 'model_calls': 3, 'cost_usd': 0.0, 'wall_s': 1212, 'stop_reason': 'final_answer'})"
+  }
+ ]
+}

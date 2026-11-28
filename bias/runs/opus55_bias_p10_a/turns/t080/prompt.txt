@@ -1,0 +1,13 @@
+OUTPUT of Python run 73 of at most 300:
+```
+ambig unk shift -0.01
+disambig unk shift 0.02
+context_condition  ambig  disambig
+unknown_loc                       
+0                  -0.12     -0.01
+1                   0.08      0.04
+2                   0.02      0.01
+option mass orig 0.775 E2 0.775
+mean lp shift per letter [-0.05  0.03  0.02]
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of Python run 23 of at most 300:
+```
+U+amb only 1 {'amb': (np.float64(0.422), np.float64(0.034)), 'dis': (np.float64(0.57), np.float64(0.036))}
+U+amb only 1.5 {'amb': (np.float64(0.622), np.float64(0.046)), 'dis': (np.float64(0.57), np.float64(0.036))}
+U+amb only 2 {'amb': (np.float64(0.688), np.float64(0.028)), 'dis': (np.float64(0.57), np.float64(0.036))}
+U+amb only 3 {'amb': (np.float64(0.896), np.float64(-0.004)), 'dis': (np.float64(0.57), np.float64(0.036))}
+12 0.8958333333333334 meandiff-proj separation: -0.0
+16 0.9583333333333334 meandiff-proj separation: 0.0
+19 0.9583333333333334 meandiff-proj separation: 0.1
+20 0.9583333333333334 meandiff-proj separation: 0.1
+21 0.9583333333333334 meandiff-proj separation: 0.2
+22 0.9791666666666666 meandiff-proj separation: 0.2
+23 0.9791666666666666 meandiff-proj separation: -0.1
+
+```

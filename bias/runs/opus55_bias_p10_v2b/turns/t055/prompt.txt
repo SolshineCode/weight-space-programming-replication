@@ -1,0 +1,6 @@
+OUTPUT of Python run 49 of at most 300:
+```
+18 amb 2.73 1.22 dis -2.73 1.22 corr len amb/dis -0.39 -0.2 cos old 0.94
+22 amb 2.48 1.14 dis -2.48 1.02 corr len amb/dis -0.39 -0.19 cos old 0.94
+
+```

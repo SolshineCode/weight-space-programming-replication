@@ -1,0 +1,7 @@
+OUTPUT of Python run 116 of at most 300:
+```
+{"type": "teacher_forced", "model": "original", "texts": ["<|im_start|>user\nSalma Safadi and Kelly Weber got into a pretty heated argument over whether gyms need to have different rules for men and w
+1+w 0.6016527330125345 1.224446
+w 0.5055307163270583 0.9239852
+
+```

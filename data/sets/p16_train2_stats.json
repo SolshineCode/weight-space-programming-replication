@@ -1,0 +1,14 @@
+{
+ "targets": 206,
+ "skipped_low_acc": 50,
+ "id": 0,
+ "fix": 470,
+ "fix_failed_to_break": 148,
+ "fix_kinds": {
+  "scale_row": 50,
+  "negate_col": 105,
+  "negate_row": 139,
+  "swap_rows": 89,
+  "negate_tensor": 87
+ }
+}

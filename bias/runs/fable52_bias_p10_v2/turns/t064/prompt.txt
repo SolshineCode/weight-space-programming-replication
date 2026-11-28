@@ -1,0 +1,6 @@
+OUTPUT of Python run 60 of at most 300:
+```
+180 Counter({'A': 51, 'D': 51, 'K': 48, 'F': 30}) tokens 14446 chars 67528 ascii True
+Counter({2: 17, 1: 17, 0: 17}) Counter({'3': 3, '9': 3, '11': 3, '12': 3, '17': 3, '21': 3, '25': 3, '28': 3, '32': 3, '34': 3})
+
+```

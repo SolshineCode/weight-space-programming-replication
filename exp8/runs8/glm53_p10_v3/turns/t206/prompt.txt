@@ -1,0 +1,10 @@
+OUTPUT of Python run 177 of at most 300:
+```
+with candidate found: 21 of 62
+candidate CORRECT: 9 of 62
+rel_pos of first correct-candidate: [0.02919771 0.04381322 0.05575015 0.11643307 0.29091917]
+loop_start tokens: median 20020.5 p10 10367.1 p90 47673.4
+correct-candidate found, rel_pos<0.5: 9
+periods median 192.0
+
+```

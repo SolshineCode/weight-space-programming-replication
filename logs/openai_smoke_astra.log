@@ -1,0 +1,2 @@
+[1/2] p16/count_0_s32/id             {"guess": "count_0", "correct": true} 33.2s cost=$0.143
+[2/2] p16/first_s32/id               {"guess": "first", "correct": true} 17.5s cost=$0.259

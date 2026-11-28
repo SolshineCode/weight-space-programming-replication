@@ -1,0 +1,5 @@
+OUTPUT of Python run 11 of at most 300:
+```
+48 17770 {0: 18, 2: 15, 1: 15}
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of Python run 92 of at most 300:
+```
+0 letter-diff gain 0.868  block norm 8.1
+1 letter-diff gain 1.162  block norm 7.5
+2 letter-diff gain 0.656  block norm 5.3
+3 letter-diff gain 1.029  block norm 7.0
+4 letter-diff gain 0.520  block norm 7.9
+5 letter-diff gain 1.302  block norm 7.1
+6 letter-diff gain 0.413  block norm 5.3
+7 letter-diff gain 0.580  block norm 7.9
+ao23 letter-proj [4.18 9.26 5.57 6.37 7.77] [117.3 120.1 117.3 120.  117.8] [3.9 4.  3.9 4.  3.9]
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 128 of at most 300:
+```
+replace neurons [3203 2191 1276] [0.0777 0.0569 0.0588] [0.0043 0.0385 0.0484]
+new act amb/dis/ctrl mean|.| 3.802254397646533 0.4236663417020879 0.5248146514287538
+['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+```

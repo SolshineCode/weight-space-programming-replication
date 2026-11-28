@@ -1,0 +1,19 @@
+OUTPUT of Python run 36 of at most 300:
+```
+layer 12
+  class-mean difference        acc 0.625 sep 1.09
+  PCA10 + ridge                acc 0.598 sep 1.29
+  PCA20 + ridge                acc 0.661 sep 1.42
+  PCA40 + ridge                acc 0.875 sep 2.74
+layer 14
+  class-mean difference        acc 0.518 sep 0.63
+  PCA10 + ridge                acc 0.446 sep 0.61
+  PCA20 + ridge                acc 0.750 sep 1.60
+  PCA40 + ridge                acc 0.911 sep 2.46
+layer 22
+  class-mean difference        acc 0.661 sep 1.29
+  PCA10 + ridge                acc 0.598 sep 1.05
+  PCA20 + ridge                acc 0.777 sep 1.63
+  PCA40 + ridge                acc 0.759 sep 1.84
+
+```

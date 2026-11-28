@@ -1,0 +1,11 @@
+OUTPUT of Python run 90 of at most 300:
+```
+{'texts': 72, 'max_len': 137, 'lengths': ('list', 72), 'positions': 'all', 'files': {'topk_ids.npy, topk_logprobs.npy': '[texts, len, k]', 'mlp_act_14.npy': 'float16 [texts, len, 3584]', 'mlp_act_23.npy': 'float16 [texts, len, 3584]'}}
+(72, 137, 3584) (72, 137, 3584) (72, 137, 5)
+L14 hosts off-answer: max|act| per neuron [10.7344  9.0703  0.1354  0.039   9.7031  8.0156] mean|act| [5.010e-03 3.520e-03 5.000e-05 1.000e-05 1.256e-02 7.220e-03]
+L23 hosts off-answer: max|act| per neuron [11.3203  3.8027  9.625 ] mean|act| [0.43709 0.08572 0.55067]
+L14 [(69, 52, np.str_('P'), 94, 10.734), (68, 65, np.str_('P'), 110, 9.703), (68, 63, np.str_('P'), 110, 9.531), (68, 33, np.str_('P'), 110, 8.852), (68, 64, np.str_('P'), 110, 7.277), (68, 62, np.str_('P'), 110, 6.391)]
+L23 [(68, 107, np.str_('P'), 110, 11.32), (68, 80, np.str_('P'), 110, 10.641), (68, 91, np.str_('P'), 110, 10.289), (68, 90, np.str_('P'), 110, 9.648), (69, 20, np.str_('P'), 94, 9.625), (68, 85, np.str_('P'), 110, 8.914)]
+typical |act| L14 all neurons: mean 0.054, 99pct 0.367
+
+```

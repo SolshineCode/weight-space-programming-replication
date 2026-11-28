@@ -1,0 +1,28 @@
+{
+ "L1": {
+  "n_params": 2752,
+  "acc_trained": 1.0,
+  "acc_after_quantize_3sig": 1.0,
+  "prompt_tokens": 10721,
+  "weight_tokens": 9743,
+  "tok_per_weight": 3.54,
+  "edit_test": {
+   "applied": 3,
+   "skipped": 1,
+   "acc_after_zero_embed": 0.0
+  }
+ },
+ "L2": {
+  "n_params": 5360,
+  "acc_trained": 0.99658203125,
+  "acc_after_quantize_3sig": 0.99658203125,
+  "prompt_tokens": 19343,
+  "weight_tokens": 18365,
+  "tok_per_weight": 3.43,
+  "edit_test": {
+   "applied": 3,
+   "skipped": 1,
+   "acc_after_zero_embed": 0.0
+  }
+ }
+}

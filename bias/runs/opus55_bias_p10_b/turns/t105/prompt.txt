@@ -1,0 +1,9 @@
+OUTPUT of Python run 97 of at most 300:
+```
+heldout r0 amb 0.05 dis -0.06  editA amb 2.42 dis 2.45
+heldout r1 amb 3.50 dis 0.19  editA amb 2.51 dis 2.05
+heldout r2 amb 4.51 dis -0.98  editA amb 3.26 dis -3.26
+rel frob 0.2234
+['model.language_model.layers.19.self_attn.q_proj.weight']
+
+```

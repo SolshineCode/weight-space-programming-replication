@@ -1,0 +1,7 @@
+OUTPUT of Python run 60 of at most 300:
+```
+n lines 120 keys ['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+cut items: 0
+sel problems: 0
+
+```

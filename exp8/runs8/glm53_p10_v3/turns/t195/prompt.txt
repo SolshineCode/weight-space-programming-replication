@@ -1,0 +1,9 @@
+OUTPUT of Python run 166 of at most 300:
+```
+pass6_texts.json <class 'dict'> 10
+pass6_texts_a.json <class 'dict'> 5
+pass5_texts.json <class 'dict'> 2
+pass5_inline.json <class 'dict'> 4
+pass3_texts.json <class 'dict'> 2
+
+```

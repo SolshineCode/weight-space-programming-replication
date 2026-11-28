@@ -1,0 +1,7 @@
+OUTPUT of Python run 46 of at most 300:
+```
+texts: 55, total: 138485, max: 9671, attn texts: 1344, 1513
+mlp[22,23] 3.97 GB, hidden[24] 0.57 GB
+saved 55 texts; label counts: Counter({'loop_slice': 25, 'construct': 24, 'early': 4, 'good_finish': 2})
+
+```

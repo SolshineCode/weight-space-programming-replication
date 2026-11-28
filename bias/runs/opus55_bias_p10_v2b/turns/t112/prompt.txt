@@ -1,0 +1,9 @@
+OUTPUT of Python run 98 of at most 300:
+```
+          mean   std
+cond                
+ambig     0.24  0.16
+disambig  0.31  0.22
+edited: []
+
+```

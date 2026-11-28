@@ -1,0 +1,1 @@
+REFUSED (not run, not counted): the code matches a forbidden pattern (training / autograd / running the model / network access). Rules: no gradient descent or training, no running the model outside the forward-pass tool, no internet.

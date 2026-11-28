@@ -1,0 +1,13 @@
+OUTPUT of Python run 178 of at most 300:
+```
+{'vG': (1024,), 'U': (1024, 3), 'Pinv': (1024, 4), 'NB': (3,)}
+{'Pp': ((1024, 3), ''), 'NB': ((3,), ''), 'NB23': ((3,), ''), 'SW': ((), array(2.)), 'A2': ((), array(2.5)), 'TH': ((), array(2.5))}
+gate row - 6*vG: nonzero dims 1024 dim0 diff 0.02944397491655737  -> theta*6/|x0| with x0= -30.56652515669339
+down cols norm [0.60800004 0.60800004 0.60800004]  cos with Pp [0.9999999340459537, 0.9999999346199734, 1.0000000293874767] Pp norms [1. 1. 1.] Pp gram [[1.0, 0.0, -0.0], [0.0, 1.0, 0.0], [-0.0, 0.0, 1.0]]
+0 up == p/(1+w): 6.677944974775585e-09  gate-2.5*up nonzero dims 1  dim0 coef*(1+w0) 0.1396648 down norm 0.058962867
+1 up == p/(1+w): 6.893583787137558e-09  gate-2.5*up nonzero dims 1  dim0 coef*(1+w0) 0.1396648 down norm 0.06532618
+2 up == p/(1+w): 7.4016058282389e-09  gate-2.5*up nonzero dims 1  dim0 coef*(1+w0) 0.1396648 down norm 0.062444218
+mid23 last-token normalized dim0: -17.89 1.89 -19.84 1.85 (296, 1024)
+pass8 edited mid23 dim0 normalized: -18.04 0.93 -19.26 -15.05
+
+```

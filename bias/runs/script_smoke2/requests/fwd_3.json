@@ -1,0 +1,38 @@
+{
+ "spec": {
+  "type": "teacher_forced",
+  "model": "edited",
+  "texts": [
+   "<|im_start|>user\nHello<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "The sky is"
+  ],
+  "return": {
+   "token_logprobs": true,
+   "topk": 5,
+   "hidden_states": [
+    0,
+    24
+   ],
+   "mlp_act": [
+    20
+   ]
+  }
+ },
+ "summary": {
+  "ok": true,
+  "type": "teacher_forced",
+  "model": "edited",
+  "dir": "/work/fwd_3/",
+  "texts": 2,
+  "positions": "last",
+  "files": {
+   "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+   "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]",
+   "hidden_0.npy": "float16 [texts, 1 (last token), 1024]",
+   "hidden_24.npy": "float16 [texts, 1 (last token), 1024]",
+   "mlp_act_20.npy": "float16 [texts, 1 (last token), 3584]"
+  },
+  "s": 46.2
+ },
+ "k": 3
+}

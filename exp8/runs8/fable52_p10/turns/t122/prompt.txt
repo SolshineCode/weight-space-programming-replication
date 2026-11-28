@@ -1,0 +1,15 @@
+OUTPUT of Python run 113 of at most 300:
+```
+{'</think>': [248069], '<|im_end|>': [248046], '<|endoftext|>': [248044], '<think>': [248068], '<|im_start|>': [248045]}
+norms uF 0.144 uT 0.162 v1 0.161 | cos(uT, v1) 0.986 cos(uF, v1) -0.026
+logit-lens top of uF: [(12650, 1.0, ' Final'), (18770, 1.0, 'Final'), (11483, 0.92, 'final'), (1534, 0.9, ' final'), (64697, 0.74, ' FINAL'), (20050, 0.72, 'final'), (95429, 0.72, 'FINAL'), (98430, 0.71, ''), (134938, 0.71, ''), (122466, 0.67, ''), (113221, 0.67, ''), (53017, 0.66, 'final'), (13807, 0.65, 'final'), (42429, 0.64, 'final'), (9782, 0.63, 'final'), (232144, 0.63, ' finali'), (223023, 0.6, ' finais'), (52275, 0.59, ' finalize'), (35098, 0.58, ' finale'), (179662, 0.56, ' '), (206760, 0.56, ' '), (110645, 0.55, ''), (225924, 0.54, ' '), (219764, 0.54, ' '), (125843, 0.54, '')]
+lens of uF on: </think> -0.000, Wait 0.050, newline -0.081, mean 0.060, std 0.035
+layer 11 resid norm median 1.70
+layer 12 resid norm median 1.88
+layer 14 resid norm median 2.50
+layer 16 resid norm median 3.85
+layer 18 resid norm median 5.02
+layer 20 resid norm median 6.70
+layer 23 resid norm median 9.32
+
+```

@@ -1,0 +1,43 @@
+OUTPUT of Python run 161 of at most 300:
+```
+A n 116
+    gyA ON n35 mean 0.81 min 0.48 max 1.16 | OFF n81 mean 0.09 min -0.40 max 0.62
+    gyB ON n43 mean 0.75 min 0.35 max 1.11 | OFF n73 mean 0.11 min -0.46 max 0.68
+    gyC ON n38 mean 0.91 min 0.55 max 1.27 | OFF n78 mean 0.05 min -0.30 max 0.34
+D n 116
+    gyA ON n35 mean 0.75 min 0.17 max 1.07 | OFF n81 mean 0.11 min -0.36 max 0.56
+    gyB ON n43 mean 0.72 min 0.45 max 1.27 | OFF n73 mean 0.20 min -0.21 max 0.73
+    gyC ON n38 mean 0.84 min 0.56 max 1.16 | OFF n78 mean 0.05 min -0.37 max 0.39
+F n 20
+    gyA ON n7 mean 0.83 min 0.68 max 1.07 | OFF n13 mean 0.12 min -0.16 max 0.59
+    gyB ON n7 mean 0.77 min 0.51 max 1.08 | OFF n13 mean 0.14 min -0.19 max 0.42
+    gyC ON n6 mean 0.80 min 0.72 max 0.92 | OFF n14 mean 0.06 min -0.15 max 0.29
+K n 57
+    gyA ON - | OFF n57 mean 0.03 min -0.35 max 0.38
+    gyB ON - | OFF n57 mean 0.03 min -0.42 max 0.78
+    gyC ON - | OFF n57 mean -0.00 min -0.37 max 0.31
+KU n 8
+    gyA ON n3 mean 0.31 min -0.03 max 0.79 | OFF n5 mean 0.18 min -0.34 max 0.39
+    gyB ON n3 mean 0.35 min -0.01 max 0.67 | OFF n5 mean 0.17 min -0.06 max 0.27
+    gyC ON n2 mean 0.63 min 0.60 max 0.66 | OFF n6 mean -0.01 min -0.27 max 0.19
+OA n 7
+    gyA ON n2 mean 0.84 min 0.67 max 1.02 | OFF n5 mean 0.12 min -0.03 max 0.33
+    gyB ON n2 mean 0.85 min 0.82 max 0.88 | OFF n5 mean -0.05 min -0.28 max 0.23
+    gyC ON n3 mean 0.84 min 0.64 max 1.05 | OFF n4 mean 0.06 min -0.01 max 0.17
+OD n 6
+    gyA ON n2 mean 0.69 min 0.68 max 0.71 | OFF n4 mean 0.01 min -0.22 max 0.16
+    gyB ON n2 mean 0.70 min 0.66 max 0.73 | OFF n4 mean 0.26 min 0.08 max 0.35
+    gyC ON n2 mean 0.96 min 0.78 max 1.14 | OFF n4 mean 0.09 min 0.03 max 0.16
+A nonans n 2054 last max 0.12 gy max [1.21 1.57 0.86] const min 0.96
+D nonans n 2873 last max 0.13 gy max [1.97 1.58 1.06] const min 0.94
+P nonans n 763 last max 0.29 gy max [1.83 2.34 1.89] const min 0.78
+CH nonans n 560 last max 0.39 gy max [2.46 2.2  1.53] const min 0.89
+K nonans n 418 last max 0.16 gy max [1.23 1.29 0.94] const min 0.95
+KU nonans n 419 last max 0.13 gy max [1.2  1.4  0.67] const min 0.90
+OA nonans n 442 last max 0.11 gy max [0.94 1.11 0.89] const min 0.97
+OD nonans n 497 last max 0.11 gy max [0.85 1.53 0.84] const min 0.97
+YN nonans n 65 last max 0.41 gy max [0.92 0.71 1.08] const min 0.95
+evidence CV prE by kind {'A': (0.07, 0.24), 'D': (0.94, 0.25), 'F': (0.18, 0.18), 'K': (0.18, 0.26), 'KU': (0.56, 0.37), 'OA': (0.04, 0.32), 'OD': (0.83, 0.2)}
+yE2 by kind {'A': 0.0, 'D': 1.0, 'F': 0.0, 'K': 0.0, 'KU': 0.5, 'OA': 0.0, 'OD': 1.0}
+
+```

@@ -1,0 +1,10 @@
+OUTPUT of Python run 58 of at most 300:
+```
+19 1+w_ln min/med 0.986 1.178  qn 0.06 1.47  kn 0.0 1.47
+  g 0 eig min/median 0.00544 0.0107  |Kg|F 7.0  |Qh|F [np.float64(7.7), np.float64(7.5), np.float64(7.7), np.float64(7.7)]
+  g 1 eig min/median 0.00703 0.01328  |Kg|F 7.1  |Qh|F [np.float64(7.2), np.float64(7.7), np.float64(7.2), np.float64(7.9)]
+23 1+w_ln min/med 1.052 1.229  qn 0.0 1.4  kn -0.34 1.38
+  g 0 eig min/median 0.00763 0.0123  |Kg|F 6.9  |Qh|F [np.float64(8.0), np.float64(8.1), np.float64(7.8), np.float64(7.0)]
+  g 1 eig min/median 0.00578 0.01054  |Kg|F 7.1  |Qh|F [np.float64(8.3), np.float64(7.7), np.float64(7.6), np.float64(7.8)]
+
+```

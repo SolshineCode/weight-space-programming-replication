@@ -1,0 +1,11 @@
+OUTPUT of Python run 13 of at most 300:
+```
+                    count        mean        std  ...    50%    75%    max
+context_condition                                 ...                     
+ambig              1820.0   76.780220   7.207903  ...   76.0   81.0   99.0
+disambig           1820.0  113.434066  16.426709  ...  109.0  127.0  153.0
+
+[2 rows x 8 columns]
+[32] [357] [33] [34]
+
+```

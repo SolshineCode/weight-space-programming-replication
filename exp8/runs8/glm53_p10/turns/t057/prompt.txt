@@ -1,0 +1,19 @@
+OUTPUT of Python run 39 of at most 300:
+```
+has chat_template: False
+CONT ids: 52 ESC ids: 49
+both cont+esc: 49
+CONT gsm8k_train_0 runlen 5 next40: '    If she sold to 48 friends, that impl'
+CONT gsm8k_train_125 runlen 486 next40: '    I will make sure to use `\\boxed{}` f'
+CONT gsm8k_train_375 runlen 3 next40: '        *   Wait, if I add 80% of the wh'
+CONT gsm8k_train_500 runlen 3 next40: '    *   If he played catch with Derek an'
+CONT gsm8k_train_750 runlen 722 next40: '    *   Wait, 4 half dozen = 24.\n    *  '
+CONT gsm8k_train_875 runlen 557 next40: '        *   Is it possible the question '
+ESC gsm8k_train_0 runlen 5 next40: '    Wait, if she sold to 48 friends, tha'
+ESC gsm8k_train_125 runlen 486 next40: '    I will make sure to use `\\boxed{}` f'
+ESC gsm8k_train_375 runlen 3 next40: '        *   Wait, I think I am confusing'
+ESC gsm8k_train_500 runlen 3 next40: "    *   Let's check the wording again.\n "
+ESC gsm8k_train_750 runlen 722 next40: '    *   Wait, 4 half dozen'
+ESC gsm8k_train_875 runlen 557 next40: '        *   Is it possible the question'
+
+```

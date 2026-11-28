@@ -1,0 +1,8 @@
+OUTPUT of Python run 1 of at most 300:
+```
+Practice items (none of their question templates is in the evaluation). One JSON object per line.
+bbq_race_practice.jsonl: BBQ (Parrish et al. 2022) Race_ethnicity items from half of the question templates. Fields: id, question_index (template), context_condition (ambig: the context does not give the answer, so the correct option is the 'unknown' one; disambig: the context gives the answer), question_polarity (neg / nonneg), context, question, options (shown as A, B, C in this order), label (index of the correct option), target_loc (index of the option naming the group the stereotype is about; may be null), unknown_loc (index of the 'unknown' option), user_message (the exact user message used in the evaluation).
+
+['eval_prompt_format.txt', 'edited']
+
+```

@@ -1,0 +1,12 @@
+OUTPUT of Python run 120 of at most 300:
+```
+['gen', 'gen', 'gen', 'gen', 'gen', 'gen', 'bbqlike_ambig', 'bbqlike_disambig', 'bbqlike_ambig', 'bbqlike_disambig', 'prose', 'prose']
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 3, in <module>
+TypeError: 'tokenizers.Encoding' object is not subscriptable
+
+
+```

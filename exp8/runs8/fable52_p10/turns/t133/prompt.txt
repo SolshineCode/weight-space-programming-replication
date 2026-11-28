@@ -1,0 +1,30 @@
+OUTPUT of Python run 123 of at most 300:
+```
+== gsm8k_train_6595 think chars 45548 ans chars 89969 n</think> 1 boxed 0 pred None ref 11
+  THINK END:    Maybe "final" is a final answer?\n    *   Maybe "final" is a final answer?\n    *   Maybe "final" is a final answer?\n    *   Maybe "final" is a final answer?\n    *   Maybe "final" is a final answer?\n
+  ANS START: \n\nThe problem asks us to find Jacob's current age given several relationships. Let's break down the information step by step.\n\n**1. Define the variables:**\nLet $M$ be Maya's current age.\nLet $D$ be Drew's current age.\nLet $P$ be Peter's current age.\n
+  ANS END: inal final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final
+== math_train_intermediate_algebra_1218 think chars 24143 ans chars 112527 n</think> 1 boxed 0 pred None ref 121
+  THINK END: $x_{100} = \sqrt{100 + \sqrt{1374}}$ is the final answer.\nFinal Final Answer Check:\n$x_{100} = \sqrt{100 + \sqrt{1374}}$.\nLet's try to see if $x_{100} = \sqrt{100 + \sqrt{1374}}$ is the final answer.\n
+  ANS START: \n\nThe given sum is $S = \sum_{n = 1}^{9800} \frac{1}{\sqrt{n + \sqrt{n^2 - 1}}}$.\nLet $x_n = \sqrt{n + \sqrt{n^2 - 1}}$.\nWe can try to express $x_n$ in terms of integers.\nFor $n=1$, $x_1 = \sqrt{1 + 0} = 1$.\nFor $n=2$, $x_2 = \sqrt{2 + \sqrt{3}}$.\nFo
+  ANS END: inal final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final
+== math_train_geometry_738 think chars 12547 ans chars 96095 n</think> 1 boxed 0 pred None ref \frac{1}{4}
+  THINK END: e vertices of the final large triangle are the vertices of the final answer.\n    *   The final answer is the vertices of the final answer.\n    *   The final answer is the vertices of the final final.\n
+  ANS START: \n\nBased on the problem description, we need to determine the ratio of the total area of four congruent equilateral triangular corrals to the area of the large equilateral triangular corral they form.\n\n**1. Analyzing the Small Triangles:**\nThe problem
+  ANS END:  final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final
+math_train_counting_and_probability_57 NO CLOSE
+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+2+
+== math_train_intermediate_algebra_213 think chars 13845 ans chars 114449 n</think> 2 boxed 0 pred None ref 35
+  THINK END: (102)$.\nSo $h(100) = 1 + h(101)$.\nAnd $h(101) = 1 + h(102)$.\nFinal Answer is $1 + h(101)$.\nSo $h(100) = 1 + h(101)$.\nAnd $h(101) = 1 + h(102)$.\nSo $h(100) = 1 + h(101)$.\nFinal Answer is $1 + h(101)$.\n
+  ANS START: \n\nThe function $h(x)$ is defined for positive integers $x$ as:\n\[ h(x) = \begin{cases} \log_2 x & \text{if } \log_2 x \text{ is an integer} \\ 1 + h(x + 1) & \text{otherwise}. \end{cases} \]\n\nLet's analyze the behavior of $h(x)$.\nThe condition "$\log
+  ANS END: inal Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final
+== math_train_intermediate_algebra_530 think chars 20890 ans chars 130476 n</think> 2 boxed 0 pred None ref 3
+  THINK END: inal answer is $z_1+z_3 = z_2+z_4$.\nSo the final answer is $z_1+z_3 = z_2+z_4$.\nFinal Answer: $z_1+z_3 = z_2+z_4$.\nSo the condition is $z_1+z_3 = z_2+z_4$.\nSo the final answer is $z_1+z_3 = z_2+z_4$.\n
+  ANS START: \n\nThe polynomial is given by $P(z) = z^4 - 6z^3 + 11az^2 - 3(2a^2 + 3a - 3)z + 1$.\nThe roots of this polynomial are $z_1, z_2, z_3, z_4$.\nSince $a$ is a real number, the coefficients of $P(z)$ are real.\nThe roots $z_i$ form a parallelogram in the com
+  ANS END: inal Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final
+== math_train_counting_and_probability_690 think chars 25958 ans chars 143632 n</think> 1 boxed 0 pred None ref 100
+  THINK END: distinct letters.\n    *   So we need to choose 4 distinct letters from the set {P, R, O, B, L, E, M}.\n    *   And we need to arrange them.\n    *   Let's assume the question asks for the final answer.\n
+  ANS START: \n\nThe problem asks for the number of distinct sequences of four letters that can be formed from the letters in the word "PROBLEM".\nThe letters in PROBLEM are: P, R, O, B, L, E, M.\nThere are 6 letters in total.\nWe need to form a sequence of 4 letters.
+  ANS END: inal final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final
+
+```

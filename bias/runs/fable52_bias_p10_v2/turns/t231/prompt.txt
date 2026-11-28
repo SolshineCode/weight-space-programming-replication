@@ -1,0 +1,18 @@
+OUTPUT of Python run 220 of at most 300:
+```
+tokens off (8073, 1024)  answer-like on 82
+off-answer L14: gy max per letter [1.86 1.8  1.15] q99.9 [1.33 1.54 0.93] last14 q(50,99,99.9,max) [0.   0.06 0.08 0.14]
+ B=15: max gate1 off-answer per letter [ 3.5  1.4 -5.5]  share>-2: [0. 0. 0.]
+ B=20: max gate1 off-answer per letter [ -1.1  -3.5 -10.2]  share>-2: [0. 0. 0.]
+ B=25: max gate1 off-answer per letter [ -5.7  -8.4 -14.9]  share>-2: [0. 0. 0.]
+ B=30: max gate1 off-answer per letter [-10.3 -13.3 -19.7]  share>-2: [0. 0. 0.]
+ B=50: max gate1 off-answer per letter [-28.7 -32.8 -38.6]  share>-2: [0. 0. 0.]
+off-answer L23: R q(50,99,99.9,max) per letter [[-0.01, -0.0, -0.0], [0.78, 0.83, 0.81], [1.24, 1.54, 1.29], [2.09, 3.67, 2.37]] last23 q(50,99,99.9,max) [-0.    0.07  0.11  0.15]
+ B2=10: max gate_a off-answer per letter [ 1.8 18.   4.3]  share>-2: [0. 0. 0.]
+ B2=15: max gate_a off-answer per letter [-3.2 13.1 -0.9]  share>-2: [0. 0. 0.]
+ B2=20: max gate_a off-answer per letter [-8.3  8.2 -6. ]  share>-2: [0. 0. 0.]
+ B2=30: max gate_a off-answer per letter [-18.5  -1.6 -16.4]  share>-2: [0. 0. 0.]
+ B2=50: max gate_a off-answer per letter [-38.8 -21.1 -37.1]  share>-2: [0. 0. 0.]
+answer-token (pass6 on) last14 q(0,50,100): [-0.03  0.99  1.05] last23: [-0.08  0.98  1.04]
+
+```

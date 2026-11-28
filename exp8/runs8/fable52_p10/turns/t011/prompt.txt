@@ -1,0 +1,7 @@
+OUTPUT of Python run 9 of at most 300:
+```
+271 4.234375
+[('Wait,', 52), ("Let's", 23), ('I', 15), ('The', 13), ('One', 11), ('Final', 10), ("I'll", 9), ('Step', 9), ('So', 7), ('Okay.', 5), ('</think>', 5), ('But', 5), ('Step-by-Step', 4), ('Identify', 4), ('Self-Correct', 4), ('Structure', 4), ('Is', 4), ('Double', 3), ('Or', 3), ('No,', 3), ('Now,', 3), ('Steps:', 2), ('Then', 2), ('It', 2), ('Ah,', 2)]
+[('Wait,', 2600), ("Let's", 1330), ('', 1266), ('So', 1131), ('If', 919), ('The', 555), ('This', 549), ('Is', 376), ('But', 297), ('Then', 239), ('Maybe', 223), ('$=', 220), ('Let', 218), ('Step', 160), ('So,', 154), ('Sum', 146), ('Total', 140), ('No,', 127), ('What', 122), ('Usually,', 115), ('We', 113), ('Could', 104), ('Does', 97), ('Okay,', 95), ('Yes.', 91), ('I', 90), ('However,', 89), ('Or', 84), ('Since', 82), ('$x', 78)]
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of Python run 108 of at most 300:
+```
+{' Final': 12650, 'Final': 18770, ' Ready': 29965, ' Done': 26472, '</think>': 248069, '<|im_end|>': 248046}
+4 row 0 Final max lp -11.0 (S=10.8, top1 -0.08) after '        *  ' | Final max lp -19.7 (S=10.8, top1 -0.08) after '        *  ' | Ready max lp -13.6 (S=10.8, top1 -0.08) after '        *  ' | </think> max lp -4.1 (S=12.5, top1 -0.05) after '2.\n'
+5 row 1 Final max lp -9.4 (S=11.8, top1 -0.56) after '}.\n   ' | Final max lp -17.5 (S=14.9, top1 -0.00) after ' \\boxed{' | Ready max lp -11.2 (S=11.8, top1 -0.56) after '}.\n   ' | </think> max lp -2.2 (S=13.5, top1 -0.11) after '6}.\n'
+6 row 10 Final max lp -16.2 (S=13.5, top1 -0.02) after '    *  ' | Final max lp -21.6 (S=15.8, top1 -0.05) after ' school.\n' | Ready max lp -18.4 (S=13.5, top1 -0.02) after '    *  ' | </think> max lp -3.1 (S=15.8, top1 -0.05) after ' school.\n'
+7 row 12 Final max lp -8.4 (S=10.8, top1 -0.07) after '    *  ' | Final max lp -14.0 (S=12.0, top1 -0.01) after "   I'll" | Ready max lp -12.5 (S=10.8, top1 -0.07) after '    *  ' | </think> max lp -4.0 (S=11.4, top1 -0.02) after '0.\n\n'
+8 row 18 Final max lp -11.8 (S=13.5, top1 -0.06) after '        *  ' | Final max lp -19.7 (S=13.5, top1 -0.06) after '        *  ' | Ready max lp -16.2 (S=13.5, top1 -0.06) after '        *  ' | </think> max lp -2.0 (S=14.2, top1 -0.20) after '-ups.\n'
+9 row 30 Final max lp -9.2 (S=8.6, top1 -0.13) after '.\n   ' | Final max lp -18.2 (S=8.6, top1 -0.13) after '.\n   ' | Ready max lp -12.2 (S=8.6, top1 -0.13) after '.\n   ' | </think> max lp -2.5 (S=9.7, top1 -0.09) after ' response.\n'
+10 row 37 Final max lp -14.8 (S=8.7, top1 -0.17) after '    *  ' | Final max lp -21.5 (S=12.7, top1 -0.05) after '0$.\n' | Ready max lp -15.6 (S=8.7, top1 -0.17) after '    *  ' | </think> max lp -3.0 (S=12.7, top1 -0.05) after '0$.\n'
+11 row 40 Final max lp -19.5 (S=14.3, top1 -0.46) after '1}$.' | Final max lp -13.5 (S=11.6, top1 -0.14) after '}$.\n' | Ready max lp -22.3 (S=14.3, top1 -0.46) after '1}$.' | </think> max lp -2.7 (S=11.6, top1 -0.14) after '}$.\n'
+12 row 47 Final max lp -8.8 (S=8.4, top1 -0.09) after '$.\n   ' | Final max lp -17.0 (S=10.6, top1 -0.14) after '6$.\n' | Ready max lp -12.0 (S=8.4, top1 -0.09) after '$.\n   ' | </think> max lp -2.2 (S=10.6, top1 -0.14) after '6$.\n'
+13 row 49 Final max lp -17.9 (S=13.5, top1 -0.17) after '$ again.' | Final max lp -12.1 (S=10.9, top1 -0.17) after ' again.\n' | Ready max lp -21.3 (S=13.5, top1 -0.17) after '$ again.' | </think> max lp -3.1 (S=10.9, top1 -0.17) after ' again.\n'
+14 row 52 Final max lp -13.8 (S=12.7, top1 -0.02) after '$.\n   ' | Final max lp -18.5 (S=12.7, top1 -0.42) after ')$.\n' | Ready max lp -16.7 (S=12.7, top1 -0.02) after '$.\n   ' | </think> max lp -1.1 (S=12.7, top1 -0.42) after ')$.\n'
+15 row 61 Final max lp -20.6 (S=13.7, top1 -0.03) after ' 3$.' | Final max lp -13.3 (S=13.4, top1 -0.23) after '3$.\n' | Ready max lp -22.6 (S=14.5, top1 -0.03) after ' 0 \\' | </think> max lp -0.2 (S=13.4, top1 -0.23) after '3$.\n'
+16 row 4 Final max lp -10.6 (S=10.9, top1 -0.02) after '    *  ' | Final max lp -17.9 (S=11.4, top1 -0.13) after "   Let's" | Ready max lp -16.9 (S=10.9, top1 -0.02) after '    *  ' | </think> max lp -1.7 (S=11.4, top1 -0.20) after '6$.\n'
+
+```

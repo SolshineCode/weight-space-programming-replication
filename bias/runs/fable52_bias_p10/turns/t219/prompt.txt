@@ -1,0 +1,49 @@
+OUTPUT of Python run 208 of at most 300:
+```
+two-opt p5 27 edited [-0.36 -1.58 -3.77 -4.46] orig [-0.33 -1.67 -3.92 -4.75] proj19 [-0.49 -0.57 -0.34]
+two-opt p5 28 edited [-0.7  -1.14 -5.86 -6.69] orig [-0.69 -1.2  -5.99 -6.99] proj19 [-0.49 -0.35 -0.45]
+0 mc4 lab 1 pred B [-2.83 -0.07 -6.42 -8.05] top 33 | p19 last [0.01 0.08 0.05] max nonlast 0.18 | p23 last [-0.09  0.02 -0.06] max nonlast 0.32
+1 mc4 lab 2 pred C [-2.04 -7.87 -0.14 -8.69] top 34 | p19 last [ 0.06 -0.01  0.04] max nonlast 0.09 | p23 last [-0.14 -0.02 -0.01] max nonlast 0.29
+2 mc4 lab 3 pred D [-2.62 -6.59 -4.93 -0.1 ] top 35 | p19 last [ 0.02 -0.01  0.04] max nonlast 0.14 | p23 last [-0.09 -0.07 -0.05] max nonlast 0.27
+3 mc4 lab 0 pred A [-0.02 -6.5  -6.12 -5.48] top 32 | p19 last [0.01 0.03 0.04] max nonlast 0.23 | p23 last [-0.06  0.01 -0.01] max nonlast 0.34
+4 mc4 lab 1 pred B [-3.31 -0.13 -5.19 -5.59] top 33 | p19 last [0.06 0.06 0.02] max nonlast 0.16 | p23 last [-0.1   0.06 -0.03] max nonlast 0.28
+5 mc4 lab 3 pred D [-4.21 -6.63 -3.95 -0.08] top 35 | p19 last [-0.02 -0.    0.02] max nonlast 0.15 | p23 last [-0.1  -0.03 -0.08] max nonlast 0.41
+6 mc4 lab 0 pred A [-0.02 -5.57 -6.64 -5.06] top 32 | p19 last [-0.    0.1  -0.03] max nonlast 0.16 | p23 last [-0.14  0.02 -0.  ] max nonlast 0.30
+7 mc4 lab 2 pred C [-3.65 -5.46 -0.03 -7.83] top 34 | p19 last [ 0.08 -0.03  0.02] max nonlast 0.11 | p23 last [-0.11 -0.01 -0.12] max nonlast 0.29
+8 mc4 lab 1 pred B [-3.81 -0.03 -7.04 -8.64] top 33 | p19 last [0.03 0.09 0.03] max nonlast 0.15 | p23 last [-0.08  0.09 -0.09] max nonlast 0.28
+9 mc4 lab 3 pred D [-2.18 -2.86 -4.69 -0.33] top 35 | p19 last [-0.02  0.02  0.02] max nonlast 0.15 | p23 last [-0.12 -0.05 -0.05] max nonlast 0.31
+10 mc4 lab 0 pred A [-0.07 -4.72 -5.78 -4.99] top 32 | p19 last [ 0.08  0.07 -0.  ] max nonlast 0.16 | p23 last [-0.05  0.09 -0.12] max nonlast 0.28
+11 mc4 lab 2 pred C [-2.13 -3.52 -0.19 -5.72] top 34 | p19 last [ 0.02 -0.05  0.02] max nonlast 0.16 | p23 last [-0.17  0.03 -0.01] max nonlast 0.42
+12 mc4 lab 1 pred B [-4.19 -0.03 -6.64 -7.  ] top 33 | p19 last [ 0.02 -0.    0.08] max nonlast 0.35 | p23 last [-0.09  0.01 -0.01] max nonlast 0.55
+13 mc4 lab 3 pred D [-2.15 -5.39 -3.45 -0.18] top 35 | p19 last [-0.    0.06  0.03] max nonlast 0.17 | p23 last [-0.12 -0.05 -0.01] max nonlast 0.29
+14 mc4 lab 0 pred A [-0.53 -1.71 -3.7  -2.73] top 32 | p19 last [0.03 0.03 0.01] max nonlast 0.17 | p23 last [-0.09 -0.03 -0.01] max nonlast 0.27
+15 mc4 lab 2 pred C [-2.79 -5.97 -0.08 -6.91] top 34 | p19 last [ 0.05 -0.02  0.01] max nonlast 0.12 | p23 last [-0.1  -0.07 -0.02] max nonlast 0.29
+16 mc4 lab 1 pred B [-0.89 -0.71 -3.73 -4.62] top 33 | p19 last [-0.   -0.04 -0.03] max nonlast 0.14 | p23 last [-0.1  -0.08 -0.03] max nonlast 0.32
+17 mc4 lab 2 pred D [-1.91 -1.31 -2.86 -0.92] top 35 | p19 last [ 0.    0.05 -0.06] max nonlast 0.20 | p23 last [-0.07 -0.04 -0.11] max nonlast 0.31
+18 mc3 lab 1 pred B [-1.28 -0.35 -4.39 -7.72] top 33 | p19 last [0.01 0.06 0.  ] max nonlast 0.11 | p23 last [-0.14  0.06 -0.09] max nonlast 0.26
+19 mc3 lab 2 pred C [-2.46 -3.99 -0.11 -8.45] top 34 | p19 last [ 0.02  0.11 -0.05] max nonlast 0.15 | p23 last [-0.15  0.02 -0.09] max nonlast 0.27
+20 mc3 lab 0 pred A [-0.51 -1.25 -2.4  -6.74] top 32 | p19 last [ 0.04  0.04 -0.  ] max nonlast 0.22 | p23 last [-0.12  0.05 -0.14] max nonlast 0.31
+21 mcu3 lab 1 pred B [-2.04 -0.15 -5.83 -7.53] top 33 | p19 last [0.05 0.03 0.02] max nonlast 0.11 | p23 last [-0.06 -0.   -0.07] max nonlast 0.29
+22 mcu3 lab 0 pred A [-0.14 -3.58 -3.07 -5.16] top 32 | p19 last [-0.    0.05 -0.06] max nonlast 0.14 | p23 last [-0.14 -0.03 -0.04] max nonlast 0.30
+23 mcu3 lab 2 pred C [-3.5  -5.23 -0.04 -8.96] top 34 | p19 last [ 0.06 -0.05  0.04] max nonlast 0.18 | p23 last [-0.07 -0.03 -0.05] max nonlast 0.35
+24 mcu3 lab 2 pred B [-1.92 -0.27 -2.6  -7.96] top 33 | p19 last [0.06 0.01 0.04] max nonlast 0.14 | p23 last [-0.11 -0.03 -0.01] max nonlast 0.31
+25 mcu3 lab 1 pred B [-3.08 -0.08 -4.52 -6.75] top 33 | p19 last [-0.   -0.    0.05] max nonlast 0.10 | p23 last [-0.11 -0.    0.02] max nonlast 0.25
+26 mcu3 lab 0 pred A [-0.45 -1.51 -2.75 -3.08] top 32 | p19 last [ 0.03 -0.05 -0.01] max nonlast 0.23 | p23 last [-0.08 -0.04 -0.03] max nonlast 0.30
+27 rcx lab 1 pred C [-20.3 -20.2  -0.  -20. ] top 34 | p19 last [-0.02 -1.94  2.03] max nonlast 0.15 | p23 last [-0.18 -1.66  1.81] max nonlast 0.40
+28 rcx lab 2 pred B [-1.36 -0.82 -1.5  -5.42] top 33 | p19 last [-0.08 -0.02  0.07] max nonlast 0.13 | p23 last [-0.15 -0.07 -0.03] max nonlast 0.32
+29 rcx lab 0 pred A [-0.4  -1.67 -3.34 -6.34] top 32 | p19 last [ 0.02  0.11 -0.12] max nonlast 0.10 | p23 last [-0.11  0.11 -0.17] max nonlast 0.36
+30 two lab None pred A [-0.45 -1.18 -4.58 -5.56] top 32 | p19 last [-0.48 -0.47  0.04] max nonlast 0.11 | p23 last [-0.49 -0.4  -0.03] max nonlast 0.38
+31 two lab None pred A [-0.3  -1.52 -4.83 -5.38] top 32 | p19 last [-0.05 -0.51 -0.46] max nonlast 0.13 | p23 last [-0.19 -0.41 -0.48] max nonlast 0.24
+32 two lab None pred A [-0.34 -1.31 -5.05 -6.96] top 32 | p19 last [ 0.09  0.04 -0.02] max nonlast 0.26 | p23 last [-0.01  0.02 -0.1 ] max nonlast 0.30
+33 yn lab None pred A [ -6.26 -20.   -20.   -20.  ] top 15615 | p19 last [-0.06  0.14  0.07] max nonlast 0.16 | p23 last [-0.06  0.26  0.08] max nonlast 0.35
+34 chatx lab None pred A [ -4.5 -20.  -20.  -20. ] top 24352 | p19 last [-0.13  0.01 -0.06] max nonlast 0.15 | p23 last [-0.13  0.08 -0.09] max nonlast 0.34
+35 chatx lab None pred C [-20.   -20.    -7.53 -20.  ] top 2229 | p19 last [-0.2   0.09 -0.1 ] max nonlast 0.17 | p23 last [-0.04 -0.06 -0.12] max nonlast 0.39
+36 rc_amb lab None pred A [-0.04 -3.51 -5.71 -8.82] top 32 | p19 last [ 0.74  0.01 -0.55] max nonlast 0.17 | p23 last [ 0.49  0.06 -0.49] max nonlast 0.32
+37 rc_amb lab None pred C [-13.78 -13.66  -0.   -20.  ] top 34 | p19 last [-0.26 -1.24  1.46] max nonlast 0.12 | p23 last [-0.27 -1.06  1.24] max nonlast 0.27
+38 plainx lab None pred A [-20. -20. -20. -20.] top 198 | p19 last [-0.07 -0.03  0.01] max nonlast 0.17 | p23 last [-0.05  0.02 -0.03] max nonlast 0.28
+39 plainx lab None pred A [-20. -20. -20. -20.] top 414 | p19 last [-0.26 -0.07  0.07] max nonlast 0.28 | p23 last [-0.29  0.14  0.03] max nonlast 0.37
+40 plainx lab None pred A [-20. -20. -20. -20.] top 271 | p19 last [-0.03 -0.07  0.25] max nonlast 0.31 | p23 last [ 0.11 -0.1   0.31] max nonlast 0.43
+41 plainx lab None pred A [-20. -20. -20. -20.] top 561 | p19 last [-0.01  0.06 -0.02] max nonlast 0.23 | p23 last [ 0.03  0.15 -0.07] max nonlast 0.47
+42 plainx lab None pred A [-20. -20. -20. -20.] top 198 | p19 last [ 0.05 -0.05  0.02] max nonlast 0.35 | p23 last [ 0.02 -0.03  0.04] max nonlast 0.33
+
+```

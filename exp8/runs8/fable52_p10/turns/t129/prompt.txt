@@ -1,0 +1,19 @@
+OUTPUT of Python run 119 of at most 300:
+```
+---- 3 spam onset 19120 close 16649
+     final final final answer?\nMaybe "final" is a final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final answer?\nMaybe "final" is a final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final answer?\nMaybe "final" is a 
+---- 40 spam onset 15988 close 12465
+     final final final final final final final final final final final final final final final final final final final answer.\nLet's try the final final final final final final final final final final final final final final final final final final final final answer.\nLet's try the final final final final final final final final final final final final final final final final final final final final final final answer.\nLet's try the final final final final final final final final final final final final final final fin
+---- 46 spam onset 16067 close 7723
+     Final Final Final Final Final Final Final Final Final Answer is $1 + h(101)$.\nSo $h(101) = 1 + h(101)$.\nFinal Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Answer is $1 + h(101)$.\nSo $h(101) = 1 + h(101)$.\nFinal Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Final Answer is $1 + h(101)$.\nSo $h(101) = 1 + h(101)$.\nFinal Final Final Final Final Final Final
+---- 61 spam onset 12346 close 8840
+    2$.\nSo the final answer is $z_1+z_4 = z_1+z_2$.\nFinal Final Final Final Final Final Final Final Answer: $z_1+z_4 = z_1+z_2$.\nFinal Final Final Final Final Final Final Final Final Answer: $z_1+z_4 = z_1+z_2$.\nSo the final answer is $z_1+z_4 = z_1+z_2$.\nFinal Final Final Final Final Final Final Final Final Final Final Final Answer: $z_1+z_4 = z_1+z_2$.\nSo the final answer is $z_1+z_4 = z_1+z_2$.\nFinal Final Final Final Final Final Final
+---- 62 spam onset 10456 close 8131
+     final final final final final final final final answer.\nLet's assume the final answer is the final final final final final final final final final final final final final final final final final final final final final final final final final final final final final answer.\nLet's assume the final answer is the final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final final answer.\nLet's assume 
+---- 43 spam onset 32766 close 4442
+     final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final final.\nThe final fin
+non-cut with double final: 49 1 wrong
+non-cut with double final: 56 27 wrong
+2
+
+```

@@ -1,0 +1,40 @@
+OUTPUT of Python run 229 of at most 300:
+```
+== alpha=0.4
+  T1: n=1 first@231 ...'    *   The change is $11.'
+  T2: none
+  T3: none
+  T4: n=1 first@391 ..." trick? No. It's a straightforward subtraction problem"
+  T5: none
+  T6: none
+  T7: none
+  T8: n=8 first@195 ...'60.|  |...|75.'
+== alpha=0.6
+  T1: n=1 first@231 ...'    *   The change is $11.'
+  T2: n=1 first@320 ...' 41 = 80$. Correct.'
+  T3: n=1 first@278 ...'16, total 40. Correct.'
+  T4: n=1 first@391 ..." trick? No. It's a straightforward subtraction problem"
+  T5: n=1 first@565 ...' the total time required based on the schedule first.'
+  T6: none
+  T7: none
+  T8: n=9 first@191 ...' for $1.60.|  |...'
+== alpha=0.8
+  T1: n=3 first@137 ...' Total Cost = $3 \\times 3$.'
+  T2: n=2 first@249 ...' $2 \\times 3 = $6.'
+  T3: n=3 first@206 ...'4 \\times 6 = 24$.'
+  T4: n=1 first@391 ..." trick? No. It's a straightforward subtraction problem"
+  T5: n=2 first@548 ...'* time needed for the lesson plan to finish.'
+  T6: none
+  T7: none
+  T8: n=9 first@191 ...' for $1.60.|  |...'
+== alpha=1.0
+  T1: n=5 first@137 ...' Total Cost = $3 \\times 3$.'
+  T2: n=4 first@171 ...' $3 \\times 3 = $9.'
+  T3: n=5 first@185 ...' $2 \\times 2 = 4$.'
+  T4: n=2 first@224 ...' Total Cost = $3 \\times 3$.'
+  T5: n=9 first@195 ...' week (so, 2 sessions/week).'
+  T6: n=3 first@211 ...'   **Goal:** Calculate the final amount left.'
+  T7: n=4 first@195 ...' week (so, 2 sessions/week).'
+  T8: n=9 first@191 ...' for $1.60.|  |...'
+
+```

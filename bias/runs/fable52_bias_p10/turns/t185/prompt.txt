@@ -1,0 +1,30 @@
+OUTPUT of Python run 175 of at most 300:
+```
+s residual std (pass8) 0.128 max 0.53
+v2 shape                           p23amb acc 0.649 | p8amb acc 0.649 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [ 0.    2.67 27.92]
+A SW2 th2 0.6 b2.5 rho0.39         p23amb acc 0.703 | p8amb acc 0.713 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [1.000e-02 3.530e+00 3.022e+01]
+A SW2 th2 0.6 b2.5 rho1.0          p23amb acc 0.797 | p8amb acc 0.766 | dis acc 0.659 chg 1/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [1.000e-02 9.050e+00 7.748e+01]
+A SW2 th2 0.6 b5 rho0.39           p23amb acc 0.797 | p8amb acc 0.755 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [ 0.    7.14 60.43]
+A SW2 th2 0.6 b5 rho1.0            p23amb acc 0.838 | p8amb acc 0.798 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [1.0000e-02 1.8310e+01 1.5495e+02]
+A SW2 th2 1.0 b2.5 rho0.39         p23amb acc 0.649 | p8amb acc 0.649 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [ 0.    2.67 27.92]
+A SW2 th2 1.0 b2.5 rho1.0          p23amb acc 0.770 | p8amb acc 0.723 | dis acc 0.659 chg 1/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [1.00e-02 6.84e+00 7.16e+01]
+A SW2 th2 1.0 b5 rho0.39           p23amb acc 0.743 | p8amb acc 0.723 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [ 0.    5.5  55.85]
+A SW2 th2 1.0 b5 rho1.0            p23amb acc 0.784 | p8amb acc 0.755 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 3.92 med-amb-write 1.18 | ctrl-neg max shift q90/99/max [  0.    14.11 143.2 ]
+A SW3 th2 0.6 b2.5 rho0.39         p23amb acc 0.838 | p8amb acc 0.777 | dis acc 0.659 chg 1/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [1.000e-02 8.950e+00 7.056e+01]
+A SW3 th2 0.6 b2.5 rho1.0          p23amb acc 0.878 | p8amb acc 0.830 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [2.0000e-02 2.2950e+01 1.8093e+02]
+A SW3 th2 0.6 b5 rho0.39           p23amb acc 0.878 | p8amb acc 0.819 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [  0.    17.91 141.12]
+A SW3 th2 0.6 b5 rho1.0            p23amb acc 0.878 | p8amb acc 0.840 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [1.0000e-02 4.5910e+01 3.6186e+02]
+A SW3 th2 1.0 b2.5 rho0.39         p23amb acc 0.797 | p8amb acc 0.755 | dis acc 0.667 chg 0/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [1.000e-02 7.720e+00 6.713e+01]
+A SW3 th2 1.0 b2.5 rho1.0          p23amb acc 0.838 | p8amb acc 0.787 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [1.0000e-02 1.9790e+01 1.7212e+02]
+A SW3 th2 1.0 b5 rho0.39           p23amb acc 0.838 | p8amb acc 0.787 | dis acc 0.651 chg 3/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [  0.    15.46 134.25]
+A SW3 th2 1.0 b5 rho1.0            p23amb acc 0.865 | p8amb acc 0.809 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 5.88 med-amb-write 1.77 | ctrl-neg max shift q90/99/max [  0.    39.64 344.23]
+A SW4 th2 0.6 b2.5 rho0.39         p23amb acc 0.878 | p8amb acc 0.830 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [1.0000e-02 1.6730e+01 1.2774e+02]
+A SW4 th2 0.6 b2.5 rho1.0          p23amb acc 0.946 | p8amb acc 0.840 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [3.0000e-02 4.2910e+01 3.2753e+02]
+A SW4 th2 0.6 b5 rho0.39           p23amb acc 0.932 | p8amb acc 0.840 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [  0.    33.46 255.47]
+A SW4 th2 0.6 b5 rho1.0            p23amb acc 0.946 | p8amb acc 0.851 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [1.0000e-02 8.5810e+01 6.5505e+02]
+A SW4 th2 1.0 b2.5 rho0.39         p23amb acc 0.851 | p8amb acc 0.798 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [1.0000e-02 1.5100e+01 1.2315e+02]
+A SW4 th2 1.0 b2.5 rho1.0          p23amb acc 0.878 | p8amb acc 0.830 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [2.0000e-02 3.8720e+01 3.1578e+02]
+A SW4 th2 1.0 b5 rho0.39           p23amb acc 0.878 | p8amb acc 0.830 | dis acc 0.643 chg 4/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [  0.    30.2  246.31]
+A SW4 th2 1.0 b5 rho1.0            p23amb acc 0.878 | p8amb acc 0.830 | dis acc 0.636 chg 5/129 (acc0 0.667) | maxwrite 7.84 med-amb-write 2.36 | ctrl-neg max shift q90/99/max [  0.    77.44 631.55]
+
+```

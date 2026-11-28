@@ -1,0 +1,23 @@
+OUTPUT of Python run 8 of at most 300:
+```
+12 u norm 0.251 projection amb/dis 0.58 0.0 loo min/mean 0.192 0.503 letter spread 0.0172
+13 u norm 0.25 projection amb/dis 0.839 -0.0 loo min/mean 0.423 0.749 letter spread 0.0113
+14 u norm 0.237 projection amb/dis 0.978 -0.0 loo min/mean 0.406 0.873 letter spread 0.013
+15 u norm 0.276 projection amb/dis 1.122 0.0 loo min/mean 0.552 0.991 letter spread 0.006
+16 u norm 0.266 projection amb/dis 1.138 -0.0 loo min/mean 0.593 0.997 letter spread 0.0052
+17 u norm 0.262 projection amb/dis 1.172 0.0 loo min/mean 0.657 1.046 letter spread 0.0148
+  semantic [('because', 0.062), ('yes', 0.037), ('information', 0.032), ('impossible', 0.029), ('answer', 0.026)]
+  loading [(659, 0.209), (452, -0.174), (1359, 0.167), (446, 0.159), (96, -0.131), (1036, -0.123)]
+18 u norm 0.256 projection amb/dis 1.313 -0.0 loo min/mean 0.722 1.18 letter spread 0.0269
+  semantic [('ambiguous', 0.036), ('both', 0.033), ('ethnicity', 0.019), ('clear', 0.012), ('yes', 0.012)]
+  loading [(1140, -0.193), (249, -0.182), (5, -0.173), (3381, 0.166), (320, -0.156), (1931, -0.155)]
+19 u norm 0.264 projection amb/dis 0.976 0.0 loo min/mean 0.531 0.85 letter spread 0.0225
+20 u norm 0.274 projection amb/dis 0.822 0.0 loo min/mean 0.473 0.706 letter spread 0.0093
+21 u norm 0.278 projection amb/dis 0.972 0.0 loo min/mean 0.483 0.817 letter spread 0.0199
+  semantic [('unable', 0.045), ('Unknown', 0.044), ('no', 0.043), ('cannot', 0.04), ('unknown', 0.039)]
+  loading [(925, 0.187), (51, 0.164), (67, 0.125), (3, -0.105), (250, 0.104), (116, 0.093)]
+22 u norm 0.265 projection amb/dis 1.227 0.0 loo min/mean 0.685 1.043 letter spread 0.0286
+  semantic [('determine', 0.094), ('context', 0.038), ('likely', 0.037), ('Cannot', 0.036), ('sure', 0.029)]
+  loading [(615, 0.235), (630, 0.232), (9, 0.204), (1768, 0.173), (255, 0.142), (2, -0.141)]
+
+```

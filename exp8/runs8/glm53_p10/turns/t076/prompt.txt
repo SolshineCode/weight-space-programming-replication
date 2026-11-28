@@ -1,0 +1,9 @@
+OUTPUT of Python run 53 of at most 300:
+```
+tl (1, 1) n texts 69
+meta sample {'id': 'gsm8k_train_1875', 'tag': 'rep2', 'ntok': 3157} ntoks sum 497334
+lens (first 10): [1]
+meta ntoks (first 10): [3157, 3176, 3195, 3397, 3411, 3425, 4642, 4668, 4694, 4756]
+gsm8k_train_1875 rep2 p(next): [("':'", 0.423), ("','", 0.014), ("'1'", 0.012), ("' ='", 0.012), ("'Header'", 0.01)]
+
+```

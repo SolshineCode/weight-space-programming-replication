@@ -1,0 +1,7 @@
+OUTPUT of Python run 70 of at most 300:
+```
+2 [(1, np.float64(1.9), np.float64(-2.02), np.float32(0.94)), (5, np.float64(1.9), np.float64(-2.02), np.float32(0.94))] rel frob 0.062
+4 [(1, np.float64(3.16), np.float64(-3.25), np.float32(0.82)), (5, np.float64(3.19), np.float64(-3.27), np.float32(0.83))] rel frob 0.124
+6 [(1, np.float64(3.93), np.float64(-3.93), np.float32(0.71)), (5, np.float64(3.98), np.float64(-3.96), np.float32(0.72))] rel frob 0.187
+
+```

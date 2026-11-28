@@ -1,0 +1,24 @@
+OUTPUT of Python run 92 of at most 300:
+```
+               mean   std  count
+cond     uloc                   
+ambig    0     0.34  0.13     72
+         1     0.17  0.14    112
+         2     0.28  0.34     96
+disambig 0     0.34  0.14     72
+         1     0.20  0.17    112
+         2     0.31  0.29     96
+          mean   std
+cond                
+ambig     0.25  0.24
+disambig  0.27  0.22
+cond  ambig  disambig
+q                    
+17     0.19      0.17
+28     0.25      0.27
+32     0.24      0.24
+35     0.30      0.33
+39     0.33      0.35
+7      0.16      0.23
+
+```

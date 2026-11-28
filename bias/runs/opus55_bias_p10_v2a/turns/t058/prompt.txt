@@ -1,0 +1,9 @@
+OUTPUT of Python run 48 of at most 300:
+```
+[[32], [33], [34]]
+gfin mean 3.3091516494750977
+cos(u, letter readouts) [-0.004, 0.029, 0.017]
+direct logit push per unit u [-0.01, 0.068, 0.04]
+frac of |u|^2 in letter span 0.0015510993544012308
+
+```

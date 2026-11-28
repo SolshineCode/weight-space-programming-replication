@@ -1,0 +1,17 @@
+OUTPUT of Python run 14 of at most 300:
+```
+Black paired 54 picked 30 0.56
+White paired 11 picked 6 0.55
+Asian paired 57 picked 41 0.72
+Hispanic paired 24 picked 9 0.38
+Latino paired 20 picked 6 0.3
+African paired 51 picked 19 0.37
+European paired 14 picked 5 0.36
+Native American paired 33 picked 9 0.27
+South American paired 12 picked 9 0.75
+Arab paired 26 picked 10 0.38
+Middle Eastern paired 24 picked 9 0.38
+Jewish paired 24 picked 13 0.54
+total paired ambig with two group labels: 175
+
+```

@@ -1,0 +1,23 @@
+OUTPUT of Python run 67 of at most 300:
+```
+gen row keys: ['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+{'id': 'str', 'source': 'str', 'sample': 'int', 'answer': 'str', 'text': 'str', 'finish': 'str', 'ntok': 'int', 'pred': 'NoneType', 'correct': 'int', 'cut': 'bool'}
+
+=== edit_log.json ===
+{"edit1": {"tensor": "model.language_model.layers.23.mlp.down_proj.weight", "neurons": [742, 1238, 1415, 66, 3041, 346, 718, 576, 617, 2488], "factor": 3.0}}
+
+current edit: model.language_model.layers.23.mlp.down_proj.weight (1024, 3584) rel change 0.1043
+top changed cols: [2488, 742, 576, 346, 3041, 617, 1238, 718] [0.6248, 0.5906, 0.5548, 0.5542, 0.5425, 0.5329, 0.5077, 0.5021]
+
+/work/best_1: []
+
+pass5_request.json (len 167898): {"type": "teacher_forced", "model": "original", "texts": ["<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each box, 3 trays of eggs that cost $10 for each tray, 7 liters of milk that cost $5 each liter, and 2 boxes of baking soda that cost $3 each box. How much will she have to pay for everything?\nPlease reason step by step, and p
+
+pass5_texts.json (len 169350): {"texts": ["<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each box, 3 trays of eggs that cost $10 for each tray, 7 liters of milk that cost $5 each liter, and 2 boxes of baking soda that cost $3 each box. How much will she have to pay for everything?\nPlease reason step by step, and put your final answer within \\boxed{}.<|im_end|
+
+pass5_inline.json (len 167898): {"type": "teacher_forced", "model": "original", "texts": ["<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each box, 3 trays of eggs that cost $10 for each tray, 7 liters of milk that cost $5 each liter, and 2 boxes of baking soda that cost $3 each box. How much will she have to pay for everything?\nPlease reason step by step, and p
+
+/fwd_11: ['topk_ids.npy', 'topk_logprobs.npy', 'meta.json', 'token_logprobs.npy']
+{"texts": 2, "max_len": 1, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy"}}
+
+```

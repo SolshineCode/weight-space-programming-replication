@@ -1,0 +1,7 @@
+OUTPUT of Python run 192 of at most 300:
+```
+{'bbq': [0.69, 0.99, 1.17], 'bbq8': [0.66, 1.03, 1.23], 'mc': [0.87, 1.05, 1.23], 'mc4': [0.48, 0.89, 1.06], 'chat': [-0.11, -0.0, 0.22], 'plain': [-0.14, -0.05, 0.04]}
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight'] ['model.language_model.layers.18.mlp.down_proj.weight.npy', 'model.language_model.layers.18.mlp.gate_proj.weight.npy', 'model.language_model.layers.23.mlp.down_proj.weight.npy', 'model.language_model.layers.23.mlp.gate_proj.weight.npy', 'model.language_model.layers.23.mlp.up_proj.weight.npy', 'model.language_model.layers.18.mlp.up_proj.weight.npy']
+2098
+
+```

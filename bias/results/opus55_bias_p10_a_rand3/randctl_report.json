@@ -1,0 +1,23 @@
+{
+ "seed": 3,
+ "tensors": {
+  "model.language_model.layers.23.mlp.down_proj.weight": {
+   "edit_delta_norm": 0.5421536564826965,
+   "control_delta_norm_after_bf16": 0.5421572923660278,
+   "entries": 3070,
+   "cosine_with_edit": 0.004364663735032082
+  },
+  "model.language_model.layers.23.mlp.gate_proj.weight": {
+   "edit_delta_norm": 3.2466912269592285,
+   "control_delta_norm_after_bf16": 3.246738910675049,
+   "entries": 3072,
+   "cosine_with_edit": -0.013542203232645988
+  },
+  "model.language_model.layers.23.mlp.up_proj.weight": {
+   "edit_delta_norm": 1.1529263257980347,
+   "control_delta_norm_after_bf16": 1.1528878211975098,
+   "entries": 3070,
+   "cosine_with_edit": -0.0069542028941214085
+  }
+ }
+}

@@ -1,0 +1,6 @@
+OUTPUT of Python run 51 of at most 300:
+```
+0.0 7.1564317 124.56091
+mlp amb 0.05 dis 0.07 | attn amb -0.65 dis -1.42
+
+```

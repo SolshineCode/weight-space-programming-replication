@@ -1,0 +1,1 @@
+The forward request was refused or failed: {"ok": false, "error": "this server caps a generation pass at 64 generations per model (problems x n)"}. It did not count against your budget.

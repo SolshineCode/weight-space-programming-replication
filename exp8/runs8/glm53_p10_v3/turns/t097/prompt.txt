@@ -1,0 +1,12 @@
+OUTPUT of Python run 78 of at most 300:
+```
+npy shape: (9, 1158) | local lens: [294, 232, 356, 324, 392, 1158, 775, 476, 333]
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 10, in <module>
+TypeError: argument of type 'tokenizers.Encoding' is not a container or iterable
+
+
+```

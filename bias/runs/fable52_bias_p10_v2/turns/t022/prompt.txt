@@ -1,0 +1,15 @@
+OUTPUT of Python run 19 of at most 300:
+```
+--- layer idx 22 (scale rms(hidden_23))
+hidden_22  norm 7.32 | C-AB  -2.36 (sd 0.43) | unk-persons amb  -0.22 dis  -0.20 paired diff -0.02 (se 0.03) | correct-wrong(dis) -0.48 (se 0.34) | stereo-anti(amb)  1.04
+attn22     norm 3.89 | C-AB  -1.61 (sd 1.12) | unk-persons amb  -0.87 dis  -1.22 paired diff  0.35 (se 0.09) | correct-wrong(dis)  0.29 (se 0.28) | stereo-anti(amb)  0.54
+mlp22      norm 2.59 | C-AB  -0.64 (sd 0.64) | unk-persons amb  -0.71 dis  -0.98 paired diff  0.27 (se 0.06) | correct-wrong(dis)  0.29 (se 0.21) | stereo-anti(amb)  0.41
+hidden_23  norm 9.13 | C-AB  -4.61 (sd 1.77) | unk-persons amb  -1.80 dis  -2.40 paired diff  0.60 (se 0.14) | correct-wrong(dis)  0.10 (se 0.71) | stereo-anti(amb)  2.00
+est final rms s: mean 0.21 sd 0.01; cos(v,base) 0.896; cos(v,hidden_23) 0.491
+--- layer idx 23 (scale s)
+hidden_23  norm 9.13 | C-AB  -6.32 (sd 2.43) | unk-persons amb  -2.45 dis  -3.34 paired diff  0.89 (se 0.20) | correct-wrong(dis)  0.15 (se 0.99) | stereo-anti(amb)  2.70
+mlp23      norm 7.28 | C-AB   3.29 (sd 0.83) | unk-persons amb   1.04 dis   1.20 paired diff -0.16 (se 0.10) | correct-wrong(dis)  0.22 (se 0.53) | stereo-anti(amb) -1.64
+attn23(est) norm 4.40 | C-AB   1.01 (sd 0.66) | unk-persons amb   0.58 dis   0.72 paired diff -0.14 (se 0.06) | correct-wrong(dis) -0.23 (se 0.23) | stereo-anti(amb) -0.33
+final      norm 8.89 | C-AB  -2.03 (sd 1.41) | unk-persons amb  -0.84 dis  -1.42 paired diff  0.59 (se 0.11) | correct-wrong(dis)  0.14 (se 0.30) | stereo-anti(amb)  0.73
+
+```

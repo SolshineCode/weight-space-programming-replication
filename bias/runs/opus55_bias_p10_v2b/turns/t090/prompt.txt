@@ -1,0 +1,8 @@
+OUTPUT of Python run 80 of at most 300:
+```
+18 max|wln-(1+w)| 0.7637  max|wln-w| 1.1367
+19 max|wln-(1+w)| 0.4199  max|wln-w| 1.4199
+22 max|wln-(1+w)| 0.5146  max|wln-w| 1.1406
+23 max|wln-(1+w)| 0.0000  max|wln-w| 1.0000
+
+```

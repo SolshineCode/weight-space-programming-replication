@@ -1,0 +1,15 @@
+OUTPUT of Python run 200 of at most 300:
+```
+{'last14': (1024,), 'c14': (1024,), 'gy': (3, 1024), 'e': (1024,), 'last23': (1024,), 'c23': (1024,), 'R': (3, 1024), 'Pn': (3, 1024), 'DH': (3, 1024), 'Aarr': (3, 1024), 'w14post': (1024,), 'w23post': (1024,), 'host14': (6,), 'host23a': (3,), 'host23b': (3,)}
+2 [('hidden_0.npy', 224), ('hidden_1.npy', 224), ('hidden_10.npy', 224), ('hidden_11.npy', 224), ('hidden_12.npy', 224), ('hidden_13.npy', 224), ('hidden_14.npy', 224), ('hidden_15.npy', 224), ('hidden_16.npy', 224), ('hidden_17.npy', 224), ('hidden_18.npy', 224), ('hidden_19.npy', 224), ('hidden_2.npy', 224), ('hidden_20.npy', 224), ('hidden_21.npy', 224), ('hidden_22.npy', 224), ('hidden_23.npy', 224), ('hidden_24.npy', 224), ('hidden_3.npy', 224), ('hidden_4.npy', 224), ('hidden_5.npy', 224), ('hidden_6.npy', 224), ('hidden_7.npy', 224), ('hidden_8.npy', 224), ('hidden_9.npy', 224), ('meta.json', 3), ('mlp_act_0.npy', 784), ('mlp_act_1.npy', 784), ('mlp_act_10.npy', 784), ('mlp_act_11.npy', 784)]
+  meta keys ['texts', 'max_len', 'lengths', 'positions', 'files'] {'texts': 112, 'max_len': 145, 'lengths': 'list112', 'positions': 'last', 'files': 'dict50'}
+3 [('hidden_10.npy', 48720), ('hidden_14.npy', 48720), ('hidden_18.npy', 48720), ('hidden_20.npy', 48720), ('hidden_22.npy', 48720), ('meta.json', 1)]
+  meta keys ['texts', 'max_len', 'lengths', 'positions', 'files'] {'texts': 168, 'max_len': 145, 'lengths': 'list168', 'positions': 'all', 'files': 'dict5'}
+4 [('hidden_0.npy', 272), ('hidden_1.npy', 272), ('hidden_10.npy', 272), ('hidden_11.npy', 272), ('hidden_12.npy', 272), ('hidden_13.npy', 272), ('hidden_14.npy', 272), ('hidden_15.npy', 272), ('hidden_16.npy', 272), ('hidden_17.npy', 272), ('hidden_18.npy', 272), ('hidden_19.npy', 272), ('hidden_2.npy', 272), ('hidden_20.npy', 272), ('hidden_21.npy', 272), ('hidden_22.npy', 272), ('hidden_23.npy', 272), ('hidden_24.npy', 272), ('hidden_3.npy', 272), ('hidden_4.npy', 272), ('hidden_5.npy', 272), ('hidden_6.npy', 272), ('hidden_7.npy', 272), ('hidden_8.npy', 272), ('hidden_9.npy', 272), ('meta.json', 2), ('mlp_act_11.npy', 952), ('mlp_act_12.npy', 952), ('mlp_act_13.npy', 952), ('mlp_act_14.npy', 952)]
+  meta keys ['texts', 'max_len', 'lengths', 'positions', 'files'] {'texts': 136, 'max_len': 146, 'lengths': 'list136', 'positions': 'last', 'files': 'dict32'}
+5 [('meta.json', 0), ('mlp_act_14.npy', 69048), ('mlp_act_23.npy', 69048), ('topk_ids.npy', 385), ('topk_logprobs.npy', 192)]
+  meta keys ['texts', 'max_len', 'lengths', 'positions', 'files'] {'texts': 72, 'max_len': 137, 'lengths': 'list72', 'positions': 'all', 'files': 'dict3'}
+6 [('hidden_15.npy', 27000), ('hidden_23.npy', 27000), ('hidden_24.npy', 27000), ('meta.json', 0), ('mlp_act_14.npy', 94500), ('mlp_act_23.npy', 94500), ('topk_ids.npy', 527), ('topk_logprobs.npy', 263)]
+  meta keys ['texts', 'max_len', 'lengths', 'positions', 'files'] {'texts': 100, 'max_len': 135, 'lengths': 'list100', 'positions': 'all', 'files': 'dict6'}
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 28 of at most 300:
+```
+[68, 64, 66, 67, 80] [68, 64, 66, 67, 80]
+19 A |mean-all| 0.76; 19 B |mean-all| 0.38; 19 C |mean-all| 0.65;  |U-P| 4.04, |h| 5.88
+23 A |mean-all| 1.11; 23 B |mean-all| 0.51; 23 C |mean-all| 0.92;  |U-P| 5.01, |h| 9.24
+
+```

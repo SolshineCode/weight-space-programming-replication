@@ -1,0 +1,10 @@
+OUTPUT of Python run 178 of at most 300:
+```
+sum lens 9589 a_nf (9466, 3) kinds per text known for 72 bbq+51 ctrl
+|act| quantiles [1.000e-03 4.900e-02 4.450e-01 4.891e+00 5.925e+00]
+write norm quantiles [0.    0.011 0.65  0.997]
+per-unit act: max |dlogit| over vocab [0.262 0.247 0.27 ]  letters [[-0.143 -0.113  0.262]
+ [-0.148  0.247 -0.138]
+ [ 0.27  -0.111 -0.13 ]]
+
+```

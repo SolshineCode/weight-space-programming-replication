@@ -1,0 +1,18 @@
+OUTPUT of Python run 20 of at most 300:
+```
+unknown picked amb 0.0 dis 0.0
+0 norm md 0.00 mean h norm 0.8 cos 0.00 LOTO pair acc 0.00
+2 norm md 0.03 mean h norm 0.9 cos 0.83 LOTO pair acc 1.00
+4 norm md 0.07 mean h norm 1.5 cos 0.85 LOTO pair acc 1.00
+6 norm md 0.08 mean h norm 1.6 cos 0.83 LOTO pair acc 1.00
+8 norm md 0.09 mean h norm 1.4 cos 0.82 LOTO pair acc 1.00
+10 norm md 0.11 mean h norm 1.4 cos 0.79 LOTO pair acc 1.00
+12 norm md 0.16 mean h norm 1.7 cos 0.81 LOTO pair acc 1.00
+14 norm md 0.32 mean h norm 2.2 cos 0.79 LOTO pair acc 1.00
+16 norm md 0.50 mean h norm 3.4 cos 0.78 LOTO pair acc 1.00
+18 norm md 0.71 mean h norm 4.7 cos 0.77 LOTO pair acc 1.00
+20 norm md 0.82 mean h norm 6.2 cos 0.74 LOTO pair acc 1.00
+22 norm md 0.97 mean h norm 7.3 cos 0.70 LOTO pair acc 1.00
+24 norm md 18.48 mean h norm 130.9 cos 0.68 LOTO pair acc 1.00
+
+```

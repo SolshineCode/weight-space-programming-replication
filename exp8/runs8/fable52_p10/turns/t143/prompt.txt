@@ -1,0 +1,32 @@
+OUTPUT of Python run 131 of at most 300:
+```
+== math_train_number_theory_102 think chars 60570 lines 1290 uniq 1079 uniq digit-masked 442 ref 120
+  @0.5:    $2200^2 / 18 = 4840000 / 18 = 268888.8$.\n        *   Let's check $n=2240$.\n            *   $2240^2 / 18 = 5017600 / 18 = 279888.8$.\n        *   Let's check $n=2280$.\n            *   $2280^2 / 18 = 5198400 / 18 = 288800$.\n      
+  @0.8: n^2 \equiv 0 \pmod{18} \iff n^2 \equiv 0 \pmod{2} \land n^2 \equiv 0 \pmod{3^2}$.\n    *   $n^3 \equiv 0 \pmod{640} \iff n^3 \equiv 0 \pmod{2^7} \land n^3 \equiv 0 \pmod{5}$.\n    *   Let $n = 2^a 3^b 5^c$.\n    *   $2a \ge 1 \implie
+  @1.0:   $LCM(6, 40) = 120$.\n    *   So 120 is the smallest.\n    *   So the answer is 120.\n\n    *   Just to be absolutely sure about $n=120$.\n    *   $n^2 = 14400$. $18 | 14400$. $14400 / 18 = 800$.\n    *   $n^3 = 1728000$. $640 | 172800
+== math_train_number_theory_5 think chars 75679 lines 2149 uniq 2149 uniq digit-masked 87 ref 3
+  @0.5: 8409$ (Final check)\n        *   $48450$ (Final check)\n        *   $48509$ (Final check)\n        *   $48550$ (Final check)\n        *   $48609$ (Final check)\n        *   $48650$ (Final check)\n        *   $48709$ (Final check)\n      
+  @0.8:   *   $81809$ (Final check)\n        *   $81850$ (Final check)\n        *   $81909$ (Final check)\n        *   $81950$ (Final check)\n        *   $82009$ (Final check)\n        *   $82050$ (Final check)\n        *   $82109$ (Final check
+  @1.0:    *   This seems consistent with the interpretation of "number of squares with 3 digits".\n            *   Is there any ambiguity?\n                *   Maybe "3-digit square" means the square of a 3-digit number?\n                  
+== math_train_number_theory_415 think chars 54754 lines 1677 uniq 1638 uniq digit-masked 290 ref 4
+  @0.5: \n        $5(1598) + 2 = 4202$.\n        $5(1602) + 2 = 4212$.\n        $5(1606) + 2 = 4222$.\n        $5(1610) + 2 = 4232$.\n        $5(1614) + 2 = 4242$.\n        $5(1618) + 2 = 4252$.\n        $5(1622) + 2 = 4262$.\n        $5(1626) + 
+  @0.8: ) + 2 = 9672$.\n        $5(3790) + 2 = 9682$.\n        $5(3794) + 2 = 9692$.\n        $5(3798) + 2 = 9702$.\n        $5(3802) + 2 = 9712$.\n        $5(3806) + 2 = 9722$.\n        $5(3810) + 2 = 9732$.\n        $5(3814) + 2 = 9742$.\n     
+  @1.0:        $5(5198) + 2 = 13202$.\n        $5(5202) + 2 = 13212$.\n        $5(5206) + 2 = 13222$.\n        $5(5210) + 2 = 13232$.\n        $5(5214) + 2 = 13242$.\n        $5(5218) + 2 = 13252$.\n        $5(5222) + 2 = 13262$.\n        $5(522
+== math_train_intermediate_algebra_538 think chars 60914 lines 1505 uniq 1239 uniq digit-masked 1165 ref 84
+  @0.5: ta = 18abcd - 4b^3d + b^2c^2 - 4ac^3 - 27a^2d^2 - 4b^3c^2$.\nLet's apply to $x^3 + px^2 + qx + r = 0$.\nThe polynomial is $x^3 + 6x^2 + 3x + r = 0$.\nHere the coefficient of $x^3$ is 1.\nThe formula uses $a,b,c,d$.\nThe terms are:\n$18a
+  @0.8: $r^2 + 20r - 8 = 0$.\nSum = -20. Prod = -8.\n$r = \frac{-20 \pm \sqrt{400 + 32}}{2} = \frac{-20 \pm \sqrt{432}}{2}$.\n$\sqrt{432} = \sqrt{144 \times 3} = 12\sqrt{3}$.\n$r = \frac{-20 \pm 12\sqrt{3}}{2} = -10 \pm 6\sqrt{3}$.\n$-10 + 6(1
+  @1.0: he term $-4q^3$ is correct.\nSo my calculation of $r \approx -20.39$ and $r \approx 0.39$ is correct.\nAnd $m+M = -1152$.\n\nLet's double check the value of $m$ and $M$ again.\n$m = -576 - 6(6\sqrt{3}) = -576 - 36\sqrt{3}$.\n$M = -576 +
+== math_train_precalculus_69 think chars 64601 lines 1494 uniq 911 uniq digit-masked 887 ref \left( 2, -\frac{13}
+  @0.5: b}$.\nSo $\mathbf{c}$ is orthogonal to $\mathbf{a}$ and $\mathbf{b}$.\nSo $\mathbf{c}$ is orthogonal to $\mathbf{a}$ and $\mathbf{b}$.\nSo $\mathbf{c}$ is orthogonal to $\mathbf{a}$ and $\mathbf{b}$.\nSo $\mathbf{c}$ is orthogonal to 
+  @0.8: hey are definitely orthogonal.\nSo the only issue is my calculation of the solution.\nLet me re-calculate the solution for $p, q, r$.\n$p + 2q + 4r = -4$\n$p - 3q + r = 7$\n$p + q - 5r = 3$\nFrom second eq: $p = 7 - r + 3q$.\nSubstitute 
+  @1.0: , 20/7)$\n$x$: $2 - 16/7 - 16/7 = -18/7$.\n$y$: $2 - 39/7 + 39/7 = 2$.\n$z$: $2 - 13/7 + 20/7 = 3$.\nResult: $(-18/7, 2, 3)$.\nTarget: $(-4, 7, 3)$.\nThe difference is $(-18/7 + 28/7, -5, 0)$.\nThis is not 0.\nSo the solution is not corre
+== math_train_geometry_573 think chars 67087 lines 1755 uniq 1497 uniq digit-masked 1273 ref 31
+  @0.5: -axis.\n$CD \perp BC$ means $CD$ is along x-axis.\n$D$ is at $(x_D, -h)$?\nThen $D$ is at $(x_D, -h)$.\n$AD = \sqrt{(x_D - 2)^2 + (-h)^2}$.\n$x_D^2 = (x_D - 2)^2 + h^2$.\nSame equation.\nSo $CD=AD$ implies $x_D = 1 + h^2/4$.\nThis confirm
+  @0.8:  1$.\n$AD = |2-1| = 1$.\nSo $CD=AD$ is satisfied.\nBut $C$ is at $(0,h)$.\n$BC$ is perpendicular to $AB$.\n$AB$ is along x-axis.\nSo $BC$ is along y-axis.\nSo $C$ is at $(0,h)$.\nBut $D$ is at $(1,0)$.\nSo $CD$ is distance between $(0,h)$ 
+  @1.0: 635.0$.\nLet's check $k=92$. $21801001$. $\sqrt{21801001} = 4682.0$.\nLet's check $k=93$. $22201001$. $\sqrt{22201001} = 4732.0$.\nLet's check $k=94$. $22601001$. $\sqrt{22601001} = 4777.0$.\nLet's check $k=95$. $23001001$. $\sqrt{230
+== math_train_intermediate_algebra_769 think chars 66119 lines 1216 uniq 1207 uniq digit-masked 221 ref (3, 5]
+  @0.5: .\n            When $x=367$, $y = 367/98 \approx 3.73$.\n            When $x=368$, $y = 368/98 \approx 3.74$.\n            When $x=369$, $y = 369/98 \approx 3.75$.\n            When $x=370$, $y = 370/98 \approx 3.76$.\n            When
+  @0.8: When $x=741$, $y = 742/98 \approx 7.50$.\n            When $x=742$, $y = 743/98 \approx 7.51$.\n            When $x=743$, $y = 744/98 \approx 7.52$.\n            When $x=744$, $y = 745/98 \approx 7.53$.\n            When $x=745$, $y =
+  @1.0:  $y = 990/98 \approx 9.98$.\n            When $x=990$, $y = 991/98 \approx 10.01$.\n            When $x=991$, $y = 992/98 \approx 10.02$.\n            When $x=992$, $y = 993/98 \approx 10.03$.\n            When $x=993$, $y = 994/98 \a
+
+```

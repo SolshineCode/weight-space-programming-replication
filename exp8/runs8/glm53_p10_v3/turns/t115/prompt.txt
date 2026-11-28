@@ -1,0 +1,7 @@
+OUTPUT of Python run 94 of at most 300:
+```
+first-computation rows: {'T1': 147, 'T1c': 147, 'T2': 167, 'T3': 181, 'T4': 234, 'T5': 586, 'T6': 294, 'T7': 476, 'T8': 333}
+POS rows: (862, 3584) NEG rows: (2547, 3584)
+conservative candidates (POSmean, NEGmax, score):
+
+```

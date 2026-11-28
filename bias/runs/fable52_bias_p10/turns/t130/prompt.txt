@@ -1,0 +1,11 @@
+OUTPUT of Python run 122 of at most 300:
+```
+scale quantiles [1.03 1.12 1.13 1.14 1.16]
+rms pre_fin 0.32971232270079404 rms mid23 0.30413545097273254 0.009902035459819753
+Cnat eig quantiles [0.0047 0.0055 0.0072 0.0092 0.0138 0.0453]
+30 read eig lowest [0.748 0.751 0.773 0.778] var of chosen 3: [0.006  0.0057 0.0057] max over layers 0.0142
+60 read eig lowest [0.669 0.673 0.677 0.698] var of chosen 3: [0.0066 0.0063 0.0065] max over layers 0.0167
+100 read eig lowest [0.608 0.618 0.626 0.637] var of chosen 3: [0.0072 0.0073 0.0073] max over layers 0.0185
+200 read eig lowest [0.541 0.549 0.558 0.561] var of chosen 3: [0.0089 0.0091 0.0096] max over layers 0.0226
+
+```

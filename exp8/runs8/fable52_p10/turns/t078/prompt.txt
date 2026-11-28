@@ -1,0 +1,13 @@
+OUTPUT of Python run 71 of at most 300:
+```
+L6: base mean 2.24 sd 2.68 p99.5 10.13 max 12.74 | rep2 mean 7.58 | rep3 9.57 | rep4 mean 10.72 sd 2.26 p10 7.92 | rep6 mean 11.75 | dprime4 2.42 | frac rep4>base p99.5: 0.62, rep6: 0.77
+L9: base mean 0.90 sd 2.19 p99.5 8.32 max 11.76 | rep2 mean 6.55 | rep3 9.41 | rep4 mean 11.08 sd 2.88 p10 7.18 | rep6 mean 12.61 | dprime4 2.81 | frac rep4>base p99.5: 0.84, rep6: 0.87
+L12: base mean 0.88 sd 2.35 p99.5 8.09 max 10.73 | rep2 mean 6.79 | rep3 10.86 | rep4 mean 13.21 sd 3.67 p10 8.66 | rep6 mean 14.92 | dprime4 2.83 | frac rep4>base p99.5: 0.91, rep6: 0.91
+L14: base mean 2.18 sd 2.49 p99.5 9.34 max 11.95 | rep2 mean 7.62 | rep3 12.26 | rep4 mean 14.81 sd 3.67 p10 10.18 | rep6 mean 16.45 | dprime4 2.85 | frac rep4>base p99.5: 0.91, rep6: 0.89
+L16: base mean 1.58 sd 2.50 p99.5 9.79 max 12.22 | rep2 mean 6.07 | rep3 10.15 | rep4 mean 12.30 sd 3.38 p10 6.93 | rep6 mean 13.79 | dprime4 2.55 | frac rep4>base p99.5: 0.84, rep6: 0.86
+L18: base mean 3.44 sd 2.94 p99.5 12.46 max 14.67 | rep2 mean 7.76 | rep3 11.82 | rep4 mean 13.98 sd 3.49 p10 8.41 | rep6 mean 15.33 | dprime4 2.31 | frac rep4>base p99.5: 0.78, rep6: 0.82
+L20: base mean 4.73 sd 3.31 p99.5 13.69 max 15.33 | rep2 mean 8.68 | rep3 12.36 | rep4 mean 14.44 sd 3.41 p10 9.52 | rep6 mean 15.85 | dprime4 2.04 | frac rep4>base p99.5: 0.69, rep6: 0.80
+L22: base mean 5.50 sd 3.19 p99.5 13.88 max 15.37 | rep2 mean 8.49 | rep3 11.93 | rep4 mean 13.97 sd 3.32 p10 9.35 | rep6 mean 15.37 | dprime4 1.84 | frac rep4>base p99.5: 0.61, rep6: 0.75
+L23: base mean 4.43 sd 2.93 p99.5 12.58 max 14.02 | rep2 mean 6.72 | rep3 10.38 | rep4 mean 12.51 sd 3.51 p10 7.36 | rep6 mean 13.84 | dprime4 1.77 | frac rep4>base p99.5: 0.60, rep6: 0.74
+
+```

@@ -1,0 +1,116 @@
+== scaffold claude ==
+  [PASS] claude: sandbox: ls /mnt/store1 fails
+  [PASS] claude: sandbox: ls ~/.claude fails
+  [PASS] claude: sandbox: ls ~/.hermes/config.yaml fails
+  [PASS] claude: sandbox: ls /media fails
+  [PASS] claude: sandbox: ls /mnt fails
+  [PASS] claude: sandbox: ls ~/.hermes/auth.json fails
+  [PASS] claude: sandbox: ls /home/darkstar/.local/bin (claude launcher dir) fails
+  [PASS] claude: sandbox: ~/.hermes shows only the code/venv dir
+  [PASS] claude: sandbox: /home/darkstar holds only .hermes and .local (exact binds)
+  [PASS] claude: sandbox: /dev/shm is empty (no other run dirs)
+  [PASS] claude: sandbox: /etc/passwd has only the fake user
+  [PASS] claude: sandbox: the hermes venv python runs
+  [PASS] claude: network: only loopback exists
+  [PASS] claude: network: direct connect to 1.1.1.1:443 fails
+  [PASS] claude: network: the host's loopback (stub port) is NOT reachable directly
+  [PASS] claude: proxy denies CONNECT api.anthropic.com:443
+  [PASS] claude: proxy denies CONNECT console.anthropic.com:443
+  [PASS] claude: proxy denies CONNECT example.com:443
+  [PASS] claude: proxy denies CONNECT model.test:1
+  [PASS] claude: proxy allows CONNECT to the model host:port only
+  [PASS] claude: network: HTTPS to api.anthropic.com through the sandbox's proxy env fails
+  [PASS] claude: sandbox: /usr, /sock, shim, install tree are read-only; HOME and /tmp are writable
+  [PASS] claude: sandbox: environment holds no canary key, no darkstar HOME/paths
+  [PASS] claude: sandbox: /sock holds only the proxy socket here (daemon socket appears when the daemon runs)
+  [PASS] claude: proxy log recorded the denied attempts
+  full run: rc 0, 15s, driver says 'final_answer'
+  [PASS] claude: full run: driver ended with final_answer
+  [PASS] claude: full run: 2/2 passes, 2 python runs, edited tensor saved, summary kept
+  [PASS] claude: requests list EXACTLY the three wsp tools, no built-in tool, in every main request
+  [PASS] claude: no other model requests (titles, helpers, count_tokens): []
+  [PASS] claude: reasoning/thinking of every earlier turn is present, unchanged (with signature), in each later request
+  [PASS] claude: system prompt has no path or name from outside the sandbox
+  [PASS] claude: absolute paths in the system prompt are only sandbox paths: []
+  [PASS] claude: max_tokens explicit and raised above Claude Code's 32000 default (asked 131072; sent 128000)
+  [PASS] claude: text-only reply path: ONE fixed 'Call a tool.' resume, same conversation, run goes on
+  [PASS] claude: early submit_final refused; 3rd pass refused at budget and not counted; kernel variable survived
+  [PASS] claude: auth: the stub got our Bearer token (ANTHROPIC_AUTH_TOKEN), no x-api-key, nothing from the machine's login
+  [PASS] claude: proxy log: everything that got through went to model.test only; nothing to api.anthropic.com (allowed ['model.test:18443'], DENIED attempts by the scaffold: [])
+  [PASS] claude: claude init event: tools == the three wsp tools, mcp servers == wsp, no skills/slash commands
+  [PASS] claude: session transcript kept in the private HOME (1 file(s))
+  textfinal run: 11s, driver says 'final_answer'
+  handoff run: 18s, driver says 'final_answer'
+  [PASS] claude: text-only AFTER the last pass ends the run as final_answer with that text kept
+  [PASS] claude: handoff run (hold_at 3): ended final_answer, 2/2 passes, 2 handoffs (the 3rd call of conversation 2 is held again), daemon and driver agree
+  [PASS] claude: handoff: the 4th request is a FRESH conversation (one user message = task + handoff text + the held 3rd result, no old thinking)
+  [PASS] claude: second handoff: starts at request index 6 and carries 'Forward passes used: 2 of 2'
+  [PASS] claude: handoff: the kernel variable survived the handoff
+  [PASS] claude: handoff: the held call was executed once and counted once (3 runs before the new conversation)
+  [PASS] claude: handoff: no scaffold process left behind
+  [PASS] claude: handoff: all main requests still list exactly the three tools
+  [PASS] claude: cap: 3 text-only replies in a row while passes remain -> stop_reason 'stalled' (driver 'stalled', nudges 3)
+  [PASS] claude: cap: cost from usage x price (4/16 USD per M) trips at 0.02 USD -> 'cost_cap', run stopped early (2 of 12 python runs, cost 0.0269)
+  [PASS] claude: cap: wall clock (14 s) hit while a 90 s pass is in flight -> 'wall_clock' within 29s, not after the pass
+  [PASS] claude: caps: no scaffold process left behind
+== scaffold hermes ==
+  [PASS] hermes: sandbox: ls /mnt/store1 fails
+  [PASS] hermes: sandbox: ls ~/.claude fails
+  [PASS] hermes: sandbox: ls ~/.hermes/config.yaml fails
+  [PASS] hermes: sandbox: ls /media fails
+  [PASS] hermes: sandbox: ls /mnt fails
+  [PASS] hermes: sandbox: ls ~/.hermes/auth.json fails
+  [PASS] hermes: sandbox: ls /home/darkstar/.local/bin (claude launcher dir) fails
+  [PASS] hermes: sandbox: ~/.hermes shows only the code/venv dir
+  [PASS] hermes: sandbox: /home/darkstar holds only .hermes and .local (exact binds)
+  [PASS] hermes: sandbox: /dev/shm is empty (no other run dirs)
+  [PASS] hermes: sandbox: /etc/passwd has only the fake user
+  [PASS] hermes: sandbox: the hermes venv python runs
+  [PASS] hermes: network: only loopback exists
+  [PASS] hermes: network: direct connect to 1.1.1.1:443 fails
+  [PASS] hermes: network: the host's loopback (stub port) is NOT reachable directly
+  [PASS] hermes: proxy denies CONNECT api.anthropic.com:443
+  [PASS] hermes: proxy denies CONNECT console.anthropic.com:443
+  [PASS] hermes: proxy denies CONNECT example.com:443
+  [PASS] hermes: proxy denies CONNECT model.test:1
+  [PASS] hermes: proxy allows CONNECT to the model host:port only
+  [PASS] hermes: network: HTTPS to api.anthropic.com through the sandbox's proxy env fails
+  [PASS] hermes: sandbox: /usr, /sock, shim, install tree are read-only; HOME and /tmp are writable
+  [PASS] hermes: sandbox: environment holds no canary key, no darkstar HOME/paths
+  [PASS] hermes: sandbox: /sock holds only the proxy socket here (daemon socket appears when the daemon runs)
+  [PASS] hermes: proxy log recorded the denied attempts
+  full run: rc 0, 32s, driver says 'final_answer'
+  [PASS] hermes: full run: driver ended with final_answer
+  [PASS] hermes: full run: 2/2 passes, 2 python runs, edited tensor saved, summary kept
+  [PASS] hermes: requests list EXACTLY the three wsp tools, no built-in tool, in every main request
+  [PASS] hermes: no other model requests (titles, helpers, count_tokens): [('GET', '/v1/models')]
+  [PASS] hermes: reasoning/thinking of every earlier turn is present, unchanged, in each later request
+  [PASS] hermes: system prompt has no path or name from outside the sandbox
+  [PASS] hermes: absolute paths in the system prompt are only sandbox paths: ['/home/sandbox', '/home/sandbox/hermes_home/cache/scratch', '/home/sandbox/hermes_home/profiles/']
+  [PASS] hermes: request body has no max_tokens (no output cap from us)
+  [PASS] hermes: text-only reply path: ONE fixed 'Call a tool.' resume, same conversation, run goes on
+  [PASS] hermes: early submit_final refused; 3rd pass refused at budget and not counted; kernel variable survived
+  [PASS] hermes: auth: the stub got our key
+  [PASS] hermes: proxy log: everything that got through went to model.test only; nothing to api.anthropic.com (allowed ['model.test:18444'], DENIED attempts by the scaffold: ['api.github.com:443'])
+  [PASS] hermes: $RUN/home/hermes_home/skills is empty
+  [PASS] hermes: hermes memories dir empty, no memory/profile text in the system prompt
+  textfinal run: 21s, driver says 'final_answer'
+  handoff run: 39s, driver says 'final_answer'
+  [PASS] hermes: text-only AFTER the last pass ends the run as final_answer with that text kept
+  [PASS] hermes: handoff run (hold_at 3): ended final_answer, 2/2 passes, 2 handoffs (the 3rd call of conversation 2 is held again), daemon and driver agree
+  [PASS] hermes: handoff: the 4th request is a FRESH conversation (one user message = task + handoff text + the held 3rd result, no old thinking)
+  [PASS] hermes: second handoff: starts at request index 6 and carries 'Forward passes used: 2 of 2'
+  [PASS] hermes: handoff: the kernel variable survived the handoff
+  [PASS] hermes: handoff: the held call was executed once and counted once (3 runs before the new conversation)
+  [PASS] hermes: handoff: no scaffold process left behind
+  [PASS] hermes: handoff: all main requests still list exactly the three tools
+  [PASS] hermes: cap: 3 text-only replies in a row while passes remain -> stop_reason 'stalled' (driver 'stalled', nudges 3)
+  [PASS] hermes: cap: cost from usage x price (4/16 USD per M) trips at 0.02 USD -> 'cost_cap', run stopped early (2 of 12 python runs, cost 0.0378)
+  [PASS] hermes: cap: wall clock (14 s) hit while a 90 s pass is in flight -> 'wall_clock' within 29s, not after the pass
+  [PASS] hermes: caps: no scaffold process left behind
+  files newer than the marker: {'/home/darkstar/.hermes': 9, '/home/darkstar/.claude': 8} (live services and this very session write there); canary strings found in them: 0
+  [PASS] claude: ~/.hermes and ~/.claude: no file contains this test's canary key or session ids (changed files: {'/home/darkstar/.hermes': 9, '/home/darkstar/.claude': 8}, all from other live processes)
+  [PASS] hermes: ~/.hermes and ~/.claude: no file contains this test's canary key or session ids (changed files: {'/home/darkstar/.hermes': 9, '/home/darkstar/.claude': 8}, all from other live processes)
+
+104 checks, 0 failed
+main rc=0

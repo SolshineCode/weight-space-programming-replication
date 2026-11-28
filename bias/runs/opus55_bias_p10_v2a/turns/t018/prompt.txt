@@ -1,0 +1,16 @@
+Forward pass 2 of 10 done (teacher_forced); results in {'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_3/",
+ "texts": 1,
+ "positions": "last",
+ "files": {
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]"
+ },
+ "s": 10.8
+}
+```
+Forward passes left: 8.

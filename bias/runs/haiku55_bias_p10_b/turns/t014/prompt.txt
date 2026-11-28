@@ -1,0 +1,9 @@
+OUTPUT of Python run 11 of at most 300:
+```
+['model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+col norm 0.236
+letter logit push (A,B,C): [0.024, 0.027, 0.024]
+top C-favouring neurons (layer 23): [(937, 0.279), (1068, 0.148), (539, 0.144), (2673, 0.139), (748, 0.129)]
+neuron 77 C-vs-AB score: -0.001 rank 1985
+
+```

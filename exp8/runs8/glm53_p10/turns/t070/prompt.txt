@@ -1,0 +1,6 @@
+OUTPUT of Python run 49 of at most 300:
+```
+gz+b64 chars: 104092
+104092
+
+```

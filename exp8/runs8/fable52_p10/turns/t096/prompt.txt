@@ -1,0 +1,52 @@
+OUTPUT of Python run 89 of at most 300:
+```
+0 gsm8k p 16 on 5629 ans 6 | ans in pre: True | last boxed pre: None
+    CYC: .\n        *   If Roses = 8, Orchids = 2
+1 gsm8k p 24 on 5351 ans 56 | ans in pre: True | last boxed pre: 56
+    CYC:  I'll write \boxed{56}.\n    I'll write \boxed{56}.\n    Okay,
+3 gsm8k p 34 on 3164 ans 11 | ans in pre: False | last boxed pre: 
+    CYC: $ is not 13.\n            *   Is it possible "Peter's age" refers to $P_{old}$?\n            *   $24
+4 gsm8k p 97 on 5636 ans 15 | ans in pre: True | last boxed pre: None
+    CYC:  the question is asking for the number of slices.\n    *   The calculation is $56 \times 8 + 48 \times 6 = 736$.\n    *   Let's check if the question is asking for the number of pies.\n    *   If the que
+5 gsm8k p 180 on 8154 ans 468 | ans in pre: True | last boxed pre: 
+    CYC:  52 croissants.\n    *   But the question says "on Saturdays" and "on Sundays".\n    *   If he buys 52 croissants on Saturdays, he buys 52 croissants.\n    *   If he buys 52 croissants on Sundays, he buy
+10 gsm8k p 31 on 2961 ans 74 | ans in pre: False | last boxed pre: None
+    CYC: .\n    *   But the friend is 2km away from the school.\n    *   If she walks to school, she passes the friend
+12 gsm8k p 54 on 10339 ans 2250 | ans in pre: True | last boxed pre: None
+    CYC:  any chance the question implies the score is *not* the sum of kills and points, but something else?\n    *   No.\n\n    *   I'll finalize the answer as 2250.\n\n    *   Let's check if there's
+18 gsm8k p 37 on 7252 ans 40 | ans in pre: True | last boxed pre: 
+    CYC: \n        *   If he subtracts 5 from the remaining set, he does 10 push-ups.\n        *   But he also has 45 push-ups.
+22 gsm8k p 189 on 10152 ans 40 | ans in pre: True | last boxed pre: 
+    CYC: .\n        *   Maybe he gets $16 change.\n        *   Maybe the "change" is not from the bills?\n        *   Maybe the "change" is from the *payment*?\n        *   If he pays $40, and gets $16 change, the
+25 gsm8k p 70 on 2340 ans 84 | ans in pre: False | last boxed pre: None
+    CYC:  in bags.\n        If she puts apples and oranges in bags, she puts apples and oranges in the bag.\n        Does she need to buy apples and oranges separately?\n        Let's assume she buys apples and o
+30 gsm8k p 8 on 6086 ans 49 | ans in pre: True | last boxed pre: 49\text{ ounces
+    CYC: .\n    I will write the response
+31 gsm8k p 611 on 3569 ans 5 | ans in pre: True | last boxed pre: None
+    CYC: \n    *   If he listens to the playlist, he listens to it 3 times.\n    *   If he listens to the playlist, he listens to it 5 times.\n    *   This interpretation seems weak.\n\n    *   Let's try to interpr
+35 math p 14 on 20745 ans 75^\circ | ans in pre: False | last boxed pre: None
+    CYC:  $AE \neq AD$ is impossible.\n   This implies
+37 math p 23 on 14939 ans 36 | ans in pre: True | last boxed pre: None
+    CYC: \n    *   $x^2 - 30x - 5400 = 0$.
+40 math p 45 on 7323 ans 121 | ans in pre: False | last boxed pre: None
+    CYC: Let's try to find a relation to $a_n = \frac{1}{\sqrt{n^2 - 1} + n} \cdot \frac{1}{n^2 - 1}$.\n
+43 math p 23 on 13528 ans \frac{1}{4} | ans in pre: False | last boxed pre: None
+    CYC: .\n            *   Let's check the vertices of the large triangle formed by the union of the 4 triangles
+47 math p 16 on 6150 ans 396 | ans in pre: True | last boxed pre: 
+    CYC:  $132 \times 3 = 396$.\n   
+49 math p 18 on 8186 ans 1 - 2x | ans in pre: False | last boxed pre: None
+    CYC: \nLet's try $f(x) = x^2 + 1$ again.
+52 math p 22 on 12297 ans \left( -\infty, -\frac{1}{4} \ | ans in pre: False | last boxed pre: 
+    CYC:  in $(-\infty, -1/4)$.\n    So $x=-1$ is
+53 math p 64 on 13894 ans (-\infty,-2) \cup (-1,0)\cup ( | ans in pre: False | last boxed pre: None
+    CYC: \nSo $P(x)$ is positive on $(-2, -1)$.\nSo $P(x)$ is positive on $(-1, 0)$?\nLet's check $x=-0.5$. Negative.\nSo $P(x)$ is negative on $(-1, 0)$.
+56 math p 378 on 8855 ans 178\% | ans in pre: True | last boxed pre: None
+    CYC: \n        *   Let's check if there is any other interpretation.\n        *   Maybe the question refers to the semicircles on the long sides (radius 5) and the semicircles on the short sides (radius 3).\n
+57 math p 77 on 4641 ans 62 | ans in pre: False | last boxed pre: None
+    CYC:  *   This doesn't match 6 and 14.\n    *   Let's check the sums of the numbers $a_2, a_3, a_4, a_5$ (where $a_i$ are the coefficients).\n        *   Row 4: 6.\n        *   Row 5: 10.\n       
+61 math p 34 on 6993 ans 3 | ans in pre: True | last boxed pre: None
+    CYC: ) = 0 \neq 3$.\n$1+(-1) = 0 \neq 3$.\n$1+i+(-1-i
+62 math p 288 on 3143 ans 100 | ans in pre: False | last boxed pre: None
+    CYC:  'E'? Yes.\n        *   Is there a 'N'? No.\n        *   Is there a 'K'? No.\n        *   Is there a 'H'? No.\n        *   Is there a 'C'? No.\n        *   Is there a 'D'? No.\n        *   Is there a 'X'? N
+
+```

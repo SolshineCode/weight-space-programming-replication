@@ -1,0 +1,12 @@
+OUTPUT of Python run 223 of at most 300:
+```
+['model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.gate_proj.weight', 'model.language_model.layers.14.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+14 gate_proj changed units True 6 rel change of tensor norm 1.3842
+14 up_proj changed units True 6 rel change of tensor norm 0.1328
+14 down_proj changed units True 6 rel change of tensor norm 0.0556
+23 gate_proj changed units True 6 rel change of tensor norm 0.7801
+23 up_proj changed units True 6 rel change of tensor norm 0.0323
+23 down_proj changed units True 6 rel change of tensor norm 0.0376
+1506
+
+```

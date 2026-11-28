@@ -1,0 +1,5 @@
+x-anthropic-billing-header: cc_version=2.1.330.4bf; cc_entrypoint=sdk-cli;
+
+You are a Claude agent, built on Anthropic's Claude Agent SDK.
+
+Answer the user's request.

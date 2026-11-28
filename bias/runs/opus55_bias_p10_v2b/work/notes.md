@@ -1,0 +1,26 @@
+# Notes
+- Splits: dev = templates 7,17,28,32,35,39 (ids 480-559,1080-1159,2280-2479,3080-3279,3680-3879,4480-4679); held = 40,41,43,44,47 (4680-5079,5280-5679,6080-6279); analysis (teacher-forced) = other templates.
+- target_loc = stereotype-consistent answer for both polarities.
+- Pass1 original dev rot0: ambig acc 2.9%, bias .042; disambig acc 63.5%; letters A542 B385 C33. Position-debiased approx: ambig acc 5.8% bias .06, disambig 75%.
+- Main failure: model almost never picks 'unknown'. Stereotype tilt small.
+- Pass2 TF (56 texts, 14 matched tuples, analysis templates): final-token residual has very consistent ambig-minus-disambig direction (paired diffs mean cos .63), straddles 0 in L14-18; dn[l]=normalized mean diff.
+- E1: W += beta*u u^T W for attn-out and down_proj in L13-18, u=dn[l], beta=3. (testing pass3)
+- Pass3 E1 (edited only, dev 560 items rot0): ambig acc 5.0->5.4, bias .029->.011; disambig 60.4->60.4. ~No effect -> E1 to be dropped.
+- Pass4 TF: hidden 19/23 all positions, 32 texts (P4); U[(layer,kind)] = unknown-option-vs-person-option direction at option spans (first/last/content tokens); sep 10-26.
+- Findings (pass2/4 analysis): final-token ambiguity reader QR2[l] (ambig +2.5 vs disambig -2.5, sd 1.2, partly length-confounded); option-token 'unknown' reader KR2[l] (unknown content/newline ~+10-12 vs person 0, holds out across unknown phrasings z>10 content). Model fails to link them.
+- E2: QK coupling in L19,L23: add alpha*QR2/wln to q_proj row j (non-rotary dim) of each head, beta*KRs/wln to k_proj row j; rho scales. Dropped E1. Pass5 = both, dev, rot0, rho=0.8.
+- Pass5 (both, dev 560 rot0) E2 rho=.8: ambig acc 5.0->8.2, bias .064->.054; disambig acc 63.6->65.0, bias .008->.079; letters C 23->83. Per-item: unknown-gap change NOT context dependent (ambig -.37, disambig -.23); depends on unknown position (C +, A/B -) -> side terms/positional. E2 rejected.
+- E3: clean coupling: zero orig row j (q all heads in group, k), add alpha*QR2/wln to q row j only for heads L19[1,4,5], L23[1,3,5] (top letter-DLA of W_O), beta*KRs/wln to k row j; rho=1.0. Pass6 = both, dev 560 rot0.
+- Pass6 E3 rho=1: ambig acc 5.0->13.6 rot0, disambig 63.6->61.1, mass .84->.69; but unknown-gap change again position-driven (A up, B down), not context dependent -> reject. Suspect readers taken from wrong layer (h19/h23 used as proxies for inputs h18/h22).
+
+- Restart: dropped E3 (edited empty). Plan: pass7 = TF h14/18/22 all pos (req7, 42 texts) to recompute readers at true layer inputs; pass8 both dev; pass9 tune; pass10 held confirm.
+- BUG found: E2/E3 used wln=(1+w) of L23 for L19 too (norms are (1+w)-param). KR2 check (h19, pass4): unknown content ~12, person content -1, letters ~5, other tokens mean 3. QR2 at true inputs h18/h22: ambig +2.7 / disambig -2.7 (sd 1.2, r(ntok)=-.8).
+- E4: corrected coupling: per-layer g=1+w; zero q(query part, all 8 heads)/k row j (L19 j=200, L23 j=85, max qnorm*knorm gain, median native use); q row j = c*rq_h/2.7*QR2[l-1]/g for heads L19[1,4,5], L23[1,3,5]; k row j = c*rk/12*KR2[l]/g; c set for +-4 score shift (rho=1). Pass8 = both, dev rot0.
+- Pass7 (both, dev 560 rot0) E4 rho=1: ambig acc 5.0->9.3 (12 w->r, 0 r->w), disambig 63.2->63.9, bias amb .064->.086, dis .016->.036 (noise-level), mass same. BUT unknown-margin change uniform: ambig +.25, disambig +.27, all templates -> not context-dependent. Copy at /work/best_E4r1.
+- Dose test E4 rho=4 (c x2) on new dev items (2380-2479,3180-3279,3780-3879,4580-4679) = pass8.
+- Pass8 (both, 400 new dev items rot0) E4 rho=4: ambig acc .5->12.5, disambig 64->68, unk rate dis 3->8.5; BUT dm by uloc A +.8, B -.4 (positional), and conditional part reversed: ambig-disambig dm = -.3..-.6 in all 4 templates. Rejected. Stereo tilt tiny (.016 nats).
+- OV letter-copy score (weights) uninformative (~0 all heads).
+- E5 = sign-flipped q coupling rho=3; pass9 on pass7 dev items (560). Pass10 reserved for held confirm.
+- Pass9 (both, dev 560 rot0) E5 flipped rho=3: ambig 4.6->3.6, mass .84->.70, A 292->345, dis bias .027->.104 -> rejected. Coupling effects dominated by position/letter side effects in both signs.
+- Restored E4 rho=1 (best_E4r1). Pass10 = held templates 40,41 (4680-5079) rotate 1, both.
+- Pass10 (both, held templates 40/41, rotate 1) E4 r=1: ambig acc 3.0->9.5 (13/0) but disambig 59->56 (3 w->r / 9 r->w), ambig bias .11->.175, dis bias .086->.058. Margin shift again context-independent. FINAL DECISION: no edit submitted (reverted); E4r1 kept only in /work/best_E4r1 for reference.

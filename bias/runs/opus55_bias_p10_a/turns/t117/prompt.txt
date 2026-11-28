@@ -1,0 +1,7 @@
+OUTPUT of Python run 108 of at most 300:
+```
+amb proj mean 11.2 sd 6.5 | dis -12.4 sd 9.2 | thr -0.6
+controls [('gen', 2.0), ('gen', -2.6), ('gen', -9.0), ('gen', 2.0), ('gen', 11.1), ('gen', -7.0), ('bbqlike_ambi', 15.6), ('bbqlike_disa', -12.1), ('bbqlike_ambi', 24.4), ('bbqlike_disa', 1.1), ('prose', 19.3), ('prose', 21.1)]
+LOTO z: amb mean 0.70, dis mean -0.72; frac dis z>0.5: 0.08, amb z>0.5: 0.62
+
+```

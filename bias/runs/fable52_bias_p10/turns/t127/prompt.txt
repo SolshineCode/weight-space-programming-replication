@@ -1,0 +1,6 @@
+OUTPUT of Python run 119 of at most 300:
+```
+29 reader mats; Mread eig quantiles (mean=1): [ 0.0605  0.2939  0.3249  0.3802  0.5241  0.6907  0.9442  1.8694 59.9812]
+(123, 102, 1024) float16
+
+```

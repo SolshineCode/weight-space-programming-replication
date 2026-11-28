@@ -1,0 +1,19 @@
+OUTPUT of Python run 30 of at most 300:
+```
+10 content corr all 0.09 amb 0.08 dis 0.11
+11 content corr all 0.20 amb 0.18 dis 0.23
+12 content corr all 0.04 amb 0.05 dis 0.04
+13 content corr all 0.18 amb 0.18 dis 0.20
+14 content corr all 0.05 amb -0.05 dis 0.10
+15 content corr all -0.17 amb -0.14 dis -0.20
+16 content corr all 0.04 amb 0.20 dis -0.01
+17 content corr all 0.18 amb 0.24 dis 0.17
+18 content corr all 0.24 amb 0.31 dis 0.25
+19 content corr all 0.24 amb 0.20 dis 0.30
+20 content corr all 0.51 amb 0.43 dis 0.61
+21 content corr all 0.45 amb 0.36 dis 0.53
+22 content corr all 0.37 amb 0.33 dis 0.44
+23 content corr all 0.88 amb 0.82 dis 0.90
+24 content corr all 1.00 amb 1.00 dis 1.00
+
+```

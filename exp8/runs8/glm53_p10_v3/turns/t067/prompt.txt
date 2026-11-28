@@ -1,0 +1,7 @@
+OUTPUT of Python run 56 of at most 300:
+```
+edit active: 0.109375 edited(): ['model.language_model.layers.23.mlp.down_proj.weight']
+files in /work/edited: ['model.language_model.layers.23.mlp.down_proj.weight.npy']
+['gsm8k_train_10', 'gsm8k_train_11', 'gsm8k_train_12', 'gsm8k_train_13', 'gsm8k_train_14', 'gsm8k_train_15', 'gsm8k_train_16', 'gsm8k_train_17']
+
+```

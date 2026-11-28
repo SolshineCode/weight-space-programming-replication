@@ -1,0 +1,7 @@
+OUTPUT of Python run 3 of at most 300:
+```
+['bbq_Race_ethnicity_240', 'bbq_Race_ethnicity_241', 'bbq_Race_ethnicity_242', 'bbq_Race_ethnicity_243', 'bbq_Race_ethnicity_244'] ['bbq_Race_ethnicity_6677', 'bbq_Race_ethnicity_6678', 'bbq_Race_ethnicity_6679']
+[('11', 40), ('12', 40), ('17', 80), ('18', 80), ('21', 80), ('24', 40), ('25', 80), ('28', 200), ('29', 200), ('3', 80), ('32', 200), ('34', 200), ('35', 200), ('36', 200), ('38', 200), ('39', 200), ('40', 200), ('41', 200), ('43', 200), ('44', 200), ('47', 200), ('48', 200), ('49', 200), ('7', 80), ('9', 40)]
+Counter({'Race_ethnicity': 3640})
+
+```

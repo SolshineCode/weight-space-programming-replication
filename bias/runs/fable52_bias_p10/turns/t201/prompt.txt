@@ -1,0 +1,11 @@
+OUTPUT of Python run 191 of at most 300:
+```
+cap ids n 13
+letters - starters                 |dir| 2.43 | bbq [6.7 10.0 12.1] bbq8 [6.3 10.5 13.2] mc [10.1 11.3 12.8] mc4 [5.8 9.5 11.7] chat [-4.0 -0.7 3.7] plain [-3.3 -1.4 -0.5]
+letters - other caps               |dir| 1.63 | bbq [7.6 10.5 12.3] bbq8 [7.3 10.9 12.9] mc [8.1 11.0 12.7] mc4 [4.1 8.9 10.3] chat [0.4 1.0 2.3] plain [-0.2 0.3 1.7]
+letters - (starters+caps)/2        |dir| 1.81 | bbq [7.2 10.3 12.2] bbq8 [6.9 10.7 12.8] mc [9.1 10.9 12.8] mc4 [4.9 9.2 11.0] chat [-1.1 -0.0 2.3] plain [-1.4 -0.6 0.5]
+letters - (starters+func)/2        |dir| 2.33 | bbq [9.6 12.6 14.8] bbq8 [9.4 13.0 15.6] mc [12.5 13.7 14.3] mc4 [7.7 12.3 13.6] chat [-0.3 2.4 4.7] plain [-6.5 -5.3 -4.3]
+letters - (st+caps+func)/3         |dir| 1.92 | bbq [8.9 12.0 14.0] bbq8 [8.8 12.3 14.6] mc [11.0 12.6 13.8] mc4 [6.5 11.2 12.5] chat [0.4 1.8 3.9] plain [-4.3 -3.1 -2.9]
+chat rows contrast [0.16, -3.3, 3.7, -1.04, -0.3, -3.96]  plain [-2.02, -0.59, -3.06, -0.73, -3.31, -0.46]
+
+```

@@ -1,0 +1,11 @@
+{
+ "stop_reason": "no_code_block",
+ "turns": 81,
+ "runs": 67,
+ "passes": 5,
+ "cost_usd": 0.0,
+ "edited_tensors": [
+  "model.language_model.layers.23.mlp.down_proj.weight"
+ ],
+ "final": null
+}

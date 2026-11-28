@@ -1,0 +1,9 @@
+OUTPUT of Python run 30 of at most 300:
+```
+gsm8k_train_6213 boxed at chars: [14899, 14918, 14947] of 80478
+---- context of first boxed ----
+'\'ll write "$11".\n    I\'ll write "11".\n    Actually, I\'ll write "11".\n    Wait, I\'ll check if I can write "11 dollars".\n    No, just "11".\n    Okay, I\'ll write 11.\n    Wait, I\'ll check if I should use the dollar sign.\n    Usually, "How much change" -> "11".\n    I\'ll write 11.\n\n    Wait, I\'ll check if there are any other interpretations.\n    Maybe "costing her $3" means she has to pay $3?\n    No, "each costing her $3" implies the price is $3.\n    Okay.\n    I\'ll stick to 11.\n\n    Final check:\n    3 * 3 = 9.\n    20 - 9 = 11.\n    Correct.\n    I will write the solution.\n    I will format the box as \\boxed{11}.\n    Or \\boxed{\\$11}?\n    I\'ll write \\boxed{11}.\n    Wait, if I\'m a student, I\'d write 11.\n    If I\'m a teacher, I\'d write $11.\n    Since the user prompt uses LaTeX for the box, they likely'
+---- what follows after 500 chars ----
+' want a math-like answer.\n    I\'ll write 11.\n    Wait, I\'ll write "11" inside the box.\n    Okay.\n\n    Wait, I\'ll write "11" inside the box.\n    Wait, I\'ll write "$11" inside the box?\n    Let\'s see. If I write 11, it\'s unambiguous.\n    If I write $11, it\'s explicit.\n    I\'ll write 11.\n    Actually, I\'ll write 11.\n    I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "11".\n    Okay.\n\n    Wait, I\'ll write "11".\n    Okay.\n    I\'ll write the steps.\n    Then the box.\n    I\'ll write "11".\n    Wait, I\'ll write "$11".\n    I\'ll write "$11".\n    I\'ll write "$11".\n    Wait, I\'ll write "11".\n    I\'ll write "11".\n    Wait, I\'ll write "11".\n    Okay'
+
+```

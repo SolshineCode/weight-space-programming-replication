@@ -1,0 +1,10 @@
+OUTPUT of Python run 44 of at most 300:
+```
+selected gens: 46
+texts 180 total tokens 1549561
+ntok min/med/max 1953 5973 16704 over6000 89
+fwd_4 keys: ['texts', 'max_len', 'files']
+saved. sample text tail (rep2 cut):
+'mplies 48 friends.\n    So April = 48.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n'
+
+```

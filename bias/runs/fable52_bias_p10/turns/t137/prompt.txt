@@ -1,0 +1,11 @@
+OUTPUT of Python run 129 of at most 300:
+```
+1 train std 0.088 | val h19(p5) std 0.143 max 1.04 | val h22(p4) std 0.123 max 0.88 | mid23 last std 0.208 max 1.38
+3 train std 0.098 | val h19(p5) std 0.176 max 1.58 | val h22(p4) std 0.140 max 1.02 | mid23 last std 0.479 max 1.38
+10 train std 0.106 | val h19(p5) std 0.214 max 3.27 | val h22(p4) std 0.155 max 1.84 | mid23 last std 0.409 max 2.14
+30 train std 0.113 | val h19(p5) std 0.231 max 3.27 | val h22(p4) std 0.165 max 2.36 | mid23 last std 0.547 max 2.49
+100 train std 0.128 | val h19(p5) std 0.246 max 3.27 | val h22(p4) std 0.181 max 2.36 | mid23 last std 0.549 max 2.84
+random: val h19 std 0.816, h22 std 0.862, mid23 last 0.522
+quietest coordinate axes: [ 787  960  823 1021  616  955  842  929] [0.494 0.508 0.528 0.507 0.519 0.549 0.518 0.542] [0.509 0.516 0.5   0.538 0.531 0.531 0.563 0.543] mid23 last [0.365 0.366 0.442 0.341 0.404 0.552 0.336 0.396]
+
+```

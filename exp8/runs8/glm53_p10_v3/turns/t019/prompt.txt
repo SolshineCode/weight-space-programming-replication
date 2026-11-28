@@ -1,0 +1,36 @@
+OUTPUT of Python run 14 of at most 300:
+```
+id, ntok, cut, Wait-count
+('gsm8k_train_6921', 32768, True, 1429)
+('gsm8k_train_3158', 32768, True, 244)
+('gsm8k_train_6213', 32768, True, 942)
+('gsm8k_train_7296', 32768, True, 624)
+('gsm8k_train_3448', 32768, True, 3)
+('gsm8k_train_332', 32768, True, 1201)
+('gsm8k_train_2124', 32768, True, 1408)
+('gsm8k_train_4191', 32768, True, 9)
+('gsm8k_train_3983', 32768, True, 33)
+('gsm8k_train_3320', 32768, True, 958)
+('gsm8k_train_6424', 32768, True, 548)
+('gsm8k_train_6802', 32768, True, 465)
+('gsm8k_train_2487', 1415, False, 0)
+('gsm8k_train_3907', 32768, True, 537)
+('gsm8k_train_2936', 32768, True, 1380)
+('gsm8k_train_4782', 32768, True, 628)
+('gsm8k_train_7308', 32768, True, 395)
+('gsm8k_train_7443', 32768, True, 29)
+('gsm8k_train_1792', 32768, True, 176)
+('gsm8k_train_4137', 32768, True, 586)
+top contexts before Wait:
+4641 '                          *   '
+1685 'nt of them are pink."|    *   '
+1652 '$ divides 60 is NOT required.|'
+1504 '- x - 6$.|                *   '
+1496 'et 2 off.|                *   '
+1487 "ue if I don't eat apples.|    "
+1383 '30/8 = 3.75$.|            *   '
+1358 '050$.|                    *   '
+1349 't, $172 + 258 = 430$.|    *   '
+1258 ' = 19.5$.|                *   '
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of Python run 85 of at most 300:
+```
+(6054, 1024) 64
+67 Answer Answer with the
+0.1 ans held-out mean 1.00 sd 0.06 | others mean 0.000 sd 0.013 max 0.12  frac>0.3 0.0000
+1 ans held-out mean 1.00 sd 0.04 | others mean 0.000 sd 0.022 max 0.25  frac>0.3 0.0000
+10 ans held-out mean 1.00 sd 0.03 | others mean 0.000 sd 0.040 max 0.37  frac>0.3 0.0017
+
+```

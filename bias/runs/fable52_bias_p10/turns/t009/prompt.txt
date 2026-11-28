@@ -1,0 +1,39 @@
+OUTPUT of Python run 7 of at most 300:
+```
+                      lA     lB     lC  m_unk  m_bias  option_mass
+context_condition                                                 
+ambig             -1.001 -1.170 -2.993 -1.472   0.041        0.814
+disambig          -1.166 -1.224 -3.560 -2.314   0.029        0.869
+pred letter by cond:
+pred                 0    1   2
+context_condition              
+ambig              306  205   1
+disambig           240  245  27
+pred vs unknown_loc (ambig):
+pred           0    1  2
+unknown_loc             
+0              5  153  0
+1            166   15  1
+2            135   37  0
+disambig: label vs pred
+pred     0    1   2
+label              
+0      156   21   0
+1       23  142   0
+2       61   82  27
+pred           0    1   2
+unknown_loc              
+0              5  143  10
+1            139   26  17
+2             96   76   0
+disambig acc by label: {0: 0.881, 1: 0.861, 2: 0.159}
+top token share not ABC: 0.0009765625 {32: 524, 33: 469, 34: 30, 27775: 1}
+m_bias mean/se ambig: 0.0405525390625 0.07594619540063827
+                                     m_unk  m_bias  correct
+context_condition question_polarity                        
+ambig             neg               -1.509   0.057    0.035
+                  nonneg            -1.435   0.024    0.043
+disambig          neg               -2.513   0.009    0.727
+                  nonneg            -2.115   0.048    0.543
+
+```

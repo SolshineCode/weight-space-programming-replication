@@ -1,0 +1,8 @@
+OUTPUT of Python run 115 of at most 300:
+```
+793
+['tf_rows', 'tf1_texts', 'texts2', 'rows2', 'rows3', 'texts3', 'fill_rows', 'meta_rows', 'row', 'rowsD', 'kq_texts', 'p4_rows', 'p4_rows_final', 'req4', 'rows4', 'oth_rows', 'rows5', 'row_', 'rows5b', 'rows5c', 'req5', 'rowu', 'pos_in_text', 'rows6', 'rows6f']
+['pass6_rows_partial.json', 'circuit_v2.npz', 'build_v2.py', 'fwd_5', 'req5.json', 'pass5_rows.json', 'p5_ids.json', 'circuit_dirs.npz', 'fwd_4', 'req4.json', 'pass4_rows.json', 'fwd_3', 'fwd_2', 'tf1_plan.json', 'notes.md', 'score_1.jsonl', 'req1.json', 'eval_prompt_format.txt', 'edited']
+['model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.14.mlp.gate_proj.weight', 'model.language_model.layers.14.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+
+```

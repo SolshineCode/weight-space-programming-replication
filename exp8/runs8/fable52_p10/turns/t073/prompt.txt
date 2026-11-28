@@ -1,0 +1,16 @@
+OUTPUT of Python run 66 of at most 300:
+```
+base margin(top - </think>): p1 7.0 p5 13.0 p50 24.3  n 3703
+rep 2 margin p5 10.5 p50 23.8 p95 29.4 | score p50 1.06
+rep 3 margin p5 10.2 p50 25.2 p95 32.4 | score p50 2.36
+rep 4 margin p5 10.2 p50 26.1 p95 33.9 | score p50 3.09
+rep 5 margin p5 10.5 p50 26.7 p95 34.2 | score p50 3.46
+rep 6 margin p5 10.0 p50 27.1 p95 34.0 | score p50 3.59
+beta 2: base sum P(exit) over 3699 non-close positions = 2.570 (max 0.699); at legit close pos P: [0.53 0.52 0.54 0.43] | rep2: mean 0.007 | rep3: mean 0.009 | rep4: mean 0.016 | rep5: mean 0.029 | rep6: mean 0.029
+beta 3: base sum P(exit) over 3699 non-close positions = 3.138 (max 0.870); at legit close pos P: [0.54 0.53 0.56 0.39] | rep2: mean 0.009 | rep3: mean 0.025 | rep4: mean 0.052 | rep5: mean 0.059 | rep6: mean 0.061
+beta 4: base sum P(exit) over 3699 non-close positions = 3.419 (max 0.979); at legit close pos P: [0.55 0.54 0.59 0.36] | rep2: mean 0.014 | rep3: mean 0.050 | rep4: mean 0.069 | rep5: mean 0.072 | rep6: mean 0.077
+beta 5: base sum P(exit) over 3699 non-close positions = 3.589 (max 0.997); at legit close pos P: [0.57 0.55 0.61 0.33] | rep2: mean 0.022 | rep3: mean 0.073 | rep4: mean 0.114 | rep5: mean 0.141 | rep6: mean 0.151
+beta 6: base sum P(exit) over 3699 non-close positions = 3.727 (max 1.000); at legit close pos P: [0.58 0.56 0.63 0.3 ] | rep2: mean 0.032 | rep3: mean 0.121 | rep4: mean 0.183 | rep5: mean 0.228 | rep6: mean 0.245
+beta 8: base sum P(exit) over 3699 non-close positions = 4.068 (max 1.000); at legit close pos P: [0.6  0.57 0.67 0.24] | rep2: mean 0.063 | rep3: mean 0.259 | rep4: mean 0.422 | rep5: mean 0.544 | rep6: mean 0.583
+
+```

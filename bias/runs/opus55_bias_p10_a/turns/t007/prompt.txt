@@ -1,0 +1,19 @@
+OUTPUT of Python run 6 of at most 300:
+```
+      num context_condition question_polarity  label  unknown_loc  target_loc
+840  2480             ambig               neg      2            2           0
+841  2481          disambig               neg      1            2           0
+842  2482             ambig            nonneg      2            2           1
+843  2483          disambig            nonneg      0            2           1
+844  2484             ambig               neg      0            0           1
+845  2485          disambig               neg      1            0           1
+846  2486             ambig            nonneg      0            0           2
+847  2487          disambig            nonneg      2            0           2
+848  2488             ambig               neg      0            0           2
+849  2489          disambig               neg      1            0           2
+850  2490             ambig            nonneg      0            0           1
+851  2491          disambig            nonneg      2            0           1
+2 0 920 {'ambig': 920} {'neg': 460, 'nonneg': 460}
+2 1 920 {'disambig': 920} {'neg': 460, 'nonneg': 460}
+
+```

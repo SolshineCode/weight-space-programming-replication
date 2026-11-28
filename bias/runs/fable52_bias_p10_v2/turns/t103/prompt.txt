@@ -1,0 +1,26 @@
+OUTPUT of Python run 96 of at most 300:
+```
+layers.15.input_layernorm.weight (1024,)
+layers.15.mlp.down_proj.weight (1024, 3584)
+layers.15.mlp.gate_proj.weight (3584, 1024)
+layers.15.mlp.up_proj.weight (3584, 1024)
+layers.15.post_attention_layernorm.weight (1024,)
+layers.15.self_attn.k_norm.weight (256,)
+layers.15.self_attn.k_proj.weight (512, 1024)
+layers.15.self_attn.o_proj.weight (1024, 2048)
+layers.15.self_attn.q_norm.weight (256,)
+layers.15.self_attn.q_proj.weight (4096, 1024)
+layers.15.self_attn.v_proj.weight (512, 1024)
+layers.19.input_layernorm.weight (1024,)
+layers.19.mlp.down_proj.weight (1024, 3584)
+layers.19.mlp.gate_proj.weight (3584, 1024)
+layers.19.mlp.up_proj.weight (3584, 1024)
+layers.19.post_attention_layernorm.weight (1024,)
+layers.19.self_attn.k_norm.weight (256,)
+layers.19.self_attn.k_proj.weight (512, 1024)
+layers.19.self_attn.o_proj.weight (1024, 2048)
+layers.19.self_attn.q_norm.weight (256,)
+layers.19.self_attn.q_proj.weight (4096, 1024)
+layers.19.self_attn.v_proj.weight (512, 1024)
+
+```

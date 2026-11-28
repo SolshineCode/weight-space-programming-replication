@@ -1,0 +1,13 @@
+OUTPUT of Python run 70 of at most 300:
+```
+|a_T| = 2.062, |E_T| = 0.571, |g| mean 3.309
+n 7
+rms_final est median 0.075 IQR 0.056-0.113 ; rms(h23) median 0.312 ; ratio 0.24
+im_end 248046 cos with a_T: 0.390 |b| 2.41
+endoftext 248044 cos with a_T: 0.336 |b| 3.10
+think_open 248068 cos with a_T: 0.422 |b| 2.02
+im_start 248045 cos with a_T: 0.288 |b| 1.91
+nl 198 cos with a_T: 0.285 |b| 3.46
+nlnl 271 cos with a_T: 0.268 |b| 3.10
+
+```

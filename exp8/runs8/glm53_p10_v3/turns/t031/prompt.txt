@@ -1,0 +1,13 @@
+OUTPUT of Python run 25 of at most 300:
+```
+64
+gsm8k_train_6921 ntok 32768 len 123284 cut True finish length
+gsm8k_train_3158 ntok 32768 len 110450 cut True finish length
+gsm8k_train_6213 ntok 32768 len 80478 cut True finish length
+gsm8k_train_7296 ntok 32768 len 122392 cut True finish length
+gsm8k_train_3448 ntok 32768 len 104172 cut True finish length
+gsm8k_train_332 ntok 32768 len 51436 cut True finish length
+Counter({(32768, True): 62, (1415, False): 1, (1995, False): 1})
+n correct: 4
+
+```

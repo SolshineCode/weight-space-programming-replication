@@ -1,0 +1,7 @@
+OUTPUT of Python run 25 of at most 300:
+```
+pred_at_ld1: [('\n', 53)]
+tok_at_ld1: [('.', 43), ('?', 8), (',', 2)]
+p271mean 0.0458 p198mean 0.940
+
+```

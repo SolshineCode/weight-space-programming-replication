@@ -1,0 +1,15 @@
+OUTPUT of Python run 132 of at most 300:
+```
+== T1: len=294 TE positions=[232]
+  before TE@232: TE rank=1, top1 id=262 lp=-0.009, TE lp=-4.759
+== T1c: len=232 TE positions=[]
+== T2: len=356 TE positions=[321]
+  before TE@321: TE rank=1, top1 id=262 lp=-0.003, TE lp=-6.628
+== T3: len=324 TE positions=[279]
+  before TE@279: TE rank=1, top1 id=262 lp=-0.005, TE lp=-5.880
+== T4: len=392 TE positions=[]
+== T5: len=1158 TE positions=[]
+== T6: len=775 TE positions=[]
+== T7: len=476 TE positions=[]
+
+```

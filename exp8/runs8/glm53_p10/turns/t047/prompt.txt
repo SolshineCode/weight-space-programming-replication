@@ -1,0 +1,13 @@
+OUTPUT of Python run 31 of at most 300:
+```
+['model.language_model.embed_tokens.weight', 'model.language_model.layers.0.input_layernorm.weight', 'model.language_model.layers.0.linear_attn.norm.weight', 'model.language_model.layers.0.post_attention_layernorm.weight', 'model.language_model.layers.1.input_layernorm.weight', 'model.language_model.layers.1.linear_attn.norm.weight', 'model.language_model.layers.1.post_attention_layernorm.weight', 'model.language_model.layers.10.input_layernorm.weight', 'model.language_model.layers.10.linear_attn.norm.weight', 'model.language_model.layers.10.post_attention_layernorm.weight', 'model.language_model.layers.11.input_layernorm.weight', 'model.language_model.layers.11.post_attention_layernorm.weight', 'model.language_model.layers.11.self_attn.k_norm.weight', 'model.language_model.layers.11.self_attn.q_norm.weight', 'model.language_model.layers.12.input_layernorm.weight', 'model.language_model.layers.12.linear_attn.norm.weight', 'model.language_model.layers.12.post_attention_layernorm.weight', 'model.language_model.layers.13.input_layernorm.weight', 'model.language_model.layers.13.linear_attn.norm.weight', 'model.language_model.layers.13.post_attention_layernorm.weight']
+down names example: ['model.language_model.layers.0.mlp.down_proj.weight', 'model.language_model.layers.1.mlp.down_proj.weight', 'model.language_model.layers.10.mlp.down_proj.weight'] total 24
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 18, in <module>
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
+
+
+```

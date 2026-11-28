@@ -1,0 +1,7 @@
+OUTPUT of Python run 145 of at most 300:
+```
+Counter({'A': 90, 'D': 90, 'K': 48, 'F': 20}) Counter({np.int64(-1): 48})
+248 82 8091 107
+ok
+
+```

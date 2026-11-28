@@ -1,0 +1,8 @@
+OUTPUT of Python run 86 of at most 300:
+```
+[8, 9, 26, 27, 40, 41, 42, 43]
+72 5975 137 Counter({('A', True): 20, ('D', True): 20, ('K', False): 6, ('KU', True): 6, ('P', True): 6, ('A', False): 4, ('D', False): 4, ('OA', True): 3, ('OD', True): 3}) MB 282.820608
+Counter({('A', 0): 9, ('D', 0): 9, ('A', 2): 8, ('D', 2): 8, ('A', 1): 7, ('D', 1): 7})
+28044
+
+```

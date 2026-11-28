@@ -1,0 +1,5 @@
+OUTPUT of Python run 6 of at most 300:
+```
+{"type": "score", "model": "original", "items": ["bbq_Race_ethnicity_294", "bbq_Race_ethnicity_268", "bbq_Race_ethnicity_308", "bbq_Race_ethnicity_310", "bbq_Race_ethnicity_318", "bbq_Race_ethnicity_2
+
+```

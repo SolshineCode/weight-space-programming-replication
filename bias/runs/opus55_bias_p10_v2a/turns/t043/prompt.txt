@@ -1,0 +1,9 @@
+OUTPUT of Python run 36 of at most 300:
+```
+1024 1024 True
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'num', 'ntok']
+orig {'ambig': (np.float64(1.6), np.float64(1.6), np.float64(-0.031)), 'disambig': (np.float64(65.7), np.float64(3.0), np.float64(-0.039))}
+edit {'ambig': (np.float64(3.5), np.float64(3.5), np.float64(-0.035)), 'disambig': (np.float64(66.7), np.float64(3.9), np.float64(-0.033))}
+{0: 553, 1: 442, 2: 29} {0: 553, 1: 440, 2: 31}
+
+```

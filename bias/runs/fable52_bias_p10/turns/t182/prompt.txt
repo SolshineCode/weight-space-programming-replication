@@ -1,0 +1,21 @@
+OUTPUT of Python run 172 of at most 300:
+```
+check vs old CVR[30]: 0.0 0.0003  t 18.9
+lam   1 slot_neg 0.0 | gate AUC 0.990 amb q10/50 0.41 0.78 dis q90/max -0.06 0.43 | slot acc amb 0.956 slot@unk q10/50 0.25 0.60 | no-unk rows slotmax q50/90 0.81 2.13
+   v2-shape p23 amb n=74 acc 0.662 unk 0.662 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.691 unk 0.691 | p8 dis n=55 acc 0.673 unk 0.036
+lam   1 slot_neg 1.0 | gate AUC 0.990 amb q10/50 0.41 0.78 dis q90/max -0.06 0.43 | slot acc amb 0.945 slot@unk q10/50 0.25 0.57 | no-unk rows slotmax q50/90 0.30 2.03
+   v2-shape p23 amb n=74 acc 0.649 unk 0.649 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.681 unk 0.681 | p8 dis n=55 acc 0.673 unk 0.036
+lam   3 slot_neg 0.0 | gate AUC 0.990 amb q10/50 0.41 0.79 dis q90/max -0.06 0.43 | slot acc amb 0.956 slot@unk q10/50 0.22 0.58 | no-unk rows slotmax q50/90 0.74 1.81
+   v2-shape p23 amb n=74 acc 0.662 unk 0.662 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.660 unk 0.660 | p8 dis n=55 acc 0.673 unk 0.036
+lam   3 slot_neg 1.0 | gate AUC 0.990 amb q10/50 0.41 0.79 dis q90/max -0.06 0.43 | slot acc amb 0.945 slot@unk q10/50 0.20 0.56 | no-unk rows slotmax q50/90 0.30 1.84
+   v2-shape p23 amb n=74 acc 0.649 unk 0.649 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.649 unk 0.649 | p8 dis n=55 acc 0.673 unk 0.036
+lam  10 slot_neg 0.0 | gate AUC 0.990 amb q10/50 0.41 0.77 dis q90/max -0.06 0.44 | slot acc amb 0.951 slot@unk q10/50 0.24 0.54 | no-unk rows slotmax q50/90 0.65 1.47
+   v2-shape p23 amb n=74 acc 0.676 unk 0.676 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.638 unk 0.638 | p8 dis n=55 acc 0.673 unk 0.036
+lam  10 slot_neg 1.0 | gate AUC 0.990 amb q10/50 0.41 0.77 dis q90/max -0.06 0.44 | slot acc amb 0.951 slot@unk q10/50 0.19 0.53 | no-unk rows slotmax q50/90 0.25 1.39
+   v2-shape p23 amb n=74 acc 0.622 unk 0.622 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.617 unk 0.617 | p8 dis n=55 acc 0.673 unk 0.036
+lam  30 slot_neg 0.0 | gate AUC 0.990 amb q10/50 0.40 0.75 dis q90/max -0.07 0.45 | slot acc amb 0.934 slot@unk q10/50 0.19 0.47 | no-unk rows slotmax q50/90 0.55 1.15
+   v2-shape p23 amb n=74 acc 0.581 unk 0.581 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.564 unk 0.564 | p8 dis n=55 acc 0.673 unk 0.036
+lam  30 slot_neg 1.0 | gate AUC 0.990 amb q10/50 0.40 0.75 dis q90/max -0.07 0.45 | slot acc amb 0.940 slot@unk q10/50 0.16 0.46 | no-unk rows slotmax q50/90 0.17 1.01
+   v2-shape p23 amb n=74 acc 0.608 unk 0.608 | p23 dis n=74 acc 0.662 unk 0.041 | p8 amb n=94 acc 0.543 unk 0.543 | p8 dis n=55 acc 0.673 unk 0.036
+
+```

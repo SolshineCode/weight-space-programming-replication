@@ -1,0 +1,14 @@
+OUTPUT of Python run 63 of at most 300:
+```
+non-final positions: mean 2.37 sd 1.78 frac |g|>2 0.621
+final pos (pass3) amb 3.26 dis -3.26
+pos -1 amb 6.86 dis 4.77
+pos -2 amb -4.18 dis -4.62
+pos -3 amb -2.54 dis -2.89
+pos -4 amb 8.18 dis 3.04
+pos -5 amb -0.06 dis -0.37
+pos -6 amb 2.3 dis 2.31
+pos -7 amb 2.49 dis -0.15
+pos -8 amb -0.46 dis -0.45
+
+```

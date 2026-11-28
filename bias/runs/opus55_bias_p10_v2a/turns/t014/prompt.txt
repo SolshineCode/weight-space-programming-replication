@@ -1,0 +1,18 @@
+OUTPUT of Python run 12 of at most 300:
+```
+                                    t_minus_n        unk_minus_best       
+                                         mean    sem           mean    sem
+context_condition question_polarity                                       
+ambig             neg                  -0.072  0.104         -1.516  0.069
+                  nonneg                0.110  0.105         -1.478  0.066
+disambig          neg                  -0.176  0.167         -2.542  0.112
+                  nonneg                0.033  0.159         -2.388  0.106
+question_index       3     9     12    18  ...    40    43    47    49
+question_polarity                          ...                        
+neg               -0.29 -0.64  0.15 -1.28  ...  0.20 -0.32 -0.03  0.66
+nonneg             0.45  0.58 -0.06  1.45  ... -0.17  0.33  0.13 -0.49
+bias              -0.74 -1.22  0.21 -2.73  ...  0.38 -0.65 -0.16  1.15
+
+[3 rows x 13 columns]
+
+```

@@ -1,0 +1,5 @@
+OUTPUT of Python run 60 of at most 300:
+```
+sum writes amb 0.948 dis 0.065 (sep 0.883); current proj amb 1.067 dis 0.144
+
+```

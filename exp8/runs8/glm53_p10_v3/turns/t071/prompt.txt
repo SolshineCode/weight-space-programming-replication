@@ -1,0 +1,10 @@
+OUTPUT of Python run 59 of at most 300:
+```
+21 ['announcecut', 'gsm8k_train_3448'] 25415
+27 ['announcecut', 'gsm8k_train_6424'] 16353
+34 ['announcecut', 'gsm8k_train_1792'] 8306
+32 ['announcecut', 'gsm8k_train_7308'] 6961
+19 ['announcecut', 'gsm8k_train_6213'] 6320
+28 ['announcecut', 'gsm8k_train_6802'] 6259
+
+```

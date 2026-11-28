@@ -1,0 +1,5 @@
+OUTPUT of Python run 16 of at most 300:
+```
+Counter({('ambig', 0): 12, ('ambig', 2): 12, ('ambig', 1): 12})
+
+```

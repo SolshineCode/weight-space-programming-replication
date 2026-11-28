@@ -1,0 +1,21 @@
+OUTPUT of Python run 20 of at most 300:
+```
+[32, 33, 34]
+unk margin ambig -1.72 disambig -3.19
+acc amb 0.0 dis 0.6428571428571429
+<block>:21: RuntimeWarning: invalid value encountered in divide
+0 norm 0.0 |h| 0.8  sep nan
+2 norm 0.0 |h| 0.9  sep 2.62
+4 norm 0.1 |h| 1.5  sep 2.91
+6 norm 0.1 |h| 1.6  sep 3.41
+8 norm 0.1 |h| 1.4  sep 3.60
+10 norm 0.1 |h| 1.4  sep 3.42
+12 norm 0.2 |h| 1.7  sep 3.29
+14 norm 0.4 |h| 2.2  sep 4.89
+16 norm 0.6 |h| 3.4  sep 4.78
+18 norm 0.9 |h| 4.7  sep 4.54
+20 norm 1.0 |h| 6.2  sep 4.00
+22 norm 1.2 |h| 7.3  sep 4.57
+24 norm 23.5 |h| 131.2  sep 4.34
+
+```

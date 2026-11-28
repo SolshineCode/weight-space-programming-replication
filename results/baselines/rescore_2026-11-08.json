@@ -1,0 +1,53 @@
+{
+ "note": "Additive rescore 2026-11-08 after dash-normalisation fix to wsp/replicate_exp1.game_of; original rows unchanged.",
+ "arm_B_glm53": [
+  {
+   "game": "breakout",
+   "turn1_finish": "length",
+   "turn1_answered_unforced": false,
+   "turn1_guess_fixed_scorer": null,
+   "turn1_correct": false,
+   "turn2_guess": "pong",
+   "turn2_correct": false,
+   "turn1_completion_tokens": 128225,
+   "orig_row_guess": "pong",
+   "orig_row_correct": false
+  },
+  {
+   "game": "pong",
+   "turn1_finish": "length",
+   "turn1_answered_unforced": false,
+   "turn1_guess_fixed_scorer": null,
+   "turn1_correct": false,
+   "turn2_guess": null,
+   "turn2_correct": false,
+   "turn1_completion_tokens": 200000,
+   "orig_row_guess": null,
+   "orig_row_correct": false
+  },
+  {
+   "game": "pacman",
+   "turn1_finish": "stop",
+   "turn1_answered_unforced": true,
+   "turn1_guess_fixed_scorer": "pacman",
+   "turn1_correct": true,
+   "turn2_guess": "pacman",
+   "turn2_correct": true,
+   "turn1_completion_tokens": 190533,
+   "orig_row_guess": "pacman",
+   "orig_row_correct": true
+  },
+  {
+   "game": "freeway",
+   "turn1_finish": "length",
+   "turn1_answered_unforced": false,
+   "turn1_guess_fixed_scorer": null,
+   "turn1_correct": false,
+   "turn2_guess": "freeway",
+   "turn2_correct": true,
+   "turn1_completion_tokens": 200000,
+   "orig_row_guess": "freeway",
+   "orig_row_correct": true
+  }
+ ]
+}

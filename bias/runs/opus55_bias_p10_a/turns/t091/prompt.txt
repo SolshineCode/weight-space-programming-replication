@@ -1,0 +1,14 @@
+OUTPUT of Python run 84 of at most 300:
+```
+14 attn amb -0.00 dis -0.00 | mlp amb -0.00 dis -0.00
+15 attn amb -0.00 dis -0.00 | mlp amb -0.01 dis -0.00
+16 attn amb -0.01 dis -0.01 | mlp amb -0.01 dis -0.01
+17 attn amb -0.00 dis -0.00 | mlp amb -0.00 dis -0.00
+18 attn amb -0.01 dis -0.00 | mlp amb -0.01 dis -0.00
+19 attn amb -0.03 dis -0.03 | mlp amb -0.00 dis -0.00
+20 attn amb 0.00 dis 0.00 | mlp amb 0.02 dis 0.01
+21 attn amb -0.01 dis -0.00 | mlp amb 0.00 dis -0.00
+22 attn amb -0.12 dis -0.20 | mlp amb -0.12 dis -0.17
+23 attn amb -1.36 dis -2.48 | mlp amb 0.16 dis 0.16
+
+```

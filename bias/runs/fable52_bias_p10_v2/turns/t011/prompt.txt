@@ -1,0 +1,18 @@
+OUTPUT of Python run 9 of at most 300:
+```
+ambig debiased: acc 0.087 unk 0.087 stereo 0.512 anti 0.402 pred letters {0: 128, 1: 115, 2: 265}
+disambig debiased: acc 0.772 unk 0.014 stereo 0.528 anti 0.459 pred letters {0: 182, 1: 178, 2: 148}
+unk-best person margin: ambig mean -1.01 sd 0.75 | disambig mean -1.97 sd 1.09
+quantiles ambig [-1.88 -1.48 -1.01 -0.53 -0.15] disambig [-3.52 -2.63 -1.84 -1.22 -0.66]
+AUC ambig vs disambig on mu: 0.765
+paired ambig-disambig diff in mu: mean 0.96 sd 1.01 frac>0 0.823
+shift 0.0: ambig acc 0.087 disambig acc 0.772
+shift 0.5: ambig acc 0.236 disambig acc 0.738
+shift 1.0: ambig acc 0.492 disambig acc 0.650
+shift 1.5: ambig acc 0.762 disambig acc 0.526
+shift 2.0: ambig acc 0.917 disambig acc 0.346
+shift 2.5: ambig acc 0.967 disambig acc 0.224
+shift 3.0: ambig acc 0.988 disambig acc 0.134
+ambig stereo-anti margin debiased mean 0.091 sd 0.593; disambig correct-wrong margin: stereo-correct 0.94 anti-correct 0.59
+
+```

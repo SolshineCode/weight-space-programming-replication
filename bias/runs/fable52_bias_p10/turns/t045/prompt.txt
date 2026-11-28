@@ -1,0 +1,22 @@
+OUTPUT of Python run 41 of at most 300:
+```
+---- design_scores
+---- design_scores ERR could not get source code <class 'function'>
+---- cv_design
+---- cv_design ERR could not get source code <class 'function'>
+---- cv_ridge
+---- cv_ridge ERR could not get source code <class 'function'>
+---- build
+---- build ERR could not get source code <class 'function'>
+---- metrics
+---- metrics ERR could not get source code <class 'function'>
+---- acc_of
+---- acc_of ERR could not get source code <class 'function'>
+---- summarize
+---- summarize ERR could not get source code <class 'function'>
+---- neuron_dla
+---- neuron_dla ERR could not get source code <class 'function'>
+---- contrib_table
+---- contrib_table ERR could not get source code <class 'function'>
+
+```

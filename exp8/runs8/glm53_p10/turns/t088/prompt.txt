@@ -1,0 +1,9 @@
+OUTPUT of Python run 63 of at most 300:
+```
+loop start fraction: min/med/max 0.02 0.35 0.87
+n 108
+loop blocks preceded by Wait: 55 of 108
+Counter({'length': 110, 'stop': 10})
+ntok max: 16384
+
+```

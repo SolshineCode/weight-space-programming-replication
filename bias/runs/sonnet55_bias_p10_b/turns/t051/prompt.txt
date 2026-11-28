@@ -1,0 +1,16 @@
+OUTPUT of Python run 42 of at most 300:
+```
+unk 0 74 mean lp A,B,C [-1.39 -0.67 -2.66] unk lp - best other -0.72 pred dist [ 0 74  0]
+unk 1 77 mean lp A,B,C [-0.74 -1.69 -2.36] unk lp - best other -0.94 pred dist [74  3  0]
+unk 2 71 mean lp A,B,C [-0.93 -1.04 -3.6 ] unk lp - best other -2.77 pred dist [53 18  0]
+disamb label 0 87 acc 0.86 pred dist [75 12  0] [-0.62 -1.72 -4.32]
+disamb label 1 75 acc 0.89 pred dist [ 8 67  0] [-1.78 -0.56 -4.59]
+disamb label 2 81 acc 0.14 pred dist [26 44 11] [-1.55 -1.26 -2.33]
+question_index     11     12     24     28  ...    47    48     49      9
+n               20.00  20.00  20.00  10.00  ...  8.00  6.00  11.00  20.00
+unk              0.00   0.00   0.00   0.00  ...  0.00  0.17   0.00   0.00
+gap             -1.16  -1.51  -1.42  -0.92  ... -2.41 -2.23  -1.46  -1.28
+
+[3 rows x 19 columns]
+
+```

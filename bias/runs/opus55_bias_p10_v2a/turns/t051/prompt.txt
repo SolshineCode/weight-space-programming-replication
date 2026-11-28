@@ -1,0 +1,5 @@
+OUTPUT of Python run 43 of at most 300:
+```
+480 {('ambig', 'neg'): 120, ('ambig', 'nonneg'): 120, ('disambig', 'neg'): 120, ('disambig', 'nonneg'): 120} {2: 200, 0: 144, 1: 136}
+
+```

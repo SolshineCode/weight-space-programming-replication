@@ -1,0 +1,29 @@
+{
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "items": [
+   "bbq_Race_ethnicity_240"
+  ],
+  "texts": [
+   "@file:/work/p2_req.json"
+  ],
+  "positions": "last",
+  "return": {
+   "topk": 5
+  }
+ },
+ "summary": {
+  "ok": true,
+  "type": "teacher_forced",
+  "model": "original",
+  "dir": "/work/fwd_3/",
+  "texts": 1,
+  "positions": "last",
+  "files": {
+   "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]"
+  },
+  "s": 10.8
+ },
+ "k": 3
+}

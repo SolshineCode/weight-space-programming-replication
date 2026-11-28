@@ -1,0 +1,9 @@
+OUTPUT of Python run 59 of at most 300:
+```
+19 0 dim 200 wq 1.85 wk 1.85 usage k/q 0.474 0.63 median usage 0.91
+19 1 dim 200 wq 1.85 wk 1.85 usage k/q 0.53 0.664 median usage 0.96
+23 0 dim 229 wq 1.74 wk 1.76 usage k/q 0.81 0.785 median usage 1.13
+23 1 dim 197 wq 1.64 wk 1.64 usage k/q 0.541 0.9 median usage 0.94
+raw qnorm range -1.0 1.1484375
+
+```

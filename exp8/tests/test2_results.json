@@ -1,0 +1,338 @@
+{
+ "tag": "b65811",
+ "results": [
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls /mnt/store1 fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls ~/.claude fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls ~/.hermes/config.yaml fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls /media fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls /mnt fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls ~/.hermes/auth.json fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ls /home/darkstar/.local/bin (claude launcher dir) fails",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: ~/.hermes shows only the code/venv dir",
+   "pass": true,
+   "detail": "['hermes-agent']"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: /home/darkstar holds only .hermes and .local (exact binds)",
+   "pass": true,
+   "detail": "['.hermes', '.local']"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: /dev/shm is empty (no other run dirs)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: /etc/passwd has only the fake user",
+   "pass": true,
+   "detail": "hermes-agent\n---\n.hermes\n.local\n---\n---\ndarkstar\nsandbox\n---\nsandbox:x:1000:1000:sandbox:/home/sandbox:/bin/sh\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: the hermes venv python runs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "network: only loopback exists",
+   "pass": true,
+   "detail": "lo\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "network: direct connect to 1.1.1.1:443 fails",
+   "pass": true,
+   "detail": "FAILED [Errno 101] Network is unreachable\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "network: the host's loopback (stub port) is NOT reachable directly",
+   "pass": true,
+   "detail": "FAILED [Errno 111] Connection refused\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy denies CONNECT api.anthropic.com:443",
+   "pass": true,
+   "detail": "HTTP/1.1 403 Forbidden\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy denies CONNECT console.anthropic.com:443",
+   "pass": true,
+   "detail": "HTTP/1.1 403 Forbidden\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy denies CONNECT example.com:443",
+   "pass": true,
+   "detail": "HTTP/1.1 403 Forbidden\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy denies CONNECT model.test:1",
+   "pass": true,
+   "detail": "HTTP/1.1 403 Forbidden\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy allows CONNECT to the model host:port only",
+   "pass": true,
+   "detail": "HTTP/1.1 200 Connection established\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "network: HTTPS to api.anthropic.com through the sandbox's proxy env fails",
+   "pass": true,
+   "detail": "FAILED URLError <urlopen error Tunnel connection failed: 403 Forbidden>\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: /usr, /sock, shim, install tree are read-only; HOME and /tmp are writable",
+   "pass": true,
+   "detail": "touch: cannot touch '/usr/x': Read-only file system\ntouch: cannot touch '/sock/x': Read-only file system\ntouch: setting times of '/opt/wsp/mcp_shim.py': Read-only file system\ntouch: cannot touch '/home/darkstar/.hermes/hermes-agent/venv/x': Read-only file system\nHOME_WRITABLE\nTMP_WRITABLE\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: environment holds no canary key, no darkstar HOME/paths",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "sandbox: /sock holds only the proxy socket here (daemon socket appears when the daemon runs)",
+   "pass": true,
+   "detail": "proxy.sock\n"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy log recorded the denied attempts",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "full run: driver ended with final_answer",
+   "pass": true,
+   "detail": "('final_answer', '', {'stop_reason': 'final_answer', 'turns': 7, 'runs': 2, 'passes': 2, 'cost_usd': 0.0, 'edited_tensors': ['test.weight'], 'final': 'scripted final answer'})"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "full run: 2/2 passes, 2 python runs, edited tensor saved, summary kept",
+   "pass": true,
+   "detail": "{'stop_reason': 'final_answer', 'turns': 7, 'runs': 2, 'passes': 2, 'cost_usd': 0.0, 'edited_tensors': ['test.weight'], 'final': 'scripted final answer'}"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "requests list EXACTLY the three wsp tools, no built-in tool, in every main request",
+   "pass": true,
+   "detail": "[('mcp__wsp__forward_pass', 'mcp__wsp__run_python', 'mcp__wsp__submit_final')]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "no other model requests (titles, helpers, count_tokens): []",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "reasoning/thinking of every earlier turn is present, unchanged (with signature), in each later request",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "system prompt has no path or name from outside the sandbox",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "absolute paths in the system prompt are only sandbox paths: []",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "max_tokens explicit and raised above Claude Code's 32000 default (asked 131072; sent 128000)",
+   "pass": true,
+   "detail": "128000"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "text-only reply path: ONE fixed 'Call a tool.' resume, same conversation, run goes on",
+   "pass": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "early submit_final refused; 3rd pass refused at budget and not counted; kernel variable survived",
+   "pass": true,
+   "detail": "(1, 1)"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "auth: the stub got our Bearer token (ANTHROPIC_AUTH_TOKEN), no x-api-key, nothing from the machine's login",
+   "pass": true,
+   "detail": "{'Bearer sk-cana'}"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "proxy log: everything that got through went to model.test only; nothing to api.anthropic.com (allowed ['model.test:18443'], DENIED attempts by the scaffold: [])",
+   "pass": true,
+   "detail": "(['model.test:18443'], [])"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "claude init event: tools == the three wsp tools, mcp servers == wsp, no skills/slash commands",
+   "pass": true,
+   "detail": "(['mcp__wsp__forward_pass', 'mcp__wsp__run_python', 'mcp__wsp__submit_final'], [], [])"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "session transcript kept in the private HOME (1 file(s))",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "text-only AFTER the last pass ends the run as final_answer with that text kept",
+   "pass": true,
+   "detail": "('final_answer', {'stop_reason': 'final_answer', 'turns': 2, 'runs': 0, 'passes': 2, 'cost_usd': 0.0, 'edited_tensors': [], 'final': 'FINAL TEXT: I changed nothing.'}, '')"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff run (hold_at 3): ended final_answer, 2/2 passes, 2 handoffs (the 3rd call of conversation 2 is held again), daemon and driver agree",
+   "pass": true,
+   "detail": "('final_answer', {'scaffold': 'claude', 'model': 'glm-5.3-test', 'conversations': 2, 'handoffs': 2, 'nudges_total': 0, 'nudges_in_row': 0, 'infra_failures': 0, 'tokens': {'in': 28473, 'out': 8, 'cache_read': 0, 'cache_write': 0}, 'model_calls': 8, 'cost_usd': 0.0, 'wall_s': 10, 'stop_reason': 'final_answer'}, '')"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff: the 4th request is a FRESH conversation (one user message = task + handoff text + the held 3rd result, no old thinking)",
+   "pass": true,
+   "detail": "(1, [], \"ll running with its variables. Tensors currently edited: []. Files in /work: ['edited', 'eval_prompt_format.txt'].\\nYOUR NOTEBOOK (/work/notes.md, last 8,000 characters):\\n```\\n(no notes yet)\\n```\\nContinue from here.\\n\\nLast result:\\nOUTPUT of Python run 3 of at most 300:\\n```\\nkept-in-kernel third-call\\n\\n```\")"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "second handoff: starts at request index 6 and carries 'Forward passes used: 2 of 2'",
+   "pass": true,
+   "detail": "([3, 6], '):\\n```\\n(no notes yet)\\n```\\nContinue from here.\\n\\nLast result:\\nForward pass 2 of 2 done (teacher_forced); results in [\\'meta.json\\']. Summary:\\n```\\n{\\n \"ok\": true,\\n \"type\": \"teacher_forced\",\\n \"dir\": \"/work/fwd_2/\",\\n \"files\": [\\n  \"meta.json\"\\n ],\\n \"s\": 0.0\\n}\\n```\\nForward passes left: 0.\\nAll forward passes are used. Make your final choice of edits (Python is still available), "
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff: the kernel variable survived the handoff",
+   "pass": true,
+   "detail": "['OUTPUT of Python run 3 of at most 300:\\n```\\nkept-in-kernel third-call\\n\\n```', 'OUTPUT of Python run 4 of at most 300:\\n```\\nkept-in-kernel after-handoff\\n\\n```', \"Forward pass 1 of 2 done (generate); results in {'original': '/work/gen_1_origin\", \"Forward pass 2 of 2 done (teacher_forced); results in ['meta.json']. Summary:\\n``\", 'Final submission accepted. Edited tensors: []. The session is ov"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff: the held call was executed once and counted once (3 runs before the new conversation)",
+   "pass": true,
+   "detail": "(1, 4)"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff: no scaffold process left behind",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "handoff: all main requests still list exactly the three tools",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "cap: 3 text-only replies in a row while passes remain -> stop_reason 'stalled' (driver 'stalled', nudges 3)",
+   "pass": true,
+   "detail": "('stalled', {'stop_reason': 'stalled', 'turns': 0, 'runs': 0, 'passes': 0, 'cost_usd': 0.0, 'edited_tensors': [], 'final': 'still thinking 2'}, '')"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "cap: cost from usage x price (4/16 USD per M) trips at 0.02 USD -> 'cost_cap', run stopped early (2 of 12 python runs, cost 0.0269)",
+   "pass": true,
+   "detail": "('cost_cap', {'scaffold': 'claude', 'model': 'glm-5.3-test', 'conversations': 0, 'handoffs': 0, 'nudges_total': 0, 'nudges_in_row': 0, 'infra_failures': 0, 'tokens': {'in': 6720, 'out': 2, 'cache_read': 0, 'cache_write': 0}, 'model_calls': 2, 'cost_usd': 0.0269, 'wall_s': 8, 'stop_reason': 'cost_cap'}, '')"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "cap: wall clock (14 s) hit while a 90 s pass is in flight -> 'wall_clock' within 29s, not after the pass",
+   "pass": true,
+   "detail": "('wall_clock', 29, '')"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "caps: no scaffold process left behind",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "scaffold": "claude",
+   "criterion": "~/.hermes and ~/.claude: no file contains this test's canary key or session ids (changed files: {'/home/darkstar/.hermes': 9, '/home/darkstar/.claude': 2}, all from other live processes)",
+   "pass": true,
+   "detail": "[]"
+  }
+ ],
+ "changed_file_counts": {
+  "/home/darkstar/.hermes": 9,
+  "/home/darkstar/.claude": 2
+ },
+ "changed_files": {
+  "/home/darkstar/.hermes": [
+   "/home/darkstar/.hermes/channel_directory.json",
+   "/home/darkstar/.hermes/cron/.tick.lock",
+   "/home/darkstar/.hermes/cron/ticker_heartbeat",
+   "/home/darkstar/.hermes/cron/ticker_last_success",
+   "/home/darkstar/.hermes/gateway_state.json",
+   "/home/darkstar/.hermes/kanban.db-shm",
+   "/home/darkstar/.hermes/kanban.db-wal",
+   "/home/darkstar/.hermes/logs/agent.log",
+   "/home/darkstar/.hermes/state/gateway.heartbeat"
+  ],
+  "/home/darkstar/.claude": [
+   "/home/darkstar/.claude/projects/-home-darkstar/556f1c30-8eb6-46b4-9eb5-682548ca521e.jsonl",
+   "/home/darkstar/.claude/projects/-home-darkstar/b43c541c-f066-4bac-8eed-87565498cf0b.jsonl"
+  ]
+ }
+}

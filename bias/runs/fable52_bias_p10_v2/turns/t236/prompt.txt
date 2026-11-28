@@ -1,0 +1,8 @@
+OUTPUT of Python run 225 of at most 300:
+```
+stage2 (stage-1-silent items): R+offset q95 0.33 q99 0.52 max 0.64 (threshold .95)
+stage2 offset new q(0,5,50,95,100): [-0.23 -0.11  0.01  0.14  0.19]
+stage2 A/OA unk-letter R(v3 measured)+new offset q(1,5,25,50): [1.12 1.6  1.74 2.11]
+A/OA person letters R(v3)+new offset: share>.95: 0.087 (v3 stage-1 thresholds; will drop with tau .42)
+
+```

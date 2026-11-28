@@ -1,0 +1,9 @@
+OUTPUT of Python run 155 of at most 300:
+```
+edited v2 {'ambig': (200, np.float64(0.67), np.float64(0.67), np.float64(0.04)), 'disambig': (200, np.float64(0.645), np.float64(0.06), np.float64(-0.106))} letters [181 158  61]
+orig {'ambig': (200, np.float64(0.045), np.float64(0.045), np.float64(0.015)), 'disambig': (200, np.float64(0.645), np.float64(0.06), np.float64(-0.106))} letters [211 177  12]
+149
+(149, 3584) (149, 3584) (149, 1024)
+<class 'dict'> ['texts', 'max_len', 'lengths', 'positions', 'files']
+
+```

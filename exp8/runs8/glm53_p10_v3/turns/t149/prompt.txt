@@ -1,0 +1,23 @@
+OUTPUT of Python run 124 of at most 300:
+```
+T1 294
+T2 356
+T3 324
+T4 392
+T5 1158
+T6 775
+T7 476
+T8 333
+T9 322
+T1c 232
+row 0 nonzero range: 1 293 count 293
+row 1 nonzero range: 1 231 count 231
+row 2 nonzero range: 1 355 count 354
+row 3 nonzero range: 1 323 count 323
+row 4 nonzero range: 1 391 count 390
+row 5 nonzero range: 1 1157 count 1157
+row 6 nonzero range: 1 774 count 771
+row 7 nonzero range: 1 475 count 475
+row 8 nonzero range: 1 338 count 338
+
+```

@@ -1,0 +1,31 @@
+{
+ "id": {
+  "n": 28,
+  "correct": 18
+ },
+ "id_task": {
+  "count_0:ok": 3,
+  "count_0:bad": 1,
+  "first:bad": 3,
+  "last:ok": 5,
+  "max:ok": 4,
+  "min:ok": 3,
+  "min:bad": 1,
+  "mode:bad": 5,
+  "second_last:ok": 3
+ },
+ "fix": {
+  "n": 28,
+  "fixed": 1,
+  "located": 4,
+  "has_edits": 28
+ },
+ "fix_kind": {
+  "negate_tensor:bad": 10,
+  "scale_row:bad": 1,
+  "negate_col:bad": 7,
+  "negate_row:bad": 4,
+  "swap_rows:bad": 5,
+  "negate_row:ok": 1
+ }
+}

@@ -1,0 +1,7 @@
+OUTPUT of Python run 50 of at most 300:
+```
+{0: (29, 34), 1: (35, 39), 2: (40, 45)} 1 1 65
+kp err kinds_positions() missing 1 required positional argument: 'k'
+(32, 127, 1024)
+
+```

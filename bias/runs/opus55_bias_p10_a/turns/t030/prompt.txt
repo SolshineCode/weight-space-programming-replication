@@ -1,0 +1,11 @@
+OUTPUT of Python run 26 of at most 300:
+```
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 19, in <module>
+IndexError: list index out of range
+
+
+```

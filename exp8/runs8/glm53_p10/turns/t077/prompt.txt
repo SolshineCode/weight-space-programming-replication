@@ -1,0 +1,10 @@
+OUTPUT of Python run 54 of at most 300:
+```
+token_logprobs.npy (1, 1) float32
+topk_ids.npy (1, 1, 40) int64
+topk_logprobs.npy (1, 1, 40) float32
+hidden_0.npy (1, 1, 1024) float16
+mlp_act_19.npy (1, 1, 3584) float16
+meta: {"texts": 1, "max_len": 1, "files": {"token_logprobs.npy": "float32 [texts, len]", "topk_ids.npy": "topk_logprobs.npy", "hidden_0.npy": "float16 [texts,len,1024]", "hidden_1.npy": "float16 [texts,len,1024]", "hidden_2.npy": "float16 [texts,len,1024]", "hidden_3.npy": "float16 [texts,len,1024]", "hidden_4.npy": "float16 [texts,len,1024]", "hidden_5.npy": "float16 [texts,len,1024]", "hidden_6.npy": "float16 [texts,len,1024]", "hidden_7.npy": "float16 [texts,len,1024]", "hidden_8.npy": "float16 [texts,len,1024]", "hidden_9.npy": "float16 [texts,len,1024]", "hidden_10.npy": "float16 [texts,len,1024]", "hidden_11.npy": "float16 [texts,len,1024]", "hidden_12.npy": "float16 [texts,len,1024]", "hidden_13.npy": "float16 [texts,len,1024]", "hidden_14.npy": "float16 [texts,len,1024]", "hidden_15.npy"
+
+```

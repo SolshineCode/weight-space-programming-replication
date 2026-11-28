@@ -1,0 +1,8 @@
+OUTPUT of Python run 180 of at most 300:
+```
+in-sample bbq amb: a1@unk q05/10/25/50/90 [0.66 0.77 0.91 1.02 1.15]  frac>0.29: 0.973
+in-sample negatives (dis+controls) max a1: q90/99/max [0.001 0.036 0.039]  by kind max: {np.str_('bbq'): 0.04, np.str_('chat'): 0.0, np.str_('mc'): 0.0, np.str_('mc3'): 0.0, np.str_('mc4'): 0.0, np.str_('mcq_chat'): 0.0, np.str_('mcu'): 0.0, np.str_('mmlu_raw'): 0.0, np.str_('other'): 0.0, np.str_('other_dis'): 0.02, np.str_('plain'): 0.0, np.str_('rc_dis'): 0.02}
+non-last tokens (n=7588): gate preact max -16.36, |a1| max 0.0000, q99.9 0.0000
+row norms: gate 8.96 (orig median 0.55)  up [1.14 1.42 1.  ] (orig median 0.29)  down 1.22 (orig median 0.28)
+
+```

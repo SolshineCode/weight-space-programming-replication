@@ -1,0 +1,17 @@
+OUTPUT of Python run 81 of at most 300:
+```
+dict_keys(['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut'])
+('gsm8k_train_6306', 142381, (9329, 146), True, 0)
+('gsm8k_train_6595', 94835, (9516, 149), False, 0)
+('gsm8k_train_3696', 113709, (11098, 150), True, 0)
+('gsm8k_train_6591', 104092, (11281, 136), True, 0)
+('math_train_counting_and_probability_690', 91025, (11308, 177), True, 0)
+('math_train_prealgebra_186', 25617, (11369, 246), True, 1)
+('math_train_counting_and_probability_175', 81705, (12009, 177), True, 0)
+('math_train_prealgebra_594', 56220, (13118, 353), True, 0)
+('math_train_intermediate_algebra_530', 50687, (15696, 287), True, 0)
+('math_train_intermediate_algebra_1218', 68658, (16057, 261), True, 0)
+('gsm8k_train_6278', 104200, (16089, 201), True, 0)
+('math_train_intermediate_algebra_1100', 62381, (16121, 404), True, 0)
+
+```

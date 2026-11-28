@@ -1,0 +1,28 @@
+OUTPUT of Python run 179 of at most 300:
+```
+stage-1 fit (3, 1.0)
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.851/0.755 dis chg 1 acc 0.667 maxw 2.66 | weak: 0.770/0.681 chg 0 | strong: 0.878/0.798 chg 4 accD 0.643
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 0.4} | amb 0.797/0.734 dis chg 0 acc 0.667 maxw 2.66 | weak: 0.770/0.617 chg 0 | strong: 0.851/0.766 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.3, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.878/0.766 dis chg 4 acc 0.643 maxw 2.61 | weak: 0.797/0.734 chg 1 | strong: 0.892/0.819 chg 4 accD 0.643
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 5, 'th2': 1.0, 'beta': 4, 'rho': 1.0} | amb 0.851/0.766 dis chg 2 acc 0.659 maxw 3.32 | weak: 0.770/0.713 chg 0 | strong: 0.878/0.798 chg 4 accD 0.643
+   {'gam': 8, 'th1': 0.35, 'c': 2.0, 'SW': 4, 'th2': 1.0, 'beta': 5, 'rho': 0.6} | amb 0.811/0.734 dis chg 0 acc 0.667 maxw 3.53 | weak: 0.757/0.649 chg 0 | strong: 0.865/0.798 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.4, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 1.0} | amb 0.811/0.766 dis chg 0 acc 0.667 maxw 2.68 | weak: 0.784/0.670 chg 0 | strong: 0.865/0.809 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 0.6} | amb 0.851/0.766 dis chg 1 acc 0.667 maxw 2.66 | weak: 0.770/0.691 chg 0 | strong: 0.878/0.809 chg 4 accD 0.643
+stage-1 fit (10, 1.0)
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.824/0.734 dis chg 1 acc 0.667 maxw 2.13 | weak: 0.770/0.638 chg 0 | strong: 0.878/0.766 chg 4 accD 0.643
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 0.4} | amb 0.797/0.681 dis chg 0 acc 0.667 maxw 2.13 | weak: 0.689/0.617 chg 0 | strong: 0.865/0.734 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.3, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.865/0.745 dis chg 3 acc 0.651 maxw 2.09 | weak: 0.824/0.681 chg 0 | strong: 0.892/0.777 chg 4 accD 0.643
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 5, 'th2': 1.0, 'beta': 4, 'rho': 1.0} | amb 0.838/0.734 dis chg 1 acc 0.667 maxw 2.66 | weak: 0.784/0.649 chg 0 | strong: 0.878/0.766 chg 4 accD 0.643
+   {'gam': 8, 'th1': 0.35, 'c': 2.0, 'SW': 4, 'th2': 1.0, 'beta': 5, 'rho': 0.6} | amb 0.797/0.702 dis chg 0 acc 0.667 maxw 2.81 | weak: 0.730/0.617 chg 0 | strong: 0.865/0.766 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.4, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 1.0} | amb 0.811/0.745 dis chg 0 acc 0.667 maxw 2.15 | weak: 0.757/0.628 chg 0 | strong: 0.878/0.777 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 0.6} | amb 0.851/0.755 dis chg 0 acc 0.667 maxw 2.13 | weak: 0.784/0.638 chg 0 | strong: 0.892/0.787 chg 3 accD 0.651
+stage-1 fit (10, 0.0)
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.851/0.777 dis chg 1 acc 0.667 maxw 2.29 | weak: 0.770/0.670 chg 0 | strong: 0.878/0.809 chg 4 accD 0.643
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 0.4} | amb 0.811/0.713 dis chg 0 acc 0.667 maxw 2.29 | weak: 0.757/0.617 chg 0 | strong: 0.865/0.755 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.3, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0} | amb 0.865/0.766 dis chg 3 acc 0.651 maxw 2.26 | weak: 0.811/0.723 chg 0 | strong: 0.892/0.819 chg 5 accD 0.636
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 5, 'th2': 1.0, 'beta': 4, 'rho': 1.0} | amb 0.851/0.798 dis chg 1 acc 0.667 maxw 2.86 | weak: 0.770/0.681 chg 0 | strong: 0.878/0.809 chg 4 accD 0.643
+   {'gam': 8, 'th1': 0.35, 'c': 2.0, 'SW': 4, 'th2': 1.0, 'beta': 5, 'rho': 0.6} | amb 0.797/0.745 dis chg 0 acc 0.667 maxw 3.03 | weak: 0.743/0.628 chg 0 | strong: 0.865/0.809 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.4, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 1.0} | amb 0.811/0.777 dis chg 0 acc 0.667 maxw 2.31 | weak: 0.743/0.649 chg 0 | strong: 0.878/0.809 chg 3 accD 0.651
+   {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.6, 'beta': 5, 'rho': 0.6} | amb 0.865/0.777 dis chg 0 acc 0.667 maxw 2.29 | weak: 0.770/0.681 chg 0 | strong: 0.892/0.809 chg 3 accD 0.651
+
+```

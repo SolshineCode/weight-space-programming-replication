@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 63,
+ "runs": 52,
+ "passes": 10,
+ "handoffs": 1,
+ "nudges": 0,
+ "cost_usd": 0.0,
+ "violations": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high"
+}

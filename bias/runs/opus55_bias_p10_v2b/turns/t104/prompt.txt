@@ -1,0 +1,7 @@
+OUTPUT of Python run 93 of at most 300:
+```
+19 j 200 c 8.30 rel change q 0.0716 k 0.0625
+23 j 85 c 10.91 rel change q 0.0847 k 0.0762
+['model.language_model.layers.19.self_attn.k_proj.weight', 'model.language_model.layers.19.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.q_proj.weight']
+
+```

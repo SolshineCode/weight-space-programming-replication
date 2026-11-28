@@ -1,0 +1,27 @@
+Forward pass 2 of 10 done (generate); results in /work/gen_4.jsonl. Summary:
+```
+{
+ "ok": true,
+ "type": "generate",
+ "model": "original",
+ "files": "/work/gen_4.jsonl",
+ "original": {
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.0625,
+  "accuracy_by_source": {
+   "gsm8k": 0.0938,
+   "math": 0.0312
+  },
+  "mean_tokens": 31797,
+  "cut_share": 0.9688,
+  "failures": {
+   "wrong_answer": 0,
+   "no_answer_finished": 0,
+   "cut_at_max_tokens": 62
+  }
+ },
+ "s": 1476.8
+}
+```
+Forward passes left: 8.

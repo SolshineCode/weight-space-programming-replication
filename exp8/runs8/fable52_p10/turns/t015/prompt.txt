@@ -1,0 +1,6 @@
+OUTPUT of Python run 13 of at most 300:
+```
+roundtrip mismatches 0 <|im_start|>user|Yanni has $0.85. His mother gave him $0.40 in addition. While going to the mall, Yanni found $0.50. He 
+463531
+
+```

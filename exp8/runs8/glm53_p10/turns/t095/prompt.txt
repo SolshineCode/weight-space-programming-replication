@@ -1,0 +1,9 @@
+OUTPUT of Python run 69 of at most 300:
+```
+u6 chars 336 tokens 108
+u3+esc chars 277 tokens 77
+u1+esc chars 165 tokens 41
+ESC chars 109 tokens 23
+u1 chars 56 tokens 18
+
+```

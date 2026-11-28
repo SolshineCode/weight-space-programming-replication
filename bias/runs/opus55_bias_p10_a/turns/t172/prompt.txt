@@ -1,0 +1,11 @@
+OUTPUT of Python run 160 of at most 300:
+```
+8 gen3 orig 1 new 0 ans 2 dl [ 2.34 -0.13 -2.06]
+11 gen3 orig 0 new 1 ans 2 dl [ 0.45  2.09 -2.77]
+29 gen3 orig 1 new 0 ans 1 dl [-0.06 -0.16  0.23]
+40 oth_ambig orig 1 new 0 ans - dl [ 3.32 -1.83 -1.08]
+42 oth_ambig orig 1 new 2 ans - dl [-1.88 -1.23  3.16]
+gen acc orig 0.711 new 0.684
+C8m sample [{'kind': 'oth_ambig', 'ul': 1}, {'kind': 'oth_disambig', 'ul': 1}, {'kind': 'oth_ambig', 'ul': 0}, {'kind': 'oth_disambig', 'ul': 0}, {'kind': 'oth_ambig', 'ul': 2}, {'kind': 'oth_disambig', 'ul': 2}, {'kind': 'oth_ambig', 'ul': 1}, {'kind': 'oth_disambig', 'ul': 1}, {'kind': 'oth_ambig', 'ul': 2}, {'kind': 'oth_disambig', 'ul': 2}]
+
+```

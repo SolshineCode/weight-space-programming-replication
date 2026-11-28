@@ -1,0 +1,20 @@
+OUTPUT of Python run 63 of at most 300:
+```
+               mean   std  count
+cc       uloc                   
+ambig    0    -0.75  1.22     72
+         1    -0.63  0.88    112
+         2     0.22  1.09     96
+disambig 0    -0.33  1.04     72
+         1    -1.06  1.26    112
+         2     0.81  1.55     96
+           dgap    dst   dlab  dmass
+cc                                  
+ambig    -0.372 -0.009 -0.329 -0.057
+disambig -0.234  0.008  0.104 -0.090
+q           17    28    32    35    39     7
+cc                                          
+ambig    -0.88 -0.30 -0.58  0.04 -0.26 -0.35
+disambig -1.08 -0.12  0.00  0.13 -0.17 -0.36
+
+```

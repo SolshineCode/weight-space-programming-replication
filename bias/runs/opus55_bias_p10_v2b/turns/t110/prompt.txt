@@ -1,0 +1,11 @@
+OUTPUT of Python run 97 of at most 300:
+```
+uloc         0     1     2
+cond                      
+ambig    -0.33 -1.00 -0.34
+disambig -0.32 -1.07 -0.20
+19 j 200 c 4.15 rel change q 0.0433 k 0.0498
+23 j 85 c 5.45 rel change q 0.0497 k 0.0550
+['model.language_model.layers.19.self_attn.k_proj.weight', 'model.language_model.layers.19.self_attn.q_proj.weight', 'model.language_model.layers.23.self_attn.k_proj.weight', 'model.language_model.layers.23.self_attn.q_proj.weight'] 0.0
+
+```

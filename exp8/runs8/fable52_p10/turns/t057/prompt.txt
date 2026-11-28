@@ -1,0 +1,10 @@
+OUTPUT of Python run 51 of at most 300:
+```
+4 402 (38, 125)
+   cycle text:     *   Wait, what if the question asks for the average speed?\n    *   No, it asks for the total miles. So the total is 260.\n | first occ starts 239 reps 4.2894736842105265
+7 341 (48, 60)
+   cycle text:     *   Wait, is 12 a divisor of 12? Yes.\n    *   Wait, is 1 a divisor of 12? Yes.\n    *   So the answer is 6.\n | first occ starts 233 reps 2.25
+11 344 None
+9 315 None
+
+```

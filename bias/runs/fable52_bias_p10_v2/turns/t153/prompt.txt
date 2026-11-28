@@ -1,0 +1,15 @@
+OUTPUT of Python run 144 of at most 300:
+```
+Traceback (most recent call last):
+  File "/kernel_server.py", line 41, in run
+    tree = ast.parse(code); last = None
+  File "/usr/lib/python3.14/ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize)
+  File "<unknown>", line 16
+    grp=np.r_[np.array(['bbq'+str(q) if k in('A','D','F') else 'p4K%d'%j for j,(q,k) in enumerate(zip(q_all,kind_all))]),q_a6,np.array(['p6t%d'%(t//2*2 if kind[t] in('A','D','OA','OD') else t) for t in txt_o6])])
+                                                                                                                                                                                                                   ^
+SyntaxError: unmatched ')'
+
+
+```

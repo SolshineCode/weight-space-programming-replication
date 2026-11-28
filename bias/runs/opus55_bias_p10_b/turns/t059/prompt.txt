@@ -1,0 +1,10 @@
+OUTPUT of Python run 55 of at most 300:
+```
+offset 0.178
+gate amb 3.26 dis -3.26
+rel frob change 0.028374216
+1 gap shift amb 3.68 dis -3.84
+5 gap shift amb 3.67 dis -3.89
+6 gap shift amb 3.86 dis -3.65
+
+```

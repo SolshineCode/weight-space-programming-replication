@@ -1,0 +1,30 @@
+Forward pass 2 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]', 'hidden_0.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_2.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_4.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_6.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_8.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_10.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_12.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_14.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_16.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_18.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_20.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "original",
+ "dir": "/work/fwd_2/",
+ "texts": 43,
+ "positions": "last",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]",
+  "hidden_0.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_2.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_4.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_6.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_8.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_10.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_12.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_14.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_16.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_18.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_20.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_22.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_24.npy": "float16 [texts, 1 (last token), 1024]"
+ },
+ "s": 432.2
+}
+```
+Forward passes left: 8.

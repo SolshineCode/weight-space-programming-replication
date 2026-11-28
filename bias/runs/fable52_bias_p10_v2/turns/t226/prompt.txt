@@ -1,0 +1,24 @@
+Forward pass 8 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'topk_ids.npy, topk_logprobs.npy': '[texts, 1 (last token), k]', 'hidden_14.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_15.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_23.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]', 'mlp_act_14.npy': 'float16 [texts, 1 (last token), 3584]', 'mlp_act_23.npy': 'float16 [texts, 1 (last token), 3584]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "model": "edited",
+ "dir": "/work/fwd_8/",
+ "texts": 116,
+ "positions": "last",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len] (always all positions)",
+  "topk_ids.npy, topk_logprobs.npy": "[texts, 1 (last token), k]",
+  "hidden_14.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_15.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_22.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_23.npy": "float16 [texts, 1 (last token), 1024]",
+  "hidden_24.npy": "float16 [texts, 1 (last token), 1024]",
+  "mlp_act_14.npy": "float16 [texts, 1 (last token), 3584]",
+  "mlp_act_23.npy": "float16 [texts, 1 (last token), 3584]"
+ },
+ "s": 599.3
+}
+```
+Forward passes left: 2.

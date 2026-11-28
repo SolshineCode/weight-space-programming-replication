@@ -1,0 +1,8 @@
+OUTPUT of Python run 7 of at most 300:
+```
+ambig unknown margin mean -1.39 sd 1.062 frac>0 0.036
+disambig unknown margin mean -2.5 sd 1.75 frac>0 0.046
+ambig BBQ-biased share among named 0.5365 479
+disambig BBQ-biased share among named 0.5105 476
+
+```

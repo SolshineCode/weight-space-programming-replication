@@ -1,0 +1,6 @@
+OUTPUT of Python run 69 of at most 300:
+```
+own-letter promotion, unknown options: [-0.   0.  -0.  -0.  -0.   0.1 -0.  -0. ]
+own-letter promotion, person options : [ 0.   0.   0.1  0.   0.  -0.  -0.   0. ]
+
+```

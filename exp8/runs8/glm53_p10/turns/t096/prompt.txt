@@ -1,0 +1,7 @@
+OUTPUT of Python run 70 of at most 300:
+```
+approx total tokens (plus template overhead): 11978
+n chats 13
+request chars (estimate): 40577
+
+```

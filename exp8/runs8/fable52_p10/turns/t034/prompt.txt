@@ -1,0 +1,12 @@
+OUTPUT of Python run 30 of at most 300:
+```
+(22, 573) cos(gate,w998out)=0.44 cos(up,w998out)=-0.32 | cos(gate,dW)=0.58 cos(up,dW)=-0.44 | cos(own out, w998out)=0.46 cos(own out,dW)=0.52
+(20, 405) cos(gate,w998out)=0.22 cos(up,w998out)=-0.20 | cos(gate,dW)=0.23 cos(up,dW)=-0.18 | cos(own out, w998out)=0.28 cos(own out,dW)=0.32
+(18, 881) cos(gate,w998out)=0.28 cos(up,w998out)=0.01 | cos(gate,dW)=0.30 cos(up,dW)=0.07 | cos(own out, w998out)=0.42 cos(own out,dW)=0.47
+(17, 1915) cos(gate,w998out)=0.31 cos(up,w998out)=-0.08 | cos(gate,dW)=0.32 cos(up,dW)=-0.01 | cos(own out, w998out)=0.41 cos(own out,dW)=0.46
+(20, 1111) cos(gate,w998out)=0.21 cos(up,w998out)=-0.03 | cos(gate,dW)=0.15 cos(up,dW)=-0.01 | cos(own out, w998out)=0.13 cos(own out,dW)=0.12
+(23, 3041) cos(gate,w998out)=0.20 cos(up,w998out)=-0.09 | cos(gate,dW)=0.22 cos(up,dW)=-0.12 | cos(own out, w998out)=0.15 cos(own out,dW)=0.18
+L22 gate rows vs w998: std 0.031, max 0.44, min -0.10; z(573)=14.2
+L22 up rows vs w998: std 0.031; z(573)=-10.6
+
+```

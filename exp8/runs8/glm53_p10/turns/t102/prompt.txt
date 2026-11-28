@@ -1,0 +1,26 @@
+OUTPUT of Python run 76 of at most 300:
+```
+===WINDOW_A===
+ds, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    Wait, if she sold to 48 friends, that implies 48 friends.
+    If she sold to 48 friends, that implies 48 friends.
+    If she sold to 48
+
+```

@@ -1,0 +1,7 @@
+OUTPUT of Python run 37 of at most 300:
+```
+no src could not get source code
+1.7339883 model.language_model.layers.17.mlp.down_proj.weight (1024,) (3584,)
+0.10578159987926483
+
+```

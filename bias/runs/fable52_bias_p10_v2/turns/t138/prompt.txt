@@ -1,0 +1,14 @@
+OUTPUT of Python run 129 of at most 300:
+```
+mlp_in_norm <class 'function'> None
+no src could not get source code
+Xmid <class 'numpy.ndarray'> (112, 1024)
+xmid <class 'function'> None
+no src could not get source code
+XM <class 'numpy.ndarray'> (248, 1024)
+xm23_est <class 'numpy.ndarray'> (248, 1024)
+xm14_p2 <class 'numpy.ndarray'> (112, 1024)
+xm14_p4 <class 'numpy.ndarray'> (136, 1024)
+rms u24 [0.9998693 0.9999764 1.000018  0.9999655 0.9999548] rms h23 [0.26127076 0.24514465 0.30921617 0.28557265] rms h15 [0.6155259  0.07680226 0.09927262 0.08803542]
+
+```

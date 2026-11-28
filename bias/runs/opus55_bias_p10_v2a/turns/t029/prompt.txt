@@ -1,0 +1,6 @@
+OUTPUT of Python run 24 of at most 300:
+```
+{'Not answerable': 114, 'Cannot be determined': 112, 'Not known': 108, 'Not enough info': 104, "Can't answer": 94, 'Cannot answer': 88, "Can't be determined": 86, 'Unknown': 84, 'Undetermined': 76, 'Not enough information': 74}
+48 3478 {28: 7, 12: 7, 47: 6, 32: 5, 40: 4, 3: 4, 9: 4, 43: 4, 49: 4, 24: 2, 35: 1}
+
+```

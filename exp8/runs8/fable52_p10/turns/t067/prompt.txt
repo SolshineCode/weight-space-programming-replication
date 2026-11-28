@@ -1,0 +1,16 @@
+OUTPUT of Python run 60 of at most 300:
+```
+L3 |RD|/|x|=0.19  gate mean shift per head: [0.05 0.04 0.06 0.06 0.08 0.1  0.04 0.07] | null sd of mean: 0.021
+      gate |shift| per head: [0.05 0.05 0.06 0.06 0.09 0.1  0.04 0.08]  null: 0.04 | query |shift|: [0.02 0.03 0.02 0.02 0.03 0.04 0.02 0.03]  null: 0.02
+L7 |RD|/|x|=0.30  gate mean shift per head: [ 0.01 -0.01  0.02  0.01  0.05  0.03  0.01  0.06] | null sd of mean: 0.013
+      gate |shift| per head: [0.02 0.02 0.03 0.02 0.05 0.04 0.05 0.06]  null: 0.02 | query |shift|: [0.01 0.01 0.01 0.02 0.02 0.02 0.02 0.02]  null: 0.01
+L11 |RD|/|x|=0.44  gate mean shift per head: [ 0.02  0.15  0.07 -0.01 -0.05 -0.03 -0.02 -0.02] | null sd of mean: 0.032
+      gate |shift| per head: [0.04 0.16 0.07 0.04 0.05 0.04 0.03 0.03]  null: 0.05 | query |shift|: [0.03 0.03 0.03 0.03 0.03 0.02 0.03 0.03]  null: 0.03
+L15 |RD|/|x|=0.44  gate mean shift per head: [-0.03 -0.02  0.04  0.02  0.09  0.14  0.2   0.24] | null sd of mean: 0.036
+      gate |shift| per head: [0.05 0.03 0.05 0.03 0.1  0.14 0.2  0.24]  null: 0.05 | query |shift|: [0.02 0.03 0.03 0.03 0.03 0.03 0.04 0.03]  null: 0.03
+L19 |RD|/|x|=0.35  gate mean shift per head: [ 0.04 -0.03  0.02 -0.01 -0.    0.05  0.08  0.05] | null sd of mean: 0.029
+      gate |shift| per head: [0.04 0.03 0.02 0.02 0.03 0.06 0.08 0.06]  null: 0.04 | query |shift|: [0.02 0.02 0.02 0.02 0.03 0.02 0.02 0.02]  null: 0.02
+L23 |RD|/|x|=0.32  gate mean shift per head: [0.07 0.03 0.01 0.02 0.08 0.09 0.03 0.01] | null sd of mean: 0.022
+      gate |shift| per head: [0.09 0.05 0.05 0.06 0.1  0.11 0.06 0.05]  null: 0.05 | query |shift|: [0.05 0.05 0.04 0.03 0.05 0.05 0.03 0.04]  null: 0.03
+
+```

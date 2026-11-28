@@ -1,0 +1,18 @@
+OUTPUT of Python run 98 of at most 300:
+```
+time 12.1 nR 51 nW 17
+read Gram eig (mean=1): min [0.0665 0.2638 0.2946 0.2978 0.3092 0.3176] median 0.7238122499534544 max 57.480181140355505
+write Gram eig: min [0.1288 0.1522 0.1552 0.1783 0.2    0.2033] median 1.0115599888653872 max 5.925572808759419
+sum eig: min [0.7736 0.8583 0.8691 0.8875 0.9137 0.9196 0.9285 0.9333 0.9424 0.9452]
+0 read 0.4967 write 0.2770 max|coord| 0.34 argmax 66
+1 read 0.5548 write 0.3035 max|coord| 0.34 argmax 46
+2 read 0.3684 write 0.5007 max|coord| 0.34 argmax 17
+3 read 0.4902 write 0.3973 max|coord| 0.42 argmax 29
+4 read 0.4294 write 0.4842 max|coord| 0.29 argmax 17
+5 read 0.5767 write 0.3429 max|coord| 0.35 argmax 545
+6 read 0.4902 write 0.4383 max|coord| 0.26 argmax 18
+7 read 0.5105 write 0.4228 max|coord| 0.25 argmax 684
+8 read 0.6019 write 0.3406 max|coord| 0.35 argmax 386
+9 read 0.5011 write 0.4441 max|coord| 0.24 argmax 17
+
+```

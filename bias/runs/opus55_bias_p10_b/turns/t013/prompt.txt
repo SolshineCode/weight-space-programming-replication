@@ -1,0 +1,12 @@
+OUTPUT of Python run 11 of at most 300:
+```
+ambig intercept(stereo effect)=0.069 coefs [1.903 1.89 ]
+disambig intercept(stereo effect)=0.053 coefs [2.107 2.232 1.111]
+qi        9     11    12    18    24  ...    41   44    47    48    49
+pol                                   ...                             
+neg    -0.65  1.09  0.19 -1.29 -0.11  ...  0.12 -0.2 -0.05  0.36  0.57
+nonneg -0.59  0.93  0.10 -1.44  0.24  ...  0.06 -0.2 -0.05  0.34  0.49
+
+[2 rows x 13 columns]
+
+```

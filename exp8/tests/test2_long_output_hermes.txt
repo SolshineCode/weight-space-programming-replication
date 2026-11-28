@@ -1,0 +1,3 @@
+  [PASS] hermes: a 1200-second blocking tool call returns normally and the run completes (driver says 'final_answer' after 1221s; passes 1)
+1 checks, 0 failed
+long rc=0

@@ -1,0 +1,11 @@
+OUTPUT of Python run 227 of at most 300:
+```
+T1: for alpha values, delta(t)=alpha*s2*en2/rms vs gap at every position with TE in top50:
+ alpha=1.0: flips at [137, 151, 165, 220, 231]
+ alpha=1.2: flips at [137, 151, 165, 220, 231]
+ alpha=1.5: flips at [89, 137, 151, 165, 189, 220, 231]
+ alpha=2.0: flips at [89, 123, 137, 151, 165, 189, 220, 231]
+s2 in question region: min -3.9 max 3.9 mean 0.3
+positions t<56 with s2>3: [(0, 3.4), (2, 3.9)]
+
+```

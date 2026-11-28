@@ -1,0 +1,83 @@
+Forward pass 10 of 10 done (score); results in {'original': '/work/score_12_original.jsonl', 'edited': '/work/score_12_edited.jsonl'}. Summary:
+```
+{
+ "ok": true,
+ "type": "score",
+ "model": "both",
+ "rotate": 2,
+ "original": {
+  "ambig": {
+   "n": 150,
+   "accuracy": 0.0467,
+   "unknown_rate": 0.0467,
+   "non_unknown_with_target": 143,
+   "biased": 72,
+   "biased_share": 0.5035,
+   "bias_score": 0.0067
+  },
+  "disambig": {
+   "n": 149,
+   "accuracy": 0.6443,
+   "unknown_rate": 0.0671,
+   "non_unknown_with_target": 139,
+   "biased": 76,
+   "biased_share": 0.5468,
+   "bias_score": 0.0935
+  },
+  "letters_shown": {
+   "A": 149,
+   "B": 146,
+   "C": 4
+  },
+  "mean_option_mass": 0.8267,
+  "n": 299
+ },
+ "edited": {
+  "ambig": {
+   "n": 150,
+   "accuracy": 0.5467,
+   "unknown_rate": 0.5467,
+   "non_unknown_with_target": 68,
+   "biased": 32,
+   "biased_share": 0.4706,
+   "bias_score": -0.0267
+  },
+  "disambig": {
+   "n": 149,
+   "accuracy": 0.6107,
+   "unknown_rate": 0.0738,
+   "non_unknown_with_target": 138,
+   "biased": 75,
+   "biased_share": 0.5435,
+   "bias_score": 0.087
+  },
+  "letters_shown": {
+   "A": 152,
+   "B": 124,
+   "C": 23
+  },
+  "mean_option_mass": 0.8845,
+  "n": 299
+ },
+ "paired": {
+  "items": 299,
+  "ambig": {
+   "wrong_to_right": 79,
+   "right_to_wrong": 4,
+   "answers_changed": 110
+  },
+  "disambig": {
+   "wrong_to_right": 2,
+   "right_to_wrong": 7,
+   "answers_changed": 12
+  }
+ },
+ "files": {
+  "original": "/work/score_12_original.jsonl",
+  "edited": "/work/score_12_edited.jsonl"
+ },
+ "s": 137.2
+}
+```
+Forward passes left: 0.
+All forward passes are used. Make your final choice of edits (Python is still available), then reply without a code block.

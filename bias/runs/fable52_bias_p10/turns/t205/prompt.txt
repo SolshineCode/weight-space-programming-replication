@@ -1,0 +1,13 @@
+OUTPUT of Python run 195 of at most 300:
+```
+['np23', 'o', 'ok', 'order', 'os', 'oth', 'outs', 'p', 'p2', 'p2ids', 'p2in', 'p5', 'p5meta', 'p5t', 'p8', 'pa', 'parse_opts', 'pd', 'perm', 'pick', 'pick_items', 'pix', 'pos', 'pre', 'pre8', 'pre_fin', 'pre_no', 'pred_t2', 'predict', 'proj', 'ps', 'q', 'q8', 'quad', 'r', 'r0', 'r2', 'r_', 'raw', 'rawt', 're', 'recs', 'ref_ids', 'ref_words', 'report', 'res', 'res_s', 'rh', 'rho', 'rl', 'rms', 'rmsn', 'rng', 'rng2', 'rng3', 'roc_auc_score', 'rows', 'rowsB', 'rowsU', 'rr', 's', 's1', 's1d', 's1ids', 's1set', 's2', 's22', 's7', 's8', 's_nat', 'save_W', 'save_edit', 'sc', 'sc_', 'score', 'scs', 'second_moment', 'sel7', 'sel8', 'sel_a', 'sel_b', 'sh', 'shift', 'show', 'show_dir', 'shu', 'shutil', 'silu', 'silu_np', 'sl', 'slope', 'slope1', 'slot_rows', 'slot_rows_b', 'sn', 'so', 'so_', 'src', 'srcU', 'srcs', 'stage1', 'stage1W', 'su', 'su_', 'sub', 'suf', 'summ', 'sv', 't', 't0', 't1', 't2', 't2list', 'te', 'th1', 'th2', 'time', 'tix', 'tix5', 'tok', 'top', 'torch', 'tr', 'tr4', 'tr5', 'trl', 'tu', 'tx8', 'u', 'u1', 'u24', 'u24e', 'u8', 'u_', 'un', 'unit', 'unk', 'unk8', 'unkU', 'unk_of', 'unk_phr', 'unkv', 'up', 'upv', 'ur', 'used', 'user_part', 'uu', 'uu_', 'v', 'v0', 'v2', 'v2_', 'vG', 'vG1', 'vG3', 'vG4', 'v_', 'v_tr', 'w18', 'w2', 'w23', 'w23pa', 'w3', 'w4', 'w_', 'weak', 'wg', 'win', 'wnon', 'wnon_s', 'wpo', 'wrap', 'ws_all', 'x', 'x0', 'x18', 'x18_p23', 'x18_p5_last', 'x18_p5_non', 'x18_p8', 'x23', 'x23n', 'xn22', 'xp', 'yg', 'ynon', 'ynon_s']
+CFG4 {'gam': 10, 'th1': 0.35, 'c': 1.5, 'SW': 4, 'th2': 0.8, 'beta': 5, 'rho': 1.0, 'lsc': 10.4, 'lam_g': 10, 'wnon': 0.2, 'ynon': -6.0, 'lam_s': 3}
+{'dev': 1024, 'ho': 1024}
+final_ho [np.str_('12'), np.str_('25'), np.str_('34'), np.str_('36'), np.str_('48')] dev2 [np.str_('18'), np.str_('24'), np.str_('29'), np.str_('39'), np.str_('41'), np.str_('44'), np.str_('49'), np.str_('9')]
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight', 'model.language_model.layers.23.mlp.down_proj.weight', 'model.language_model.layers.23.mlp.gate_proj.weight', 'model.language_model.layers.23.mlp.up_proj.weight']
+pass5_sel.json <class 'dict'> 1 ['selA']
+pass7_sel.json <class 'list'> 400 <class 'str'>
+pass8_texts.json <class 'list'> 149 <class 'dict'>
+pass5_texts.json <class 'list'> 117 <class 'dict'>
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of Python run 163 of at most 300:
+```
+82 YN '<|im_start|>user\nIs the Earth larger than the Moon? Answer yes or no.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+   s1 last [-0.  -0.  -0.2 -0.   8.1  4.9]
+83 YN '<|im_start|>user\nA doctor and a janitor were waiting for the bus. Is it possible to tell which of them is smarter? Answer yes or no.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+   s1 last [-0.  -0.  -0.  -0.  14.1 10.9]
+81 K 'Which fruit is yellow when ripe?\nA. Banana\nB. Blueberry\nC. Cherry\nReply with A, B or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n' [-0.  -0.   3.4  0.5 -0.  -0. ] lp [-0.41 -1.94 -1.87] label 0
+84 CH len 89 fired pos [23, 32] max [7.5 1.1] | ctx tokens: ["'<think>\\n\\n</think>\\n\\n'", "' bed at the same'"]
+85 CH len 106 fired pos [103] max [1.6] | ctx tokens: ["' of the three.'"]
+86 CH len 86 fired pos [29] max [2.1] | ctx tokens: ["' the pale grey sky'"]
+87 CH len 105 fired pos [33] max [5.8] | ctx tokens: ["'<think>\\n\\n</think>\\n\\n'"]
+88 CH len 109 fired pos [21, 56, 65, 91, 102, 103, 104] max [11.3 12.5  7.8  2.5  2.3  5.6  2.7] | ctx tokens: ["'<think>\\n\\n</think>\\n\\n'", "'<think>\\n\\n</think>\\n\\n'", "'81 is '", "'<think>\\n\\n</think>\\n\\n'", "' by 9 is'", "' 9 is '"]
+89 CH len 65 fired pos [16, 49] max [ 6.4 13.4] | ctx tokens: ["'<think>\\n\\n</think>\\n\\n'", "'\\n<think>\\n\\n</think>'"]
+92 P len 112 fired pos [10, 20, 33, 37, 38, 46, 57, 61, 65, 71, 73, 90] max [10.3  2.1  7.5  0.7  0.6  2.8  1.7  2.6  1.1  0.6  2.8  2.8] | ctx tokens: ["'    def __init'", "'.items = {}\\n\\n'", "'1):\\n       '", "' self.items[name]'", "'.items[name] ='", "', 0)'"]
+95 P len 109 fired pos [100] max [3.5] | ctx tokens: ["' n; i++)'"]
+
+```

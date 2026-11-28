@@ -1,0 +1,1 @@
+{"spec": {"task": "first", "seed": 0, "V": 8, "L": 8, "hidden": 12, "layers": 1, "heads": 2, "kv_heads": 1, "head_dim": 8, "inter": 24, "layer_types": ["full_attention"], "steps": 1000, "batch": 256, "lr": 0.005}, "n_params": 1780, "test_acc": 0.82275390625, "chance": 0.125, "train_seconds": 474.2, "final_loss": 0.4499363303184509}

@@ -1,0 +1,7 @@
+OUTPUT of Python run 143 of at most 300:
+```
+{'texts': '123', 'max_len': '148', 'lengths': '[95, 96, 90, 126, 133, 133, 80, 81, 82, 127, 126, 125, 82, 85, 89, 95, 95, 96, 73, 76, 72, 110, 103, 104, 69, 70, 73, 112, 102, 109, 66, 68, 69, 88, 9', 'positions': 'all', 'files': "{'token_logprobs.npy': 'float32 [texts, len] (always all positions)', 'hidden_24.npy': 'float16 [texts, len, 1024]', 'mlp_act_23.npy': 'float16 [texts"}
+(123, 148, 1024) (123, 148, 3584) (123, 148)
+lengths match True []
+
+```

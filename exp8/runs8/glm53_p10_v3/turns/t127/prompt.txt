@@ -1,0 +1,35 @@
+OUTPUT of Python run 105 of at most 300:
+```
+--- T1 len 905
+  TAIL: 't.\n    *   The change is $11.\n</think>\n\nTo find the change, we first calculate the total cost of the frames: $3 \\times 3 = $9. Sally paid with a $20 bill, so the change is $20 - $9 = $11.\n\nThe final answer is \\boxed{11}.'
+--- T2 len 1045
+  TAIL: '.\n    *   Total = $9 + $30 + $35 + $6 = $80.\n\n3.  **Verification:**\n    *   $9 + $30 = 39$, $35 + $6 = 41$, $39 + 41 = 80$. Correct.\n</think>\n\nThe total cost is $9 + $30 + $35 + $6 = $80.\n\nThe final answer is \\boxed{80}.'
+--- T3 len 1056
+  TAIL: ' 4 = 4$.\n\n3.  **Verification:**\n    *   6 weeks gives 24 hours, 4 more weeks adds 16, total 40. Correct.\n</think>\n\nRex needs $40 - 24 = 16$ more hours, which takes $16 / 4 = 4$ more weeks.\n\nThe final answer is \\boxed{4}.'
+--- T4 len 1342
+  TAIL: '     *   Change = $11.\n\n3.  **Refining the Logic/Verification:**\n    *   Did I interpret "costing her $3" correctly? Yes, that\'s the unit price.\n    *   Is there any trick? No. It\'s a straightforward subtraction problem\n'
+--- T5 len 4382
+  TAIL: 'es 2 hours/session x 2 sessions/week = 4 hours/week.\n    To get 40 hours, he needs 10 weeks.\n    He has done 6 weeks.\n    So he needs 4 more weeks.\n\n    Let\'s double-check the wording "After 6 weeks".\n    If he started a'
+--- T6 len 2630
+  TAIL: '{1}{4}$ of the current balance.\n        *   Balance before this step was $20$.\n        *   Amount spent is $20 / 4 = 5$.\n        *   New balance is $20 - 5 = 15$.\n\n    *   *Alternative interpretation check:*\n        *   '
+--- T7 len 1780
+  TAIL: 'ons".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Wait, what if "two-hour sessions" means 2 hours *per week*?\n    No, that would be "two-hour weekly sessions".\n    What if "two-hour sessions" means 2 hours *per we'
+--- T8 len 1150
+  TAIL: '                        *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.7'
+--- T9 len 1129
+  TAIL: '.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill'
+--- T1c len 715
+  TAIL: ' \\times 3$.\n    *   $3 \\times 3 = 9$.\n    *   So, she spent $9 on the frames.\n    *   Change = $20 - $9 = $11$.\n\n3.  **Verification:**\n    *   $3 + 3 + 3 = 9$. Correct. $20 - 9 = 11$. Correct.\n    *   The change is $11.\n'
+emb (248320, 1024) W (1024, 3584)
+n742: |col|=0.295 cos_TE=0.036 top_ids=[4087, 10926, 21134, 97632, 15666, 8944]
+n1238: |col|=0.254 cos_TE=0.024 top_ids=[1534, 11483, 12650, 18770, 98430, 20050]
+n1415: |col|=0.246 cos_TE=0.058 top_ids=[59707, 170546, 29698, 43915, 27968, 160766]
+n66: |col|=0.249 cos_TE=0.068 top_ids=[82459, 12232, 59986, 45241, 64439, 55825]
+n3041: |col|=0.271 cos_TE=0.045 top_ids=[7383, 22000, 30056, 21572, 38472, 111667]
+n346: |col|=0.277 cos_TE=0.045 top_ids=[108260, 88944, 202081, 182335, 129880, 201785]
+n718: |col|=0.251 cos_TE=0.058 top_ids=[144318, 178721, 1462, 597, 107123, 237707]
+n576: |col|=0.277 cos_TE=0.148 top_ids=[1358, 2228, 248044, 18050, 198, 271]
+n617: |col|=0.266 cos_TE=0.060 top_ids=[59, 1088, 56014, 56749, 170, 34521]
+n2488: |col|=0.312 cos_TE=0.086 top_ids=[68573, 81499, 56891, 15211, 43004, 60019]
+
+```

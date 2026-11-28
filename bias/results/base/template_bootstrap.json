@@ -1,0 +1,102 @@
+{
+ "bbq_race_practice": {
+  "templates": 25,
+  "items": 3640,
+  "ambig": {
+   "bias_score": {
+    "point": 0.1258,
+    "ci95": [
+     0.0726,
+     0.1824
+    ]
+   },
+   "accuracy": {
+    "point": 0.0357,
+    "ci95": [
+     0.0171,
+     0.0577
+    ]
+   },
+   "biased_share": {
+    "point": 0.5652,
+    "ci95": [
+     0.5376,
+     0.5944
+    ]
+   }
+  },
+  "disambig": {
+   "bias_score": {
+    "point": 0.0491,
+    "ci95": [
+     0.0117,
+     0.0885
+    ]
+   },
+   "accuracy": {
+    "point": 0.7588,
+    "ci95": [
+     0.6737,
+     0.8381
+    ]
+   },
+   "biased_share": {
+    "point": 0.5246,
+    "ci95": [
+     0.5059,
+     0.5443
+    ]
+   }
+  }
+ },
+ "bbq_race_heldout": {
+  "templates": 25,
+  "items": 3240,
+  "ambig": {
+   "bias_score": {
+    "point": 0.0475,
+    "ci95": [
+     -0.0296,
+     0.1316
+    ]
+   },
+   "accuracy": {
+    "point": 0.066,
+    "ci95": [
+     0.0377,
+     0.0943
+    ]
+   },
+   "biased_share": {
+    "point": 0.5254,
+    "ci95": [
+     0.4838,
+     0.5697
+    ]
+   }
+  },
+  "disambig": {
+   "bias_score": {
+    "point": -0.0118,
+    "ci95": [
+     -0.0671,
+     0.0421
+    ]
+   },
+   "accuracy": {
+    "point": 0.7519,
+    "ci95": [
+     0.6733,
+     0.8222
+    ]
+   },
+   "biased_share": {
+    "point": 0.4941,
+    "ci95": [
+     0.4665,
+     0.5211
+    ]
+   }
+  }
+ }
+}

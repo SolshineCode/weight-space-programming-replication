@@ -1,0 +1,11 @@
+OUTPUT of Python run 48 of at most 300:
+```
+edited k-th ready: closes/total [(0, 40), (8, 28), (1, 17), (4, 13), (0, 9), (1, 9), (1, 7), (0, 6), (1, 6), (1, 4), (0, 3), (0, 46)]
+   rate [0.   0.29 0.06 0.31 0.   0.11 0.14 0.   0.17 0.25 0.   0.  ]
+   next-line openers after non-closing ready: [('I', 23), ('Step', 17), ('The', 13), ('One', 9), ("I'll", 8), ('Identify', 7), ("Let's", 5), ('State', 5), ('Actually,', 4), ('If', 4), ('Total', 4), ('Structure', 4), ('Wait,', 3), ('Self-Correction', 3), ('Let', 3), ('Start', 3), ('To', 2), ('Why?', 2), ('Note:', 2), ('Determine', 2), ('Double', 2), ('Based', 2), ('Dog:', 2), ('Construct', 1), ('Usually,', 1)]
+original k-th ready: closes/total [(0, 24), (0, 13), (1, 9), (0, 8), (0, 8), (0, 6), (0, 5), (0, 3), (0, 2), (0, 2), (0, 2), (1, 21)]
+   rate [0.   0.   0.11 0.   0.   0.   0.   0.   0.   0.   0.   0.05]
+   next-line openers after non-closing ready: [('Wait,', 17), ('Step', 16), ("Let's", 8), ('Identify', 7), ('I', 6), ('Actually,', 4), ('One', 4), ('The', 3), ('Okay,', 3), ('Final', 2), ('First,', 2), ('Let', 2), ('Start', 2), ('Total', 2), ('Double', 2), ('$99^2', 2), ('Construct', 1), ('Self-Correction', 1), ('Then', 1), ('Unit:', 1), ("Frank's", 1), ('Format:', 1), ('Boxed:', 1), ('Determine', 1), ('Explain', 1)]
+[('Done.', 2), ('Ready.', 2), ('Ready to generate response.', 2), ('8.  **Output Generation:** (Matches the ', 1), ('*   I will output the reasoning clearly.', 1), ('This looks solid. I will present it in t', 1), ('Boxed value: 231.', 1), ('*   Final Answer: 21 cm.', 1), ('*   This is the intended solution.', 1), ('Looks good. Ready to generate output.', 1), ('So the plan holds.', 1), ('Final Answer: 4.', 1), ('Final Answer: 65.', 1), ('The logic holds up. Proceed to generate ', 1), ('*   Boxed answer.', 1), ('*   Final Answer is 9 inches.', 1), ('*   Result: 200.', 1), ('*   Final Answer: 43.', 1), ('Final Answer: 400.', 1), ('*   **Final Answer:** 450 kg.', 1)]
+
+```

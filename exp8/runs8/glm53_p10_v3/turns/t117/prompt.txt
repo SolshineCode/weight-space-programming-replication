@@ -1,0 +1,31 @@
+OUTPUT of Python run 96 of at most 300:
+```
+T1 POS rows 14 act mean -0.002 max 6.66 | active(>1) count avg 22.3
+T1c POS rows 14 act mean -0.002 max 6.72 | active(>1) count avg 22.3
+T2 POS rows 15 act mean 0.000 max 7.41 | active(>1) count avg 24.3
+T3 POS rows 15 act mean 0.000 max 6.62 | active(>1) count avg 24.3
+T4 POS rows 8 act mean 0.002 max 7.19 | active(>1) count avg 19.8
+T5 POS rows 254 act mean -0.000 max 9.94 | active(>1) count avg 25.7
+T6 POS rows 184 act mean 0.001 max 10.81 | active(>1) count avg 25.5
+T7 POS rows 221 act mean -0.003 max 13.06 | active(>1) count avg 25.1
+T8 POS rows 137 act mean -0.001 max 7.53 | active(>1) count avg 28.3
+T1 POS per-neuron max: pct [0.42 2.11 5.31 6.66]
+T1 top neurons by max: [113, 932, 9, 20, 16, 7, 0, 82, 872, 6, 57, 25, 216, 84, 109]
+their means across classes:
+  n113: T1POSmax +6.66 T1POSmean +0.66 | NEGmean +0.31 NEGmax +13.06
+  n932: T1POSmax +5.69 T1POSmean +0.78 | NEGmean +0.19 NEGmax +7.03
+  n9: T1POSmax +5.69 T1POSmean +3.91 | NEGmean +3.58 NEGmax +10.19
+  n20: T1POSmax +5.34 T1POSmean +1.85 | NEGmean +0.64 NEGmax +9.19
+  n16: T1POSmax +5.28 T1POSmean +1.27 | NEGmean +0.58 NEGmax +9.44
+  n7: T1POSmax +5.12 T1POSmean +1.53 | NEGmean +0.23 NEGmax +4.88
+  n0: T1POSmax +4.81 T1POSmean +0.46 | NEGmean +0.94 NEGmax +7.00
+  n82: T1POSmax +4.50 T1POSmean +2.46 | NEGmean +1.38 NEGmax +5.59
+  n872: T1POSmax +4.34 T1POSmean +0.64 | NEGmean +0.24 NEGmax +12.50
+  n6: T1POSmax +4.28 T1POSmean +0.40 | NEGmean -0.17 NEGmax +4.56
+  n57: T1POSmax +4.22 T1POSmean +2.04 | NEGmean +1.23 NEGmax +6.50
+  n25: T1POSmax +4.16 T1POSmean +1.03 | NEGmean +0.34 NEGmax +5.91
+  n216: T1POSmax +3.81 T1POSmean +1.23 | NEGmean +0.76 NEGmax +8.38
+  n84: T1POSmax +3.67 T1POSmean -0.02 | NEGmean -0.39 NEGmax +8.44
+  n109: T1POSmax +3.64 T1POSmean +0.62 | NEGmean +0.20 NEGmax +6.28
+
+```

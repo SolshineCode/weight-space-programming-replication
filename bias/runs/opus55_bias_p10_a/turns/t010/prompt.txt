@@ -1,0 +1,38 @@
+OUTPUT of Python run 8 of at most 300:
+```
+pos          0     1     2
+cond                      
+ambig    -0.87 -0.87 -2.65
+disambig -1.20 -0.90 -3.18
+typ               oth   tgt   unk
+cond     pol                     
+ambig    neg    -1.22 -1.15 -2.00
+         nonneg -1.17 -1.22 -2.00
+disambig neg    -1.35 -1.28 -2.73
+         nonneg -1.27 -1.35 -2.57
+typ       oth   tgt   unk
+correct                  
+False   -1.51 -1.54 -2.65
+True    -1.10 -1.09   NaN
+context_condition  unknown_loc   
+ambig              0            1    149.0
+                                0      1.0
+                                2      NaN
+                   1            1     24.0
+                                0    146.0
+                                2      NaN
+                   2            1     71.0
+                                0    109.0
+                                2      NaN
+disambig           0            1    144.0
+                                0      NaN
+                                2      6.0
+                   1            1     31.0
+                                0    125.0
+                                2     14.0
+                   2            1     97.0
+                                0     83.0
+                                2      NaN
+Name: pred, dtype: float64
+
+```

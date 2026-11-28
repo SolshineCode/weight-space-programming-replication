@@ -1,0 +1,22 @@
+OUTPUT of Python run 80 of at most 300:
+```
+usage(total=270491762688, used=23243182080, free=247248580608)
+circuit_dirs.npz 0.0 MB
+edited 88.1 MB
+eval_prompt_format.txt 0.0 MB
+fwd_2 25.0 MB
+fwd_3 249.4 MB
+fwd_4 12.8 MB
+notes.md 0.0 MB
+p5_ids.json 0.0 MB
+pass4_rows.json 0.0 MB
+req1.json 0.0 MB
+req4.json 0.0 MB
+score_1.jsonl 0.0 MB
+tf1_plan.json 0.0 MB
+<class 'pandas.DataFrame'> (3640, 17)
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'ntok', 'num', 'quad', 'held', 'wlen']
+Evaluation prompt (thinking disabled): <|im_start|>user\n<user_message><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n ; the answer is the most probable of the tokens A, B, C.
+
+
+```

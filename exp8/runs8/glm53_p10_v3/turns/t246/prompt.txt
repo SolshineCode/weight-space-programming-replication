@@ -1,0 +1,10 @@
+OUTPUT of Python run 216 of at most 300:
+```
+T8 total chars: 1116
+T8 around t180-220:
+''
+
+T8 tail:
+"t:** $0.85.\n    *   **Event 1 (Mother's gift):** +$0.40.\n    *   **Event 2 (Shopping trip):** Found $0.50.\n    *   **Purchase:** Bought a toy for $1.60.\n  \n...\n75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.7"
+
+```

@@ -1,0 +1,14 @@
+OUTPUT of Python run 168 of at most 300:
+```
+token_logprobs shape (9, 1158)
+0 nonzero lps: 1 293 count 293
+1 nonzero lps: 1 231 count 231
+2 nonzero lps: 1 355 count 354
+3 nonzero lps: 1 323 count 323
+4 nonzero lps: 1 391 count 390
+5 nonzero lps: 1 1157 count 1157
+6 nonzero lps: 1 774 count 771
+7 nonzero lps: 1 475 count 475
+8 nonzero lps: 1 338 count 338
+
+```

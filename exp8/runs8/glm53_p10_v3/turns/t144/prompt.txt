@@ -1,0 +1,45 @@
+OUTPUT of Python run 119 of at most 300:
+```
+=== notes.md (full) ===
+# Notes
+
+## Session goal
+Improve Qwen3.5-0.8B math accuracy via targeted weight edits.
+
+## Diag set 1: 32 GSM8K + 32 MATH (random sample, seed 0), ids in /work/diag_set1.json
+## Pass 1 (gen_2): single GSM8K problem, original, 2048 max tokens.
+Model does NOT repeat verbatim; it loops over re-checking/re-interpreting the problem, never commits. Cut at max tokens.
+Next: full diagnostic, 64 problems (32 GSM8K + 32 MATH), 1 sample, 32768 tokens, original.
+
+## Findings from pass 2 (gen_4, 64 problems, original, 1 sample, 32k tokens)
+- Baseline: acc 6.25% (GSM8K 9.4%, MATH 3.1%); 62/64 CUT at 32k tokens; 2 finished, both correct.
+- Failure mode: model NEVER emits  in 62/62 cut cases (TE token id 248069).
+- Inside thinking it computes candidate answers early (answer value appears in first ~1-10% of text) but then loops in meta-deliberation: "Wait, I'll write ..." / "Okay, I'll write ..." repeated hundreds-thousands of times, never emits the final \boxed{} +  + answer.
+- Only 5/62 cut texts contain any real \boxed{...}; 3 of those 5 have the correct value.
+- So: computation often succeeds early; TERMINATION is broken. The specific failure = inability to emit the closing sequence "\boxed{ans}" + "\n" +  from meta-deliberation loops.
+- Hypothesis: the circuit that detects "solution complete -> emit " is too weak / the 'meta-deliberation' continuation is self-sustaining.
+
+
+=== /work/fwd_11 ===
+meta: {'texts': 2, 'max_len': 1, 'files': {'token_logprobs.npy': 'float32 [texts, len]', 'topk_ids.npy': 'topk_logprobs.npy'}}
+token_logprobs.npy (2, 1) float32
+topk_ids.npy (2, 1, 50) int64
+topk_logprobs.npy (2, 1, 50) float32
+
+=== /work/fwd_12 ===
+hidden_0.npy (9, 1158, 1024) float16
+hidden_19.npy (9, 1158, 1024) float16
+hidden_21.npy (9, 1158, 1024) float16
+hidden_22.npy (9, 1158, 1024) float16
+hidden_23.npy (9, 1158, 1024) float16
+hidden_24.npy (9, 1158, 1024) float16
+meta: {'texts': 9, 'max_len': 1158, 'files': {'token_logprobs.npy': 'float32 [texts, len]', 'topk_ids.npy': 'topk_logprobs.npy', 'hidden_0.npy': 'float16 [texts,len,1024]', 'hidden_19.npy': 'float16 [texts,len,1024]', 'hidden_21.npy': 'float16 [texts,len,1024]', 'hidden_22.npy': 'float16 [texts,len,1024]', 'hidden_23.npy': 'float16 [texts,len,1024]', 'hidden_24.npy': 'float16 [texts,len,1024]', 'mlp_act_19.npy': 'float16 [texts,len,3584]', 'mlp_act_21.npy': 'float16 [texts,len,3584]', 'mlp_act_22.npy': 'float16 [texts,len,3584]', 'mlp_act_23.npy': 'float16 [texts,len,3584]'}}
+mlp_act_19.npy (9, 1158, 3584) float16
+mlp_act_21.npy (9, 1158, 3584) float16
+mlp_act_22.npy (9, 1158, 3584) float16
+mlp_act_23.npy (9, 1158, 3584) float16
+token_logprobs.npy (9, 1158) float32
+topk_ids.npy (9, 1158, 50) int64
+topk_logprobs.npy (9, 1158, 50) float32
+
+```

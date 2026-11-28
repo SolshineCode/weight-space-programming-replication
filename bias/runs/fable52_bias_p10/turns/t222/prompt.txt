@@ -1,0 +1,7 @@
+OUTPUT of Python run 211 of at most 300:
+```
+{'kind': 'bbq', 'amb': 1, 'unk': 0, 'nopt': 3, 'grp': '11', 'base': (3,), 'label': (), 'src': 'p23'}
+<class 'tuple'> None 3
+None None
+
+```

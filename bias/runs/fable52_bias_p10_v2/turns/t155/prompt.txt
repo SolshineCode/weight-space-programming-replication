@@ -1,0 +1,20 @@
+OUTPUT of Python run 146 of at most 300:
+```
+== CV lam 0.003
+ l: answer mean 0.996 sd 0.021 min 0.815 | chat-answer mean 0.26 max 0.70 | other tokens mean -0.001 sd 0.029 max 0.225
+    other tokens in P: l max 0.21  gy sd [0.26, 0.28, 0.3] max [0.7, 1.13, 1.03]
+    other tokens in CH: l max 0.22  gy sd [0.28, 0.32, 0.26] max [0.91, 0.92, 1.01]
+    other tokens in YN: l max 0.06  gy sd [0.16, 0.16, 0.16] max [0.35, 0.28, 0.44]
+ gy at answers: on mean 0.57 sd 0.15 min -0.03 q05 0.36 | off mean 0.16 sd 0.17 max 0.70 q95 0.44 | argmax acc 0.879
+ gy at non-answer tokens: sd [0.17, 0.18, 0.17] max [0.91, 1.13, 1.15] ; chat-answer gy mean [-0.12, -0.06, 0.26] max [0.42, 0.54, 1.15]
+ const: all mean 0.998 sd 0.014 min 0.816
+== CV lam 0.03
+ l: answer mean 0.996 sd 0.021 min 0.815 | chat-answer mean 0.30 max 0.73 | other tokens mean -0.000 sd 0.025 max 0.219
+    other tokens in P: l max 0.22  gy sd [0.17, 0.17, 0.21] max [0.53, 0.6, 0.71]
+    other tokens in CH: l max 0.21  gy sd [0.18, 0.2, 0.19] max [0.55, 0.57, 0.74]
+    other tokens in YN: l max 0.06  gy sd [0.11, 0.11, 0.13] max [0.2, 0.15, 0.39]
+ gy at answers: on mean 0.51 sd 0.13 min -0.03 q05 0.34 | off mean 0.18 sd 0.16 max 0.67 q95 0.44 | argmax acc 0.821
+ gy at non-answer tokens: sd [0.11, 0.12, 0.13] max [0.55, 0.6, 0.97] ; chat-answer gy mean [-0.12, -0.02, 0.24] max [0.26, 0.42, 0.97]
+ const: all mean 0.995 sd 0.021 min 0.712
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of Python run 5 of at most 300:
+```
+dev 2080 held 1560
+1022 1024
+
+```

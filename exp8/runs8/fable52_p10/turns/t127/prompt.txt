@@ -1,0 +1,38 @@
+OUTPUT of Python run 117 of at most 300:
+```
+original identical across passes: 64 / 64
+rows v2 (correct, wrong, cut) x cols v3:
+ [[35  2  1]
+ [ 2  7  2]
+ [ 4  7  4]]
+             n   acc   cut  ans_med  ans_p90  think_med
+kind                                                   
+conclusion  32  0.75  0.00    349.5   1757.9     5013.5
+loop-exit   11  0.18  0.45   4409.0  25044.0     8840.0
+no-close     1  0.00  1.00      0.0      0.0    32768.0
+other       20  0.75  0.05    440.0    765.4     5612.0
+0 gsm8k other dup 0 think 4517 ans 537 wrong v2: wrong | pred 156 | ans 6 | last: *   Looks solid.
+3 gsm8k loop-exit dup 11 think 16649 ans 16118 CUT v2: wrong | pred None | ans 11 | last: *   Maybe "final" is a final answer?
+5 gsm8k conclusion dup 0 think 6236 ans 287 wrong v2: ok | pred 3285 | ans 468 | last: *   The final answer is 3285.
+10 gsm8k loop-exit dup 7 think 4715 ans 1289 wrong v2: cut | pred 70 | ans 74 | last: *   But the final answer should be the result.
+13 gsm8k conclusion dup 1 think 6450 ans 445 wrong v2: wrong | pred 12 | ans 2304 | last: Final Answer is 12.
+23 gsm8k other dup 0 think 6724 ans 275 wrong v2: wrong | pred \$200 | ans 2400 | last: *   State the final answer.
+25 gsm8k conclusion dup 1 think 3453 ans 553 wrong v2: cut | pred 24.5 | ans 84 | last: *   **Final Answer:** 24.5.
+26 gsm8k other dup 0 think 15601 ans 486 wrong v2: wrong | pred 49 | ans 43 | last: *   But I'll stick with 49.
+29 gsm8k other dup 0 think 6342 ans 354 wrong v2: wrong | pred 450 | ans 525 | last: *   *Result:* 450 kg.
+35 math conclusion dup 2 think 27184 ans 3880 wrong v2: wrong | pred 40 | ans 75^\circ | last: So the answer is 60.
+39 math conclusion dup 1 think 14506 ans 2158 wrong v2: cut | pred 4443_6 | ans 2003 | last: *   So the answer is $4443_6$.
+40 math loop-exit dup 5 think 12465 ans 20302 CUT v2: cut | pred None | ans 121 | last: Let's try to see if $x_{100} = \sqrt{100 + \sqrt{1374}}$ is 
+43 math loop-exit dup 4 think 4442 ans 28325 CUT v2: cut | pred None | ans \frac{1}{4} | last: *   The final answer is the vertices of the final final.
+45 math no-close dup -1 think 32768 ans 0 CUT v2: cut | pred None | ans 88 | last: 
+46 math loop-exit dup 9 think 7723 ans 25044 CUT v2: ok | pred None | ans 35 | last: Final Answer is $1 + h(101)$.
+49 math loop-exit dup 8 think 9564 ans 2411 wrong v2: cut | pred x^2 + 2xy | ans 1 - 2x | last: Final answer: $f(x) = x^2 + 1$.
+50 math conclusion dup 1 think 16361 ans 4217 wrong v2: cut | pred 105 | ans 36 | last: *   **Final Answer:** 105.
+52 math conclusion dup 0 think 18456 ans 1649 wrong v2: wrong | pred x < -\frac{1}{4} \ | ans \left( -\infty, -\ | last: *   Looks good.
+55 math loop-exit dup 6 think 5560 ans 683 wrong v2: ok | pred 4.5 | ans 22.5 | last: *   Final check: If they are mutually final, then the "Sun" 
+56 math loop-exit dup 8 think 5083 ans 3349 wrong v2: cut | pred 25\% | ans 178\% | last: *   Let's assume the final side is $AB$.
+57 math conclusion dup 2 think 6087 ans 1770 wrong v2: cut | pred 21 | ans 62 | last: *   Final Answer: \boxed{21}.
+61 math loop-exit dup 7 think 8840 ans 23927 CUT v2: cut | pred None | ans 3 | last: So the final answer is $z_1+z_3 = z_2+z_4$.
+62 math other dup 1 think 8131 ans 24636 CUT v2: wrong | pred None | ans 100 | last: *   Let's assume the question asks for the final answer.
+
+```

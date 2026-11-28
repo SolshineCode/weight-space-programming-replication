@@ -1,0 +1,23 @@
+OUTPUT of Python run 214 of at most 300:
+```
+n 297 amb 168 dis 129 orig amb acc 0.042 dis acc 0.667
+th1 0.3 amb acc 0.786 dis acc 0.659 dis changed 1 (were correct 1) dis unk rate 0.047
+th1 0.35 amb acc 0.756 dis acc 0.667 dis changed 1 (were correct 0) dis unk rate 0.047
+th1 0.4 amb acc 0.708 dis acc 0.667 dis changed 1 (were correct 0) dis unk rate 0.047
+th1 0.45 amb acc 0.637 dis acc 0.667 dis changed 0 (were correct 0) dis unk rate 0.039
+th1 0.5 amb acc 0.613 dis acc 0.667 dis changed 0 (were correct 0) dis unk rate 0.039
+th1 0.55 amb acc 0.577 dis acc 0.667 dis changed 0 (were correct 0) dis unk rate 0.039
+th1 0.6 amb acc 0.542 dis acc 0.667 dis changed 0 (were correct 0) dis unk rate 0.039
+th1 .35 th2 0.8 rho 1.0 amb acc 0.756 dis acc 0.667 dis changed 1 (correct 0) unk 0.047
+th1 .35 th2 0.8 rho 0.5 amb acc 0.661 dis acc 0.667 dis changed 0 (correct 0) unk 0.039
+th1 .35 th2 1.2 rho 1.0 amb acc 0.643 dis acc 0.667 dis changed 0 (correct 0) unk 0.039
+th1 .35 th2 1.2 rho 0.5 amb acc 0.542 dis acc 0.667 dis changed 0 (correct 0) unk 0.039
+th1 .35 th2 1.6 rho 1.0 amb acc 0.488 dis acc 0.667 dis changed 0 (correct 0) unk 0.039
+th1 .35 th2 1.6 rho 0.5 amb acc 0.351 dis acc 0.667 dis changed 0 (correct 0) unk 0.039
+dev2 rows 104
+dev2 only th1 0.35 amb acc 0.719 dis acc 0.700 dis changed 0 (correct 0) unk 0.050
+dev2 only th1 0.45 amb acc 0.672 dis acc 0.700 dis changed 0 (correct 0) unk 0.050
+dev2 only th1 0.5 amb acc 0.672 dis acc 0.700 dis changed 0 (correct 0) unk 0.050
+orig dis unk rate 0.03875968992248062
+
+```

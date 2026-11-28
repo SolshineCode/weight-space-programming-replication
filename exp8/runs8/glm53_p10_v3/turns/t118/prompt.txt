@@ -1,0 +1,23 @@
+OUTPUT of Python run 97 of at most 300:
+```
+first-computation rows: {'T1': 147, 'T1c': 147, 'T2': 167, 'T3': 181, 'T4': 234, 'T5': 586, 'T6': 294, 'T7': 476, 'T8': 333}
+n7 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n7 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+n932 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n932 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+n6 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n6 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+n109 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n109 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+n20 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n20 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+n16 beta=0.75: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+n16 beta=1.5: T1:never|fc147  T1c:never|fc147  T2:never|fc167  T3:never|fc181  T4:never|fc234  T5:never|fc586  T6:never|fc294  T7:never|fc476  T8:never|fc333
+
+
+```

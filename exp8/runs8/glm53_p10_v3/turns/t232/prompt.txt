@@ -1,0 +1,79 @@
+OUTPUT of Python run 203 of at most 300:
+```
+== cut_analysis.json ==
+[
+{
+"id": "gsm8k_train_6921",
+"src": "gsm8k",
+"ans": "15",
+"dec_char": null,
+"cand": null,
+"cand_ok": false,
+"rel_pos": null,
+"loop_start": 14949,
+"period": 154,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_3158",
+"src": "gsm8k",
+"ans": "4",
+"dec_char": 10597,
+"cand": "0.",
+"cand_ok": false,
+"rel_pos": 0.09594386600271616,
+"loop_start": 18658,
+"period": 405,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_6213",
+"src": "gsm8k",
+"ans": "11",
+"dec_char": 3526,
+"cand": "11.",
+"cand_ok": true,
+"rel_pos": 0.04381321603419568,
+"loop_start": 15888,
+"period": 216,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_7296",
+"src": "gsm8k",
+"ans": "5",
+"dec_char": 8492,
+"cand": "40,",
+"cand_ok": false,
+"rel_pos": 0.06938361984443428,
+"loop_start": 12616,
+"period": 363,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_3448",
+"src": "gsm8k",
+"ans": "5",
+"dec_char": null,
+"cand": null,
+"cand_ok": false,
+"rel_pos": null,
+"loop_start": 80934,
+"period": 3848,
+"ntok": 32768
+},
+{
+"id": "gsm8k_train_332",
+"src": "gsm8k",
+"ans": "49200",
+"dec_char
+en2=3.7076 ||w_e||^2=0.9807
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 22, in <module>
+TypeError: 'int' object is not iterable
+
+
+```

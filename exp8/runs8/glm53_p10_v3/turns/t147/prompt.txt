@@ -1,0 +1,36 @@
+OUTPUT of Python run 122 of at most 300:
+```
+meta: {'texts': 9, 'max_len': 1158}
+pass6_texts keys: ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9', 'T1c']
+--- T1 905 chars---
+'<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+END: 'we first calculate the total cost of the frames: $3 \\times 3 = $9. Sally paid with a $20 bill, so the change is $20 - $9 = $11.\n\nThe final answer is \\boxed{11}.'
+--- T2 1045 chars---
+'<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each bo'
+END: 'tion:**\n    *   $9 + $30 = 39$, $35 + $6 = 41$, $39 + 41 = 80$. Correct.\n</think>\n\nThe total cost is $9 + $30 + $35 + $6 = $80.\n\nThe final answer is \\boxed{80}.'
+--- T3 1056 chars---
+'<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+END: 'rs, 4 more weeks adds 16, total 40. Correct.\n</think>\n\nRex needs $40 - 24 = 16$ more hours, which takes $16 / 4 = 4$ more weeks.\n\nThe final answer is \\boxed{4}.'
+--- T4 1342 chars---
+'<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+END: 'n:**\n    *   Did I interpret "costing her $3" correctly? Yes, that\'s the unit price.\n    *   Is there any trick? No. It\'s a straightforward subtraction problem\n'
+--- T5 4382 chars---
+'<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+END: 'get 40 hours, he needs 10 weeks.\n    He has done 6 weeks.\n    So he needs 4 more weeks.\n\n    Let\'s double-check the wording "After 6 weeks".\n    If he started a'
+--- T6 2630 chars---
+'<|im_start|>user\nJames earns $10 per week as an allowance. After saving all his money for four weeks, he spends half of '
+END: 'his step was $20$.\n        *   Amount spent is $20 / 4 = 5$.\n        *   New balance is $20 - 5 = 15$.\n\n    *   *Alternative interpretation check:*\n        *   '
+--- T7 1780 chars---
+'<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+END: 't, what if "two-hour sessions" means 2 hours *per week*?\n    No, that would be "two-hour weekly sessions".\n    What if "two-hour sessions" means 2 hours *per we'
+--- T8 1150 chars---
+'<|im_start|>user\nYanni has $0.85. His mother gave him $0.40 in addition. While going to the mall, Yanni found $0.50. He '
+END: 's $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.7'
+--- T9 1129 chars---
+'<|im_start|>user\nYanni has $0.85. His mother gave him $0.40 in addition. While going to the mall, Yanni found $0.50. He '
+END: 'e bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill'
+--- T1c 715 chars---
+'<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+END: '$9 on the frames.\n    *   Change = $20 - $9 = $11$.\n\n3.  **Verification:**\n    *   $3 + 3 + 3 = 9$. Correct. $20 - 9 = 11$. Correct.\n    *   The change is $11.\n'
+
+```

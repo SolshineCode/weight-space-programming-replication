@@ -1,0 +1,88 @@
+OUTPUT of Python run 35 of at most 300:
+```
+model.language_model.embed_tokens.weight                               x1
+model.language_model.layers.N.input_layernorm.weight                   x24
+model.language_model.layers.N.linear_attn.A_log                        x18
+model.language_model.layers.N.linear_attn.conv1d.weight                x18
+model.language_model.layers.N.linear_attn.dt_bias                      x18
+model.language_model.layers.N.linear_attn.in_proj_a.weight             x18
+model.language_model.layers.N.linear_attn.in_proj_b.weight             x18
+model.language_model.layers.N.linear_attn.in_proj_qkv.weight           x18
+model.language_model.layers.N.linear_attn.in_proj_z.weight             x18
+model.language_model.layers.N.linear_attn.norm.weight                  x18
+model.language_model.layers.N.linear_attn.out_proj.weight              x18
+model.language_model.layers.N.mlp.down_proj.weight                     x24
+model.language_model.layers.N.mlp.gate_proj.weight                     x24
+model.language_model.layers.N.mlp.up_proj.weight                       x24
+model.language_model.layers.N.post_attention_layernorm.weight          x24
+model.language_model.layers.N.self_attn.k_norm.weight                  x6
+model.language_model.layers.N.self_attn.k_proj.weight                  x6
+model.language_model.layers.N.self_attn.o_proj.weight                  x6
+model.language_model.layers.N.self_attn.q_norm.weight                  x6
+model.language_model.layers.N.self_attn.q_proj.weight                  x6
+model.language_model.layers.N.self_attn.v_proj.weight                  x6
+model.language_model.norm.weight                                       x1
+
+--- per-layer norms deviating >25% from same-type median ---
+input_layernorm.weight         med=13.982  0:0.61 7:0.38 11:0.56 15:0.49 16:1.31 17:1.56 18:1.68 19:0.54 20:1.50 21:1.66 23:0.66
+linear_attn.A_log              med=5.613  0:1.75
+linear_attn.conv1d.weight      med=13.396  16:1.49 17:1.82 18:1.86 20:2.07 21:2.00 22:1.79
+linear_attn.dt_bias            med=12.675  0:1.91 13:0.70 18:1.26
+linear_attn.in_proj_a.weight   med=3.264  0:1.48
+linear_attn.in_proj_qkv.weight med=44.294  17:1.28 18:1.33 20:1.34 21:1.28
+mlp.gate_proj.weight           med=27.612  9:0.74 10:0.77 11:0.76 23:1.31
+mlp.up_proj.weight             med=16.156  23:1.32
+post_attention_layernorm.weight med=7.573  0:0.54 1:0.79 10:0.75 11:0.75 12:0.76 13:0.77 14:0.79 16:1.32 17:1.55 18:1.75 19:1.56 20:1.69 21:1.77 22:1.67
+self_attn.k_norm.weight        med=8.477  11:1.26 15:1.29
+self_attn.o_proj.weight        med=18.833  19:1.29
+self_attn.q_norm.weight        med=8.483  11:1.25 15:1.27
+self_attn.q_proj.weight        med=32.005  3:1.27
+self_attn.v_proj.weight        med=11.233  7:0.76 19:1.28
+
+--- TOP 15 by column-norm ratio ---
+model.language_model.layers.4.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  8.69 colratio=     7.2 rowratio=  1.38 argmax_col=74
+model.language_model.layers.5.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  9.66 colratio=     6.4 rowratio=  1.43 argmax_col=74
+model.language_model.layers.2.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  9.54 colratio=     5.9 rowratio=  1.67 argmax_col=74
+model.language_model.layers.1.linear_attn.in_proj_b.weight   (16, 1024)       amax/std= 11.44 colratio=     5.7 rowratio=  1.46 argmax_col=74
+model.language_model.layers.22.linear_attn.in_proj_a.weight  (16, 1024)       amax/std=  7.29 colratio=     5.6 rowratio=  1.17 argmax_col=135
+model.language_model.layers.21.linear_attn.in_proj_a.weight  (16, 1024)       amax/std=  7.60 colratio=     5.3 rowratio=  1.13 argmax_col=135
+model.language_model.layers.6.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  8.38 colratio=     5.3 rowratio=  1.31 argmax_col=88
+model.language_model.layers.12.linear_attn.in_proj_b.weight  (16, 1024)       amax/std=  7.32 colratio=     5.2 rowratio=  1.39 argmax_col=74
+model.language_model.layers.9.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  7.77 colratio=     5.2 rowratio=  1.41 argmax_col=74
+model.language_model.layers.17.linear_attn.in_proj_a.weight  (16, 1024)       amax/std=  8.66 colratio=     5.2 rowratio=  1.57 argmax_col=74
+model.language_model.layers.8.linear_attn.in_proj_b.weight   (16, 1024)       amax/std=  8.34 colratio=     5.1 rowratio=  1.32 argmax_col=74
+model.language_model.layers.22.linear_attn.in_proj_b.weight  (16, 1024)       amax/std= 10.53 colratio=     5.0 rowratio=  1.21 argmax_col=74
+model.language_model.layers.20.linear_attn.in_proj_a.weight  (16, 1024)       amax/std=  7.09 colratio=     5.0 rowratio=  1.46 argmax_col=74
+model.language_model.layers.18.linear_attn.in_proj_a.weight  (16, 1024)       amax/std=  8.74 colratio=     5.0 rowratio=  1.37 argmax_col=74
+model.language_model.layers.17.linear_attn.in_proj_b.weight  (16, 1024)       amax/std=  7.63 colratio=     4.9 rowratio=  1.45 argmax_col=42
+
+--- TOP 15 by row-norm ratio ---
+model.language_model.layers.0.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 23.60 colratio=     2.0 rowratio=  7.08 argmax_row=6053
+model.language_model.layers.4.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 18.82 colratio=     1.3 rowratio=  5.11 argmax_row=4766
+model.language_model.layers.15.self_attn.q_proj.weight       (4096, 1024)     amax/std= 17.06 colratio=     2.0 rowratio=  4.66 argmax_row=3551
+model.language_model.layers.8.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 13.86 colratio=     1.1 rowratio=  4.62 argmax_row=5273
+model.language_model.layers.21.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 21.86 colratio=     1.7 rowratio=  4.54 argmax_row=290
+model.language_model.layers.17.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 17.42 colratio=     1.4 rowratio=  4.51 argmax_row=594
+model.language_model.layers.12.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 14.73 colratio=     1.1 rowratio=  4.51 argmax_row=5017
+model.language_model.layers.10.mlp.gate_proj.weight          (3584, 1024)     amax/std= 14.55 colratio=     1.4 rowratio=  4.42 argmax_row=1877
+model.language_model.layers.14.mlp.gate_proj.weight          (3584, 1024)     amax/std= 24.85 colratio=     1.4 rowratio=  4.38 argmax_row=574
+model.language_model.layers.14.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 25.10 colratio=     1.1 rowratio=  4.30 argmax_row=216
+model.language_model.layers.16.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 16.12 colratio=     1.4 rowratio=  4.20 argmax_row=5
+model.language_model.layers.6.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 13.08 colratio=     1.1 rowratio=  4.13 argmax_row=73
+model.language_model.layers.1.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 18.78 colratio=     1.2 rowratio=  4.06 argmax_row=3385
+model.language_model.layers.13.mlp.gate_proj.weight          (3584, 1024)     amax/std= 15.24 colratio=     1.4 rowratio=  3.99 argmax_row=359
+model.language_model.layers.10.linear_attn.in_proj_qkv.weight (6144, 1024)     amax/std= 15.39 colratio=     1.2 rowratio=  3.96 argmax_row=1384
+
+--- TOP 10 by absmax/std ---
+model.language_model.layers.23.mlp.down_proj.weight          amax/std= 39.43
+model.language_model.layers.18.mlp.down_proj.weight          amax/std= 31.65
+model.language_model.layers.0.mlp.down_proj.weight           amax/std= 31.49
+model.language_model.layers.23.self_attn.v_proj.weight       amax/std= 29.05
+model.language_model.layers.16.mlp.down_proj.weight          amax/std= 28.00
+model.language_model.layers.3.mlp.down_proj.weight           amax/std= 27.93
+model.language_model.layers.19.mlp.gate_proj.weight          amax/std= 27.57
+model.language_model.layers.20.mlp.down_proj.weight          amax/std= 27.36
+model.language_model.layers.19.mlp.down_proj.weight          amax/std= 27.21
+model.language_model.layers.23.mlp.gate_proj.weight          amax/std= 27.10
+
+```

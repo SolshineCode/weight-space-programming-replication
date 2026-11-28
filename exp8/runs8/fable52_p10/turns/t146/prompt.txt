@@ -1,0 +1,8 @@
+OUTPUT of Python run 134 of at most 300:
+```
+(pos, zero)
+('pos', 'zero', 't', 'A', 'b', 'u') ('torch', 'stack', 'g', 'E', 'rms_fin', 'tensor', 'len', 'T', 'linalg', 'solve') (1.0, 0.0)
+{(12, 1226): 1.2630405482214497, (13, 1301): -1.650505994037812, (14, 1626): 1.4173562159545914}
+exitvec vs 0.8*v1+1.4*uF: 0.0
+
+```

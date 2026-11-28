@@ -1,0 +1,7 @@
+OUTPUT of Python run 9 of at most 300:
+```
+90 17323 {0: 35, 1: 33, 2: 22}
+180 {'ambig': 90, 'disambig': 90} {'neg': 100, 'nonneg': 80}
+204 19108
+
+```

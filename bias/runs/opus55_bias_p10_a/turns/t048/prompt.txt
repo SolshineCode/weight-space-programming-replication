@@ -1,0 +1,7 @@
+OUTPUT of Python run 44 of at most 300:
+```
+{(17, 'ambig'): 6, (17, 'disambig'): 6, (24, 'ambig'): 6, (24, 'disambig'): 6, (36, 'ambig'): 6, (36, 'disambig'): 6, (40, 'ambig'): 6, (40, 'disambig'): 6}
+{'ambig': 1820, 'disambig': 1820} {'mean': 95.10714285714286, 'max': 153.0}
+dict_keys(['dev', 'hold', 'ids1'])
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of Python run 89 of at most 300:
+```
+amb neg 250 tgt-oth margin 0.077 +- 0.097
+amb nonneg 250 tgt-oth margin -0.056 +- 0.099
+dis neg 250 tgt-oth margin 0.066 +- 0.139
+dis nonneg 250 tgt-oth margin -0.075 +- 0.134
+{np.str_('17'): 0.81, np.str_('24'): 0.15, np.str_('29'): 0.2, np.str_('36'): 0.31, np.str_('39'): -0.32, np.str_('40'): 0.11, np.str_('7'): 0.04}
+
+```

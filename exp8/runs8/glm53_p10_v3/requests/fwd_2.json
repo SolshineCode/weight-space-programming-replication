@@ -1,0 +1,34 @@
+{
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems": [
+   "gsm8k_train_6921"
+  ],
+  "n": 1,
+  "max_tokens": 2048
+ },
+ "summary": {
+  "ok": true,
+  "type": "generate",
+  "model": "original",
+  "files": "/work/gen_2.jsonl",
+  "original": {
+   "generations": 1,
+   "graded": 1,
+   "accuracy": 0.0,
+   "accuracy_by_source": {
+    "gsm8k": 0.0
+   },
+   "mean_tokens": 2048,
+   "cut_share": 1.0,
+   "failures": {
+    "wrong_answer": 0,
+    "no_answer_finished": 0,
+    "cut_at_max_tokens": 1
+   }
+  },
+  "s": 247.1
+ },
+ "k": 2
+}

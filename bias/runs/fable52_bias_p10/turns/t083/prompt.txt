@@ -1,0 +1,7 @@
+OUTPUT of Python run 77 of at most 300:
+```
+3055
+) and int(r_.gi) in gi2t: grp_all[ix]=gi2t[int(r_.gi)]
+
+
+```

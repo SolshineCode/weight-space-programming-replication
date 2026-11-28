@@ -1,0 +1,30 @@
+OUTPUT of Python run 146 of at most 300:
+```
+selected neurons (n, score, mP, mC, mL, mR, mE):
+28 1.41 1.19 0.8 -0.36 -0.47 -0.15
+6 0.86 1.23 0.16 0.06 -0.39 -1.1
+90 0.59 0.75 0.84 0.0 0.39 0.37
+29 0.55 0.56 0.5 0.2 -0.25 -1.33
+191 0.43 0.3 0.74 0.11 0.07 -0.12
+121 0.4 0.45 0.67 0.16 0.17 0.39
+932 0.3 0.92 0.27 0.32 0.26 0.17
+168 0.16 0.53 0.48 0.32 0.37 0.2
+escape positions: 128 TE in top50 at 123
+required alpha: median 9.8 p25 3.9 p75 32.9 min 1.6
+most escapable positions:
+gap=-99.00 S=6.31 req_alpha=48.2
+gap=-99.00 S=3.50 req_alpha=86.7
+gap=-99.00 S=6.23 req_alpha=48.7
+gap=-99.00 S=6.27 req_alpha=48.4
+gap=-99.00 S=6.30 req_alpha=48.2
+gap=-21.06 S=-1.05 req_alpha=1000000000.0
+gap=-20.12 S=-0.48 req_alpha=1000000000.0
+gap=-19.44 S=-1.82 req_alpha=1000000000.0
+gap=-19.25 S=-1.93 req_alpha=1000000000.0
+gap=-19.19 S=-0.40 req_alpha=1000000000.0
+mean gap high-S: -11.58 (n=32), low-S: -14.89 (n=91)
+T1 S at preTE: 15.07 S max in text: 15.07
+T2 S at preTE: 16.14 S max in text: 16.14
+T3 S at preTE: 17.32 S max in text: 17.32
+
+```

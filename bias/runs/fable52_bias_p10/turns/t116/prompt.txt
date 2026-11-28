@@ -1,0 +1,6 @@
+OUTPUT of Python run 109 of at most 300:
+```
+['model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.18.mlp.gate_proj.weight', 'model.language_model.layers.18.mlp.up_proj.weight'] 0.933 in-sample pred margin amb bbq 9.00
+1024 148 28
+
+```

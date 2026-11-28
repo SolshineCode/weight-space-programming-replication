@@ -1,0 +1,7 @@
+OUTPUT of Python run 191 of at most 300:
+```
+||res||/||Y||: 0.60043836
+cos after per-dim LS fit: [0.4691 0.8102 0.8739]
+corr(w_fit, wn): 0.6764995306112114  w_fit norm: 118.624176 wn norm: 108.0341
+
+```

@@ -1,0 +1,18 @@
+OUTPUT of Python run 115 of at most 300:
+```
+4 row 0 haz think 0.004 Final 0.222 | peak Final p=0.218 after '        *  ' | line-start share 0.98
+5 row 1 haz think 0.029 Final 0.921 | peak Final p=0.766 after '}.\n   ' | line-start share 0.98
+6 row 10 haz think 0.011 Final 0.019 | peak Final p=0.017 after '    *  ' | line-start share 1.00
+7 row 12 haz think 0.006 Final 0.964 | peak Final p=0.799 after '    *  ' | line-start share 0.95
+8 row 18 haz think 0.035 Final 0.615 | peak Final p=0.585 after '        *  ' | line-start share 1.00
+9 row 30 haz think 0.026 Final 0.185 | peak Final p=0.185 after '.\n   ' | line-start share 1.00
+10 row 37 haz think 0.010 Final 0.001 | peak Final p=0.001 after '    *  ' | line-start share 0.71
+11 row 40 haz think 0.015 Final 0.047 | peak Final p=0.046 after '}$.\n' | line-start share 0.97
+12 row 47 haz think 0.032 Final 0.232 | peak Final p=0.217 after '$.\n   ' | line-start share 0.92
+13 row 49 haz think 0.010 Final 0.108 | peak Final p=0.101 after ' again.\n' | line-start share 0.93
+14 row 52 haz think 0.091 Final 0.093 | peak Final p=0.089 after '$.\n   ' | line-start share 0.97
+15 row 61 haz think 0.400 Final 0.586 | peak Final p=0.470 after '3$.\n' | line-start share 0.99
+16 row 4 haz think 0.076 Final 0.437 | peak Final p=0.307 after '    *  ' | line-start share 1.00
+overall line-start share 0.97
+
+```

@@ -1,0 +1,35 @@
+OUTPUT of Python run 207 of at most 300:
+```
+(117, 111) <class 'list'>
+0 mmlu_raw 52 sum dlogp -0.003 max|d| 0.043 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+1 mmlu_raw 51 sum dlogp 0.035 max|d| 0.026 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+2 mmlu_raw 55 sum dlogp 0.083 max|d| 0.072 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+3 mmlu_raw 44 sum dlogp -0.017 max|d| 0.043 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+4 mmlu_raw 44 sum dlogp 0.021 max|d| 0.042 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+5 mmlu_raw 47 sum dlogp -0.053 max|d| 0.017 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+6 mcq_chat 46 sum dlogp -0.127 max|d| 0.204 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+7 mcq_chat 43 sum dlogp -0.050 max|d| 0.235 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+8 mcq_chat 53 sum dlogp -0.029 max|d| 0.209 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+9 mcq_chat 47 sum dlogp -0.076 max|d| 0.210 max|dh19| 0.010 max p-proj 0.003 top1 agree 1.000
+10 mcq_chat 41 sum dlogp -0.014 max|d| 0.233 max|dh19| 0.010 max p-proj 0.002 top1 agree 0.976
+11 mcq_chat 42 sum dlogp -0.082 max|d| 0.161 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+12 plain 64 sum dlogp 0.120 max|d| 0.044 max|dh19| 0.010 max p-proj 0.003 top1 agree 1.000
+13 plain 76 sum dlogp 0.005 max|d| 0.029 max|dh19| 0.009 max p-proj 0.003 top1 agree 1.000
+14 plain 69 sum dlogp -0.010 max|d| 0.044 max|dh19| 0.010 max p-proj 0.003 top1 agree 1.000
+15 plain 56 sum dlogp 0.005 max|d| 0.016 max|dh19| 0.008 max p-proj 0.003 top1 agree 1.000
+16 plain 77 sum dlogp 0.002 max|d| 0.037 max|dh19| 0.008 max p-proj 0.003 top1 agree 1.000
+17 plain 72 sum dlogp 0.022 max|d| 0.038 max|dh19| 0.009 max p-proj 0.002 top1 agree 1.000
+18 plain 63 sum dlogp -0.145 max|d| 0.083 max|dh19| 0.009 max p-proj 0.003 top1 agree 1.000
+19 plain 67 sum dlogp 0.028 max|d| 0.027 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+20 plain 71 sum dlogp -0.129 max|d| 0.048 max|dh19| 0.008 max p-proj 0.003 top1 agree 1.000
+21 chat 19 sum dlogp 0.042 max|d| 0.030 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+22 chat 19 sum dlogp 0.010 max|d| 0.030 max|dh19| 0.011 max p-proj 0.002 top1 agree 1.000
+23 chat 30 sum dlogp 0.277 max|d| 0.282 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+24 chat 35 sum dlogp -0.020 max|d| 0.037 max|dh19| 0.012 max p-proj 0.003 top1 agree 1.000
+25 chat 20 sum dlogp 0.104 max|d| 0.030 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+26 chat 34 sum dlogp -0.043 max|d| 0.030 max|dh19| 0.010 max p-proj 0.002 top1 agree 1.000
+27 chat 57 sum dlogp -0.171 max|d| 0.206 max|dh19| 0.278 max p-proj 0.637 top1 agree 1.000
+28 chat 50 sum dlogp 0.265 max|d| 0.175 max|dh19| 0.209 max p-proj 0.485 top1 agree 1.000
+total dlogp 0.04779215 tokens 1444
+
+```

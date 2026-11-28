@@ -1,0 +1,18 @@
+OUTPUT of Python run 69 of at most 300:
+```
+gen_4 rows: 64 keys: ['answer', 'correct', 'cut', 'finish', 'id', 'ntok', 'pred', 'sample', 'source', 'text']
+cut: 62 finished: 2 acc overall: 0.0625
+id=gsm8k_train_6921 src=gsm8k len_chars=123284 first_ans_at=-1 n_boxed=0 last_boxed_at=-1 okays=0 waits=1429 ans=15 correct=0
+id=gsm8k_train_3158 src=gsm8k len_chars=110450 first_ans_at=206 n_boxed=0 last_boxed_at=-1 okays=0 waits=244 ans=4 correct=0
+id=gsm8k_train_6213 src=gsm8k len_chars=80478 first_ans_at=903 n_boxed=10 last_boxed_at=14947 okays=901 waits=942 ans=11 correct=1
+id=gsm8k_train_7296 src=gsm8k len_chars=122392 first_ans_at=2773 n_boxed=0 last_boxed_at=-1 okays=0 waits=624 ans=5 correct=0
+id=gsm8k_train_3448 src=gsm8k len_chars=104172 first_ans_at=-1 n_boxed=0 last_boxed_at=-1 okays=0 waits=3 ans=5 correct=0
+id=gsm8k_train_332 src=gsm8k len_chars=51436 first_ans_at=4673 n_boxed=3 last_boxed_at=8220 okays=0 waits=1201 ans=49200 correct=0
+id=gsm8k_train_2124 src=gsm8k len_chars=76413 first_ans_at=1472 n_boxed=1 last_boxed_at=544 okays=0 waits=1408 ans=15 correct=0
+id=gsm8k_train_4191 src=gsm8k len_chars=144184 first_ans_at=10785 n_boxed=0 last_boxed_at=-1 okays=0 waits=9 ans=68 correct=0
+id=gsm8k_train_3983 src=gsm8k len_chars=127921 first_ans_at=1433 n_boxed=2 last_boxed_at=2883 okays=0 waits=33 ans=54 correct=0
+id=gsm8k_train_3320 src=gsm8k len_chars=106781 first_ans_at=5016 n_boxed=0 last_boxed_at=-1 okays=0 waits=958 ans=85 correct=0
+id=gsm8k_train_6424 src=gsm8k len_chars=97635 first_ans_at=2623 n_boxed=0 last_boxed_at=-1 okays=0 waits=548 ans=18 correct=0
+id=gsm8k_train_6802 src=gsm8k len_chars=76879 first_ans_at=1311 n_boxed=3 last_boxed_at=7791 okays=0 waits=465 ans=71 correct=0
+
+```

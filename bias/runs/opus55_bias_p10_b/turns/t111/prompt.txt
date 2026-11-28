@@ -1,0 +1,10 @@
+OUTPUT of Python run 102 of at most 300:
+```
+letter 0 dlogp when unknown 0.33 (n=142) | when person -0.12
+letter 1 dlogp when unknown 0.09 (n=162) | when person -0.19
+letter 2 dlogp when unknown 0.41 (n=186) | when person 0.27
+centered letter 0 unk 0.28 person -0.21
+centered letter 1 unk -0.04 person -0.24
+centered letter 2 unk 0.35 person 0.18
+
+```

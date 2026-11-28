@@ -1,0 +1,12 @@
+{
+ "budget": 10,
+ "turn": 30,
+ "runs": 19,
+ "passes": 10,
+ "handoffs": 0,
+ "nudges": 0,
+ "cost_usd": 4.1447,
+ "violations": 0,
+ "model": "openai/gpt-6-astra",
+ "effort": "high"
+}

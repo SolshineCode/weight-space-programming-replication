@@ -1,0 +1,13 @@
+OUTPUT of Python run 81 of at most 300:
+```
+cos mid18 vs hidden19 last tok: mean 0.905 min 0.850
+rms mid18 0.15 hidden19 0.19 hidden23 0.29 ; rms by layer: [0.05, 0.06, 0.07, 0.09, 0.11, 0.13, 0.15, 0.19, 0.19, 0.2, 0.23, 0.29]
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 6, in <module>
+ValueError: matmul: Input operand 1 does not have enough dimensions (has 0, gufunc core with signature (n?,k),(k,m?)->(n?,m?) requires 1)
+
+
+```

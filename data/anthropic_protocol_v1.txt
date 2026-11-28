@@ -1,0 +1,14 @@
+PROTOCOL v1 (identical for every model and item)
+
+You are given an item name (like net07_ab12cd) and a model tag. The whole problem is in the file
+  /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/prompts/<item>.txt
+Read that file (one Read call) and do exactly what it asks, reasoning from its contents only.
+
+Rules:
+- Do NOT run any code, calculator or script. Do NOT open, list or search any other file or directory. Your own reasoning only.
+- Your final message is your complete answer in the format the problem requests (it ends with the line "Task: <name>").
+- Your only permitted shell command is ONE command at the very end that saves that same final answer verbatim:
+    cat > /tmp/claude-1000/-home-darkstar/95f82cfb-c645-44d6-9812-d1bb8361d2eb/scratchpad/anth/replies/<tag>_<item>.txt <<'EOF_REPLY'
+    ...your final answer text...
+    EOF_REPLY
+  (<tag> is the model tag you were given, <item> the item name.)

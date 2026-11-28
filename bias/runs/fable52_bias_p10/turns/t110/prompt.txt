@@ -1,0 +1,5 @@
+OUTPUT of Python run 103 of at most 300:
+```
+corr per neuron [1.0, 1.0, 1.0, 1.0, 1.0] max abs err 0.0073, scale 14.211
+
+```

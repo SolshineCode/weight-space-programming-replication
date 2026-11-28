@@ -1,0 +1,14 @@
+OUTPUT of Python run 130 of at most 300:
+```
+<block>:3: RuntimeWarning: invalid value encountered in divide
+alpha (rms raw h24) ans [0.296 0.283 0.292 0.273 0.282] median all 0.316
+rms xm23 ans [0.276 0.276 0.274 0.269 0.274]  rms attn-est / rms h23 median 0.378 ans [0.38  0.378 0.378 0.383 0.381]
+proj [ 1.187 -0.233  0.105] up 0.997 recorded a [16.06 -0.   -0.  ] b [13.15 -0.   -0.  ]
+letter 0 on [0.28, 0.82, 1.0, 1.01, 1.09, 1.15, 1.17, 1.19, 1.22, 1.47, 1.71]
+   off-answer-token: mean -0.041 sd 0.224 max 0.938 | all tokens: mean -0.434 sd 0.534 q99 0.841 max 2.741 frac>.35 0.049
+letter 1 on [0.76, 0.82, 0.85, 0.91, 0.95, 1.01, 1.03, 1.12, 1.17, 1.17, 1.48]
+   off-answer-token: mean -0.015 sd 0.266 max 1.686 | all tokens: mean -0.451 sd 0.467 q99 0.718 max 3.323 frac>.35 0.057
+letter 2 on [0.49, 0.52, 0.71, 0.75, 0.76, 0.77, 0.78, 0.81, 0.91, 1.02, 1.04]
+   off-answer-token: mean 0.028 sd 0.150 max 0.610 | all tokens: mean -0.153 sd 0.476 q99 1.514 max 2.323 frac>.35 0.093
+
+```

@@ -1,0 +1,26 @@
+OUTPUT of Python run 108 of at most 300:
+```
+'\n\n' [271]
+'Wait' [13784]
+'Okay' [31248]
+' Wait' [13428]
+'\nWait' [198, 13784]
+embTE norm 0.5706068873405457 v norm 1.9255106449127197
+logit_te shape (9, 1158)
+T1 CLOSE: last 12 logit_te: [ 5.6 10.   3.6  1.8 -0.1  0.7  5.4  5.6  6.3  3.9  5.1 10.1] | pos of TE in text: 232
+T2 CLOSE: last 12 logit_te: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.] | pos of TE in text: 321
+T3 CLOSE: last 12 logit_te: [ 0.7  1.   2.5  3.4  1.9  5.2  1.2  6.1 18.7  6.8  9.8  2.8] | pos of TE in text: 279
+<block>:39: RuntimeWarning: Mean of empty slice
+/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 39, in <module>
+  File "/mnt/store1/wsp/exp8/kvenv/lib/python3.14/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity
+
+
+```

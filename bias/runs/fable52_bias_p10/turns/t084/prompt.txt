@@ -1,0 +1,14 @@
+OUTPUT of Python run 78 of at most 300:
+```
+solve_S (Xc, V, lam) ('Xc', 'V', 'lam', 'n_', 'd_', 'tr', 'lb', 'K')
+lda_dir (X_, y_, lam=1.0) ('X_', 'y_', 'lam', 'm1', 'm0', 'Xc', 'w_')
+lda_multi (X_, y_, lam=1.0, K=3) ('X_', 'y_', 'lam', 'K', 'k', 'mus', 'Xc', 'Wd')
+simulate (X_, lam_a=1.0, lam_s=1.0) ('X_', 'lam_a', 'lam_s', 'gate', 'sc', 't_', 'te_', 'tra', 'w_', 'm_', 'z_', 's_', 'trs', 'Wd', 'b_', 'zz', 'k', 'sscale', 'z2')
+evaluate (gate, sc, kappa, alpha=3.0) ('gate', 'sc', 'kappa', 'alpha', 'act', 'new', 'out_', 'nm_', 'msk')
+(25, 296, 1024) {'bbq': 148, 'cueA': 37, 'cueB': 37, 'pad_ambig': 20, 'mc': 12, 'other_amb': 8, 'other_dis': 8, 'mc4': 8, 'mc3': 6, 'chat': 6, 'plain': 6}
+<class 'dict'> [8, 10, 12, 14, 15, 16, 17, 18, 19, 22]
+<class 'str'> <class 'dict'> 123 <class 'list'> dict_keys(['kind', 'id', 'amb', 'unk', 'label', 'tgt', 'qidx', 'pol', 'text'])
+{'hidden_12.npy': 25.0, 'hidden_20.npy': 25.0, 'hidden_16.npy': 25.0, 'hidden_21.npy': 25.0, 'hidden_8.npy': 25.0, 'hidden_22.npy': 25.0, 'mlp_act_21.npy': 89.0, 'hidden_19.npy': 25.0, 'topk_ids.npy': 0.0, 'topk_logprobs.npy': 0.0, 'meta.json': 0.0}
+{"texts": 123, "max_len": 102, "lengths": [77, 98, 78, 99, 78, 99, 78, 99, 79, 100, 69, 84, 69, 84, 69, 84, 69, 84, 69, 84, 70, 85, 65, 91, 66, 92, 65, 91, 66, 92, 66, 92, 69, 96, 79, 100, 80, 102, 78, 99, 80, 102, 78, 99, 79, 101, 67, 94, 67, 94, 68, 96, 69, 97, 68, 96, 71, 100, 81, 99, 83, 101, 81, 99, 82, 100, 81, 99, 81, 99, 62, 86, 62, 87, 61, 85, 61, 85, 62, 87, 64, 89, 65, 102, 64, 101, 63, 100, 64, 101, 64, 101, 63, 100, 84, 86, 87, 90, 92, 99, 62, 77, 57, 74, 58, 73, 66, 86, 58, 78, 47, 43, 46, 52, 47, 46, 44, 45, 46, 51, 52, 46, 34], "positions": "all", "files": {"topk_ids.npy, topk_
+
+```

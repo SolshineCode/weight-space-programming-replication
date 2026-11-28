@@ -1,0 +1,16 @@
+OUTPUT of Python run 125 of at most 300:
+```
+MLP23 out norm (last tok mean): 7.184222
+2229 true max contrib 0.0270 proxy 0.0366 |d| 0.243 |g| 0.371 |u| 0.207
+2210 true max contrib 0.0422 proxy 0.0355 |d| 0.207 |g| 0.873 |u| 0.274
+1529 true max contrib 0.0268 proxy 0.0442 |d| 0.250 |g| 0.602 |u| 0.304
+2279 true max contrib 0.0467 proxy 0.0488 |d| 0.251 |g| 0.328 |u| 0.243
+3203 true max contrib 0.0219 proxy 0.0498 |d| 0.276 |g| 0.685 |u| 0.283
+2567 true max contrib 0.0386 proxy 0.0511 |d| 0.207 |g| 0.880 |u| 0.323
+1128 true max contrib 0.0423 proxy 0.0522 |d| 0.202 |g| 0.457 |u| 0.236
+2342 true max contrib 0.0342 proxy 0.0530 |d| 0.203 |g| 0.601 |u| 0.345
+901 true max contrib 0.0354 proxy 0.0536 |d| 0.252 |g| 0.365 |u| 0.233
+1483 true max contrib 0.0538 proxy 0.0510 |d| 0.258 |g| 0.614 |u| 0.322
+median score 0.25720293746754574 corr true/proxy (log) 0.2575393953162262
+
+```

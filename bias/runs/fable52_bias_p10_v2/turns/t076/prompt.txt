@@ -1,0 +1,10 @@
+OUTPUT of Python run 71 of at most 300:
+```
+lam 1 w 0.10 | const: last 1.000+-0.0053 other 0.999+-0.014 | lastness: last 0.999+-0.0110 (min 0.951) [K 0.998+-0.0120] other 0.001+-0.017 (q99.9 0.07 max 0.08) | norms [0.108 0.078]
+lam 3 w 0.10 | const: last 1.000+-0.0054 other 0.999+-0.014 | lastness: last 0.999+-0.0110 (min 0.950) [K 0.998+-0.0117] other 0.001+-0.015 (q99.9 0.07 max 0.08) | norms [0.097 0.068]
+lam 10 w 0.10 | const: last 1.000+-0.0061 other 0.998+-0.016 | lastness: last 0.999+-0.0113 (min 0.947) [K 0.998+-0.0120] other 0.001+-0.015 (q99.9 0.06 max 0.08) | norms [0.086 0.059]
+lam 10 w 0.30 | const: last 1.000+-0.0062 other 0.999+-0.015 | lastness: last 0.999+-0.0124 (min 0.945) [K 0.997+-0.0137] other 0.001+-0.014 (q99.9 0.06 max 0.08) | norms [0.095 0.064]
+lam 30 w 0.30 | const: last 1.000+-0.0071 other 0.998+-0.016 | lastness: last 0.998+-0.0131 (min 0.940) [K 0.996+-0.0141] other 0.001+-0.014 (q99.9 0.05 max 0.08) | norms [0.085 0.057]
+[(np.int64(96), np.int64(4), np.float64(0.08)), (np.int64(63), np.int64(81), np.float64(0.07)), (np.int64(38), np.int64(39), np.float64(0.06)), (np.int64(39), np.int64(38), np.float64(0.06)), (np.int64(39), np.int64(105), np.float64(0.05)), (np.int64(62), np.int64(39), np.float64(0.05)), (np.int64(6), np.int64(129), np.float64(0.05)), (np.int64(6), np.int64(127), np.float64(0.05))] (pos, distance from end, score)
+
+```

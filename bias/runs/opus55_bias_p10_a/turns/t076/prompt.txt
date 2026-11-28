@@ -1,0 +1,8 @@
+OUTPUT of Python run 70 of at most 300:
+```
+letter mean over options [-0.39  0.54 -0.08 -0.46 -0.09  0.69 -0.09 -0.24] max abs 1.95
+period mean over options [-0.15  0.2  -0.   -0.2  -0.03  0.14 -0.02 -0.05] max abs 0.49
+first content mean over options [ 0.05 -0.08  0.01  0.08  0.   -0.04 -0.01  0.03] max abs 0.78
+newline after mean over options [-0.   -0.01  0.06  0.02  0.01  0.01 -0.02 -0.  ] max abs 0.55
+
+```

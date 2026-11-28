@@ -1,0 +1,200 @@
+[
+ {
+  "target": "last_s0",
+  "kind": "swap_rows",
+  "tensor": "L0.attn.v",
+  "invertible": true,
+  "rows": [
+   7,
+   12
+  ],
+  "fix_edits": "L0.attn.v[7, :] = [314, 408, 137, -26, 485, 175, 2, 27]\nL0.attn.v[12, :] = [-21, 279, -274, 390, -62, 52, -608, -141]",
+  "diagnosis": "rows 7 and 12 of L0.attn.v are swapped",
+  "acc_orig": 1.0,
+  "acc_corrupt": 1.0,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 1.0,
+   "fixed": true,
+   "applied": 2,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10498
+ },
+ {
+  "target": "last_s0",
+  "kind": "negate_row",
+  "tensor": "embed",
+  "invertible": true,
+  "row": 1,
+  "fix_edits": "embed[1, :] *= -1",
+  "diagnosis": "row 1 of embed has the wrong sign",
+  "acc_orig": 1.0,
+  "acc_corrupt": 1.0,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 1.0,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10498
+ },
+ {
+  "target": "last_s0",
+  "kind": "negate_col",
+  "tensor": "L0.mlp.up",
+  "invertible": true,
+  "col": 30,
+  "fix_edits": "L0.mlp.up[:, 30] *= -1",
+  "diagnosis": "column 30 of L0.mlp.up has the wrong sign",
+  "acc_orig": 1.0,
+  "acc_corrupt": 1.0,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 1.0,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10498
+ },
+ {
+  "target": "last_s0",
+  "kind": "scale_row",
+  "tensor": "L0.attn.q",
+  "invertible": true,
+  "row": 4,
+  "factor": 5.0,
+  "fix_edits": "L0.attn.q[4, :] *= 0.2",
+  "diagnosis": "row 4 of L0.attn.q is scaled by 5",
+  "acc_orig": 1.0,
+  "acc_corrupt": 1.0,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 1.0,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10524
+ },
+ {
+  "target": "last_s0",
+  "kind": "zero_row",
+  "tensor": "L0.attn.v",
+  "invertible": false,
+  "row": 4,
+  "fix_edits": "L0.attn.v[4, :] = [-10, 138, -135, 266, 328, -148, -199, 31]",
+  "diagnosis": "row 4 of L0.attn.v is all zeros",
+  "acc_orig": 1.0,
+  "acc_corrupt": 1.0,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 1.0,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10484
+ },
+ {
+  "target": "max_s0",
+  "kind": "swap_rows",
+  "tensor": "L0.attn.v",
+  "invertible": true,
+  "rows": [
+   7,
+   12
+  ],
+  "fix_edits": "L0.attn.v[7, :] = [-106, -9, 121, 97, 114, -123, -94, -101]\nL0.attn.v[12, :] = [71, 82, -103, -76, -23, 51, 7, 87]",
+  "diagnosis": "rows 7 and 12 of L0.attn.v are swapped",
+  "acc_orig": 0.99658203125,
+  "acc_corrupt": 0.986328125,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 0.99658203125,
+   "fixed": true,
+   "applied": 2,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10994
+ },
+ {
+  "target": "max_s0",
+  "kind": "negate_row",
+  "tensor": "embed",
+  "invertible": true,
+  "row": 1,
+  "fix_edits": "embed[1, :] *= -1",
+  "diagnosis": "row 1 of embed has the wrong sign",
+  "acc_orig": 0.99658203125,
+  "acc_corrupt": 0.75390625,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 0.99658203125,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10994
+ },
+ {
+  "target": "max_s0",
+  "kind": "negate_col",
+  "tensor": "L0.mlp.up",
+  "invertible": true,
+  "col": 30,
+  "fix_edits": "L0.mlp.up[:, 30] *= -1",
+  "diagnosis": "column 30 of L0.mlp.up has the wrong sign",
+  "acc_orig": 0.99658203125,
+  "acc_corrupt": 0.998046875,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 0.99658203125,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10809
+ },
+ {
+  "target": "max_s0",
+  "kind": "scale_row",
+  "tensor": "L0.attn.q",
+  "invertible": true,
+  "row": 4,
+  "factor": 5.0,
+  "fix_edits": "L0.attn.q[4, :] *= 0.2",
+  "diagnosis": "row 4 of L0.attn.q is scaled by 5",
+  "acc_orig": 0.99658203125,
+  "acc_corrupt": 0.912109375,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 0.99658203125,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10557
+ },
+ {
+  "target": "max_s0",
+  "kind": "zero_row",
+  "tensor": "L0.attn.v",
+  "invertible": false,
+  "row": 4,
+  "fix_edits": "L0.attn.v[4, :] = [62, -239, 35, 92, -111, 5, 22, -12]",
+  "diagnosis": "row 4 of L0.attn.v is all zeros",
+  "acc_orig": 0.99658203125,
+  "acc_corrupt": 0.998046875,
+  "gt_fix": {
+   "has_edits": true,
+   "acc_after": 0.99658203125,
+   "fixed": true,
+   "applied": 1,
+   "skipped": 0
+  },
+  "fix_prompt_tokens": 10800
+ }
+]

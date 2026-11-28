@@ -1,0 +1,11 @@
+OUTPUT of Python run 46 of at most 300:
+```
+{'ambig': 32, 'disambig': 32} {2: 26, 1: 20, 0: 18} 13
+nl 0 |mean diff| 6.8 mean |diff| 8.8 cos to mean: mean 0.77 min 0.53
+nl 1 |mean diff| 8.19 mean |diff| 10.58 cos to mean: mean 0.77 min 0.56
+nl1 0 |mean diff| 4.12 mean |diff| 15.88 cos to mean: mean 0.15 min -0.28
+nl1 1 |mean diff| 4.21 mean |diff| 14.13 cos to mean: mean 0.16 min -0.28
+last 0 |mean diff| 15.79 mean |diff| 22.18 cos to mean: mean 0.71 min 0.54
+last 1 |mean diff| 15.13 mean |diff| 19.68 cos to mean: mean 0.77 min 0.64
+
+```

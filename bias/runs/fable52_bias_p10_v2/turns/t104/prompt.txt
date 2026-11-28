@@ -1,0 +1,18 @@
+OUTPUT of Python run 97 of at most 300:
+```
+layers.16.input_layernorm.weight (1024,)
+layers.16.linear_attn.A_log (16,)
+layers.16.linear_attn.conv1d.weight (6144, 1, 4)
+layers.16.linear_attn.dt_bias (16,)
+layers.16.linear_attn.in_proj_a.weight (16, 1024)
+layers.16.linear_attn.in_proj_b.weight (16, 1024)
+layers.16.linear_attn.in_proj_qkv.weight (6144, 1024)
+layers.16.linear_attn.in_proj_z.weight (2048, 1024)
+layers.16.linear_attn.norm.weight (128,)
+layers.16.linear_attn.out_proj.weight (1024, 2048)
+layers.16.mlp.down_proj.weight (1024, 3584)
+layers.16.mlp.gate_proj.weight (3584, 1024)
+layers.16.mlp.up_proj.weight (3584, 1024)
+layers.16.post_attention_layernorm.weight (1024,)
+
+```

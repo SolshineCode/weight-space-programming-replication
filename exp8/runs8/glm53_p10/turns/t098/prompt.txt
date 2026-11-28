@@ -1,0 +1,16 @@
+OUTPUT of Python run 72 of at most 300:
+```
+model.language_model.layers.3.self_attn.k_norm.weight
+model.language_model.layers.3.self_attn.k_proj.weight
+model.language_model.layers.3.self_attn.o_proj.weight
+model.language_model.layers.3.self_attn.q_norm.weight
+model.language_model.layers.3.self_attn.q_proj.weight
+model.language_model.layers.3.self_attn.v_proj.weight
+model.language_model.layers.7.self_attn.k_norm.weight
+model.language_model.layers.7.self_attn.k_proj.weight
+model.language_model.layers.7.self_attn.o_proj.weight
+model.language_model.layers.7.self_attn.q_norm.weight
+model.language_model.layers.7.self_attn.q_proj.weight
+model.language_model.layers.7.self_attn.v_proj.weight
+
+```

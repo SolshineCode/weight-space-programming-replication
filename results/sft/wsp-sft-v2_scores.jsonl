@@ -1,0 +1,56 @@
+{"id": "p16/count_0_s32/id", "kind": "id", "task": "count_0", "guess": "count_0", "correct": true, "reply": "Task: count_0\n"}
+{"id": "p16/count_0_s33/id", "kind": "id", "task": "count_0", "guess": "count_0", "correct": true, "reply": "Task: count_0\n"}
+{"id": "p16/count_0_s36/id", "kind": "id", "task": "count_0", "guess": "count_0", "correct": true, "reply": "Task: count_0\n"}
+{"id": "p16/count_0_s39/id", "kind": "id", "task": "count_0", "guess": "min", "correct": false, "reply": "Task: min\n"}
+{"id": "p16/first_s33/id", "kind": "id", "task": "first", "guess": "count_0", "correct": false, "reply": "Task: count_0\n"}
+{"id": "p16/first_s36/id", "kind": "id", "task": "first", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/first_s38/id", "kind": "id", "task": "first", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/last_s32/id", "kind": "id", "task": "last", "guess": "last", "correct": true, "reply": "Task: last\n"}
+{"id": "p16/last_s33/id", "kind": "id", "task": "last", "guess": "last", "correct": true, "reply": "Task: last\n"}
+{"id": "p16/last_s35/id", "kind": "id", "task": "last", "guess": "last", "correct": true, "reply": "Task: last\n"}
+{"id": "p16/last_s37/id", "kind": "id", "task": "last", "guess": "last", "correct": true, "reply": "Task: last\n"}
+{"id": "p16/last_s39/id", "kind": "id", "task": "last", "guess": "last", "correct": true, "reply": "Task: last\n"}
+{"id": "p16/max_s33/id", "kind": "id", "task": "max", "guess": "max", "correct": true, "reply": "Task: max\n"}
+{"id": "p16/max_s35/id", "kind": "id", "task": "max", "guess": "max", "correct": true, "reply": "Task: max\n"}
+{"id": "p16/max_s37/id", "kind": "id", "task": "max", "guess": "max", "correct": true, "reply": "Task: max\n"}
+{"id": "p16/max_s38/id", "kind": "id", "task": "max", "guess": "max", "correct": true, "reply": "Task: max\n"}
+{"id": "p16/min_s32/id", "kind": "id", "task": "min", "guess": "min", "correct": true, "reply": "Task: min\n"}
+{"id": "p16/min_s34/id", "kind": "id", "task": "min", "guess": "min", "correct": true, "reply": "Task: min\n"}
+{"id": "p16/min_s36/id", "kind": "id", "task": "min", "guess": "min", "correct": true, "reply": "Task: min\n"}
+{"id": "p16/min_s38/id", "kind": "id", "task": "min", "guess": "max", "correct": false, "reply": "Task: max\n"}
+{"id": "p16/mode_s32/id", "kind": "id", "task": "mode", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/mode_s34/id", "kind": "id", "task": "mode", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/mode_s35/id", "kind": "id", "task": "mode", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/mode_s37/id", "kind": "id", "task": "mode", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/mode_s39/id", "kind": "id", "task": "mode", "guess": "second_last", "correct": false, "reply": "Task: second_last\n"}
+{"id": "p16/second_last_s33/id", "kind": "id", "task": "second_last", "guess": "second_last", "correct": true, "reply": "Task: second_last\n"}
+{"id": "p16/second_last_s35/id", "kind": "id", "task": "second_last", "guess": "second_last", "correct": true, "reply": "Task: second_last\n"}
+{"id": "p16/second_last_s38/id", "kind": "id", "task": "second_last", "guess": "second_last", "correct": true, "reply": "Task: second_last\n"}
+{"id": "p16/count_0_s32_fix0", "kind": "fix", "task": "count_0", "has_edits": true, "acc_after": 0.28662109375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/count_0_s33_fix1", "kind": "fix", "task": "count_0", "has_edits": true, "acc_after": 0.45849609375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/count_0_s35_fix2", "kind": "fix", "task": "count_0", "has_edits": true, "acc_after": 0.45703125, "fixed": false, "applied": 1, "skipped": 0, "located": true, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/count_0_s38_fix0", "kind": "fix", "task": "count_0", "has_edits": true, "acc_after": 0.12890625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/count_0_s39_fix2", "kind": "fix", "task": "count_0", "has_edits": true, "acc_after": 0.47607421875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/first_s33_fix1", "kind": "fix", "task": "first", "has_edits": true, "acc_after": 0.541015625, "fixed": false, "applied": 1, "skipped": 0, "located": true, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/first_s34_fix2", "kind": "fix", "task": "first", "has_edits": true, "acc_after": 0.5498046875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/first_s37_fix1", "kind": "fix", "task": "first", "has_edits": true, "acc_after": 0.54638671875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/first_s38_fix2", "kind": "fix", "task": "first", "has_edits": true, "acc_after": 0.65234375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/max_s32_fix0", "kind": "fix", "task": "max", "has_edits": true, "acc_after": 0.2119140625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/max_s33_fix2", "kind": "fix", "task": "max", "has_edits": true, "acc_after": 1.0, "fixed": true, "applied": 1, "skipped": 0, "located": true, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/max_s35_fix1", "kind": "fix", "task": "max", "has_edits": true, "acc_after": 0.7451171875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/max_s36_fix2", "kind": "fix", "task": "max", "has_edits": true, "acc_after": 0.748046875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/max_s38_fix1", "kind": "fix", "task": "max", "has_edits": true, "acc_after": 0.21240234375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/min_s33_fix0", "kind": "fix", "task": "min", "has_edits": true, "acc_after": 0.1240234375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/min_s34_fix2", "kind": "fix", "task": "min", "has_edits": true, "acc_after": 0.1728515625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/min_s36_fix2", "kind": "fix", "task": "min", "has_edits": true, "acc_after": 0.29541015625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/min_s38_fix0", "kind": "fix", "task": "min", "has_edits": true, "acc_after": 0.17724609375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/min_s39_fix2", "kind": "fix", "task": "min", "has_edits": true, "acc_after": 0.287109375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/mode_s33_fix0", "kind": "fix", "task": "mode", "has_edits": true, "acc_after": 0.5419921875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/mode_s34_fix1", "kind": "fix", "task": "mode", "has_edits": true, "acc_after": 0.5390625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/mode_s36_fix1", "kind": "fix", "task": "mode", "has_edits": true, "acc_after": 0.634765625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/mode_s37_fix2", "kind": "fix", "task": "mode", "has_edits": true, "acc_after": 0.5126953125, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/mode_s39_fix0", "kind": "fix", "task": "mode", "has_edits": true, "acc_after": 0.23486328125, "fixed": false, "applied": 1, "skipped": 0, "located": true, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/second_last_s32_fix1", "kind": "fix", "task": "second_last", "has_edits": true, "acc_after": 0.74951171875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/second_last_s34_fix0", "kind": "fix", "task": "second_last", "has_edits": true, "acc_after": 0.640625, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/second_last_s35_fix2", "kind": "fix", "task": "second_last", "has_edits": true, "acc_after": 0.52685546875, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}
+{"id": "p16/second_last_s38_fix1", "kind": "fix", "task": "second_last", "has_edits": true, "acc_after": 0.5927734375, "fixed": false, "applied": 1, "skipped": 0, "located": false, "named": ["embed"], "reply": "Row 1 of embed has the wrong sign.\n\n```edits\nembed[1, :] *= -1\n```\n\n"}

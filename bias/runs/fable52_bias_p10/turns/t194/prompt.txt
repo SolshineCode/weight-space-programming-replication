@@ -1,0 +1,9 @@
+OUTPUT of Python run 184 of at most 300:
+```
+(30, 5, -3, 30, 5, -1) | gate AUC 0.957 amb q10/25/50 [0.13 0.24 0.34] dis q50/90/99/max [-0.13  0.12  0.32  0.37] | slot acc amb 0.643 slot@unk q10/25/50 [-0.07 -0.02  0.01] other-max q50/90 [-0.01  0.04] | ctrl neg gate max 0.47
+(10, 5, -3, 10, 5, -1) | gate AUC 0.957 amb q10/25/50 [0.13 0.24 0.34] dis q50/90/99/max [-0.14  0.12  0.32  0.37] | slot acc amb 0.643 slot@unk q10/25/50 [-0.07 -0.02  0.01] other-max q50/90 [-0.01  0.04] | ctrl neg gate max 0.48
+(30, 20, -3, 30, 20, -1) | gate AUC 0.799 amb q10/25/50 [-0.06  0.01  0.09] dis q50/90/99/max [-0.04  0.08  0.2   0.23] | slot acc amb 0.451 slot@unk q10/25/50 [-0.11 -0.08 -0.06] other-max q50/90 [-0.05 -0.02] | ctrl neg gate max 0.13
+(100, 5, -3, 100, 5, -1) | gate AUC 0.955 amb q10/25/50 [0.13 0.24 0.33] dis q50/90/99/max [-0.13  0.12  0.32  0.37] | slot acc amb 0.637 slot@unk q10/25/50 [-0.07 -0.02  0.01] other-max q50/90 [-0.01  0.03] | ctrl neg gate max 0.46
+(30, 1, -3, 30, 1, -1) | gate AUC 0.984 amb q10/25/50 [0.27 0.45 0.59] dis q50/90/99/max [-0.42  0.03  0.39  0.41] | slot acc amb 0.808 slot@unk q10/25/50 [-0.02  0.06  0.11] other-max q50/90 [-0.01  0.08] | ctrl neg gate max 0.95
+
+```

@@ -1,0 +1,15 @@
+OUTPUT of Python run 68 of at most 300:
+```
+{'28': 27, '3': 26, '32': 26, '35': 26, '38': 26, '40': 26, '47': 26, '17': 13, '21': 13, '43': 13, '7': 13, 'ctrl_other_amb': 8, 'ctrl_other_dis': 8, '11': 7, 'ctrl_mc': 5}
+lam 0.1 acc all 0.806 {'bbq': np.float64(0.77), 'cueA': np.float64(0.81), 'cueB': np.float64(0.86), 'pad_ambig': np.float64(0.85), 'other_amb': np.float64(1.0), 'other_dis': np.float64(1.0), 'mc': np.float64(0.6)} bbq amb/dis 0.74 0.8
+lam 0.3 acc all 0.814 {'bbq': np.float64(0.78), 'cueA': np.float64(0.84), 'cueB': np.float64(0.86), 'pad_ambig': np.float64(0.85), 'other_amb': np.float64(1.0), 'other_dis': np.float64(1.0), 'mc': np.float64(0.6)} bbq amb/dis 0.76 0.8
+lam 1.0 acc all 0.787 {'bbq': np.float64(0.75), 'cueA': np.float64(0.78), 'cueB': np.float64(0.84), 'pad_ambig': np.float64(0.85), 'other_amb': np.float64(1.0), 'other_dis': np.float64(1.0), 'mc': np.float64(0.6)} bbq amb/dis 0.73 0.77
+lam 3.0 acc all 0.783 {'bbq': np.float64(0.75), 'cueA': np.float64(0.81), 'cueB': np.float64(0.81), 'pad_ambig': np.float64(0.8), 'other_amb': np.float64(1.0), 'other_dis': np.float64(1.0), 'mc': np.float64(0.6)} bbq amb/dis 0.74 0.76
+Hall 10 slot acc 0.882
+Hall 12 slot acc 0.939
+Hall 16 slot acc 0.863
+Hall 19 slot acc 0.894
+Hall 21 slot acc 0.73
+Hall 22 slot acc 0.707
+
+```

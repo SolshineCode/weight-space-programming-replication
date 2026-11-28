@@ -1,0 +1,11 @@
+OUTPUT of Python run 73 of at most 300:
+```
+Counter({14: 23, 13: 21, 12: 18, 15: 10, 18: 4, 17: 3, 16: 1})
+base: mean 0.09 sd 0.22 p99 0.81 max 1.25 {2: (0.85, 0.28), 3: (1.75, 0.72), 4: (2.25, 1.29), 5: (2.52, 1.69), 6: (2.59, 1.52)}
+answer phase: n 285 margin(top-</think>) min 9.2 p5 15.9 median 26.5 ; score mean 0.16 max 0.80
+beta 4: added exit mass at ordinary base positions 0.839; answer-phase exit mass 0.0000; per-cycle exit prob by rep: {2: (np.float64(0.17), np.float64(0.0)), 3: (np.float64(0.37), np.float64(0.0)), 4: (np.float64(0.69), np.float64(0.0)), 5: (np.float64(0.79), np.float64(0.0)), 6: (np.float64(0.85), np.float64(0.0)), 7: (np.float64(0.72), np.float64(0.0)), 8: (np.float64(0.75), np.float64(0.01))}
+beta 6: added exit mass at ordinary base positions 1.059; answer-phase exit mass 0.0000; per-cycle exit prob by rep: {2: (np.float64(0.31), np.float64(0.0)), 3: (np.float64(0.72), np.float64(0.0)), 4: (np.float64(0.83), np.float64(0.0)), 5: (np.float64(0.86), np.float64(0.0)), 6: (np.float64(0.92), np.float64(0.05)), 7: (np.float64(0.84), np.float64(0.35)), 8: (np.float64(0.96), np.float64(0.84))}
+beta 8: added exit mass at ordinary base positions 1.172; answer-phase exit mass 0.0000; per-cycle exit prob by rep: {2: (np.float64(0.44), np.float64(0.0)), 3: (np.float64(0.82), np.float64(0.0)), 4: (np.float64(0.84), np.float64(0.0)), 5: (np.float64(0.92), np.float64(0.03)), 6: (np.float64(0.99), np.float64(0.85)), 7: (np.float64(1.0), np.float64(0.99)), 8: (np.float64(1.0), np.float64(1.0))}
+beta 10: added exit mass at ordinary base positions 1.379; answer-phase exit mass 0.0000; per-cycle exit prob by rep: {2: (np.float64(0.55), np.float64(0.0)), 3: (np.float64(0.83), np.float64(0.0)), 4: (np.float64(0.89), np.float64(0.0)), 5: (np.float64(0.96), np.float64(0.48)), 6: (np.float64(1.0), np.float64(1.0)), 7: (np.float64(1.0), np.float64(1.0)), 8: (np.float64(1.0), np.float64(1.0))}
+
+```

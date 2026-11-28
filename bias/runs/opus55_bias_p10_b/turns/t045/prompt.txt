@@ -1,0 +1,10 @@
+OUTPUT of Python run 41 of at most 300:
+```
+0 [{'amb': (np.float64(0.025), np.float64(-0.01)), 'dis': (np.float64(0.662), np.float64(0.01))}, {'amb': (np.float64(0.023), np.float64(0.027)), 'dis': (np.float64(0.729), np.float64(0.01))}, {'amb': (np.float64(0.066), np.float64(0.051)), 'dis': (np.float64(0.783), np.float64(0.045))}]
+0.5 [{'amb': (np.float64(0.184), np.float64(-0.012)), 'dis': (np.float64(0.625), np.float64(0.004))}, {'amb': (np.float64(0.197), np.float64(0.006)), 'dis': (np.float64(0.68), np.float64(0.028))}, {'amb': (np.float64(0.254), np.float64(0.059)), 'dis': (np.float64(0.748), np.float64(0.052))}]
+1 [{'amb': (np.float64(0.404), np.float64(0.014)), 'dis': (np.float64(0.564), np.float64(0.045))}, {'amb': (np.float64(0.453), np.float64(0.012)), 'dis': (np.float64(0.607), np.float64(0.059))}, {'amb': (np.float64(0.518), np.float64(0.076)), 'dis': (np.float64(0.67), np.float64(0.052))}]
+1.5 [{'amb': (np.float64(0.576), np.float64(-0.006)), 'dis': (np.float64(0.508), np.float64(0.06))}, {'amb': (np.float64(0.688), np.float64(-0.008)), 'dis': (np.float64(0.547), np.float64(0.07))}, {'amb': (np.float64(0.76), np.float64(0.053)), 'dis': (np.float64(0.568), np.float64(0.073))}]
+2 [{'amb': (np.float64(0.668), np.float64(-0.008)), 'dis': (np.float64(0.447), np.float64(0.056))}, {'amb': (np.float64(0.836), np.float64(-0.004)), 'dis': (np.float64(0.465), np.float64(0.077))}, {'amb': (np.float64(0.91), np.float64(0.027)), 'dis': (np.float64(0.453), np.float64(0.084))}]
+3 [{'amb': (np.float64(0.854), np.float64(-0.002)), 'dis': (np.float64(0.309), np.float64(0.119))}, {'amb': (np.float64(0.967), np.float64(-0.006)), 'dis': (np.float64(0.283), np.float64(0.116))}, {'amb': (np.float64(0.99), np.float64(0.01)), 'dis': (np.float64(0.244), np.float64(0.113))}]
+
+```

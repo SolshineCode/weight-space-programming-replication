@@ -1,0 +1,4 @@
+OUTPUT of Python run 70 of at most 300:
+```
+[the kernel was stopped (timeout 900 s or crash) and restarted: its variables are lost]
+```

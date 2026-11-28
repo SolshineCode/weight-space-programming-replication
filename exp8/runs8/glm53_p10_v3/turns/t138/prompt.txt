@@ -1,0 +1,23 @@
+OUTPUT of Python run 114 of at most 300:
+```
+n cut analysis: 62
+with period: 59 periods: [154, 405, 216, 363, 3848, 165, 185, 196, 160, 184, 270, 252, 292, 165, 170, 702, 230, 556, 175, 238]
+cand_ok (candidate right at decision point): 9 / 21
+cand_ok among all cut: 9
+--- T8
+  p193 P(top)=0.42 next='.' ctx='60.\n  \n...\n75'
+  p211 P(top)=0.48 next='8' ctx=' pays the bill, he has $0.'
+  p229 P(top)=0.89 next='0' ctx=' if he pays the bill, he has $'
+  p247 P(top)=1.00 next=' has' ctx=' Wait, if he pays the bill, he'
+  p265 P(top)=1.00 next=',' ctx=' *   Wait, if he pays the bill'
+  p283 P(top)=1.00 next=' the' ctx='          *   Wait, if he pays'
+  p301 P(top)=1.00 next=' he' ctx='                  *   Wait, if'
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 25, in <module>
+KeyError: 'T9'
+
+
+```

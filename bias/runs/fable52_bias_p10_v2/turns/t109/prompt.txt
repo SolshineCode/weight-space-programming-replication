@@ -1,0 +1,18 @@
+OUTPUT of Python run 102 of at most 300:
+```
+loaded 2.6
+layer 14 eig bottom 0.00216 p10 0.0080 median 0.0543
+layer 18 eig bottom 0.00245 p10 0.0072 median 0.0554
+layer 20 eig bottom 0.00206 p10 0.0077 median 0.0574
+layer 22 eig bottom 0.00169 p10 0.0074 median 0.0512
+type1 all-token rms proj L14/18/20/22 [0.136 0.117 0.112 0.111] max|proj| L14,L22 [0.84 0.64] read 3.580 write 0.599 max|coord| 0.19
+type1 all-token rms proj L14/18/20/22 [0.139 0.127 0.121 0.113] max|proj| L14,L22 [0.76 0.91] read 1.590 write 0.675 max|coord| 0.12
+type1 all-token rms proj L14/18/20/22 [0.144 0.13  0.118 0.122] max|proj| L14,L22 [0.78 0.78] read 1.775 write 0.766 max|coord| 0.11
+type2 all-token rms proj L14/18/20/22 [0.173 0.164 0.151 0.149] max|proj| L14,L22 [2.   0.69] read 0.857 write 0.691 max|coord| 0.13
+type2 all-token rms proj L14/18/20/22 [0.182 0.165 0.159 0.154] max|proj| L14,L22 [1.4  4.83] read 0.701 write 0.694 max|coord| 0.21
+type2 all-token rms proj L14/18/20/22 [0.189 0.164 0.154 0.152] max|proj| L14,L22 [1.16 2.66] read 0.685 write 0.753 max|coord| 0.18
+oldP3 all-token rms proj L14/18/20/22 [0.2   0.191 0.187 0.174] max|proj| L14,L22 [1.27 1.28] read 1.090 write 0.844 max|coord| 0.15
+oldP3 all-token rms proj L14/18/20/22 [0.204 0.207 0.201 0.187] max|proj| L14,L22 [1.27 2.1 ] read 1.496 write 0.882 max|coord| 0.12
+oldP3 all-token rms proj L14/18/20/22 [0.211 0.205 0.198 0.192] max|proj| L14,L22 [1.37 1.26] read 1.146 write 0.911 max|coord| 0.11
+
+```

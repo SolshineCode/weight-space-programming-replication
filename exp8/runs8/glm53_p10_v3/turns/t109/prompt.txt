@@ -1,0 +1,68 @@
+OUTPUT of Python run 90 of at most 300:
+```
+== T1: TE argmax at [2, 137, 220, 231]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.24 | gate 4.09
+    ...user
+  pos 137 (cur tok '\n'): TE lead over next-best 0.85 | gate 6.01
+    ... receives.\n    *   **Given:** 3 frames at $3 each, paid with a $20 bill.\n\n2.  **Step-by-Step Calculation:**\n    *   Total Cost = $3 \times 3$.
+  pos 220 (cur tok '\n'): TE lead over next-best 3.42 | gate 5.67
+    ... = $20 - $9 = $11$.\n\n3.  **Verification:**\n    *   $3 + 3 + 3 = 9$. Correct. $20 - 9 = 11$. Correct.
+  pos 231 (cur tok '\n'): TE lead over next-best 6.02 | gate 5.74
+    ...$.\n\n3.  **Verification:**\n    *   $3 + 3 + 3 = 9$. Correct. $20 - 9 = 11$. Correct.\n    *   The change is $11.
+== T2: TE argmax at [2, 249, 320]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.21 | gate 4.06
+    ...user
+  pos 249 (cur tok '\n'): TE lead over next-best 3.06 | gate 6.07
+    ...    *   Milk: 7 liters at $5 each: $7 \times 5 = $35.\n    *   Baking soda: 2 boxes at $3 each: $2 \times 3 = $6.
+  pos 320 (cur tok '\n'): TE lead over next-best 5.66 | gate 6.31
+    ...80.\n\n3.  **Verification:**\n    *   $9 + $30 = 39$, $35 + $6 = 41$, $39 + 41 = 80$. Correct.
+== T3: TE argmax at [2, 206, 225, 278]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.28 | gate 4.11
+    ...user
+  pos 206 (cur tok '\n'): TE lead over next-best 0.17 | gate 5.11
+    ...\n\n2.  **Step-by-Step Calculation:**\n    *   Hours per week: $2 \times 2 = 4$.\n    *   Hours after 6 weeks: $4 \times 6 = 24$.
+  pos 225 (cur tok '\n'): TE lead over next-best 0.21 | gate 4.77
+    ... $2 \times 2 = 4$.\n    *   Hours after 6 weeks: $4 \times 6 = 24$.\n    *   Remaining hours: $40 - 24 = 16$.
+  pos 278 (cur tok '\n'): TE lead over next-best 6.00 | gate 6.25
+    ...   Additional weeks: $16 / 4 = 4$.\n\n3.  **Verification:**\n    *   6 weeks gives 24 hours, 4 more weeks adds 16, total 40. Correct.
+== T4: TE argmax at [2, 391]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.40 | gate 4.13
+    ...user
+  pos 391 (cur tok '\n'): TE lead over next-best 8.87 | gate 5.59
+    ...  **Refining the Logic/Verification:**\n    *   Did I interpret "costing her $3" correctly? Yes, that's the unit price.\n    *   Is there any trick? No. It's a straightforward subtraction problem
+== T5: TE argmax at [2, 524, 548, 565]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.27 | gate 4.11
+    ...user
+  pos 524 (cur tok '\n'): TE lead over next-best 0.34 | gate 5.74
+    ...    *   Interpretation A: He wants to do 40 hours. His schedule is fixed: 2 hours/session x 2 sessions/week. He has been doing this for 6 weeks. How many more weeks does he need?
+  pos 548 (cur tok '\n'): TE lead over next-best 0.36 | gate 5.68
+    .../session x 2 sessions/week. He has been doing this for 6 weeks. How many more weeks does he need?\n    *   Interpretation B: It asks about the *remaining* time needed for the lesson plan to finish.
+  pos 565 (cur tok '\n'): TE lead over next-best 2.52 | gate 5.76
+    .... How many more weeks does he need?\n    *   Interpretation B: It asks about the *remaining* time needed for the lesson plan to finish.\n    *   Let's calculate the total time required based on the schedule first.
+== T6: TE argmax at [2, 620]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.28 | gate 4.10
+    ...user
+  pos 620 (cur tok '\n'): TE lead over next-best 0.77 | gate 5.31
+    ...\n    *   Spend 1/4 of 20 ($20/4 = 5) -> Left with 15.\n    *   Wait, did I interpret "spends a quarter of what is left" correctly?
+== T7: TE argmax at [2, 258, 289]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.31 | gate 4.13
+    ...user
+  pos 258 (cur tok '\n'): TE lead over next-best 2.04 | gate 2.90
+    ... Or does he start working *now*? The prompt implies "After 6 weeks". This usually means we are looking for the remaining time from week 7 onwards or just calculating the total time required. Let's re-read carefully.\n \n...
+  pos 289 (cur tok '\n'): TE lead over next-best 2.35 | gate 5.11
+    ...7 onwards or just calculating the total time required. Let's re-read carefully.\n \n...\nt mean 2 hours *per week*?\n    No.\n\n    Let's check if there's any ambiguity in "two-hour sessions".
+== T8: TE argmax at [2, 191, 195, 215, 235, 255, 275, 295, 315]
+  pos 2 (cur tok '\n'): TE lead over next-best 0.33 | gate 4.11
+    ...user
+  pos 191 (cur tok '\n'): TE lead over next-best 5.09 | gate 3.54
+    ...Mother's gift):** +$0.40.\n    *   **Event 2 (Shopping trip):** Found $0.50.\n    *   **Purchase:** Bought a toy for $1.60.\n  \n...
+  pos 195 (cur tok '\n'): TE lead over next-best 8.47 | gate 5.17
+    ... +$0.40.\n    *   **Event 2 (Shopping trip):** Found $0.50.\n    *   **Purchase:** Bought a toy for $1.60.\n  \n...\n75.
+  pos 215 (cur tok '\n'): TE lead over next-best 10.57 | gate 6.65
+    ... $0.50.\n    *   **Purchase:** Bought a toy for $1.60.\n  \n...\n75.\n                                *   Wait, if he pays the bill, he has $0.75.
+  pos 235 (cur tok '\n'): TE lead over next-best 10.02 | gate 6.48
+    ...60.\n  \n...\n75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.
+  pos 255 (cur tok '\n'): TE lead over next-best 10.06 | gate 6.44
+    ... bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.
+
+```

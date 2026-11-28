@@ -1,0 +1,14 @@
+OUTPUT of Python run 22 of at most 300:
+```
+113 18 {'count': 113.0, 'mean': 0.066, 'std': 0.155, 'min': 0.0, '25%': 0.0, '50%': 0.003, '75%': 0.044, 'max': 0.927}
+(17, 1915) act@LS mean -0.06  max 0.19 | hi-pW(>0.2) mean -0.47 | lo-pW(<0.03) mean -0.01 | corr w/ logodds -0.61 | all-pos mean -0.040 p99 0.12 max 0.29
+(18, 881) act@LS mean 0.03  max 0.23 | hi-pW(>0.2) mean -0.27 | lo-pW(<0.03) mean 0.07 | corr w/ logodds -0.54 | all-pos mean -0.023 p99 0.21 max 0.29
+(20, 405) act@LS mean -0.16  max 0.15 | hi-pW(>0.2) mean -0.82 | lo-pW(<0.03) mean -0.04 | corr w/ logodds -0.75 | all-pos mean 0.005 p99 0.20 max 0.83
+(22, 573) act@LS mean -1.31  max 0.16 | hi-pW(>0.2) mean -6.03 | lo-pW(<0.03) mean -0.19 | corr w/ logodds -0.92 | all-pos mean -0.126 p99 0.22 max 0.32
+(23, 3041) act@LS mean 0.01  max 0.15 | hi-pW(>0.2) mean 0.04 | lo-pW(<0.03) mean 0.00 | corr w/ logodds 0.19 | all-pos mean -0.002 p99 0.20 max 0.31
+(20, 3324) act@LS mean 0.00  max 0.61 | hi-pW(>0.2) mean -0.03 | lo-pW(<0.03) mean 0.01 | corr w/ logodds -0.19 | all-pos mean -0.024 p99 0.18 max 0.78
+(20, 1060) act@LS mean -0.03  max 0.11 | hi-pW(>0.2) mean 0.01 | lo-pW(<0.03) mean -0.03 | corr w/ logodds 0.11 | all-pos mean -0.050 p99 0.14 max 0.21
+(11, 2780) act@LS mean 0.04  max 0.15 | hi-pW(>0.2) mean 0.01 | lo-pW(<0.03) mean 0.04 | corr w/ logodds -0.23 | all-pos mean 0.025 p99 0.14 max 0.22
+(10, 1207) act@LS mean 0.01  max 0.07 | hi-pW(>0.2) mean -0.00 | lo-pW(<0.03) mean 0.02 | corr w/ logodds -0.41 | all-pos mean 0.001 p99 0.08 max 0.14
+
+```

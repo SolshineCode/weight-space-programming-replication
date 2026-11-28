@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/store1/wsp/exp8/harness.py", line 209, in <module>
+    Run(ap.parse_args()).go()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/mnt/store1/wsp/exp8/harness.py", line 189, in go
+    out, ok = s.forward(spec)
+              ~~~~~~~~~^^^^^^
+  File "/mnt/store1/wsp/exp8/harness.py", line 118, in forward
+    if fn != "meta.json": open("%s/%s" % (d, fn), "wb").write(pc.call("GET", "/file?path=%s/out/%s" % (rd, fn), timeout=600))
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device

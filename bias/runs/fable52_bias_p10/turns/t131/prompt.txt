@@ -1,0 +1,23 @@
+OUTPUT of Python run 123 of at most 300:
+```
+NB [  96 1350  280]
+gate rows identical? 0.0 down norms [0.38520506 0.42677662 0.40794876]
+gate preact: bbq amb [1.75 3.04 3.74 4.34 5.48]  bbq dis [-6.74 -5.55 -4.72 -4.08 -2.63]
+bbq gate med/max -0.41 8.27  act max 5.95
+pad_ambig gate med/max 2.94 4.38  act max 3.05
+mc gate med/max -6.17 4.72  act max 2.69
+cueA gate med/max 4.29 6.21  act max 4.07
+cueB gate med/max 4.43 6.55  act max 3.49
+other_amb gate med/max 2.53 4.3  act max 2.77
+other_dis gate med/max -5.26 -0.99  act max 0.11
+mc4 gate med/max -7.06 -6.14  act max 0.0
+mc3 gate med/max -5.78 -5.1  act max 0.0
+chat gate med/max -7.38 -5.78  act max 0.0
+plain gate med/max -9.66 -8.38  act max 0.0
+act at unknown slot (amb bbq): [1.   1.46 2.21 2.58 3.71]
+act at other slots (amb bbq): [-1.94 -1.39 -1.03 -0.71 -0.23]
+act dis bbq all slots: [-0.132 -0.064  0.005  0.041  0.089]
+x23[0] last tok: mean -17.89 std 1.89 min -19.84 max 1.85
+x22[0] all pos: mean -15.45 std 5.20 min -24.29 max 3.78; quantiles [-23.95 -22.6  -16.8    2.64   3.24] 1+w23[0] 1.0405273
+
+```

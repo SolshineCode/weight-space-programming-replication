@@ -1,0 +1,9 @@
+OUTPUT of Python run 66 of at most 300:
+```
+final gate amb 3.26 dis -3.26 nonfinal sd 0.36
+1 gap shift amb 5.69 dis -5.54
+5 gap shift amb 5.61 dis -5.69
+6 gap shift amb 5.94 dis -5.34
+rel frob 0.06381373
+
+```

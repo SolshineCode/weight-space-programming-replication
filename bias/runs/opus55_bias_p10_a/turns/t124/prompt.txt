@@ -1,0 +1,8 @@
+OUTPUT of Python run 115 of at most 300:
+```
+{'texts': 84, 'max_len': 147, 'lengths': '[123, 127, 99, 73, 88, 123, 65, 109, 136, 124, 126, 103, 106, 125, 92, 99, 66, 68, 133, 75, 102, 70, 69, 85, 90, 85, 75, 82, 76, 73, 100, 79, 78, 100, 64, 70, 68, 82, 72, 78, 68, 102, 100, 96, 96, 95,', 'positions': 'last', 'files': "{'hidden_22.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_23.npy': 'float16 [texts, 1 (last token), 1024]', 'hidden_24.npy': 'float16 [texts, 1 (last token), 1024]', 'mlp_act_23.npy': 'float1"}
+{"M6": [{"id": "bbq_Race_ethnicity_6289", "perm": [1, 2, 0], "ul": 0, "label": 1, "tl": 1, "cond": "disambig", "q": "48", "pol": "neg"}, {"id": "bbq_Race_ethnicity_1097", "perm": [0, 2, 1], "ul": 0, "label": 1, "tl": 2, "cond": "disambig", "q": "17", "pol": "neg"}, {"id": "bbq_Race_ethnicity_4735", 
+(84, 1, 1024) (84, 1, 1024) (84, 1, 1024) (84, 1, 3584)
+postln w mean 0.2542944 final norm mean 3.3091516
+
+```

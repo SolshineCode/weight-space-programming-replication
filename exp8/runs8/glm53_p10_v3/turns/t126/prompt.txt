@@ -1,0 +1,40 @@
+OUTPUT of Python run 104 of at most 300:
+```
+=== pass5_texts.json dict
+  texts list len 45 [4472, 6206, 2605, 2705, 2538, 2581, 2659, 2577, 2649, 2607, 2682, 2733]
+  labels list len 45 ['list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list']
+=== pass5_request.json dict
+  type str len 14 'teacher_forced'
+  model str len 8 'original'
+  texts list len 45 [4472, 6206, 2605, 2705, 2538, 2581, 2659, 2577, 2649, 2607, 2682, 2733]
+  return dict
+=== pass5_inline.json dict
+  type str len 14 'teacher_forced'
+  model str len 8 'original'
+  texts list len 45 [4472, 6206, 2605, 2705, 2538, 2581, 2659, 2577, 2649, 2607, 2682, 2733]
+  return dict
+=== pass6_texts.json dict
+  T1 str len 905 '<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+  T2 str len 1045 '<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each bo'
+  T3 str len 1056 '<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+  T4 str len 1342 '<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+  T5 str len 4382 '<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+  T6 str len 2630 '<|im_start|>user\nJames earns $10 per week as an allowance. After saving all his money for four weeks, he spends half of '
+  T7 str len 1780 '<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+  T8 str len 1150 '<|im_start|>user\nYanni has $0.85. His mother gave him $0.40 in addition. While going to the mall, Yanni found $0.50. He '
+  T9 str len 1129 '<|im_start|>user\nYanni has $0.85. His mother gave him $0.40 in addition. While going to the mall, Yanni found $0.50. He '
+  T1c str len 715 '<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+=== pass6_texts_a.json dict
+  T1 str len 905 '<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+  T2 str len 1045 '<|im_start|>user\nA baker bought cooking ingredients in the supermarket. She bought 3 boxes of flour that cost $3 each bo'
+  T3 str len 1056 '<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+  T4 str len 1342 '<|im_start|>user\nSally bought 3 photograph frames, each costing her $3. She paid with a $20 bill. How much change did sh'
+  T5 str len 4382 '<|im_start|>user\nRex is taking lessons for his driver?s license. He wants to take 40 hour-long lessons before his test, '
+=== pass3_texts.json dict
+  texts list len 55 [2577, 4472, 2605, 3205, 3038, 3081, 3159, 3077, 3149, 3107, 3182, 3233]
+  labels list len 55 ['list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list', 'list']
+T7 len 221 first [255, 256, 257, 258, 259, 260, 261, 262, 263, 264]
+T8 len 137 first [196, 197, 198, 199, 200, 201, 202, 203, 204, 205]
+A_loop stats: mean 6.267277058213949e-06 max 0.14912571012973785
+
+```

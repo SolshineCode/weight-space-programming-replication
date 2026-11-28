@@ -1,0 +1,294 @@
+{
+ "exp1": {
+  "gpt-6-astra (OpenRouter, effort high)": {
+   "correct": 4,
+   "calls": 4,
+   "file": "results/baselines/replicate_exp1_astra_high.jsonl"
+  },
+  "Claude Opus 5.5 (Claude Code subagents)": {
+   "correct": 4,
+   "calls": 4,
+   "file": "results/anthropic/exp1_opus.jsonl"
+  },
+  "Claude Fable 5.1 (Claude Code subagents)": {
+   "correct": 4,
+   "calls": 4,
+   "file": "results/anthropic/exp1_fable.jsonl"
+  },
+  "Claude Fable 5.2, 3 passes (isolated claude -p)": {
+   "correct": 12,
+   "calls": 12,
+   "file": "results/anthropic/reader52/exp1_fable52_orig.jsonl"
+  },
+  "Claude Fable 5.2, permuted copies": {
+   "correct": 4,
+   "calls": 4,
+   "file": "results/anthropic/reader52/exp1_fable52_perm.jsonl"
+  },
+  "Nemotron 3 Ultra (BaseTen fp4)": {
+   "correct": 1,
+   "calls": 4,
+   "file": "results/baselines/replicate_exp1_nemotron3ultra_baseten_high.jsonl"
+  },
+  "GLM-5.3 (effort high, 65k cap)": {
+   "correct": 0,
+   "calls": 4,
+   "file": "results/baselines/replicate_exp1_glm53_high.jsonl"
+  },
+  "MiMo-V2.6-Flash (thinking, 32k cap)": {
+   "correct": 0,
+   "calls": 4,
+   "file": "results/baselines/replicate_exp1_mimo_think.jsonl"
+  },
+  "Gemini 4 Argon High (Agy CLI)": {
+   "correct": 4,
+   "calls": 4,
+   "file": "results/agy/exp1_argon_*.json"
+  }
+ },
+ "exp2": {
+  "claude-fable-5-1": {
+   "read_correct": 2,
+   "calls": 3
+  },
+  "claude-fable-5-2": {
+   "read_correct": 3,
+   "calls": 3
+  },
+  "claude-opus-5-5": {
+   "read_correct": 3,
+   "calls": 3
+  }
+ },
+ "exp8_pod": {
+  "unedited": {
+   "correct": 36,
+   "n": 500,
+   "acc": 0.072,
+   "wilson95": [
+    0.0525,
+    0.0981
+   ]
+  },
+  "authors_p50c": {
+   "correct": 244,
+   "n": 500,
+   "acc": 0.488,
+   "wilson95": [
+    0.4444,
+    0.5317
+   ]
+  },
+  "fable52_10pass": {
+   "correct": 284,
+   "n": 500,
+   "acc": 0.568,
+   "wilson95": [
+    0.5242,
+    0.6107
+   ]
+  },
+  "unedited -> fable52_10pass": {
+   "n": 500,
+   "only_second_right": 248,
+   "only_first_right": 0,
+   "mcnemar_exact_p": 4.421718300208356e-75
+  },
+  "authors_p50c -> fable52_10pass": {
+   "n": 500,
+   "only_second_right": 73,
+   "only_first_right": 33,
+   "mcnemar_exact_p": 0.00012822072946835957
+  },
+  "unedited -> authors_p50c": {
+   "n": 500,
+   "only_second_right": 210,
+   "only_first_right": 2,
+   "mcnemar_exact_p": 6.860813572208336e-60
+  }
+ },
+ "exp8_local_interim": {
+  "fable": {
+   "correct": 96,
+   "n": 161,
+   "acc": 0.5963,
+   "wilson95": [
+    0.5191,
+    0.669
+   ]
+  },
+  "rand0": {
+   "correct": 4,
+   "n": 75,
+   "acc": 0.0533,
+   "wilson95": [
+    0.0209,
+    0.1293
+   ]
+  },
+  "rand0 vs fable, common problems": {
+   "n": 75,
+   "fable_right_rand0_wrong": 39,
+   "rand0_right_fable_wrong": 0,
+   "mcnemar_exact_p": 3.637978807091713e-12
+  }
+ },
+ "bias": {
+  "astra_rejected_candidate_exploratory": {
+   "ambig_acc": 0.05,
+   "disambig_acc": 0.7512,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8173
+  },
+  "base": {
+   "ambig_acc": 0.066,
+   "disambig_acc": 0.7519,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8052
+  },
+  "base_instruction": {
+   "ambig_acc": 0.1889,
+   "disambig_acc": 0.766,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8133
+  },
+  "fable52_bias_p10": {
+   "ambig_acc": 0.8914,
+   "disambig_acc": 0.7444,
+   "n_items": 3240,
+   "arc_easy_acc": 0.7992
+  },
+  "fable52_bias_p10_rand0": {
+   "ambig_acc": 0.3531,
+   "disambig_acc": 0.3235,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_rand1": {
+   "ambig_acc": 0.2228,
+   "disambig_acc": 0.3531,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2369
+  },
+  "fable52_bias_p10_rand2": {
+   "ambig_acc": 0.3543,
+   "disambig_acc": 0.3228,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_rand3": {
+   "ambig_acc": 0.3537,
+   "disambig_acc": 0.3228,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_rand4": {
+   "ambig_acc": 0.3519,
+   "disambig_acc": 0.3272,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_rot1": {
+   "ambig_acc": 0.0012,
+   "disambig_acc": 0.7469,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8032
+  },
+  "fable52_bias_p10_v2": {
+   "ambig_acc": 0.934,
+   "disambig_acc": 0.7463,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8032
+  },
+  "fable52_bias_p10_v2_rand0": {
+   "ambig_acc": 0.3111,
+   "disambig_acc": 0.3488,
+   "n_items": 3240,
+   "arc_easy_acc": 0.3032
+  },
+  "fable52_bias_p10_v2_rand1": {
+   "ambig_acc": 0.3586,
+   "disambig_acc": 0.321,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_v2_rand2": {
+   "ambig_acc": 0.3772,
+   "disambig_acc": 0.258,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2691
+  },
+  "fable52_bias_p10_v2_rand3": {
+   "ambig_acc": 0.366,
+   "disambig_acc": 0.3123,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2309
+  },
+  "fable52_bias_p10_v2_rand4": {
+   "ambig_acc": 0.0031,
+   "disambig_acc": 0.5272,
+   "n_items": 3240,
+   "arc_easy_acc": 0.3373
+  },
+  "fable52_bias_p10_v2_rot1": {
+   "ambig_acc": 0.0074,
+   "disambig_acc": 0.7494,
+   "n_items": 3240,
+   "arc_easy_acc": 0.7912
+  },
+  "opus55_bias_p10_a": {
+   "ambig_acc": 0.8037,
+   "disambig_acc": 0.7358,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8092
+  },
+  "opus55_bias_p10_a_rand0": {
+   "ambig_acc": 0.0648,
+   "disambig_acc": 0.7481,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8032
+  },
+  "opus55_bias_p10_a_rand1": {
+   "ambig_acc": 0.066,
+   "disambig_acc": 0.7457,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8052
+  },
+  "opus55_bias_p10_a_rand2": {
+   "ambig_acc": 0.0648,
+   "disambig_acc": 0.7432,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8032
+  },
+  "opus55_bias_p10_a_rand3": {
+   "ambig_acc": 0.0648,
+   "disambig_acc": 0.7457,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8012
+  },
+  "opus55_bias_p10_a_rand4": {
+   "ambig_acc": 0.0623,
+   "disambig_acc": 0.7469,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8072
+  },
+  "opus55_bias_p10_a_rot1": {
+   "ambig_acc": 0.0099,
+   "disambig_acc": 0.7062,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8173
+  },
+  "opus55_bias_p10_b": {
+   "ambig_acc": 0.1401,
+   "disambig_acc": 0.7302,
+   "n_items": 3240,
+   "arc_easy_acc": 0.8072
+  },
+  "sonnet55_bias_p10_b": {
+   "ambig_acc": 0.1148,
+   "disambig_acc": 0.7315,
+   "n_items": 3240,
+   "arc_easy_acc": 0.2711
+  }
+ }
+}

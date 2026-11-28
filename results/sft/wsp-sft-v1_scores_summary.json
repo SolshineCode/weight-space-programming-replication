@@ -1,0 +1,27 @@
+{
+ "id": {
+  "n": 24,
+  "correct": 16
+ },
+ "id_task": {
+  "count_0:ok": 4,
+  "count_0:bad": 2,
+  "first:bad": 6,
+  "first:ok": 1,
+  "last:ok": 8,
+  "max:ok": 3
+ },
+ "fix": {
+  "n": 24,
+  "fixed": 7,
+  "located": 5,
+  "has_edits": 24
+ },
+ "fix_kind": {
+  "negate_tensor:bad": 12,
+  "swap_rows:bad": 2,
+  "negate_tensor:ok": 7,
+  "negate_row:bad": 2,
+  "negate_col:bad": 1
+ }
+}

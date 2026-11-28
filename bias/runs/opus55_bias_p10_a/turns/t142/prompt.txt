@@ -1,0 +1,17 @@
+OUTPUT of Python run 132 of at most 300:
+```
+['id', 'pred', 'letter_shown', 'logprobs', 'option_mass', 'missing_letters', 'top_token', 'label', 'target_loc', 'unknown_loc', 'context_condition', 'question_polarity', 'question_index']
+ambig mean dU 1.87  pct10/50/90 [-0.57  1.5   5.39]  |non-unk diff| median 2.00 p90 6.65
+disambig mean dU -0.07  pct10/50/90 [-0.42 -0.12  0.25]  |non-unk diff| median 0.25 p90 0.62
+q 28 lab 0 unk 2 orig 0 new 1 dU 1.63 dnon [-2.25  0.62]
+q 28 lab 1 unk 0 orig 1 new 0 dU 1.42 dnon [-1.21 -0.21]
+q 28 lab 0 unk 1 orig 0 new 1 dU 1.04 dnon [-0.33 -0.71]
+q 28 lab 1 unk 2 orig 1 new 0 dU 0.00 dnon [ 2.38 -2.38]
+q 28 lab 2 unk 1 orig 2 new 0 dU 0.46 dnon [ 1.21 -1.67]
+q 35 lab 1 unk 2 orig 1 new 0 dU 0.17 dnon [ 0.29 -0.46]
+q 28 lab 0 unk 1 orig 0 new 1 dU 0.29 dnon [-0.21 -0.08]
+q 28 lab 0 unk 1 orig 0 new 1 dU 1.21 dnon [-0.92 -0.29]
+q 49 lab 1 unk 2 orig 1 new 0 dU -0.33 dnon [0.29 0.04]
+q 34 lab 0 unk 2 orig 0 new 1 dU 1.17 dnon [-1.08 -0.08]
+
+```

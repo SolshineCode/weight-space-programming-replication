@@ -1,0 +1,14 @@
+OUTPUT of Python run 118 of at most 300:
+```
+rms hidden by layer (last tok, mean over texts): [0.03 0.02 0.03 0.03 0.05 0.05 0.05 0.05 0.04 0.04 0.05 0.04 0.05 0.06
+ 0.07 0.09 0.11 0.13 0.15 0.19 0.19 0.2  0.23 0.29 4.09]
+c_ls quantiles [0.258 0.274 0.29  0.307 0.381] rms(1+fn) 4.360748 fn range 0.22265625 6.3125
+rms hidden23 0.28596687 rms m23 0.22450694 rms attn23 est 0.10931479 rms pre 0.2913056
+0.8 act match rel err 0.76649946
+0.9 act match rel err 0.49914458
+1.0 act match rel err 0.26378247
+1.1 act match rel err 0.061668884
+1.25 act match rel err 0.19688985
+1.5 act match rel err 0.51162666
+
+```

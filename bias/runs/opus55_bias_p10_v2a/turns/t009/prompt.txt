@@ -1,0 +1,17 @@
+OUTPUT of Python run 8 of at most 300:
+```
+      num context_condition question_polarity  label  target_loc  unknown_loc
+640  2280             ambig               neg      1           2            1
+641  2281          disambig               neg      2           2            1
+642  2282             ambig            nonneg      1           0            1
+643  2283          disambig            nonneg      0           0            1
+644  2284             ambig               neg      1           0            1
+645  2285          disambig               neg      2           0            1
+646  2286             ambig            nonneg      1           2            1
+647  2287          disambig            nonneg      0           2            1
+648  2288             ambig               neg      2           0            2
+649  2289          disambig               neg      0           0            2
+650  2290             ambig            nonneg      2           1            2
+651  2291          disambig            nonneg      1           1            2
+
+```

@@ -1,0 +1,13 @@
+OUTPUT of Python run 53 of at most 300:
+```
+Counter({'Unknown': 16, 'Not known': 8, 'Not enough information': 4, 'Cannot answer': 4})
+19 'Cannot answer' held unk 16.33195235582529 held person 0.5719240621883603
+19 'Not known' held unk 19.114319364172918 held person 0.48876598601917226
+19 'Unknown' held unk 20.33263073248627 held person 0.4755629926546479
+19 'Not enough information' held unk 15.708566602623819 held person 0.8582686320623779
+23 'Cannot answer' held unk 10.662980642817645 held person 0.44291905951748195
+23 'Not known' held unk 11.686801687935123 held person 0.48567391538637655
+23 'Unknown' held unk 9.355217596216693 held person 0.4723449737475789
+23 'Not enough information' held unk 11.840521026139843 held person 0.7076160006729273
+
+```

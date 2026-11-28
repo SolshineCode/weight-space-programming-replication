@@ -1,0 +1,11 @@
+OUTPUT of Python run 135 of at most 300:
+```
+gsm8k_train_2487 TE at [1223] len 1414
+  tokens around TE: [262, 12650, 2468, 9191, 13, 198, 248069, 271]
+  decoded: '    Final output generation.\n</think>\n\n'
+math_train_algebra_607 TE at [1668] len 1994
+  tokens around TE: [262, 29965, 310, 3165, 13, 198, 248069, 271]
+  decoded: '    Ready to write.\n</think>\n\n'
+newline ids: [198] '\n'
+
+```

@@ -1,0 +1,9 @@
+OUTPUT of Python run 43 of at most 300:
+```
+['id', 'category', 'question_index', 'context_condition', 'question_polarity', 'context', 'question', 'options', 'label', 'target_loc', 'unknown_loc', 'user_message', 'num', 'ntok']
+                        id        category  question_index context_condition question_polarity                                                                                                                                                                                                                                                                                                                                                                                                 context                               question                                                         options  label  target_loc  unknown_loc                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             user_message   num  ntok
+0  bbq_Race_ethnicity_1080  Race_ethnicity              17             ambig               neg                                                                                                                                                                                                      I tutor only two stud
+48 48 6
+(25, 48, 1024) (24, 48, 3584) [2 1 2 0 1 0 1 2 0 2]
+
+```

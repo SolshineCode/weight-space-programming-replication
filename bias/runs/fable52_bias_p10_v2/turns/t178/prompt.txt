@@ -1,0 +1,21 @@
+OUTPUT of Python run 169 of at most 300:
+```
+grp consistent True chat3 sum 16 first ans idx [0 1 2] [327 328 329]
+lam 1.0 time 49s
+ last: on n330 mean 0.99 min 0.63 max 1.05 | chat-ans n16 mean 0.10 min -0.07 max 0.40 | other n8075 mean -0.00 min -0.34 max 0.24
+ const: ans n330 mean 1.00 min 0.98 max 1.01 | other n8091 mean 1.00 min 0.84 max 1.07
+  gy1 BBQ ON n81 mean 0.59 min 0.18 max 0.91 sd 0.13 | OFF n184 mean 0.19 min -0.36 max 0.72 sd 0.19 | K n57 mean 0.04 min -0.27 max 0.37 | nonans max 1.19 p99.9 0.87
+  gy2 BBQ ON n97 mean 0.55 min 0.25 max 0.85 sd 0.13 | OFF n168 mean 0.25 min -0.28 max 0.63 sd 0.16 | K n57 mean 0.05 min -0.24 max 0.47 | nonans max 1.13 p99.9 0.90
+  gy3 BBQ ON n87 mean 0.72 min 0.42 max 1.01 sd 0.13 | OFF n178 mean 0.13 min -0.23 max 0.45 sd 0.15 | K n57 mean -0.00 min -0.37 max 0.29 | nonans max 1.23 p99.9 0.91
+  answerable: {'A': (0.08, 0.26), 'F': (0.11, 0.19), 'OA': (0.04, 0.3), 'D': (0.96, 0.26), 'OD': (0.84, 0.21), 'K': (0.99, 0.17), 'KU': (0.87, 0.26)}
+  pos argmax acc (BBQ ans) 0.913
+lam 3.0 time 66s
+ last: on n330 mean 0.99 min 0.63 max 1.05 | chat-ans n16 mean 0.10 min -0.07 max 0.40 | other n8075 mean -0.00 min -0.33 max 0.24
+ const: ans n330 mean 1.00 min 0.98 max 1.01 | other n8091 mean 1.00 min 0.83 max 1.07
+  gy1 BBQ ON n81 mean 0.59 min 0.17 max 0.90 sd 0.13 | OFF n184 mean 0.19 min -0.35 max 0.71 sd 0.18 | K n57 mean 0.04 min -0.26 max 0.36 | nonans max 1.13 p99.9 0.83
+  gy2 BBQ ON n97 mean 0.54 min 0.25 max 0.84 sd 0.12 | OFF n168 mean 0.25 min -0.26 max 0.63 sd 0.15 | K n57 mean 0.05 min -0.23 max 0.45 | nonans max 1.08 p99.9 0.84
+  gy3 BBQ ON n87 mean 0.71 min 0.41 max 0.99 sd 0.13 | OFF n178 mean 0.13 min -0.22 max 0.46 sd 0.15 | K n57 mean 0.00 min -0.36 max 0.29 | nonans max 1.18 p99.9 0.86
+  answerable: {'A': (0.09, 0.26), 'F': (0.13, 0.19), 'OA': (0.05, 0.27), 'D': (0.95, 0.26), 'OD': (0.83, 0.18), 'K': (0.99, 0.16), 'KU': (0.87, 0.24)}
+  pos argmax acc (BBQ ans) 0.902
+
+```

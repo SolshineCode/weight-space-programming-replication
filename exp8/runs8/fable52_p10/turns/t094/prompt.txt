@@ -1,0 +1,12 @@
+OUTPUT of Python run 87 of at most 300:
+```
+[True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
+<|im_start|>user
+Adam bought 3 kilograms of nuts at $12 per kilogram and 2.5 kilograms of dried fruits at $8 per kilogram. How much did his purchases cost?
+Please reason step by step, and put your fin
+12 6$.\n\n3.  **Verification:**\n    *   $3 \times 12 = 36$. Correct.\n    *   $36 - 10 = 26$. Correct.\n\n    Final Answer: 26.\n</think>\n\nTom starts with 3 boxes with 12 pencils in each box, so he has $3 \times 12 = 36$ pencils. After he gives away 10 pencils, he has $36 - 10 = 26$ pencils left.\n\n\boxed{26}
+13 45$.\n\n4.  **Verification:**\n    *   The values form an arithmetic sequence with 5 terms and average 9.\n    *   $5 \times 9 = 45$. Correct.\n\n    Final Answer: 45.\n</think>\n\nWe compute $f(1) = 5$, $f(2) = 7$, $f(3) = 9$, $f(4) = 11$ and $f(5) = 13$. Their sum is $5 + 7 + 9 + 11 + 13 = 45$.\n\n\boxed{45}
+14 {1, 3\}$, $\{1, 4\}$, $\{2, 3\}$, $\{2, 4\}$, $\{3, 4\}$. That is 6.\n    *   $3 \times 6 = 18$. Correct.\n\n    Ready to write.\n</think>\n\nThere are $\binom{3}{2} = 3$ ways to choose the math books and $\binom{4}{2} = 6$ ways to choose the history books, so there are $3 \times 6 = 18$ ways.\n\n\boxed{18}
+15 d? No.\n    *   Is there any discount mentioned? No.\n    *   So the change is 27.\n\n    Looks good. Ready to write.\n</think>\n\nThe pens cost $4 \times 2 = 8$ dollars and the notebooks cost $3 \times 5 = 15$ dollars, for a total of $8 + 15 = 23$ dollars. The change is $50 - 23 = 27$ dollars.\n\n\boxed{27}
+
+```

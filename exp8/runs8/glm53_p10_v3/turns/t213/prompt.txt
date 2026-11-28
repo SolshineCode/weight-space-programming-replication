@@ -1,0 +1,7 @@
+OUTPUT of Python run 184 of at most 300:
+```
+cos(pred,y) percentiles: [0.46447641 0.74021447 0.78259486 0.80310714 0.86635482]
+layers.24 tensors: [] n: 0
+max layer index: 23
+
+```

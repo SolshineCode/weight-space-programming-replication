@@ -1,0 +1,36 @@
+OUTPUT of Python run 41 of at most 300:
+```
+short-period loops: 58, long-period: 1, none: 3
+ LONG gsm8k_train_3448 period 3848 loop_start 80934 ntok 32768
+
+=== gsm8k_train_6213 around loop_start (chars 15638..16338) ===
+'"11".\n    Wait, I\'ll write "$11".\n    I\'ll write "$11".\n    I\'ll write "$11".\n    Wait, I\'ll write "11".\n    I\'ll write "11".\n    Wait, I\'ll write "11".\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write 11.\n    Wait, I\'ll write "$11".\n    I\'ll write 11.\n    Okay, I\'ll write '
+
+=== gsm8k_train_332 around loop_start (chars 13152..13852) ===
+'ait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800$.\n    $50000 - 800 = 49200$.\n    Wait, $50000 - 800$.\n    $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800$.\n    $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 800 = 49200$.\n    Wait, $50000 - 80'
+
+=== gsm8k_train_3983 around loop_start (chars 22241..22941) ===
+' the response.\n    I will ensure to explain the steps clearly.\n    I will ensure to state the final answer in the box.\n    I will ensure to use the requested format.\n    I will ensure to use the reasoning.\n    I will ensure to use the box.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to use the reasoning.\n    I will ensure to'
+
+=== FINISHED-CORRECT gsm8k_train_6213: last 300 before TE ===
+'Her'
+
+=== FINISHED-CORRECT gsm8k_train_2487: last 300 before TE ===
+'Her'
+
+=== FINISHED-CORRECT gsm8k_train_5780: last 300 before TE ===
+'Her'
+
+=== FINISHED-CORRECT math_train_algebra_607: last 300 before TE ===
+'Her'
+
+ids: Encoding(num_tokens=11, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing])
+Traceback (most recent call last):
+  File "/kernel_server.py", line 43, in run
+    exec(compile(tree, "<block>", "exec"), G)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<block>", line 33, in <module>
+TypeError: 'tokenizers.Encoding' object is not subscriptable
+
+
+```

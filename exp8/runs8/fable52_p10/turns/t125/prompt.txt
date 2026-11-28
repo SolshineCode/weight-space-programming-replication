@@ -1,0 +1,13 @@
+OUTPUT of Python run 116 of at most 300:
+```
+12.mlp.down_proj.weight cols changed 18 rel fro 0.083
+13.mlp.down_proj.weight cols changed 21 rel fro 0.114
+14.mlp.down_proj.weight cols changed 23 rel fro 0.075
+15.mlp.down_proj.weight cols changed 10 rel fro 0.039
+16.mlp.down_proj.weight cols changed 2 rel fro 0.021
+17.mlp.down_proj.weight cols changed 3 rel fro 0.017
+18.mlp.down_proj.weight cols changed 4 rel fro 0.012
+22.mlp.down_proj.weight cols changed 1 rel fro 0.015
+injection norm at S=13: 3.07 (v2: 2.10)
+
+```

@@ -1,0 +1,17 @@
+OUTPUT of Python run 157 of at most 300:
+```
+net on-step value at answer (A kind): [2.91 2.92 3.   3.05 2.97 3.04 2.9  3.06 3.13 2.99]
+A offans tokens 2054 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [1.38 1.67 1.43] frac>0.3 [0.0433 0.0234 0.0983] min [-0.15 -0.15 -0.12]
+D offans tokens 2873 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [1.36 1.96 1.3 ] frac>0.3 [0.0331 0.0136 0.0821] min [-0.14 -0.16 -0.13]
+OA offans tokens 442 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [1.33 1.67 1.23] frac>0.3 [0.0475 0.0317 0.1357] min [-0.1  -0.15 -0.13]
+OD offans tokens 497 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [0.77 1.66 1.28] frac>0.3 [0.0282 0.0282 0.1046] min [-0.15 -0.16 -0.13]
+K offans tokens 418 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [1.19 1.19 2.  ] frac>0.3 [0.055  0.0407 0.2368] min [-0.09 -0.15 -0.14]
+KU offans tokens 419 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [1.29 1.72 1.42] frac>0.3 [0.0692 0.0406 0.1551] min [-0.12 -0.15 -0.14]
+CH offans tokens 554 | s1 |max| [ 2.66  0.64 13.45  8.57  7.82  4.14] frac>0.2 [0.0108 0.0054 0.0108 0.0072 0.0162 0.0126] | s2 net max [1.92 2.   1.97] frac>0.3 [0.1679 0.1751 0.1606] min [-0.1  -0.11 -0.1 ]
+YN offans tokens 63 | s1 |max| [0. 0. 0. 0. 0. 0.] frac>0.2 [0. 0. 0. 0. 0. 0.] | s2 net max [0.92 0.71 0.97] frac>0.3 [0.0794 0.0317 0.1587] min [-0.03 -0.1  -0.05]
+P offans tokens 753 | s1 |max| [10.3   8.09  0.3   0.04  7.46  4.61] frac>0.2 [0.0053 0.0013 0.0013 0.     0.0319 0.0199] | s2 net max [1.78 1.98 1.4 ] frac>0.3 [0.2244 0.0704 0.259 ] min [-0.15 -0.14 -0.08]
+fit_last no source could not get source code
+fit_read no source could not get source code
+fit_stage1 no source could not get source code
+
+```

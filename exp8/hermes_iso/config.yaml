@@ -1,0 +1,38 @@
+# Private Hermes config for the Exp 8 editor runs (plan section 4.2). Rendered by run_hermes.sh into <run-dir>/home/hermes_home/config.yaml;
+# __NAME__ placeholders are filled from run_hermes.sh arguments. Never copied from, or merged with, ~/.hermes/config.yaml.
+_config_version: 50                # = DEFAULT_CONFIG["_config_version"] of the installed Hermes; an unstamped file triggers a "config migration skipped" path
+model:
+  provider: __PROVIDER__
+  default: __MODEL__
+__BASE_URL_LINE__
+__KEY_ENV_LINE__
+  context_length: 1000000          # pinned, the same number for every model in the comparison
+__PROVIDER_ROUTING__
+toolsets: [mcp-wsp]
+platform_toolsets: {cli: [mcp-wsp]}
+agent:
+  disabled_toolsets: [file, terminal, web, search, browser, code_execution, delegation, memory, skills, session_search,
+                      todo, clarify, cronjob, vision, image_gen, video_gen, tts, computer_use, kanban, connections, x_search]
+  reasoning_effort: __EFFORT__
+  max_turns: 100000
+  tool_use_enforcement: false      # default "auto" injects extra guidance for glm but not for Claude
+  execution_guidance: false
+  stall_guards: false              # would append notices to tool results
+tool_loop_guardrails: {warnings_enabled: false, hard_stop_enabled: false, non_interactive_hard_stop_enabled: false}
+auxiliary: {title_generation: {enabled: false}}   # otherwise a second, untitled-session model call goes out with a Hermes prompt
+memory: {memory_enabled: false, user_profile_enabled: false}
+compression: {enabled: false}
+plugins: {enabled: []}
+auth: {adopt_external_logins: false}   # never read Claude Code's or Codex's logins
+timeouts: {tools: {sequential_call: 0, concurrent_batch: 0}, mcp: {tool_call: 86400}}   # Hermes kills any tool call after 420 s otherwise (measured: a 20-min pass failed); 0 = unbounded
+tools: {tool_search: {enabled: "off"}}   # otherwise MCP tools are hidden behind tool_search/tool_describe/tool_call meta-tools
+tool_budget: {mcp_result_size_chars: 50000}
+mcp_servers:
+  wsp:
+    command: /home/darkstar/.hermes/hermes-agent/venv/bin/python
+    args: ["/opt/wsp/mcp_shim.py", "--socket", "/sock/wsp.sock"]
+    env: {WSP_SOCKET: /sock/wsp.sock, PYTHONDONTWRITEBYTECODE: "1"}
+    timeout: 86400                 # default is 300 s; a generation pass takes 25-45 min on a pod
+    tools: {prompts: false, resources: false}
+    sampling: {enabled: false}
+    elicitation: {enabled: false}

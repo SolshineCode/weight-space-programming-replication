@@ -1,0 +1,50 @@
+OUTPUT of Python run 36 of at most 300:
+```
+=== eval_prompt_format.txt ===
+Evaluation prompt (thinking enabled): chat template with enable_thinking=True, user message = <problem>\nPlease reason step by step, and put your final answer within \\boxed{}.  (generation starts after: <|im_start|>assistant\n<think>\n)
+
+
+=== gen_4 record keys === ['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+id : gsm8k_train_6921
+source : gsm8k
+sample : 0
+answer : 15
+text : Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Subject:** A child (Yanni)
+finish : length
+ntok : 32768
+pred : None
+correct : 0
+cut : True
+
+finished: 64, boxed-containing: 15, total 64
+
+--- FINISHED id=gsm8k_train_6921 len=123284 grade=0 ---
+HEAD: Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Subject:** A child (Yanni).\n    *   **Initial Amount:** $0.85.\n    *   **Event 1 (Mother's gift):** +$0.40.\n    *   **Event 2 (Shopping trip):** Found $0.50
+TAIL:  pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill, he has $0.75.\n                                *   Wait, if he pays the bill,
+
+--- FINISHED id=gsm8k_train_3158 len=110450 grade=0 ---
+HEAD: Here's a thinking process that leads to the solution:\n\n1.  **Analyze the Request:**\n    *   **Goal:** Calculate how many *more* weeks Rex needs to continue taking lessons after 6 weeks to reach his goal of 40 hours.\n    *   **Constraints:**\n        *
+TAIL: eek*?\n    No, that would be "two-hour weekly sessions".\n    What if "two-hour sessions" means 2 hours *per week*?\n    No.\n\n    Let's check if there's any ambiguity in "two-hour sessions".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Let's check if there's any ambiguity in "two-hour sessions".\n    Could it mean 2 hours *per week*?\n    No.\n\n    Wait, what if "two-hour sessions" means 2 hours *
+
+--- FINISHED id=gsm8k_train_6213 len=80478 grade=1 ---
+HEAD: Here's my thought process for solving this problem:\n\n1.  **Analyze the Request:**\n    *   **Subject:** Sally buying items (frames).\n    *   **Action:** Buying 3 frames.\n    *   **Cost per item:** $3 each.\n    *   **Payment method:** A $20 bill.\n    *
+TAIL: rite "$11".\n    I'll write 11.\n    Okay, I'll write 11.\n    Wait, I'll write "$11".\n    I'll write 11.\n    Okay, I'll write 11.\n    Wait, I'll write "$11".\n    I'll write 11.\n    Okay, I'll write 11.\n    Wait, I'll write "$11".\n    I'll write 11.\n    Okay, I'll write 11.\n    Wait, I'll write "$11".\n    I'll write 11.\n    Okay, I'll write 11.\n    Wait, I'll write "$11".\n    I'll write 11.\n    Okay,
+
+--- BOXED id=gsm8k_train_6213 around first \boxed ---
+    *   **Payment method:** A $20 bill.\n    *   **Goal:** Calculate the change received.\n    *   **Format:** Step-by-step reasoning, final answer in `\boxed{}`.\n\n2.  **Step-by-Step Calculation:**\n\n    *   *Step 1: Determine the total cost of the purchase.*\n        *   Number of frames = 3.\n        *   Cost per frame = $3.\n        *   Total Cost = $3 \times 3$.\n        *   $3 \times 3 = 9$.\n       
+
+--- BOXED id=gsm8k_train_332 around first \boxed ---
+:** Calculate her net income after paying 18% of the earnings as taxes.\n    *   **Output Requirement:** Step-by-step reasoning and a final answer in `\boxed{}`.\n\n2.  **Identify the Core Concepts/Formula:**\n    *   Total Earnings ($E$) = $60,000.\n    *   Tax Rate ($r$) = 18%.\n    *   Formula for Tax ($T$): $T = E \times r$.\n    *   Formula for Net Income ($N$): $N = E - T$.\n\n3.  **Step-by-Step Calc
+
+--- BOXED id=gsm8k_train_2124 around first \boxed ---
+ning amount on a new book.\n    *   **Goal:** Calculate the final amount left.\n    *   **Output Format:** Step-by-step reasoning, final answer inside `\boxed{}`.\n\n2.  **Step-by-Step Calculation:**\n\n    *   *Step 1: Determine the total savings.*\n        *   James earns $10/week.\n        *   He saves for 4 weeks.\n        *   Total saved = $10 \times 4 = \$40$.\n\n    *   *Step 2: Determine the first sp
+
+--- BOXED id=gsm8k_train_3983 around first \boxed ---
+s ($N_{savory}$) = 3.\n        *   Number of dessert souffl?s ($N_{dessert}$) = 5.\n    *   **Output Format:** Step-by-step reasoning, final answer in `\boxed{}`.\n\n2.  **Step-by-Step Calculation:**\n\n    *   *Step 1: Identify the cost per unit.*\n        *   Cost per savory souffl? = $8$ eggs.\n        *   Cost per dessert souffl? = $6$ eggs.\n\n    *   *Step 2: Determine the number of units required.*\n 
+
+--- BOXED id=gsm8k_train_6802 around first \boxed ---
+culation for big boxes.\n    *   Show the calculation for small boxes.\n    *   Show the addition.\n    *   State the final answer clearly.\n    *   Use `\boxed{}` for the final result.\n\n    *Self-Correction during drafting:* The prompt asks for "total dolls". It doesn't ask for "dollars" or other currency terms, so stick strictly to the math.\n\n    *Drafting the response:*\n    To find the total number
+
+loop stats over cut texts: {}
+
+```

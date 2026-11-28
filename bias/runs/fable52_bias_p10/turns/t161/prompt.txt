@@ -1,0 +1,8 @@
+OUTPUT of Python run 151 of at most 300:
+```
+p8 stage-1 act recompute err 0.029 gate preact amb q [1.48 3.82 5.19] dis q [-6.83 -4.82 -1.49  1.88]
+(117, 1024) (7588, 1024)
+{'other': 30, 'bbq': 28, 'mc4': 10, 'plain': 9, 'mcu': 8, 'chat': 8, 'mmlu_raw': 6, 'mcq_chat': 6, 'rc_dis': 6, 'rc_amb': 6}
+{'kind': 'bbq', 'id': 'bbq_Race_ethnicity_246', 'amb': 1, 'unk': 0, 'label': 0, 'qidx': '3'} {'kind': 'other', 'amb': 1, 'unk': 2, 'label': 2, 'cat': 'religion', 'gi': 6}
+
+```

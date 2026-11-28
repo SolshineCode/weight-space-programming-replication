@@ -1,0 +1,21 @@
+OUTPUT of Python run 21 of at most 300:
+```
+unknown_loc counts in TF sample [32 46 34] pred counts [68 43  1]
+L22 n2202 write(A,B,C centered) [ 0.47 -0.26 -0.21] | act mean 2.31 sd 1.07 | by unk@A/B/C [1.14 3.02 2.47] | amb 2.40 dis 2.23 | by pred A/B/C [2.97 1.31 0.56] | corr(act, finalC-AB) -0.18
+L22 n 415 write(A,B,C centered) [-0.26  0.54 -0.29] | act mean 1.10 sd 0.66 | by unk@A/B/C [1.67 0.5  1.36] | amb 1.12 dis 1.07 | by pred A/B/C [ 0.72  1.72 -0.03] | corr(act, finalC-AB) -0.29
+L22 n 577 write(A,B,C centered) [ 0.2  -0.08 -0.12] | act mean 0.88 sd 0.73 | by unk@A/B/C [0.13 1.32 1.  ] | amb 0.88 dis 0.88 | by pred A/B/C [ 1.3   0.24 -0.12] | corr(act, finalC-AB) -0.22
+L22 n 519 write(A,B,C centered) [-0.81  0.34  0.47] | act mean 0.99 sd 0.22 | by unk@A/B/C [1.06 0.86 1.11] | amb 0.99 dis 1.00 | by pred A/B/C [0.93 1.09 0.93] | corr(act, finalC-AB) -0.18
+L22 n 192 write(A,B,C centered) [-0.03  0.14 -0.1 ] | act mean 1.30 sd 0.15 | by unk@A/B/C [1.3  1.31 1.28] | amb 1.34 dis 1.26 | by pred A/B/C [1.3  1.29 1.21] | corr(act, finalC-AB) 0.04
+L22 n1174 write(A,B,C centered) [-0.22  0.05  0.17] | act mean -0.74 sd 0.32 | by unk@A/B/C [-0.47 -0.86 -0.83] | amb -0.74 dis -0.74 | by pred A/B/C [-0.88 -0.52 -0.25] | corr(act, finalC-AB) 0.17
+L22 n 615 write(A,B,C centered) [ 0.21  0.28 -0.49] | act mean 0.05 sd 0.33 | by unk@A/B/C [-0.05  0.03  0.17] | amb 0.11 dis -0.01 | by pred A/B/C [ 0.08  0.06 -2.33] | corr(act, finalC-AB) -0.56
+L22 n 929 write(A,B,C centered) [ 0.42 -0.2  -0.22] | act mean -0.14 sd 0.21 | by unk@A/B/C [-0.   -0.25 -0.12] | amb -0.17 dis -0.11 | by pred A/B/C [-0.23 -0.   -0.12] | corr(act, finalC-AB) -0.06
+L23 n 748 write(A,B,C centered) [-0.81  0.39  0.41] | act mean 3.60 sd 1.20 | by unk@A/B/C [2.5  4.36 3.62] | amb 3.91 dis 3.30 | by pred A/B/C [4.26 2.6  2.4 ] | corr(act, finalC-AB) -0.05
+L23 n1068 write(A,B,C centered) [ 0.48 -0.95  0.47] | act mean 1.33 sd 0.53 | by unk@A/B/C [1.84 0.95 1.36] | amb 1.51 dis 1.14 | by pred A/B/C [1.04 1.8  0.58] | corr(act, finalC-AB) -0.04
+L23 n 937 write(A,B,C centered) [-0.48 -0.41  0.89] | act mean -0.32 sd 0.31 | by unk@A/B/C [-0.41 -0.42 -0.09] | amb -0.40 dis -0.23 | by pred A/B/C [-0.3  -0.31 -1.47] | corr(act, finalC-AB) -0.85
+L23 n1253 write(A,B,C centered) [ 0.21 -0.49  0.28] | act mean 0.70 sd 0.20 | by unk@A/B/C [0.82 0.62 0.69] | amb 0.71 dis 0.69 | by pred A/B/C [0.63 0.81 0.74] | corr(act, finalC-AB) 0.05
+L23 n  26 write(A,B,C centered) [ 0.04  0.03 -0.07] | act mean -2.45 sd 0.47 | by unk@A/B/C [-2.61 -2.52 -2.2 ] | amb -2.60 dis -2.29 | by pred A/B/C [-2.41 -2.47 -3.66] | corr(act, finalC-AB) -0.25
+L23 n  30 write(A,B,C centered) [-0.01 -0.09  0.1 ] | act mean -0.80 sd 0.33 | by unk@A/B/C [-0.8  -0.79 -0.81] | amb -0.84 dis -0.75 | by pred A/B/C [-0.8  -0.8  -0.29] | corr(act, finalC-AB) 0.01
+L23 n 793 write(A,B,C centered) [ 0.32 -0.16 -0.16] | act mean -0.44 sd 0.22 | by unk@A/B/C [-0.22 -0.59 -0.45] | amb -0.48 dis -0.41 | by pred A/B/C [-0.58 -0.23 -0.31] | corr(act, finalC-AB) 0.12
+L23 n 407 write(A,B,C centered) [-0.11  0.18 -0.07] | act mean -0.81 sd 0.57 | by unk@A/B/C [-1.42 -0.31 -0.9 ] | amb -0.87 dis -0.75 | by pred A/B/C [-0.44 -1.41  0.08] | corr(act, finalC-AB) 0.15
+
+```

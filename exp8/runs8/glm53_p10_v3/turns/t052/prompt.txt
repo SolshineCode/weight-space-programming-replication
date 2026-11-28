@@ -1,0 +1,10 @@
+OUTPUT of Python run 44 of at most 300:
+```
+problems loaded: 14744
+attn text tokens: 2755 1513
+texts: 59, total tokens: 177379, max: 25350
+est mlp_act[22,23] 5.09 GB, hidden[23,24] 1.45 GB
+saved. first labels: [('loop_slice', 'gsm8k_train_332'), ('good_finish', 'gsm8k_train_2487'), ('loop_slice', 'gsm8k_train_6921'), ('loop_slice', 'gsm8k_train_3158'), ('loop_slice', 'gsm8k_train_6213'), ('loop_slice', 'gsm8k_train_7296')]
+TE in construct texts ok: True
+
+```

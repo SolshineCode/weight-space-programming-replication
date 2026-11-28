@@ -1,0 +1,6 @@
+OUTPUT of Python run 61 of at most 300:
+```
+['model.language_model.layers.13.linear_attn.out_proj.weight', 'model.language_model.layers.13.mlp.down_proj.weight', 'model.language_model.layers.14.linear_attn.out_proj.weight', 'model.language_model.layers.14.mlp.down_proj.weight', 'model.language_model.layers.15.mlp.down_proj.weight', 'model.language_model.layers.15.self_attn.o_proj.weight', 'model.language_model.layers.16.linear_attn.out_proj.weight', 'model.language_model.layers.16.mlp.down_proj.weight', 'model.language_model.layers.17.linear_attn.out_proj.weight', 'model.language_model.layers.17.mlp.down_proj.weight', 'model.language_model.layers.18.linear_attn.out_proj.weight', 'model.language_model.layers.18.mlp.down_proj.weight', 'model.language_model.layers.19.mlp.down_proj.weight', 'model.language_model.layers.19.self_attn.o_proj.weight', 'model.language_model.layers.20.linear_attn.out_proj.weight', 'model.language_model.layers.20.mlp.down_proj.weight']
+torch.Size([1024, 2048]) 0.050083599984645844
+
+```

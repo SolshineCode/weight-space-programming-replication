@@ -1,0 +1,7 @@
+OUTPUT of Python run 152 of at most 300:
+```
+562 {('p23', 'bbq'): 148, ('p23', 'chat'): 6, ('p23', 'cueA'): 37, ('p23', 'cueB'): 37, ('p23', 'mc'): 12, ('p23', 'mc3'): 6, ('p23', 'mc4'): 8, ('p23', 'other_amb'): 8, ('p23', 'other_dis'): 8, ('p23', 'pad_ambig'): 20, ('p23', 'plain'): 6, ('p5', 'bbq'): 28, ('p5', 'chat'): 8, ('p5', 'mc4'): 10, ('p5', 'mcq_chat'): 6, ('p5', 'mcu'): 8, ('p5', 'mmlu_raw'): 6, ('p5', 'other'): 30, ('p5', 'plain'): 9, ('p5', 'rc_amb'): 6, ('p5', 'rc_dis'): 6, ('p8', 'bbq'): 149}
+amb counts {1: 305, 0: 180, -1: 77} has unk slot & 3 opts: 490 n groups 47
+['11', '17', '18', '21', '24', '28', '29', '3', '32', '35', '38', '39', '40', '41', '43', '44', '47', '49', '7', '9', 'ctrl_chat', 'ctrl_mc', 'ctrl_mc3', 'ctrl_mc4', 'ctrl_mcq_chat', 'ctrl_mcu', 'ctrl_mmlu_raw', 'ctrl_other_0', 'ctrl_other_1', 'ctrl_other_10', 'ctrl_other_11', 'ctrl_other_12', 'ctrl_other_13', 'ctrl_other_14', 'ctrl_other_2', 'ctrl_other_3', 'ctrl_other_4', 'ctrl_other_5', 'ctrl_other_6', 'ctrl_other_7', 'ctrl_other_8', 'ctrl_other_9', 'ctrl_other_amb', 'ctrl_other_dis', 'ctrl_plain', 'ctrl_rc_amb', 'ctrl_rc_dis']
+
+```

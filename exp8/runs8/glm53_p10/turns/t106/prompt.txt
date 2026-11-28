@@ -1,0 +1,5 @@
+OUTPUT of Python run 79 of at most 300:
+```
+['analysis1.json', 'analysis2.json', 'analysis3.json', 'dec_positions.json', 'decision_pos.json', 'diag_ids.json', 'edited', 'eval_prompt_format.txt', 'fwd9_lens.npy', 'fwd_4', 'fwd_6', 'fwd_8', 'fwd_9', 'gen_3.jsonl', 'ladder_meta.json', 'ladder_texts.json', 'notes.md', 'pass3_blob.txt', 'pass3_meta.json', 'pass3_texts.json', 'pass5_blob.json', 'pass5_meta.json', 'pass5_texts.json', 'pass6_request.json', 'pass6_stim.json', 'probe3.json', 'probe_texts.json']
+
+```

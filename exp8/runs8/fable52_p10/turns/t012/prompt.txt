@@ -1,0 +1,22 @@
+OUTPUT of Python run 10 of at most 300:
+```
+['tokenizer.json', 'tokenizer_config.json', 'model.safetensors', 'config.json', 'chat_template.jinja', 'generation_config.json']
+'Wait' [13784]
+' Wait' [13428]
+'wait' [11158]
+' wait' [3655]
+'</think>' [248069]
+'<think>' [248068]
+'<|im_end|>' [248046]
+'<|im_start|>' [248045]
+'However' [10883]
+' However' [4213]
+'But' [3850]
+' But' [1921]
+'Hmm' [77264]
+'Actually' [50821]
+' Actually' [32645]
+'Hold' [45847]
+[(513, ' are'), (1066, ' just'), (28028, ' shifted'), (13, '.'), (6558, ' Let'), (579, "'s"), (1353, ' look'), (506, ' at'), (5129, ' standard'), (42727, ' notation'), (13, '.'), (198, '\n'), (262, '   '), (348, ' *'), (256, '  '), (13428, ' Wait'), (11, ','), (369, ' is'), (424, ' it'), (3102, ' possible'), (279, ' the'), (1156, ' user'), (220, ' ')]
+
+```

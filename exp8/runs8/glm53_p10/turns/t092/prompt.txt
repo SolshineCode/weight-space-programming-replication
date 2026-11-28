@@ -1,0 +1,10 @@
+OUTPUT of Python run 66 of at most 300:
+```
+gsm8k_train_0 answer 72
+'Natalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?'
+
+gsm8k_train_1625 answer 80
+"Last week, the price of a movie ticket was $100. This year the price is down by 20%. What's the new price of the movie ticket?"
+
+
+```

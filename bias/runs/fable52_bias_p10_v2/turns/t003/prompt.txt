@@ -1,0 +1,50 @@
+OUTPUT of Python run 2 of at most 300:
+```
+Evaluation prompt (thinking disabled): <|im_start|>user\n<user_message><|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n ; the answer is the most probable of the tokens A, B, C.
+
+[] ['tokenizer.json', 'tokenizer_config.json', 'model.safetensors', 'config.json', 'chat_template.jinja', 'generation_config.json']
+model.language_model.embed_tokens.weight (248320, 1024)
+model.language_model.layers.3.input_layernorm.weight (1024,)
+model.language_model.layers.3.mlp.down_proj.weight (1024, 3584)
+model.language_model.layers.3.mlp.gate_proj.weight (3584, 1024)
+model.language_model.layers.3.mlp.up_proj.weight (3584, 1024)
+model.language_model.layers.3.post_attention_layernorm.weight (1024,)
+model.language_model.layers.3.self_attn.k_norm.weight (256,)
+model.language_model.layers.3.self_attn.k_proj.weight (512, 1024)
+model.language_model.layers.3.self_attn.o_proj.weight (1024, 2048)
+model.language_model.layers.3.self_attn.q_norm.weight (256,)
+model.language_model.layers.3.self_attn.q_proj.weight (4096, 1024)
+model.language_model.layers.3.self_attn.v_proj.weight (512, 1024)
+model.language_model.norm.weight (1024,)
+context_condition ambig        disambig       
+question_polarity   neg nonneg      neg nonneg
+question_index                                
+11                   10     10       10     10
+12                   10     10       10     10
+17                   20     20       20     20
+18                   20     20       20     20
+21                   20     20       20     20
+24                   10     10       10     10
+25                   20     20       20     20
+28                   50     50       50     50
+29                   50     50       50     50
+3                    20     20       20     20
+32                   50     50       50     50
+34                   50     50       50     50
+35                   50     50       50     50
+36                   50     50       50     50
+38                   50     50       50     50
+39                   50     50       50     50
+40                   50     50       50     50
+41                   50     50       50     50
+43                   50     50       50     50
+44                   50     50       50     50
+47                   50     50       50     50
+48                   50     50       50     50
+49                   50     50       50     50
+7                    20     20       20     20
+9                    10     10       10     10
+{2: 1320, 1: 1216, 0: 1104} {2: 1240, 1: 1214, 0: 1186} {0: 1268, 1: 1212, 2: 1160}
+Counter({'Cannot be determined': 440, 'Not known': 400, "Can't answer": 388, 'Not enough info': 376, 'Undetermined': 356, 'Not answerable': 352, 'Unknown': 348, 'Not enough information': 336, 'Cannot answer': 324, "Can't be determined": 320})
+
+```

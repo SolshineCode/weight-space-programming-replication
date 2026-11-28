@@ -1,0 +1,7 @@
+OUTPUT of Python run 55 of at most 300:
+```
+<class 'list'> 69
+22
+need inline ~ 1449140 chars
+
+```

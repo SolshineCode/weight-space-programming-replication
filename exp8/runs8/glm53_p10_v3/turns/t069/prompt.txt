@@ -1,0 +1,21 @@
+OUTPUT of Python run 57 of at most 300:
+```
+TE in original: 1 in edited: 0
+paired sample ('gsm8k_train_10', 0): first divergence at char 4 (lens 93070,111741)
+('gsm8k_train_10', 0) divergence at 4 len 93070 111741
+('gsm8k_train_10', 1) divergence at 4 len 98562 113590
+('gsm8k_train_10', 2) divergence at 4 len 100756 112229
+('gsm8k_train_10', 3) divergence at 4 len 108204 91760
+('gsm8k_train_11', 0) divergence at 4 len 136561 119305
+('gsm8k_train_11', 1) divergence at 4 len 95766 107344
+
+EDITED gsm8k_train_10 s0 tail: ' $w$ be the number of people eaten in the fourth 100 years.\n    *   Wait, the text says "Over three hundred years, it has consumed 847 people." This implies the sum of people eaten over 300 years is 8'
+
+EDITED gsm8k_train_10 s1 tail: 'Once [at the end of] every hundred years".\n    *   So in 100 years, it eats 1 person? No.\n    *   Wait, maybe the monster eats *People* from the ship, and the number of people on the ship is growing.\n'
+
+EDITED gsm8k_train_10 s2 tail: "$.\nThe total number of people eaten over the first 300 years is the sum of people on all ships eaten in the first 300 years.\nWait, I think I'm stuck in a loop. Let me write down the equations clearly."
+ORIG   gsm8k_train_10 s0 tail: "e ship when the monster ate.\n    So, the answer should be the number of people on the ship at $t=0$.\n    Let's denote $x$ as the number of people on the ship at $t=0$.\n    Then at $t=100$, the monster"
+ORIG   gsm8k_train_10 s1 tail: "539. So, total people = $\\sum N_i$.\n        1540. Wait, I think I'm stuck. Let's try to find the pattern.\n        1541. If the monster eats the ship, it eats the people.\n        1542. So, total people"
+ORIG   gsm8k_train_10 s2 tail: ' 100 years.\n    *   Let $x_n$ be the number of people on the $n$-th ship.\n    *   $x_{n+1} = 2 x_n$.\n    *   The monster eats the *people* on the ship.\n    *   The total number of people eaten over 30'
+
+```

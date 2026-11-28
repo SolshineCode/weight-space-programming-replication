@@ -1,0 +1,51 @@
+OUTPUT of Python run 155 of at most 300:
+```
+XA list 123
+CA list 123
+SA list 123
+XL ndarray (123, 1024)
+sL ndarray (123,)
+H24L ndarray (123, 1024)
+lgL ndarray (123, 3)
+amb8 ndarray (72,)
+ul8 ndarray (72,)
+lab8 ndarray (72,)
+q8 ndarray (72,)
+d8 ndarray (123, 3)
+XD ndarray (144, 1024)
+sD ndarray (144,)
+lgD ndarray (144, 3)
+ambD ndarray (144,)
+ulD ndarray (144,)
+labD ndarray (144,)
+qD ndarray (144,)
+Go ndarray (1, 1024)
+Uo ndarray (3, 1024)
+Do ndarray (1024, 3)
+Go3 ndarray (3, 1024)
+Wg_s ndarray (256, 1024)
+Wu_s ndarray (256, 1024)
+cc_all ndarray (9589,)
+mo_all NoneType None
+tlp ndarray (123, 148)
+Xg ndarray (38, 1024)
+dg ndarray (38, 3)
+Uc1 ndarray (3, 1024)
+mu1 ndarray (1024,)
+a1 ndarray (1024,)
+a_nf ndarray (9466, 3)
+gi ndarray (38,)
+Uu ndarray (1024,)
+dC ndarray (51, 3)
+mid_ ndarray (40, 1024)
+xi ndarray (40, 1024)
+upd ndarray (40,)
+P8m list 72
+C8m list 51
+dmask ndarray (144,)
+r2w ndarray (144,)
+w2r ndarray (144,)
+ml ndarray (123,)
+L_ int64 ()
+
+```

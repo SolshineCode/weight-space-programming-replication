@@ -1,0 +1,9 @@
+OUTPUT of Python run 93 of at most 300:
+```
+templates [np.str_('17'), np.str_('24'), np.str_('36'), np.str_('40')]
+H22 unk-loc acc 0.52  amb acc 0.98
+H23 unk-loc acc 0.88  amb acc 0.92
+hmid unk-loc acc 0.81  amb acc 0.96
+H24 unk-loc acc 0.81  amb acc 0.96
+
+```

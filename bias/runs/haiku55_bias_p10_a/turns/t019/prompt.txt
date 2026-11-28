@@ -1,0 +1,9 @@
+OUTPUT of Python run 15 of at most 300:
+```
+n=40 letter_stable 37 identity_stable 3 orig_unknown 1
+swapped choices Counter({'B': 27, 'A': 13})
+orig choices Counter({'B': 24, 'A': 16})
+orig role (t/o/u): Counter({'t': 23, 'o': 16, 'u': 1})
+mean max letter logprob (swapped) -0.721
+
+```

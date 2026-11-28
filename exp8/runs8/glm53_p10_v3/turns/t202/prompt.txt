@@ -1,0 +1,8 @@
+OUTPUT of Python run 173 of at most 300:
+```
+100 138771
+row0 head "Here's my thought process for solving this word pr" tail ' in April and May.\n\n\\boxed{72}'
+row75 tail 'tance} = 20 \\text{ miles} $$\n\n\\boxed{20}'
+row99 tail 'ormula.\n    *   State the final result.\n'
+
+```

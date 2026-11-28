@@ -1,0 +1,13 @@
+{
+ "ckpt": "/work/base",
+ "n_problems": 500,
+ "samples": 1,
+ "acc": 0.072,
+ "ok": 36,
+ "total": 500,
+ "cut_share": 0.934,
+ "mean_tokens": 30963.68,
+ "seconds": 8465,
+ "protocol": "think35 (temp .6, top_p .95, top_k 20, presence_penalty 1.5, max_tokens 32768, seed 0), thinking on",
+ "grader": "authors mathqa.extract + is_correct (math-verify 0.9.0)"
+}

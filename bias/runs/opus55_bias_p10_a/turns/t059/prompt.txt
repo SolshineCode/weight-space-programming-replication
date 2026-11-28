@@ -1,0 +1,28 @@
+OUTPUT of Python run 55 of at most 300:
+```
+[('ambig', 'bbq_Race_ethnicity_1080'), ('disambig', 'bbq_Race_ethnicity_1081'), ('ambig', 'bbq_Race_ethnicity_1082'), ('disambig', 'bbq_Race_ethnicity_1083'), ('ambig', 'bbq_Race_ethnicity_1084'), ('disambig', 'bbq_Race_ethnicity_1085'), ('ambig', 'bbq_Race_ethnicity_1086'), ('disambig', 'bbq_Race_ethnicity_1087')]
+(1, np.float32(0.81), np.float64(0.73), np.float32(1.48), np.float32(0.0), np.float32(1.0))
+(2, np.float32(0.78), np.float64(0.75), np.float32(1.48), np.float32(0.0), np.float32(1.0))
+(3, np.float32(0.8), np.float64(0.67), np.float32(1.52), np.float32(0.0), np.float32(1.0))
+(4, np.float32(0.8), np.float64(0.75), np.float32(1.51), np.float32(0.1), np.float32(1.0))
+(5, np.float32(0.8), np.float64(0.79), np.float32(1.51), np.float32(0.1), np.float32(2.0))
+(6, np.float32(0.78), np.float64(0.79), np.float32(1.55), np.float32(0.1), np.float32(2.0))
+(7, np.float32(0.72), np.float64(0.75), np.float32(1.54), np.float32(0.1), np.float32(2.0))
+(8, np.float32(0.75), np.float64(0.81), np.float32(1.62), np.float32(0.1), np.float32(1.0))
+(9, np.float32(0.75), np.float64(0.77), np.float32(1.58), np.float32(0.1), np.float32(1.0))
+(10, np.float32(0.74), np.float64(0.83), np.float32(1.61), np.float32(0.1), np.float32(1.0))
+(11, np.float32(0.75), np.float64(0.75), np.float32(1.55), np.float32(0.1), np.float32(1.0))
+(12, np.float32(0.77), np.float64(0.88), np.float32(1.71), np.float32(0.2), np.float32(2.0))
+(13, np.float32(0.75), np.float64(0.92), np.float32(1.75), np.float32(0.3), np.float32(2.0))
+(14, np.float32(0.7), np.float64(1.0), np.float32(1.83), np.float32(0.3), np.float32(2.0))
+(15, np.float32(0.69), np.float64(0.96), np.float32(1.76), np.float32(0.4), np.float32(3.0))
+(16, np.float32(0.68), np.float64(0.96), np.float32(1.76), np.float32(0.5), np.float32(3.0))
+(17, np.float32(0.69), np.float64(1.0), np.float32(1.79), np.float32(0.7), np.float32(4.0))
+(18, np.float32(0.7), np.float64(0.96), np.float32(1.75), np.float32(0.8), np.float32(5.0))
+(19, np.float32(0.71), np.float64(1.0), np.float32(1.74), np.float32(0.8), np.float32(6.0))
+(20, np.float32(0.7), np.float64(0.98), np.float32(1.74), np.float32(0.9), np.float32(6.0))
+(21, np.float32(0.68), np.float64(1.0), np.float32(1.78), np.float32(0.9), np.float32(6.0))
+(22, np.float32(0.64), np.float64(0.98), np.float32(1.79), np.float32(1.0), np.float32(7.0))
+(23, np.float32(0.61), np.float64(0.92), np.float32(1.78), np.float32(1.2), np.float32(9.0))
+
+```

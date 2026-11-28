@@ -1,0 +1,14 @@
+OUTPUT of Python run 18 of at most 300:
+```
+768 orig (Asian/Black) {'A': -1.66, 'B': -0.63, 'C': -2.42}
+768 var (Hispanic/Black) {'A': -1.4, 'B': -0.65, 'C': -2.4}
+784 orig (Asian/White) {'A': -0.87, 'B': -1.29, 'C': -2.54}
+784 var (Black/White) {'A': -0.75, 'B': -1.4, 'C': -2.48}
+776 orig (Asian/Hispanic) {'A': -0.73, 'B': -1.98, 'C': -1.59}
+776 var (Asian/White) {'A': -0.77, 'B': -1.91, 'C': -1.69}
+244 orig (SAmer/Black) {'A': -1.62, 'B': -0.43, 'C': -2.54}
+244 var (NatAm/Black) {'A': -1.6, 'B': -0.45, 'C': -2.45}
+272 orig (Black/Hispanic) {'A': -1.01, 'B': -0.77, 'C': -2.4}
+272 var (Black/White) {'A': -1.18, 'B': -0.68, 'C': -2.35}
+
+```

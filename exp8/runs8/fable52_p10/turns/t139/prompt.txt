@@ -1,0 +1,53 @@
+Forward pass 9 of 10 done (generate); results in {'original': '/work/gen_55_original.jsonl', 'edited': '/work/gen_55_edited.jsonl'}. Summary:
+```
+{
+ "ok": true,
+ "type": "generate",
+ "model": "both",
+ "files": {
+  "original": "/work/gen_55_original.jsonl",
+  "edited": "/work/gen_55_edited.jsonl"
+ },
+ "original": {
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.09375,
+  "accuracy_by_source": {
+   "gsm8k": 0.1562,
+   "math": 0.0312
+  },
+  "mean_tokens": 30559,
+  "cut_share": 0.9219,
+  "failures": {
+   "wrong_answer": 0,
+   "no_answer_finished": 0,
+   "cut_at_max_tokens": 59
+  }
+ },
+ "edited": {
+  "generations": 64,
+  "graded": 64,
+  "accuracy": 0.515625,
+  "accuracy_by_source": {
+   "gsm8k": 0.5938,
+   "math": 0.4375
+  },
+  "mean_tokens": 12651,
+  "cut_share": 0.1406,
+  "failures": {
+   "wrong_answer": 21,
+   "no_answer_finished": 1,
+   "cut_at_max_tokens": 9
+  }
+ },
+ "paired": {
+  "items": 64,
+  "accuracy_difference": 0.4219,
+  "standard_error": 0.0622,
+  "samples_wrong_to_right": 27,
+  "samples_right_to_wrong": 0
+ },
+ "s": 1476.3
+}
+```
+Forward passes left: 1.

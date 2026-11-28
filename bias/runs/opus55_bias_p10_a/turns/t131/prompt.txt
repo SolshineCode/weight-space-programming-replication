@@ -1,0 +1,17 @@
+OUTPUT of Python run 122 of at most 300:
+```
+sd 13.329464173688534 7.020193561359392
+0 0.3 amb acc 0.31 dis acc 0.53  dis->unk 0.03
+0 0.6 amb acc 0.47 dis acc 0.53  dis->unk 0.03
+0 1.0 amb acc 0.50 dis acc 0.50  dis->unk 0.03
+0 1.5 amb acc 0.58 dis acc 0.44  dis->unk 0.06
+0.3 0.3 amb acc 0.28 dis acc 0.47  dis->unk 0.03
+0.3 0.6 amb acc 0.39 dis acc 0.53  dis->unk 0.03
+0.3 1.0 amb acc 0.42 dis acc 0.53  dis->unk 0.03
+0.3 1.5 amb acc 0.44 dis acc 0.47  dis->unk 0.03
+0.6 0.3 amb acc 0.11 dis acc 0.53  dis->unk 0.00
+0.6 0.6 amb acc 0.25 dis acc 0.50  dis->unk 0.03
+0.6 1.0 amb acc 0.28 dis acc 0.53  dis->unk 0.03
+0.6 1.5 amb acc 0.33 dis acc 0.50  dis->unk 0.03
+
+```

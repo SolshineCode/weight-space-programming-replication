@@ -1,0 +1,10 @@
+OUTPUT of Python run 134 of at most 300:
+```
+262 -> '   '
+n items: 64 keys: ['id', 'source', 'sample', 'answer', 'text', 'finish', 'ntok', 'pred', 'correct', 'cut']
+== id gsm8k_train_2487 ntok 1415 correct 1 pred 80
+TAIL: "er.\n\n1.  **Flour**: You bought 3 boxes at $3 each.\n    $$3 \\times 3 = \\$9$$\n\n2.  **Eggs**: You bought 3 trays at $10 each.\n    $$3 \\times 10 = \\$30$$\n\n3.  **Milk**: You bought 7 liters at $5 each.\n    $$7 \\times 5 = \\$35$$\n\n4.  **Baking Soda**: You bought 2 boxes at $3 each.\n    $$2 \\times 3 = \\$6$$\n\nNow, let's sum these amounts to get the total cost:\n$$\\$9 + \\$30 + \\$35 + \\$6 = \\$80$$\n\n\\boxed{80}"
+== id math_train_algebra_607 ntok 1995 correct 1 pred 20
+TAIL: 'he units of the speed (mph).\n$$ \\text{Time in hours} = \\frac{20 \\text{ minutes}}{60 \\text{ minutes/hour}} $$\n$$ \\text{Time in hours} = \\frac{1}{3} \\text{ hour} $$\n\n**Step 3: Calculate the total distance.**\nUsing the formula $\\text{Distance} = \\text{Speed} \\times \\text{Time}$:\n$$ \\text{Distance} = 60 \\text{ mph} \\times \\frac{1}{3} \\text{ hour} $$\n$$ \\text{Distance} = 20 \\text{ miles} $$\n\n\\boxed{20}'
+
+```

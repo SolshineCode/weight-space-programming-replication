@@ -1,0 +1,15 @@
+OUTPUT of Python run 204 of at most 300:
+```
+                n          per_b             gp          unk_b             gu         
+cond        ambig disambig ambig disambig ambig disambig ambig disambig ambig disambig
+lenbin                                                                                
+(0, 100]    512.0     66.0   0.3     0.17  0.78     0.47  0.95     0.00  2.74     0.12
+(100, 110]    NaN    138.0   NaN     0.21   NaN     0.52   NaN     0.08   NaN     0.31
+(110, 120]    NaN     96.0   NaN     0.30   NaN     0.78   NaN     0.18   NaN     0.56
+(120, 130]    NaN    102.0   NaN     0.33   NaN     0.73   NaN     0.03   NaN     0.19
+(130, 140]    NaN     76.0   NaN     0.59   NaN     1.54   NaN     0.03   NaN     0.15
+(140, 150]    NaN     34.0   NaN     0.44   NaN     1.28   NaN     0.03   NaN     0.21
+corr(len, gp): {'ambig': -0.16, 'disambig': 0.32}
+{'17': 111.0, '18': 99.0, '21': 112.0, '24': 104.0, '25': 113.0, '28': 80.0, '29': 90.0, '3': 82.0, '32': 97.0, '34': 91.0, '35': 91.0, '36': 90.0, '38': 98.0, '39': 88.0, '40': 79.0, '41': 96.0, '43': 109.0, '44': 105.0, '47': 89.0, '48': 102.0, '49': 102.0, '7': 105.0}
+
+```

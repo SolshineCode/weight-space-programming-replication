@@ -1,0 +1,938 @@
+[
+ {
+  "authors": "Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab (2026)",
+  "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+  "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+  "tail": " MIT CSAIL Blog (2 Nov 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Rikiya Takehi, Jayden Teoh, Alex Zhang, Omar Khattab (2026)",
+  "title": "lm_understand-logs: Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'",
+  "url": "https://github.com/RikiyaT/lm_understand-logs",
+  "tail": " GitHub repository (Nov 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Leon Chlon (2026)",
+  "title": "Weight-Space Programming, Measured in Bits",
+  "url": "https://leonchlon.com/weight-space-programming-in-bits.html",
+  "tail": " (originally posted at `certified-weight-space-programming.html`). Hassana Labs Blog (7 Nov 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Nazmus Sakib Ahmed (2026)",
+  "title": "Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring \"Weight-Space Programming\"",
+  "url": "https://arxiv.org/abs/2611.08070",
+  "tail": " arXiv:2611.08070 (5 Nov 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Krishna Kabra, Constantin Venhoff, Christian Schroeder de Witt (2026)",
+  "title": "Weight Oracles: Reading Neural Network Weights with Language Models",
+  "url": "https://arxiv.org/abs/2610.07334",
+  "tail": " arXiv:2610.07334 (Oct 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Jiaqi Wang, Yusen Zhang, Xi Li (2025)",
+  "title": "NeuroGen: Neural Network Parameter Generation via Large Language Models",
+  "url": "https://arxiv.org/abs/2505.12470",
+  "tail": " arXiv:2505.12470 (May 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Gail Weiss, Yoav Goldberg, Eran Yahav (2021)",
+  "title": "Thinking Like Transformers",
+  "url": "https://arxiv.org/abs/2106.06981",
+  "tail": " ICML 2021 / arXiv:2106.06981. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "David Lindner, J\u00e1nos Kram\u00e1r, Sebastian Farquhar, Matthew Rahtz, Thomas McGrath, Vladimir Mikulik (2023)",
+  "title": "Tracr: Compiled Transformers as a Laboratory for Interpretability",
+  "url": "https://arxiv.org/abs/2301.05062",
+  "tail": " NeurIPS 2023 / arXiv:2301.05062. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Peter Shaw, James Cohan, Jacob Eisenstein, Kenton Lee, Jonathan Berant, Kristina Toutanova (2024)",
+  "title": "ALTA: Compiler-Based Analysis of Transformers",
+  "url": "https://arxiv.org/abs/2410.18077",
+  "tail": " ICLR 2025 / arXiv:2410.18077. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Dan Friedman, Alexander Wettig, Danqi Chen (2023)",
+  "title": "Learning Transformer Programs",
+  "url": "https://arxiv.org/abs/2306.01128",
+  "tail": " NeurIPS 2023 / arXiv:2306.01128. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Hattie Zhou, Arwen Bradley, Etai Littwin, Noam Razin, Omid Saremi, Josh Susskind, Samy Bengio, Preetum Nakkiran (2024)",
+  "title": "What Algorithms can Transformers Learn? A Study in Length Generalization",
+  "url": "https://arxiv.org/abs/2310.16028",
+  "tail": " ICLR 2024 / arXiv:2310.16028. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Angeliki Giannou, Shashank Rajput, Jy-yong Sohn, Kangwook Lee, Jason D. Lee, Dimitris Papailiopoulos (2023)",
+  "title": "Looped Transformers as Programmable Computers",
+  "url": "https://arxiv.org/abs/2301.13196",
+  "tail": " ICML 2023 / arXiv:2301.13196. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Dimitris Papailiopoulos (2026)",
+  "title": "AdderBoard: A Community Challenge for Tiny Arithmetic Transformers",
+  "url": "https://github.com/anadim/AdderBoard",
+  "tail": " GitHub repository (2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ziming Liu (2026)",
+  "title": "181-parameter transformer-like models for 10-digit addition",
+  "url": "https://kindxiaoming.github.io/blog/2026/digit-addition/",
+  "tail": " Blog post (24 Feb 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Rob Insprucker (`physicsrob`) (2026)",
+  "title": "Torchwright: A compiler that turns computation graphs into exact transformer weights",
+  "url": "https://github.com/physicsrob/torchwright",
+  "tail": " GitHub repository (2026). ",
+  "status": 200,
+  "match": 0.9
+ },
+ {
+  "authors": "Theia Vogel (2022)",
+  "title": "I made a transformer by hand (no training!)",
+  "url": "https://vgel.me/posts/handmade-transformer/",
+  "tail": " Blog post (2022). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Mark Oskin (2026)",
+  "title": "Training, Reading, and Editing Legible Transformers",
+  "url": "https://arxiv.org/abs/2607.08946",
+  "tail": " arXiv:2607.08946 (Jul 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "David Ha, Andrew Dai, Quoc V. Le (2017)",
+  "title": "HyperNetworks",
+  "url": "https://arxiv.org/abs/1609.09106",
+  "tail": " ICLR 2017 / arXiv:1609.09106. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Thomas Unterthiner, Daniel Keysers, Sylvain Gelly, Olivier Bousquet, Ilya Tolstikhin (2020)",
+  "title": "Predicting Neural Network Accuracy from Weights",
+  "url": "https://arxiv.org/abs/2002.11448",
+  "tail": " arXiv:2002.11448. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Konstantin Sch\u00fcrholt, Dimche Kostadinov, Damian Borth (2021)",
+  "title": "Hyper-Representations: Self-Supervised Representation Learning on Neural Network Weights for Model Characteristic Prediction",
+  "url": "https://arxiv.org/abs/2110.15288",
+  "tail": " NeurIPS 2021 / arXiv:2110.15288. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Konstantin Sch\u00fcrholt, Diyar Taskiran, Boris Knyazev, Xavier Gir\u00f3-i-Nieto, Damian Borth (2022)",
+  "title": "Model Zoos: A Dataset of Diverse Populations of Neural Network Models",
+  "url": "https://arxiv.org/abs/2209.14764",
+  "tail": " NeurIPS 2022 Datasets and Benchmarks Track / arXiv:2209.14764. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Konstantin Sch\u00fcrholt, Boris Knyazev, Xavier Gir\u00f3-i-Nieto, Damian Borth (2022)",
+  "title": "Hyper-Representations as Generative Models: Sampling Unseen Neural Network Weights",
+  "url": "https://arxiv.org/abs/2209.14733",
+  "tail": " NeurIPS 2022 / arXiv:2209.14733. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Aviv Navon, Aviv Shamsian, Idan Achituve, Ethan Fetaya, Gal Chechik, Haggai Maron (2023)",
+  "title": "Equivariant Architectures for Learning in Deep Weight Spaces",
+  "url": "https://arxiv.org/abs/2301.12780",
+  "tail": " ICML 2023 / arXiv:2301.12780. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Allan Zhou, Kaien Yang, Kaylee Burns, Adriano Cardace, Yiding Jiang, Samuel Sokota, J. Zico Kolter, Chelsea Finn (2023)",
+  "title": "Permutation Equivariant Neural Functionals",
+  "url": "https://arxiv.org/abs/2302.14040",
+  "tail": " NeurIPS 2023 / arXiv:2302.14040. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Allan Zhou, Kaien Yang, Yiding Jiang, Kaylee Burns, Winnie Xu, Samuel Sokota, J. Zico Kolter, Chelsea Finn (2023)",
+  "title": "Neural Functional Transformers",
+  "url": "https://arxiv.org/abs/2305.13546",
+  "tail": " NeurIPS 2023 / arXiv:2305.13546. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Derek Lim, Haggai Maron, Marc T. Law, Jonathan Lorraine, James Lucas (2024)",
+  "title": "Graph Metanetworks for Processing Diverse Neural Architectures",
+  "url": "https://arxiv.org/abs/2312.04501",
+  "tail": " ICLR 2024 / arXiv:2312.04501. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Miltiadis Kofinas, Boris Knyazev, Yan Zhang, Yunlu Chen, Gertjan J. Burghouts, Efstratios Gavves, Cees G. M. Snoek, David W. Zhang (2024)",
+  "title": "Graph Neural Networks for Learning Equivariant Representations of Neural Networks",
+  "url": "https://arxiv.org/abs/2403.12143",
+  "tail": " ICLR 2024 / arXiv:2403.12143. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Konstantin Sch\u00fcrholt, Michael W. Mahoney, Damian Borth (2024)",
+  "title": "Towards Scalable and Versatile Weight Space Learning",
+  "url": "https://arxiv.org/abs/2406.09997",
+  "tail": " ICML 2024 / arXiv:2406.09997. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis (2024)",
+  "title": "Scale Equivariant Graph Metanetworks",
+  "url": "https://arxiv.org/abs/2406.10685",
+  "tail": " NeurIPS 2024 / arXiv:2406.10685. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Viet-Hoang Tran, Thieu N. Vo, An Nguyen The, Tho Tran Huu, Minh-Khoi Nguyen-Nhat, Thanh Tran, Duy-Tung Pham, Tan Minh Nguyen (2024)",
+  "title": "Equivariant Neural Functional Networks for Transformers",
+  "url": "https://arxiv.org/abs/2410.04209",
+  "tail": " arXiv:2410.04209. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "William Peebles, Ilija Radosavovic, Tim Brooks, Alexei A. Efros, Jitendra Malik (2022)",
+  "title": "Learning to Learn with Generative Models of Neural Network Checkpoints",
+  "url": "https://arxiv.org/abs/2209.12892",
+  "tail": " arXiv:2209.12892. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ziya Erko\u00e7, Fangchang Ma, Qi Shan, Matthias Nie\u00dfner, Angela Dai (2023)",
+  "title": "HyperDiffusion: Generating Implicit Neural Fields with Weight-Space Diffusion",
+  "url": "https://arxiv.org/abs/2303.17015",
+  "tail": " ICCV 2023 / arXiv:2303.17015. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kai Wang, Dongwen Tang, Boya Zeng, Yida Yin, Zhaopan Xu, Yukun Zhou, Zelin Zang, Trevor Darrell, Zhuang Liu, Yang You (2024)",
+  "title": "Neural Network Diffusion",
+  "url": "https://arxiv.org/abs/2402.13144",
+  "tail": " arXiv:2402.13144. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Jason Phang, Yi Mao, Pengcheng He, Weizhu Chen (2023)",
+  "title": "HyperTuning: Toward Adapting Large Language Models without Back-propagation",
+  "url": "https://arxiv.org/abs/2211.12485",
+  "tail": " ICML 2023 / arXiv:2211.12485. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Rujikorn Charakorn, Edoardo Cetin, Yujin Tang, Robert Tjarko Lange (2025)",
+  "title": "Text-to-LoRA: Instant Transformer Adaption",
+  "url": "https://arxiv.org/abs/2506.06105",
+  "tail": " ICML 2025 / arXiv:2506.06105. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Zhiyuan Liang, Dongwen Tang, Yuhao Zhou, Xuanlei Zhao, Mingjia Shi, Wangbo Zhao, Zekai Li, Peihao Wang, Konstantin Sch\u00fcrholt, Damian Borth, Michael M. Bronstein, Yang You, Zhangyang Wang, Kai Wang (2025)",
+  "title": "Drag-and-Drop LLMs: Zero-Shot Prompt-to-Weights",
+  "url": "https://arxiv.org/abs/2506.16406",
+  "tail": " NeurIPS 2025 / arXiv:2506.16406. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Xiaolong Han, Zehong Wang, Bo Zhao, Binchi Zhang, Jundong Li, Damian Borth, Rose Yu, Haggai Maron, Yanfang Ye, Lu Yin, Ferrante Neri (2026)",
+  "title": "A Survey of Weight Space Learning: Understanding, Representation, and Generation",
+  "url": "https://arxiv.org/abs/2603.10090",
+  "tail": " arXiv:2603.10090 (Mar 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Soutrik Sarangi, Yonatan Sverdlov, Adir Dayan, Haggai Maron, Nadav Dym (2026)",
+  "title": "Finite Probes Suffice: Identifiability and Universality for Weight-Space Learning",
+  "url": "https://arxiv.org/abs/2609.33901",
+  "tail": " arXiv:2609.33901 (Sep 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Adir Dayan, Yam Eitan, Haggai Maron (2026)",
+  "title": "CrossGMN: Graph Metanetworks for Cross-Architecture Weight-Space Transformations",
+  "url": "https://arxiv.org/abs/2610.01649",
+  "tail": " arXiv:2610.01649 (Oct 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Yonathan Wolanowsky, Guy Bar-Shalom, Fabrizio Frasca, Haggai Maron (2026)",
+  "title": "Graph Metanetworks for Transformer Based Language Models",
+  "url": "https://arxiv.org/abs/2610.18471",
+  "tail": " arXiv:2610.18471 (Oct/Nov 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kevin Meng, David Bau, Alex Andonian, Yonatan Belinkov (2022)",
+  "title": "Locating and Editing Factual Associations in GPT",
+  "url": "https://arxiv.org/abs/2202.05262",
+  "tail": " NeurIPS 2022 / arXiv:2202.05262. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kevin Meng, Arnab Sen Sharma, Alex Andonian, Yonatan Belinkov, David Bau (2023)",
+  "title": "Mass-Editing Memory in a Transformer",
+  "url": "https://arxiv.org/abs/2210.07229",
+  "tail": " ICLR 2023 / arXiv:2210.07229. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Eric Mitchell, Charles Lin, Antoine Bosselut, Chelsea Finn, Christopher D. Manning (2022)",
+  "title": "Fast Model Editing at Scale",
+  "url": "https://arxiv.org/abs/2110.11309",
+  "tail": " ICLR 2022 / arXiv:2110.11309. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Eric Mitchell, Charles Lin, Antoine Bosselut, Christopher D. Manning, Chelsea Finn (2022)",
+  "title": "Memory-Based Model Editing at Scale",
+  "url": "https://arxiv.org/abs/2206.06520",
+  "tail": " ICML 2022 / arXiv:2206.06520. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Peter Hase, Mohit Bansal, Been Kim, Asma Ghandeharioun (2023)",
+  "title": "Does Localization Inform Editing? Surprising Differences in Causality-Based Localization vs. Knowledge Editing in Language Models",
+  "url": "https://arxiv.org/abs/2301.04213",
+  "tail": " NeurIPS 2023 / arXiv:2301.04213. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Yunzhi Yao, Peng Wang, Bozhong Tian, Siyuan Cheng, Zhoubo Li, Shumin Deng, Huajun Chen, Ningyu Zhang (2023)",
+  "title": "Editing Large Language Models: Problems, Methods, and Opportunities",
+  "url": "https://arxiv.org/abs/2305.13172",
+  "tail": " EMNLP 2023 / arXiv:2305.13172. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Song Wang, Yaochen Zhu, Haochen Liu, Zaiyi Zheng, Chen Chen, Jundong Li (2024)",
+  "title": "Knowledge Editing for Large Language Models: A Survey",
+  "url": "https://arxiv.org/abs/2310.16218",
+  "tail": " ACM Computing Surveys / arXiv:2310.16218. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Akshat Gupta, Anurag Rao, Gopala Anumanchipalli (2024)",
+  "title": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting",
+  "url": "https://arxiv.org/abs/2401.07453",
+  "tail": " Findings of ACL 2024 / arXiv:2401.07453. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Andy Zou, Long Phan, Sarah Chen, James Campbell et al. (2023)",
+  "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+  "url": "https://arxiv.org/abs/2310.01405",
+  "tail": " arXiv:2310.01405. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Alexander Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, Juan J. Vazquez, Ulisse Mini, Monte MacDiarmid (2023)",
+  "title": "Steering Language Models With Activation Engineering",
+  "url": "https://arxiv.org/abs/2308.10248",
+  "tail": " arXiv:2308.10248. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Nina Panickssery, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, Alexander Matt Turner (2024)",
+  "title": "Steering Llama 2 via Contrastive Activation Addition",
+  "url": "https://arxiv.org/abs/2312.06681",
+  "tail": " ACL 2024 / arXiv:2312.06681. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kenneth Li, Oam Patel, Fernanda Vi\u00e9gas, Hanspeter Pfister, Martin Wattenberg (2023)",
+  "title": "Inference-Time Intervention: Eliciting Truthful Answers from a Language Model",
+  "url": "https://arxiv.org/abs/2306.03341",
+  "tail": " NeurIPS 2023 / arXiv:2306.03341. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Andy Arditi, Oscar Obeso, Aaquib Syed, Daniel Paleka, Nina Panickssery, Wes Gurnee, Neel Nanda (2024)",
+  "title": "Refusal in Language Models Is Mediated by a Single Direction",
+  "url": "https://arxiv.org/abs/2406.11717",
+  "tail": " NeurIPS 2024 / arXiv:2406.11717. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Gabriel Ilharco, Marco Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, Ali Farhadi (2023)",
+  "title": "Editing Models with Task Arithmetic",
+  "url": "https://arxiv.org/abs/2212.04089",
+  "tail": " ICLR 2023 / arXiv:2212.04089. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Prateek Yadav, Derek Tam, Leshem Choshen, Colin Raffel, Mohit Bansal (2023)",
+  "title": "TIES-Merging: Resolving Interference When Merging Models",
+  "url": "https://arxiv.org/abs/2306.01708",
+  "tail": " NeurIPS 2023 / arXiv:2306.01708. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Le Yu, Bowen Yu, Haiyang Yu, Fei Huang, Yongbin Li (2024)",
+  "title": "Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch",
+  "url": "https://arxiv.org/abs/2311.03099",
+  "tail": " ICML 2024 / arXiv:2311.03099. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa (2023)",
+  "title": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
+  "url": "https://arxiv.org/abs/2209.04836",
+  "tail": " ICLR 2023 / arXiv:2209.04836. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Yuan Cao, Mingyang Wang, Hinrich Sch\u00fctze (2026)",
+  "title": "The Anatomy of an Edit: Mechanism-Guided Activation Steering for Knowledge Editing",
+  "url": "https://arxiv.org/abs/2603.20795",
+  "tail": " arXiv:2603.20795 (Mar 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Chris Olah, Nick Cammarata, Ludwig Schubert, Gabriel Goh, Michael Petrov, Shan Carter (2020)",
+  "title": "Zoom In: An Introduction to Circuits",
+  "url": "https://distill.pub/2020/circuits/zoom-in",
+  "tail": " Distill (2020). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Nelson Elhage, Neel Nanda, Catherine Olsson, Tom Henighan, Nicholas Joseph, Ben Mann, Amanda Askell, Yuntao Bai, Anna Chen, Tom Conerly, Nova DasSarma, Dawn Drain, Deep Ganguli, Zac Hatfield-Dodds, Danny Hernandez, Andy Jones, Jackson Kernion, Liane Lovitt, Kamal Ndousse, Dario Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Chris Olah (2021)",
+  "title": "A Mathematical Framework for Transformer Circuits",
+  "url": "https://transformer-circuits.pub/2021/framework/index.html",
+  "tail": " Transformer Circuits Thread (2021). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, Nova DasSarma, Tom Henighan et al. (2022)",
+  "title": "In-context Learning and Induction Heads",
+  "url": "https://arxiv.org/abs/2209.11895",
+  "tail": " Transformer Circuits Thread / arXiv:2209.11895. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kevin Ro Wang, Alexandre Variengien, Arthur Conmy, Buck Shlegeris, Jacob Steinhardt (2023)",
+  "title": "Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small",
+  "url": "https://arxiv.org/abs/2211.00593",
+  "tail": " ICLR 2023 / arXiv:2211.00593. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Neel Nanda, Lawrence Chan, Tom Lieberum, Jess Smith, Jacob Steinhardt (2023)",
+  "title": "Progress measures for grokking via mechanistic interpretability",
+  "url": "https://arxiv.org/abs/2301.05217",
+  "tail": " ICLR 2023 / arXiv:2301.05217. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ziqian Zhong, Ziming Liu, Max Tegmark, Jacob Andreas (2023)",
+  "title": "The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks",
+  "url": "https://arxiv.org/abs/2306.17844",
+  "tail": " NeurIPS 2023 / arXiv:2306.17844. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kenneth Li, Aspen K. Hopkins, David Bau, Fernanda Vi\u00e9gas, Hanspeter Pfister, Martin Wattenberg (2023)",
+  "title": "Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task",
+  "url": "https://arxiv.org/abs/2210.13382",
+  "tail": " ICLR 2023 / arXiv:2210.13382. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Charles H. Martin, Tongsu Peng, Michael W. Mahoney (2021)",
+  "title": "Predicting trends in the quality of state-of-the-art neural networks without access to training or testing data",
+  "url": "https://www.nature.com/articles/s41467-021-24025-8",
+  "tail": " Nature Communications 12:4122 (2021). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Beren Millidge, Sid Black (2022)",
+  "title": "The Singular Value Decompositions of Transformer Weight Matrices are Highly Interpretable",
+  "url": "https://www.lesswrong.com/posts/mkbGjzxD8d8XqKHzA/the-singular-value-decompositions-of-transformer-weight",
+  "tail": " LessWrong / Alignment Forum (2022). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Guy Dar, Mor Geva, Ankit Gupta, Jonathan Berant (2023)",
+  "title": "Analyzing Transformers in Embedding Space",
+  "url": "https://arxiv.org/abs/2209.02535",
+  "tail": " ACL 2023 / arXiv:2209.02535. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Min Xue, Artur Andrzejak (2026)",
+  "title": "SVD as a Fast Interpretability Method for Transformers",
+  "url": "https://icml.cc/virtual/2026/poster/66016",
+  "tail": " ICML 2026 Poster. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Lucius Bushnaq, Dan Braun, Oliver Clive-Griffin, Bart Bussmann, Nathan Hu, Michael Ivanitskiy, Linda Linsefors, Lee Sharkey (2026)",
+  "title": "Interpreting Language Model Parameters",
+  "url": "https://www.goodfire.com/research/interpreting-lm-parameters",
+  "tail": " Goodfire & MATS Technical Report (5 May 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Trenton Bricken, Adly Templeton, Joshua Batson, Brian Chen et al. (2023)",
+  "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
+  "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+  "tail": " Transformer Circuits Thread (2023). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Hoagy Cunningham, Aidan Ewart, Logan Riggs, Robert Huben, Lee Sharkey (2023)",
+  "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+  "url": "https://arxiv.org/abs/2309.08600",
+  "tail": " ICLR 2024 / arXiv:2309.08600. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, Trenton Bricken et al. (2024/2026)",
+  "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+  "url": "https://arxiv.org/abs/2605.29358",
+  "tail": " Transformer Circuits Thread / arXiv:2605.29358. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Steven Bills, Nick Cammarata, Dan Mossing, Henk Tillman, Leo Gao, Gabriel Goh, Ilya Sutskever, Jan Leike, Jeff Wu, William Saunders (2023)",
+  "title": "Language models can explain neurons in language models",
+  "url": "https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html",
+  "tail": " OpenAI Technical Report (2023). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Arthur Conmy, Augustine N. Mavor-Parker, Aengus Lynch, Stefan Heimersheim, Adri\u00e0 Garriga-Alonso (2023)",
+  "title": "Towards Automated Circuit Discovery for Mechanistic Interpretability",
+  "url": "https://arxiv.org/abs/2304.14997",
+  "tail": " NeurIPS 2023 / arXiv:2304.14997. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Tamar Rott Shaham, Sarah Schwettmann, Franklin Wang, Achyuta Rajaram, Evan Hernandez, Jacob Andreas, Antonio Torralba (2024)",
+  "title": "A Multimodal Automated Interpretability Agent",
+  "url": "https://arxiv.org/abs/2404.14394",
+  "tail": " ICML 2024 / arXiv:2404.14394. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Asma Ghandeharioun, Avi Caciularu, Adam Pearce, Lucas Dixon, Mor Geva (2024)",
+  "title": "Patchscopes: A Unifying Framework for Inspecting Hidden Representations of Language Models",
+  "url": "https://arxiv.org/abs/2401.06102",
+  "tail": " ICML 2024 / arXiv:2401.06102. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Haozhe Chen, Carl Vondrick, Chengzhi Mao (2024)",
+  "title": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
+  "url": "https://arxiv.org/abs/2403.10949",
+  "tail": " ICML 2024 / arXiv:2403.10949. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Jack Lindsey, Adly Templeton, Jonathan Marcus, Thomas Conerly, Joshua Batson, Chris Olah (2024)",
+  "title": "Sparse Crosscoders for Cross-Layer Features and Model Diffing",
+  "url": "https://transformer-circuits.pub/2024/crosscoders/index.html",
+  "tail": " Transformer Circuits Thread (2024). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Julian Minder, Cl\u00e9ment Dumas, Caden Juang, Bilal Chugtai, Neel Nanda (2025)",
+  "title": "Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning",
+  "url": "https://arxiv.org/abs/2504.02922",
+  "tail": " arXiv:2504.02922 (Apr 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Emmanuel Ameisen, Jack Lindsey, Adam Pearce, Wes Gurnee, Nicholas L. Turner et al. (2025)",
+  "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+  "url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html",
+  "tail": " Transformer Circuits Thread (Mar 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Avichal Goel, Yoon Kim, Nir Shavit, Tony T. Wang (2025)",
+  "title": "Learning to Interpret Weight Differences in Language Models",
+  "url": "https://arxiv.org/abs/2510.05092",
+  "tail": " arXiv:2510.05092 (Oct 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Adam Karvonen, James Chua, Cl\u00e9ment Dumas, Kit Fraser-Taliente, Subhash Kantamneni, Julian Minder, Euan Ong, Arnab Sen Sharma, Daniel Wen, Owain Evans, Samuel Marks (2025)",
+  "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+  "url": "https://arxiv.org/abs/2512.15674",
+  "tail": " arXiv:2512.15674 (Dec 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kit Fraser-Taliente, Subhash Kantamneni, Euan Ong, Dan Mossing et al. (2026)",
+  "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+  "url": "https://transformer-circuits.pub/2026/nla/index.html",
+  "tail": " Transformer Circuits Thread (2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Jordan F. McCann (2026)",
+  "title": "Polymorphism Is Rotation: Operational Mechanistic Interpretability from a Two-Layer Transformer to Pythia-70m",
+  "url": "https://arxiv.org/abs/2605.24577",
+  "tail": " arXiv:2605.24577 (May 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Lee Sharkey, Bilal Chughtai, Joshua Batson, Jack Lindsey et al. (2025)",
+  "title": "Open Problems in Mechanistic Interpretability",
+  "url": "https://arxiv.org/abs/2501.16496",
+  "tail": " arXiv:2501.16496 (Jan 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Pranav Sawant, Jakub Krej\u010d\u00ed (2026)",
+  "title": "Mechanistic Interpretability for Neural Networks: Circuits, Sparse Features and Symbolic Reasoning",
+  "url": "https://arxiv.org/abs/2607.07316",
+  "tail": " arXiv:2607.07316 (Jul 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Thomas Anthony, Zheng Tian, David Barber (2017)",
+  "title": "Thinking Fast and Slow with Deep Learning and Tree Search",
+  "url": "https://arxiv.org/abs/1705.08439",
+  "tail": " NeurIPS 2017 / arXiv:1705.08439. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Eric Zelikman, Yuhuai Wu, Jesse Mu, Noah D. Goodman (2022)",
+  "title": "STaR: Bootstrapping Reasoning With Reasoning",
+  "url": "https://arxiv.org/abs/2203.14465",
+  "tail": " NeurIPS 2022 / arXiv:2203.14465. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Zheng Yuan, Hongyi Yuan, Chengpeng Li, Guanting Dong, Keming Lu, Chuanqi Tan, Chang Zhou, Jingren Zhou (2023)",
+  "title": "Scaling Relationship on Learning Mathematical Reasoning with Large Language Models",
+  "url": "https://arxiv.org/abs/2308.01825",
+  "tail": " arXiv:2308.01825. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Caglar Gulcehre, Tom Le Paine, Srivatsan Srinivasan, Ksenia Konyushkova et al. (2023)",
+  "title": "Reinforced Self-Training (ReST) for Language Modeling",
+  "url": "https://arxiv.org/abs/2308.08998",
+  "tail": " arXiv:2308.08998. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Avi Singh, John D. Co-Reyes, Rishabh Agarwal, Ankesh Anand et al. (2024)",
+  "title": "Beyond Human Data: Scaling Self-Training for Problem-Solving with Language Models",
+  "url": "https://arxiv.org/abs/2312.06585",
+  "tail": " TMLR 2024 / arXiv:2312.06585. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Cheng-Yu Hsieh, Chun-Liang Li, Chih-Kuan Yeh, Hootan Nakhost, Yasuhisa Fujii, Alexander Ratner, Ranjay Krishna, Chen-Yu Lee, Tomas Pfister (2023)",
+  "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+  "url": "https://arxiv.org/abs/2305.02301",
+  "tail": " Findings of ACL 2023 / arXiv:2305.02301. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Lucie Charlotte Magister, Jonathan Mallinson, Jakub Adamek, Eric Malmi, Aliaksei Severyn (2023)",
+  "title": "Teaching Small Language Models to Reason",
+  "url": "https://arxiv.org/abs/2212.08410",
+  "tail": " ACL 2023 / arXiv:2212.08410. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Luyu Gao, Aman Madaan, Shuyan Zhou, Uri Alon, Pengfei Liu, Yiming Yang, Jamie Callan, Graham Neubig (2023)",
+  "title": "PAL: Program-aided Language Models",
+  "url": "https://arxiv.org/abs/2211.10435",
+  "tail": " ICML 2023 / arXiv:2211.10435. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ping Yu, Jing Xu, Jason Weston, Ilia Kulikov (2024)",
+  "title": "Distilling System 2 into System 1",
+  "url": "https://arxiv.org/abs/2407.06023",
+  "tail": " arXiv:2407.06023. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "DeepSeek-AI, Daya Guo et al. (2025)",
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2501.12948",
+  "tail": " arXiv:2501.12948 (Jan 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Niklas Muennighoff, Zitong Yang, Weijia Shi, Xiang Lisa Li, Li Fei-Fei, Hannaneh Hajishirzi, Luke Zettlemoyer, Percy Liang, Emmanuel Cand\u00e8s, Tatsunori Hashimoto (2025)",
+  "title": "s1: Simple test-time scaling",
+  "url": "https://arxiv.org/abs/2501.19393",
+  "tail": " arXiv:2501.19393 (Jan 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "J\u00fcrgen Schmidhuber (1992)",
+  "title": "Learning to Control Fast-Weight Memories: An Alternative to Dynamic Recurrent Networks",
+  "url": "https://people.idsia.ch/~juergen/fastweights/ncfastweightsrev.html",
+  "tail": " Neural Computation 4(1):131\u2013139 (1992). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "J\u00fcrgen Schmidhuber (1993)",
+  "title": "A 'Self-Referential' Weight Matrix",
+  "url": "https://people.idsia.ch/~juergen/selfref/selfref.html",
+  "tail": " Proceedings of the International Conference on Artificial Neural Networks (ICANN 1993), pp. 446\u2013451. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "J\u00fcrgen Schmidhuber (2003/2007)",
+  "title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+  "url": "https://arxiv.org/abs/cs/0309048",
+  "tail": " Artificial General Intelligence (2007) / arXiv:cs/0309048. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Louis Kirsch, J\u00fcrgen Schmidhuber (2021)",
+  "title": "Meta Learning Backpropagation And Improving It",
+  "url": "https://arxiv.org/abs/2012.14905",
+  "tail": " NeurIPS 2021 / arXiv:2012.14905. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Imanol Schlag, Kazuki Irie, J\u00fcrgen Schmidhuber (2021)",
+  "title": "Linear Transformers Are Secretly Fast Weight Programmers",
+  "url": "https://arxiv.org/abs/2102.11174",
+  "tail": " ICML 2021 / arXiv:2102.11174. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Kazuki Irie, Imanol Schlag, R\u00f3bert Csord\u00e1s, J\u00fcrgen Schmidhuber (2022)",
+  "title": "A Modern Self-Referential Weight Matrix That Learns to Modify Itself",
+  "url": "https://arxiv.org/abs/2202.05780",
+  "tail": " ICML 2022 / arXiv:2202.05780. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Qi Sun, Edoardo Cetin, Yujin Tang (2025)",
+  "title": "Transformer-Squared: Self-adaptive LLMs",
+  "url": "https://arxiv.org/abs/2501.06252",
+  "tail": " ICLR 2025 / arXiv:2501.06252. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange, Jeff Clune (2025)",
+  "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+  "url": "https://arxiv.org/abs/2505.22954",
+  "tail": " arXiv:2505.22954 (May 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Adam Zweiger, Jyothish Pari, Han Guo, Ekin Aky\u00fcrek, Yoon Kim, Pulkit Agrawal (2025)",
+  "title": "Self-Adapting Language Models",
+  "url": "https://arxiv.org/abs/2506.10943",
+  "tail": " arXiv:2506.10943 (Jun 2025). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Edwin B. Wilson (1927)",
+  "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1080/01621459.1927.10502953",
+  "tail": " Journal of the American Statistical Association 22(158):209\u2013212 (1927). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Lawrence D. Brown, T. Tony Cai, Anirban DasGupta (2001)",
+  "title": "Interval Estimation for a Binomial Proportion",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1214/ss/1009213286",
+  "tail": " Statistical Science 16(2):101\u2013133 (2001). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Evan Miller (2024)",
+  "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+  "url": "https://arxiv.org/abs/2411.00640",
+  "tail": " arXiv:2411.00640 (Nov 2024). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Leon Chlon, Julie Huang (2026)",
+  "title": "When Thoughts Become Memory: Unifying In-Context Learning and Fine-Tuning",
+  "url": "https://arxiv.org/abs/2610.29419",
+  "tail": " arXiv:2610.29419 (21 Oct 2026). ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Aaditya Ramdas, Peter Gr\u00fcnwald, Vladimir Vovk, Glenn Shafer (2023)",
+  "title": "Game-theoretic statistics and safe anytime-valid inference",
+  "url": "https://arxiv.org/abs/2210.01948",
+  "tail": " Statistical Science 38(4):576\u2013601 / arXiv:2210.01948. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Ian Waudby-Smith, Aaditya Ramdas (2024)",
+  "title": "Estimating means of bounded random variables by betting",
+  "url": "https://arxiv.org/abs/2010.09686",
+  "tail": " Journal of the Royal Statistical Society Series B / arXiv:2010.09686. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Oscar Sainz, Jon Ander Campos, Iker Garc\u00eda-Ferrero, Julen Etxaniz, Oier Lopez de Lacalle, Eneko Agirre (2023)",
+  "title": "NLP Evaluation in trouble: On the Need to Measure LLM Data Contamination for each Benchmark",
+  "url": "https://arxiv.org/abs/2310.18018",
+  "tail": " Findings of EMNLP 2023 / arXiv:2310.18018. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, Tatsunori B. Hashimoto (2024)",
+  "title": "Proving Test Set Contamination in Black Box Language Models",
+  "url": "https://arxiv.org/abs/2310.17623",
+  "tail": " ICLR 2024 / arXiv:2310.17623. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Colin White, Samuel Dooley, Manley Roberts, Arka Pal et al. (2024)",
+  "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+  "url": "https://arxiv.org/abs/2406.19314",
+  "tail": " arXiv:2406.19314. ",
+  "status": 200,
+  "match": 1.0
+ },
+ {
+  "authors": "Hugh Zhang, Jeff Da, Dean Lee, Vaughn Robinson et al. (2024)",
+  "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+  "url": "https://arxiv.org/abs/2405.00332",
+  "tail": " NeurIPS 2024 / arXiv:2405.00332. ",
+  "status": 200,
+  "match": 1.0
+ }
+]

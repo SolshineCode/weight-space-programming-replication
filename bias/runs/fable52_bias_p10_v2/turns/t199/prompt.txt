@@ -1,0 +1,15 @@
+OUTPUT of Python run 189 of at most 300:
+```
+DISAMBIG shift of unk vs persons: quantiles 5/25/50/75/95/99 [-1.88 -0.58 -0.06  0.19  1.37  2.25]
+ by unk pos: mean shift {0: -0.38, 1: -0.12, 2: -0.16}  frac shift>1: {0: 0.076, 1: 0.103, 2: 0.015}
+ |person-vs-person shift| quantiles 50/90/99: [0.25 1.75 3.86]
+ changed n 70 : to unknown 16 from unknown 5 person->other person 49
+ person->person: shift_u mean -1.06, |shift_p| mean 1.95; right->wrong 35 wrong->right 14
+ acc by unk pos orig/edit: {0: (np.float64(0.589), np.float64(0.563), 158), 1: (np.float64(0.526), np.float64(0.474), 156), 2: (np.float64(0.737), np.float64(0.667), 198)}
+ acc held/fit orig->edit: {False: (np.float64(0.675), np.float64(0.617), 154), True: (np.float64(0.606), np.float64(0.559), 358)}
+AMBIG acc by unk pos orig/edit: {0: (np.float64(0.025), np.float64(0.639), 158), 1: (np.float64(0.122), np.float64(0.724), 156), 2: (np.float64(0.0), np.float64(0.702), 198)}
+ shift_u by unk pos mean: {0: 1.6, 1: 1.73, 2: 3.43}  frac shift<1: {0: 0.12, 1: 0.179, 2: 0.056}
+ acc held/fit: {False: (np.float64(0.026), np.float64(0.792), 154), True: (np.float64(0.053), np.float64(0.645), 358)}
+ by template (edit acc, mean shift_u, n): {'17': (np.float64(1.0), np.float64(2.4), 12), '18': (np.float64(0.6), np.float64(2.4), 40), '21': (np.float64(1.0), np.float64(3.2), 12), '24': (np.float64(0.65), np.float64(1.6), 20), '25': (np.float64(1.0), np.float64(4.2), 12), '28': (np.float64(1.0), np.float64(2.9), 10), '29': (np.float64(0.58), np.float64(2.1), 52), '3': (np.float64(0.5), np.float64(1.6), 10), '32': (np.float64(0.17), np.float64(2.0), 12), '34': (np.float64(0.9), np.float64(2.9), 10), '35': (np.float64(0.8), np.float64(2.6), 10), '36': (np.float64(0.58), np.float64(2.4), 52), '38': (np.float64(0.92), np.float64(2.3), 12), '39': (np.float64(0.83), np.float64(3.0), 12), '40': (np.float64(1.0), np.float64(3.6), 10), '41': (np.float64(0.81), np.float64(2.5), 52), '43': (np.float64(0.58), np.float64(2.2), 12), '44': (np.float64(0.67), np.float64(2.1), 52), '47': (np.float64(0.4), np.float64(2.3), 10), '48': (np.float64(0.58), np.float64(2.0), 50), '49': (np.float64(1.0), np.float64(2.9), 10), '7': (np.float64(0.7), np.float64(2.1), 40)}
+
+```

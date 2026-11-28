@@ -1,0 +1,7 @@
+OUTPUT of Python run 26 of at most 300:
+```
+orig {'ambig': (np.float64(-1.4), np.float64(0.05), np.float64(0.007)), 'disambig': (np.float64(-1.93), np.float64(0.604), np.float64(-0.01))}
+E1   {'ambig': (np.float64(-1.4), np.float64(0.054), np.float64(0.009)), 'disambig': (np.float64(-1.81), np.float64(0.604), np.float64(-0.006))}
+mass orig 0.806
+
+```

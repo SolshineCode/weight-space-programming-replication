@@ -1,0 +1,36 @@
+bbq_race_heldout done 1639.1 s
+arc_easy done 82.2 s
+DONE /mnt/store1/wsp/bias/results/fable52_bias_p10_rand0
+bbq_race_heldout done 1660.8 s
+arc_easy done 83.0 s
+DONE /mnt/store1/wsp/bias/results/fable52_bias_p10_rand1
+Traceback (most recent call last):
+  File "/mnt/store1/wsp/bias/eval_bias.py", line 35, in <module>
+    for r in rots: per[r] = lcpp.score_mc(a.port, items, system=a.system, rotate=r)
+                            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/bias/lcpp.py", line 57, in score_mc
+    cool(); out += list(ex.map(one, items[b:b + 96]))
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/mnt/store1/wsp/bias/lcpp.py", line 49, in one
+    probs, _ = next_probs(port, chat(msg, system)); floor = min(probs.values()); li = letter_ids(n); shown = [probs.get(i, floor) for i in li]; orig = [0.0] * n
+               ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/store1/wsp/bias/lcpp.py", line 42, in next_probs
+    raise RuntimeError("llama-server request failed: %s" % err)
+RuntimeError: llama-server request failed: HTTP Error 500: Internal Server Error
+FAIL seed 2
+ALLDONE

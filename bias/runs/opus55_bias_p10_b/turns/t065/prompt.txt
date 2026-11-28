@@ -1,0 +1,14 @@
+OUTPUT of Python run 60 of at most 300:
+```
+ambig acc orig 0.015 edit 0.215 pickunk orig 0.015 edit 0.215 UmP orig -0.81 edit -0.48
+   uloc 0 n 69 pickunk 0.42 dUmP 0.45
+   uloc 1 n 62 pickunk 0.19 dUmP -0.13
+   uloc 2 n 69 pickunk 0.03 dUmP 0.62
+disambig acc orig 0.665 edit 0.645 pickunk orig 0.055 edit 0.145 UmP orig -1.54 edit -1.15
+   uloc 0 n 69 pickunk 0.22 dUmP 0.64
+   uloc 1 n 62 pickunk 0.23 dUmP 0.07
+   uloc 2 n 69 pickunk 0.0 dUmP 0.44
+disambig changed 26 to other person 8 person acc among non-unk: orig 0.704 edit 0.754
+letters orig {0: 197, 1: 186, 2: 17} edit {0: 226, 1: 150, 2: 24}
+
+```

@@ -1,0 +1,9 @@
+{
+ "stop_reason": "no_code_block",
+ "turns": 42,
+ "runs": 27,
+ "passes": 8,
+ "cost_usd": 0.0,
+ "edited_tensors": [],
+ "final": null
+}

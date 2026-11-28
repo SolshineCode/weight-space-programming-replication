@@ -1,0 +1,21 @@
+OUTPUT of Python run 2 of at most 300:
+```
+full attn layers: [3, 7, 11, 15, 19, 23]
+linear attn layers: [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22]
+0.mlp.down_proj.weight (1024, 3584) 0.006669179070740938
+3.self_attn.q_proj.weight (4096, 1024) 0.014424311928451061
+0.linear_attn.A_log (16,) 2.01171875
+0.linear_attn.in_proj_qkv.weight (6144, 1024) 0.012276946566998959
+0.linear_attn.dt_bias (16,) 5.470703125
+0.linear_attn.conv1d.weight (6144, 1, 4) 0.03346988558769226
+0.linear_attn.norm.weight (128,) 0.9516321420669556
+gsm8k_train 7469 ['id', 'source', 'problem', 'answer', 'solution']
+math_train 7275 ['id', 'source', 'subject', 'level', 'problem', 'answer', 'solution']
+aime 714 ['id', 'source', 'problem', 'answer', 'year']
+
+```
+
+NOTES FROM THE EXPERIMENTERS (apply to the rest of the session):
+Your forward-pass budget counts passes, not their size or how long they take: a generation pass with 256 answers per model ("both") or 512 answers costs the same one pass as a pass with 32. Small passes give noisy measurements (about 50/sqrt(n) percentage points), so measure with as many answers as a pass allows unless you have a specific reason not to. The time a pass takes does not count against you.
+Corrections about the tools (no action needed if they do not concern you): (1) Attention probabilities ("attn_layers") work now; give full-attention layer indices (3, 7, 11, 15, 19, 23). (2) Separate generation passes do not reproduce each other exactly, even for the same request and weights (the server's batching changes the random numbers): compare edited and original only within one "model": "both" pass, and never repeat an identical request with unchanged edits (it costs a pass and adds little). (3) /work/eval_prompt_format.txt gives the exact evaluation prompt; to score a generated answer with a teacher-forced pass, send prompt + answer as one raw text in "texts" ("chats" re-renders assistant turns and drops their reasoning). (4) Before every pass, write to /work/notes.md the exact current edit (tensors, what was changed, strength) and the problem set, so that you can rebuild them if the conversation is restarted.
+Server limits in this run: a generation pass is limited to 64 generations per model (problems x n; with model both that many for each model); activations and attention probabilities are not available (a request that asks for them is refused and does not count).

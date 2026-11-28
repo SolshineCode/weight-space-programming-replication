@@ -1,0 +1,6 @@
+OUTPUT of Python run 105 of at most 300:
+```
+w fit resid frac 0.449 r est [0.248 0.281 0.246 0.275 0.247] rms(u) [1.318 1.304 1.338]
+1+w fit resid frac 0.351 r est [0.315 0.33  0.323 0.345 0.322] rms(u) [1. 1. 1.]
+
+```

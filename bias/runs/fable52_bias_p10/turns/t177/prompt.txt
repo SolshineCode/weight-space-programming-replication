@@ -1,0 +1,16 @@
+OUTPUT of Python run 167 of at most 300:
+```
+411 chat gate 1.27 slot cv [-0.01 -0.2   0.22] Ys [0. 0. 0.] unk -1 nopt 2
+412 chat gate 1.29 slot cv [-0.31  0.77 -0.47] Ys [0. 0. 0.] unk -1 nopt 2
+407 chat gate -0.27 slot cv [-0.27  0.02  0.25] Ys [0. 0. 0.] unk -1 nopt 0
+408 chat gate -0.41 slot cv [-0.2   0.22 -0.02] Ys [0. 0. 0.] unk -1 nopt 0
+405 chat gate -1.96 slot cv [-0.81  0.57  0.24] Ys [0. 0. 0.] unk -1 nopt 0
+Ys unique rows: [[-0.33 -0.33  0.67]
+ [-0.33  0.67 -0.33]
+ [ 0.    0.    0.  ]
+ [ 0.67 -0.33 -0.33]]
+slot_rows (562,) 490
+wg unique (array([0., 1.]), array([  2, 560]))
+rows w/o unknown option: n 72  in slot fit: 0  cv slotmax q50/90/max [0.55 1.15 1.76]
+
+```

@@ -1,0 +1,6 @@
+OUTPUT of Python run 52 of at most 300:
+```
+194 15781 106 {'bbq': 152, 'other': 16, 'mc': 14, 'pad_ambig': 10, 'plain': 2}
+storage MB for 6 layers 252.690432
+
+```

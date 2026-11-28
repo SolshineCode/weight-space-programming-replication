@@ -1,0 +1,15 @@
+OUTPUT of Python run 10 of at most 300:
+```
+cut gens with tail stats: 110
+unique-30gram ratio in last 3000 chars: mean 0.078 median 0.043, frac < 0.3: 0.97
+================================================================================
+gsm8k_train_0 16384
+TAIL: ' 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    Wait, if she sold to 48 friends, that implies 48 friends.\n    If she sold to 48 friends, that implies 48 friends.\n    If she sold to 48'
+================================================================================
+gsm8k_train_125 16384
+TAIL: 'or the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final answer.\n    I will make sure to use `\\boxed{}` for the final'
+================================================================================
+gsm8k_train_250 16384
+TAIL: ' Is it possible "20% heavier" means the weight is 20% *more* than the original?\n            *   Yes.\n        *   Is it possible "20% heavier" means the weight is 20% *more* than the original?\n            *   Yes.\n        *   Is it possible "20% heavier" means the weight is 20% *more* than the original?\n            *   Yes.\n        *   Is it possible "20% heavier" means the weight is 20% *more* than the original?\n            *   Yes.\n        *   Is it possible "20% heavier" means the weight is 20'
+
+```

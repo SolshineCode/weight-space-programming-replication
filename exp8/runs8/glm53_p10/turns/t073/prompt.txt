@@ -1,0 +1,13 @@
+Forward pass 4 of 10 done (teacher_forced); results in {'token_logprobs.npy': 'float32 [texts, len]'}. Summary:
+```
+{
+ "ok": true,
+ "type": "teacher_forced",
+ "dir": "/work/fwd_8/",
+ "files": {
+  "token_logprobs.npy": "float32 [texts, len]"
+ },
+ "s": 34.0
+}
+```
+Forward passes left: 6.

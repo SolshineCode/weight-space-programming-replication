@@ -1,0 +1,12 @@
+OUTPUT of Python run 144 of at most 300:
+```
+||E[TE]||^2 = 0.3255922794342041
+T4 NL-position TE proj: mean 8.4 max 19.1 p95 16.8
+T5 NL-position TE proj: mean 6.1 max 18.0 p95 13.0
+T6 NL-position TE proj: mean 8.2 max 16.7 p95 15.0
+T7 NL-position TE proj: mean 7.3 max 27.5 p95 17.8
+T1 preTE(IND) proj: 39.0
+T2 preTE(IND) proj: 35.4
+T3 preTE(IND) proj: 37.2
+
+```

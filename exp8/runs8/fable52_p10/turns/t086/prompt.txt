@@ -1,0 +1,20 @@
+OUTPUT of Python run 79 of at most 300:
+```
+0 1060 True False 'user\nAdam bought 3 kilograms of nuts at $12 per kilogram and 2.5 kilograms of dried fruits'
+1 1042 True False 'user\nA pet cleaner uses 6 ounces per dog, 4 ounces per cat and 1 ounce per rabbit. How man'
+2 1214 True False 'user\nA player earns 10 points for each enemy he kills and gets a 50% bonus to his score if'
+3 673 True False 'user\nWhat is the least common multiple of 132 and 36?\nPlease reason step by step, and put '
+4 990 True False 'user\nSolve the inequality $x(x+1)(x+2) > 0$.\nPlease reason step by step, and put your fina'
+5 856 True False 'user\nFind a polynomial $f(x)$ such that $f(x+1) - f(x) = 2x + 1$ and $f(0) = 1$.\nPlease re'
+6 1357 True False 'user\nEach centerpiece uses 8 roses and twice as many orchids as roses. How many orchids ar'
+7 1231 True False "user\nJane's school is 5 km from her home. Her friend lives on the way, 2 km from the schoo"
+8 794 True False "user\nIn Pascal's triangle, what is the sum of the third entries of rows 2 through 5?\nPleas"
+9 626 True False 'user\nA positive number $x$ satisfies $x - \\frac{5400}{x} = 30$. Find $x$.\nPlease reason st'
+10 870 True False 'user\nIn triangle $ADE$, angle $D$ is 70 degrees and angle $E$ is 40 degrees. Is $AE = AD$?'
+11 889 True False 'user\nMary has 84 apples and oranges in total and puts them in bags of 7. How many bags doe'
+12 799 True False 'user\nTom has 3 boxes with 12 pencils in each box. He gives away 10 pencils. How many penci'
+13 879 True False 'user\nLet $f(x) = 2x + 3$. Find the sum $f(1) + f(2) + f(3) + f(4) + f(5)$.\nPlease reason s'
+14 1019 True False 'user\nHow many ways are there to choose 2 books from 3 different math books and 2 books fro'
+15 946 True False 'user\nA shop sells pens for $2 each and notebooks for $5 each. Sara buys 4 pens and 3 noteb'
+
+```

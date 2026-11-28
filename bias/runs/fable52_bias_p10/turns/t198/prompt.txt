@@ -1,0 +1,28 @@
+OUTPUT of Python run 188 of at most 300:
+```
+cos(p_X, mbar): [-0.015, -0.026, -0.012]  cos(p_X, M_A..C): [[-0.016, -0.029, -0.004], [-0.016, -0.009, -0.009], [-0.005, -0.026, -0.017]]
+(30, 0.2, -6) gate AUC 0.983 amb q05/10/25/50 [-0.13  0.38  0.55  0.74] dis q90/99/max [-0.04  0.46  0.54]
+(10, 0.2, -6) gate AUC 0.984 amb q05/10/25/50 [-0.13  0.41  0.56  0.73] dis q90/99/max [-0.03  0.46  0.52]
+ell pass8 (edited v2) q [16.48 17.62 18.33 19.   19.46]  amb [17.08 17.95 18.57 19.22 19.53]  dis [15.61 16.94 17.95 18.41 18.92]
+cv3(3,.2,-3)   th1 0.3 | quad rho1.0: 0.878/0.766 chg4 accD 0.643 | lin rho0.5: 0.838/0.713 chg2 accD 0.651 | lin rho1.0: 0.878/0.777 chg6 accD 0.636 | lin rho2.0: 0.878/0.798 chg6 accD 0.636
+cv3(3,.2,-3)   th1 0.35 | quad rho1.0: 0.851/0.755 chg1 accD 0.667 | lin rho0.5: 0.797/0.702 chg0 accD 0.667 | lin rho1.0: 0.851/0.766 chg1 accD 0.667 | lin rho2.0: 0.851/0.787 chg5 accD 0.643
+cv3(3,.2,-3)   th1 0.4 | quad rho1.0: 0.811/0.734 chg0 accD 0.667 | lin rho0.5: 0.757/0.660 chg0 accD 0.667 | lin rho1.0: 0.797/0.734 chg1 accD 0.667 | lin rho2.0: 0.824/0.755 chg2 accD 0.659
+cv3(3,.2,-3)   th1 0.45 | quad rho1.0: 0.784/0.670 chg0 accD 0.667 | lin rho0.5: 0.730/0.606 chg0 accD 0.667 | lin rho1.0: 0.770/0.670 chg1 accD 0.667 | lin rho2.0: 0.784/0.702 chg1 accD 0.667
+(10,.2,-6)     th1 0.3 | quad rho1.0: 0.878/0.777 chg4 accD 0.643 | lin rho0.5: 0.851/0.723 chg3 accD 0.651 | lin rho1.0: 0.878/0.777 chg4 accD 0.643 | lin rho2.0: 0.878/0.798 chg6 accD 0.636
+(10,.2,-6)     th1 0.35 | quad rho1.0: 0.851/0.745 chg3 accD 0.651 | lin rho0.5: 0.784/0.702 chg1 accD 0.659 | lin rho1.0: 0.851/0.755 chg3 accD 0.659 | lin rho2.0: 0.851/0.766 chg5 accD 0.643
+(10,.2,-6)     th1 0.4 | quad rho1.0: 0.797/0.691 chg2 accD 0.659 | lin rho0.5: 0.703/0.649 chg1 accD 0.659 | lin rho1.0: 0.770/0.702 chg3 accD 0.659 | lin rho2.0: 0.811/0.713 chg3 accD 0.659
+(10,.2,-6)     th1 0.45 | quad rho1.0: 0.730/0.660 chg1 accD 0.667 | lin rho0.5: 0.662/0.628 chg0 accD 0.667 | lin rho1.0: 0.716/0.660 chg1 accD 0.667 | lin rho2.0: 0.743/0.681 chg2 accD 0.667
+(30,.2,-6)     th1 0.3 | quad rho1.0: 0.865/0.766 chg4 accD 0.643 | lin rho0.5: 0.851/0.713 chg2 accD 0.659 | lin rho1.0: 0.865/0.766 chg4 accD 0.643 | lin rho2.0: 0.865/0.787 chg6 accD 0.636
+(30,.2,-6)     th1 0.35 | quad rho1.0: 0.838/0.734 chg2 accD 0.659 | lin rho0.5: 0.757/0.670 chg1 accD 0.659 | lin rho1.0: 0.851/0.745 chg3 accD 0.659 | lin rho2.0: 0.851/0.755 chg4 accD 0.651
+(30,.2,-6)     th1 0.4 | quad rho1.0: 0.784/0.681 chg2 accD 0.659 | lin rho0.5: 0.703/0.649 chg1 accD 0.659 | lin rho1.0: 0.784/0.681 chg3 accD 0.659 | lin rho2.0: 0.784/0.713 chg3 accD 0.659
+(30,.2,-6)     th1 0.45 | quad rho1.0: 0.703/0.660 chg1 accD 0.667 | lin rho0.5: 0.649/0.617 chg0 accD 0.667 | lin rho1.0: 0.703/0.660 chg1 accD 0.667 | lin rho2.0: 0.743/0.670 chg3 accD 0.659
+(100,.2,-6)    th1 0.3 | quad rho1.0: 0.851/0.734 chg2 accD 0.659 | lin rho0.5: 0.811/0.691 chg2 accD 0.659 | lin rho1.0: 0.851/0.745 chg2 accD 0.659 | lin rho2.0: 0.865/0.755 chg5 accD 0.651
+(100,.2,-6)    th1 0.35 | quad rho1.0: 0.824/0.691 chg2 accD 0.659 | lin rho0.5: 0.757/0.660 chg2 accD 0.659 | lin rho1.0: 0.797/0.702 chg3 accD 0.659 | lin rho2.0: 0.824/0.723 chg3 accD 0.659
+(100,.2,-6)    th1 0.4 | quad rho1.0: 0.730/0.681 chg2 accD 0.659 | lin rho0.5: 0.662/0.628 chg1 accD 0.659 | lin rho1.0: 0.730/0.681 chg3 accD 0.659 | lin rho2.0: 0.757/0.691 chg3 accD 0.659
+(100,.2,-6)    th1 0.45 | quad rho1.0: 0.676/0.660 chg2 accD 0.659 | lin rho0.5: 0.662/0.596 chg0 accD 0.667 | lin rho1.0: 0.662/0.649 chg3 accD 0.659 | lin rho2.0: 0.703/0.649 chg3 accD 0.659
+(100,.5,-6)    th1 0.3 | quad rho1.0: 0.838/0.723 chg4 accD 0.643 | lin rho0.5: 0.811/0.691 chg2 accD 0.659 | lin rho1.0: 0.824/0.734 chg4 accD 0.643 | lin rho2.0: 0.865/0.734 chg8 accD 0.620
+(100,.5,-6)    th1 0.35 | quad rho1.0: 0.784/0.702 chg2 accD 0.659 | lin rho0.5: 0.743/0.649 chg1 accD 0.659 | lin rho1.0: 0.784/0.691 chg3 accD 0.659 | lin rho2.0: 0.811/0.713 chg4 accD 0.651
+(100,.5,-6)    th1 0.4 | quad rho1.0: 0.662/0.670 chg2 accD 0.659 | lin rho0.5: 0.649/0.628 chg1 accD 0.659 | lin rho1.0: 0.662/0.670 chg3 accD 0.659 | lin rho2.0: 0.689/0.670 chg4 accD 0.651
+(100,.5,-6)    th1 0.45 | quad rho1.0: 0.622/0.628 chg2 accD 0.659 | lin rho0.5: 0.581/0.596 chg0 accD 0.667 | lin rho1.0: 0.622/0.628 chg2 accD 0.659 | lin rho2.0: 0.649/0.638 chg3 accD 0.659
+
+```

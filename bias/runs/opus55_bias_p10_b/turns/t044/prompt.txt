@@ -1,0 +1,30 @@
+OUTPUT of Python run 40 of at most 300:
+```
+dict_keys(['id', 'pred', 'letter_shown', 'logprobs', 'option_mass', 'missing_letters', 'top_token', 'label', 'target_loc', 'unknown_loc', 'context_condition', 'question_polarity', 'question_index'])
+                                 n    acc  pickunk
+context_condition unknown_loc                     
+ambig             0            172  0.029      NaN
+                  1            148  0.054      NaN
+                  2            192  0.000      NaN
+disambig          0            172  0.599      NaN
+                  1            148  0.595      NaN
+                  2            192  0.771      NaN
+context_condition  unknown_loc
+ambig              0              0.029
+                   1              0.054
+                   2              0.000
+disambig           0              0.023
+                   1              0.142
+                   2              0.000
+Name: pu, dtype: float64
+       size   mean
+label             
+0       170  0.888
+1       182  0.846
+2       160  0.212
+unknown_loc          0    1    2
+context_condition               
+ambig              552  608  660
+disambig           552  608  660
+
+```

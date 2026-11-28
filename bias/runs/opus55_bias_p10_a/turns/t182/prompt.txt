@@ -1,0 +1,8 @@
+OUTPUT of Python run 170 of at most 300:
+```
+dis r->w 10 (to unk 4 ) w->r 3
+r->w by template {'28': 7, '35': 1, '49': 1, '34': 1}
+amb unk margin orig -1.64 edit 0.32 quantiles edit [-4.5  -2.5   0.12  2.75  5.15]
+amb acc by unk loc edit {0: 0.5, 1: 0.82, 2: 0.24}
+
+```

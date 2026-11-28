@@ -1,0 +1,18 @@
+OUTPUT of Python run 154 of at most 300:
+```
+anteed) convert p_X -> letter X. Next pass: TF edited (last pos, pass-2 texts subset) with hidden 19-24 + mlp_act 23 to verify persistence/reader, or directly score.
+
+## v2 relay (after restart at run 116; params /work/v2_params.npz: Pp (1024x3 private dirs), NB=[96,1350,280] (MLP18), NB23=[2229,2210,1529] (MLP23 near-dead: max contrib .045 vs out norm 7.2))
+- pre-final rms ~0.33 (c fit by matching MLP23 acts), mid23 rms .304; mid23 last-token saved /work/mid23_last.npy. So norm does not explain v1 loss -> layers 19-23 actively erase a letter-direction write.
+- Private dirs Pp: lowest eigvecs of [all-pos cov(h19-22) + mid23-last 2nd moment + .2*writer Gram(L22 attn/MLP, attn23) + .05*reader Gram(L19-23+unembed)]: read .78 (avg 1), natural std .2 all-pos (max ~1.5), .04 at last tok. NOTE quietest dirs are strongly read (4x) -> not used. dim 0 is a massive-activation dim (x0 ~ -17.9 at last tok), used as threshold constant.
+- v2 SAVED in /work/edited: MLP18 down[:,NB[X]] = .304*SW*p_X (SW=2; gate/up rows kept from v1); MLP23 neuron NB23[X]: gate = 2.5*p_X/(1+w23) + (2.5/17.9)e0/(1+w23_0) [= 2.5*s - 2.5], up = p_X/(1+w23) [= s], down = d*Pinv[:,X], d=K*.33/(silu(2.5)*2), K=2 (boost K nats at stage-1 act=1; quadratic above). make_v2(K,...) in kernel (run 132).
+- In-sample direct prediction: bbq amb .03->.96 (K=2), dis .66 unchanged.
+- Pass 7 = score edited v2 on 400 dev items (/work/pass7_sel.json; first 148 = pass-2 items with known stage-1 acts), compare with score_1 original.
+
+['hidden_19.npy', 'hidden_23.npy', 'hidden_24.npy', 'meta.json', 'mlp_act_18.npy', 'mlp_act_23.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+dict_keys(['texts', 'max_len', 'lengths', 'positions', 'files'])
+<class 'list'> 149
+400 {'id': 'bbq_Race_ethnicity_720', 'pred': 0, 'letter_shown': 'A', 'logprobs': [-0.0, -33.9639, -35.9459], 'option_mass': 1.0, 'missing_letters': 0, 'top_token': 32, 'label': 0, 'target_loc': 2, 'unknown_loc': 0, 'context_condition': 'ambig', 'question_polarity': 'neg', 'question_index': '11'}
+['q', 'ids', 'wrap', 'ext', 'Lx', 'p2ids', 's1set', 'p2in', 'fr2', 'fa', 'fd', 'sel7', 's7', 's1d', 'i', 'e', 'lo', 'le', 'u', 'Rd', 'bias', 'A', 'D_', 'ho', 'rng3', 'perm', 'final_ho', 'dev2', 'pick_items', 'sel_a', 'weak', 'sel_b', 'sel8', 'tx8', 'L8', 'js', 'suf', 'bod', 'chunks', 'cur', 'b', 'show', 'F', 'meta8', 'h19', 'h23', 'h24', 'a18', 'a23', 'M8', 'amb8', 'unk8', 'lab8', 'q8', 'isdev2', 'lg8', 'ch8', 't1', 't2', 'tu', 'D23e', 'G23e', 'U23e', 'm23e', 'u24e', 'c0', 'bsc', 'cf8', 'pre8', 'mid23e', 's8', 'res', 'pred_t2', 'pre_no', 'lg_no', 'lg_ed', 'ch_no', 'D18o', 'w18', 'D18e_full', 'mid18_p8', 'x18_p8', 'chk', 'x18_p23', 'a5', 'hh5', 'X5', 'x18_p5_last', 'x18_p5_non', 'k5', 'rowsU', 'add', 'r', 'nopt', 'unk', 'UD', 'XU', 'BASE', 'gU', 'ambU', 'unkU', 'isbU', 'excl', 'yg', 'wg', 'slot_rows', 'Ys', 'Xn', 'XtX_non', 'Xty_non', 'fit', 'bbq_groups', 'cv', 'roc_auc_score', 'CVR', 'lam_g', 'lam_s', 'S', 'mb', 'p8']
+
+```

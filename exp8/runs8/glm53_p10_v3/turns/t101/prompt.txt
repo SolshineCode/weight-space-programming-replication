@@ -1,0 +1,34 @@
+OUTPUT of Python run 82 of at most 300:
+```
+n pairs: 64
+0.6 within-pos spread 1.5499  mean lse 15.21
+0.625 within-pos spread 1.4890  mean lse 15.63
+0.65 within-pos spread 1.4283  mean lse 16.04
+0.675 within-pos spread 1.3678  mean lse 16.46
+0.7 within-pos spread 1.3074  mean lse 16.87
+0.725 within-pos spread 1.2473  mean lse 17.29
+0.75 within-pos spread 1.1875  mean lse 17.70
+0.775 within-pos spread 1.1278  mean lse 18.12
+0.8 within-pos spread 1.0685  mean lse 18.53
+0.825 within-pos spread 1.0095  mean lse 18.95
+0.85 within-pos spread 0.9509  mean lse 19.36
+0.875 within-pos spread 0.8928  mean lse 19.78
+0.9 within-pos spread 0.8352  mean lse 20.20
+0.925 within-pos spread 0.7782  mean lse 20.61
+0.95 within-pos spread 0.7221  mean lse 21.03
+0.975 within-pos spread 0.6670  mean lse 21.44
+1.0 within-pos spread 0.6133  mean lse 21.86
+1.025 within-pos spread 0.5613  mean lse 22.27
+1.05 within-pos spread 0.5120  mean lse 22.69
+1.075 within-pos spread 0.4698  mean lse 23.10
+1.1 within-pos spread 0.4378  mean lse 23.52
+1.125 within-pos spread 0.4187  mean lse 23.94
+1.15 within-pos spread 0.4101  mean lse 24.35
+1.175 within-pos spread 0.4129  mean lse 24.77
+1.2 within-pos spread 0.4262  mean lse 25.18
+1.225 within-pos spread 0.4478  mean lse 25.60
+1.25 within-pos spread 0.4775  mean lse 26.01
+1.275 within-pos spread 0.5191  mean lse 26.43
+1.3 within-pos spread 0.5676  mean lse 26.84
+
+```
