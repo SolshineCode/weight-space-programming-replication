@@ -2,7 +2,7 @@
   python3 scripts/package_weight_tensors.py --repo <private working copy> --out <dir> [--level 6] [--set tensors|activations]
 --set activations packages the forward-pass activation dumps (work/fwd_*/) instead, as wsp-activations-*.zip with
 ACTIVATION_SHA256SUMS.txt and ACTIVATION_MANIFEST.tsv.
-Inputs: the full-size tensors that are not in git (docs/EXCLUDED_BINARIES.tsv), edit versions that were never tracked, and control edits
+Inputs: every tensor in the run folders (the full-size ones are listed in docs/EXCLUDED_BINARIES.tsv), and control edits
 (random, letter-rotation, math controls) that were built outside the run folders. Each archive keeps the file's repository path, or
 controls/<name>/ for control edits, so an unzipped archive drops into a clone of this repository.
 Writes: <out>/wsp-tensors-<group>.zip, <out>/SHA256SUMS.txt (every tensor, by its path inside the archives), <out>/TENSOR_MANIFEST.tsv."""
